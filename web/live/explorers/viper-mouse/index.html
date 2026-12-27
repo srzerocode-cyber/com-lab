@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>สำรวจเมาส์ 3D | COM-LAB</title>
+    <link rel="icon" href="data:," />
+    <script>
+      // หน้า Macro (?macro=...) ใช้หน้าจอเดิม นอกนั้นใช้หน้าจอที่พาดูทีละขั้น (guide.js)
+      // ค่า perf ทำให้ระบบ 3D เปิดตัวแปร window.explorer ให้ guide.js สั่งงานได้
+      (() => {
+        const query = new URLSearchParams(location.search);
+        if (query.has('macro')) return;
+        document.documentElement.classList.add('guide');
+        query.set('perf', '');
+        history.replaceState(null, '', `?${query}`);
+      })();
+    </script>
+    <!-- ระบบ 3D เดิม -->
+    <script type="module" crossorigin src="./assets/index-B83pi5vE.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CXH_CY_8.css" />
+    <!-- หน้าจอของ COM-LAB: ข้อความแก้ที่ guide-text.js สีและขนาดแก้ที่ guide.css -->
+    <link rel="stylesheet" href="./guide.css" />
+    <script type="module" src="./guide.js"></script>
+  </head>
+  <body>
+    <header class="g-top">
+      <div class="g-top__name">
+        <button type="button" class="g-btn" id="g-back">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" /></svg>กลับบทเรียน
+        </button>
+        <h1>เมาส์ไร้สาย Razer Viper V3 Pro</h1>
+      </div>
+      <nav class="g-steps" id="g-steps" aria-label="ขั้นตอน" hidden></nav>
+      <div class="g-top__tools">
+        <button type="button" class="g-btn" popovertarget="g-settings">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 7h9M17 7h3M4 17h3M11 17h9M15 4.8v4.4M9 14.8v4.4" /></svg
+          >ตั้งค่า
+        </button>
+        <button type="button" class="g-btn" id="g-full">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" /></svg
+          >เต็มจอ
+        </button>
+      </div>
+      <div class="g-settings" id="g-settings" popover aria-label="ตั้งค่า"></div>
+    </header>
+
+    <main class="g-main">
+      <section class="g-stage" aria-label="โมเดลเมาส์">
+        <div class="g-canvas">
+          <div id="app"></div>
+          <div class="g-spots" id="g-spots"></div>
+          <p class="g-hint" id="g-hint" role="status" hidden></p>
+          <div class="g-view" id="g-view" hidden></div>
+        </div>
+        <div class="g-demo" id="g-demo" role="group" aria-label="แสดงการทำงาน" hidden></div>
+        <div class="g-split" id="g-split" hidden></div>
+        <p class="g-foot">
+          <span>ลากที่เมาส์เพื่อหมุน เลื่อนล้อเพื่อซูม</span>
+          <small>แบบจำลองเพื่อการศึกษา จัดทำขึ้นเองอย่างไม่เป็นทางการ ไม่ใช่ผลิตภัณฑ์หรือเอกสารของ Razer</small>
+        </p>
+      </section>
+      <aside class="g-panel" id="g-panel" aria-label="คำอธิบาย"><p>กำลังเปิดโมเดล</p></aside>
+    </main>
+  </body>
+</html>

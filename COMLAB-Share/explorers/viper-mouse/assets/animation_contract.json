@@ -1,0 +1,46 @@
+{
+  "contract_version": "1.0.0",
+  "timing_status": "EDUCATIONAL_APPROXIMATION",
+  "clips": {
+    "anim_click_left": {
+      "component_id": "button_left",
+      "trigger_s": 0.2,
+      "label": "switch_closes"
+    },
+    "anim_click_right": {
+      "component_id": "button_right",
+      "trigger_s": 0.2,
+      "label": "switch_closes"
+    },
+    "anim_click_middle": {
+      "component_id": "scroll_wheel",
+      "trigger_s": 0.2,
+      "label": "switch_closes"
+    },
+    "anim_side_front": {
+      "component_id": "button_side_front",
+      "trigger_s": 0.2,
+      "label": "switch_closes"
+    },
+    "anim_side_rear": {
+      "component_id": "button_side_rear",
+      "trigger_s": 0.2,
+      "label": "switch_closes"
+    },
+    "anim_power_dpi": {
+      "component_id": "button_power_dpi",
+      "trigger_s": 0.2,
+      "label": "switch_closes"
+    },
+    "anim_scroll_forward": {
+      "component_id": "scroll_wheel",
+      "trigger_s": 0.1,
+      "label": "first_step"
+    },
+    "anim_scroll_backward": {
+      "component_id": "scroll_wheel",
+      "trigger_s": 0.1,
+      "label": "first_step"
+    }
+  }
+}

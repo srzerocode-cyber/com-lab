@@ -1,0 +1,44 @@
+/* ค่ากลางของทั้งเว็บ เปลี่ยนสีหรือขนาดที่ไฟล์นี้ไฟล์เดียว */
+:root {
+  /* สี: น้ำเงิน COM-LAB ทองของเหรียญ และเขียวเมื่อผ่าน */
+  --brand: #2460ed;
+  --brand-dark: #134dda;
+  --brand-soft: #eaf1ff;
+  --accent: #a35400;
+  --accent-soft: #fff3dc;
+  --good: #087853;
+  --good-soft: #e1f8ee;
+  --danger: #c53345;
+  --danger-soft: #fff0f2;
+  --ink: #152342;
+  --ink-soft: #5b6b87;
+  --line: #e3e9f3;
+  --line-strong: #cbd6e6;
+  --ground: #f6f8fd;
+  --surface: #ffffff;
+  --sky: #dff2ff;
+  --focus: #659aff;
+
+  /* ตัวอักษร */
+  --font: 'Plus Jakarta Sans', 'IBM Plex Sans Thai', 'Leelawadee UI', 'Sukhumvit Set', sans-serif;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.1875rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 1.8125rem;
+
+  /* ระยะและมุม */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --radius-sm: 10px;
+  --radius: 18px;
+
+  /* ขนาดโครงหน้า */
+  --rail: 238px;
+  --topbar: 72px;
+}

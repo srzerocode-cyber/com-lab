@@ -1,0 +1,291 @@
+/* เกมและอวตาร */
+
+/* ---------- รายการเกม ---------- */
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+}
+.game-grid li {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 14px;
+}
+.game-grid header {
+  width: 100%;
+  margin: 0;
+}
+
+/* ---------- หน้าเล่นเกมบนแผนที่ ---------- */
+.play {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 32%);
+  align-items: start;
+  gap: 20px;
+}
+.play__map {
+  overflow: hidden;
+  border: 5px solid #283550;
+  border-radius: 16px;
+}
+.play__map canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+}
+.play__say {
+  min-height: 84px;
+  padding: 12px 14px;
+  background: var(--brand-soft);
+  border-radius: var(--radius-sm);
+}
+.play__say small {
+  color: var(--ink-soft);
+}
+.play__terminal {
+  display: grid;
+  gap: 8px;
+  padding: 14px;
+  background: var(--accent-soft);
+  border-radius: var(--radius-sm);
+}
+.pad {
+  display: grid;
+  grid-template: 'x up y' 50px 'left down right' 50px / 54px 54px 54px;
+  justify-content: center;
+  gap: 5px;
+}
+.pad button {
+  display: grid;
+  place-items: center;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  touch-action: manipulation;
+}
+.pad button:hover {
+  background: var(--brand-soft);
+}
+.pad__up {
+  grid-area: up;
+}
+.pad__left {
+  grid-area: left;
+}
+.pad__down {
+  grid-area: down;
+}
+.pad__right {
+  grid-area: right;
+}
+.shop-banner {
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+  padding: 20px 22px;
+  background: #283a54;
+  border: 4px solid #18243c;
+  border-radius: 14px;
+  box-shadow: inset 0 4px #405772;
+  color: #f7f9fe;
+}
+.panel__title {
+  margin: 0 !important;
+}
+.bench {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 14px;
+  background: #20463f;
+  border: 4px solid #152a35;
+  border-radius: 10px;
+}
+.bench > * {
+  display: grid;
+  place-items: center;
+  min-height: 48px;
+  padding: 8px;
+  border: 0;
+  border-radius: 6px;
+  text-align: center;
+}
+.bench > :last-child {
+  grid-column: 1 / -1;
+}
+.bench button {
+  background: #fff;
+}
+.bench span {
+  background: #315c50;
+  color: #effff8;
+}
+
+/* ---------- เกมถามตอบ ---------- */
+.game-start {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-6);
+}
+.game {
+  display: grid;
+  gap: var(--space-5);
+}
+.game__bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+.game__bar span {
+  flex: 1;
+}
+.game__time {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border: 5px solid #ffb435;
+  border-radius: 50%;
+  font-size: var(--text-xl);
+  font-variant-numeric: tabular-nums;
+}
+.game__question {
+  padding: 28px 24px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  font-size: var(--text-xl);
+  text-align: center;
+}
+.game__choices {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+}
+.game__choices button {
+  min-height: 84px;
+  padding: 14px 20px;
+  background: var(--brand);
+  border: 0;
+  border-radius: var(--radius);
+  color: #fff;
+  font-size: var(--text-lg);
+}
+.game__choices .is-right {
+  background: var(--good);
+}
+.game__choices .is-wrong {
+  background: var(--danger);
+}
+.game__choices .is-off {
+  background: #d9e1ee;
+  color: var(--ink);
+}
+
+/* ---------- อวตาร ---------- */
+.avatar,
+.avatar-portrait {
+  flex: none;
+  image-rendering: pixelated;
+}
+.avatar-portrait {
+  padding: 4px 3px 0;
+  background: #cde4ff;
+  border-radius: 50%;
+}
+.closet {
+  display: grid;
+  grid-template-columns: minmax(240px, 0.8fr) minmax(0, 1.6fr);
+  align-items: start;
+  gap: 22px;
+}
+.closet__preview {
+  position: sticky;
+  top: 16px;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid #dce2f5;
+  border-radius: 20px;
+}
+.closet__scene {
+  display: grid;
+  place-items: center;
+  min-height: 320px;
+  background:
+    radial-gradient(ellipse 27% 6% at 50% 87%, #c3b6ea 98%, transparent),
+    radial-gradient(ellipse at 50% 42%, #f2eeff, #e0ddfb 69%, #d7ddfa);
+}
+.closet__preview p {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 14px 17px;
+}
+.closet__preview small {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--good);
+}
+.closet__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+.closet .option {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: #f5f7fc;
+  border-color: var(--line);
+  font-size: var(--text-sm);
+}
+.closet .option[aria-pressed='true'] {
+  background: var(--brand-soft);
+  border-color: #8caffc;
+  color: #2158ce;
+  font-weight: 600;
+}
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 20px;
+  padding: 0;
+  border: 0;
+}
+.choices legend {
+  margin-bottom: 8px;
+  padding: 0;
+  font-weight: 700;
+}
+.swatch {
+  width: 18px;
+  height: 18px;
+  border: 1px solid rgb(37 54 80 / 25%);
+  border-radius: 50%;
+}
+
+@media (max-width: 950px) {
+  .play,
+  .closet {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .closet__preview {
+    position: static;
+  }
+  .closet__scene {
+    min-height: 0;
+    padding: 20px 0;
+  }
+  .closet__scene .avatar {
+    width: 126px;
+    height: 147px;
+  }
+}

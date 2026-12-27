@@ -1,0 +1,904 @@
+{
+  "asset_id": "mouse_razer_viper_v3_pro",
+  "registry_version": "1.1.0",
+  "components": [
+    {
+      "component_id": "mouse_root",
+      "parent_id": null,
+      "component_group": "product",
+      "material_type": null,
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-001",
+        "REF-003"
+      ],
+      "selectable": false,
+      "explodable": false,
+      "isolatable": false,
+      "interactive": false,
+      "has_children": true,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "shell_upper",
+      "parent_id": "mouse_root",
+      "component_group": "external_housing",
+      "material_type": "mat_shell_matte_black",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-003",
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": true,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "shell_lower",
+      "parent_id": "mouse_root",
+      "component_group": "external_housing",
+      "material_type": "mat_shell_matte_black",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-004",
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": true,
+      "animation_ids": [],
+      "anchor_ids": [
+        "anchor_surface_reflection"
+      ]
+    },
+    {
+      "component_id": "button_left",
+      "parent_id": "mouse_root",
+      "component_group": "external_housing",
+      "material_type": "mat_shell_matte_black",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-003",
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": true,
+      "has_children": false,
+      "animation_ids": [
+        "anim_click_left"
+      ],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "button_right",
+      "parent_id": "mouse_root",
+      "component_group": "external_housing",
+      "material_type": "mat_shell_matte_black",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-003",
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": true,
+      "has_children": false,
+      "animation_ids": [
+        "anim_click_right"
+      ],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "button_side_front",
+      "parent_id": "mouse_root",
+      "component_group": "external_housing",
+      "material_type": "mat_shell_matte_black",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-003",
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": true,
+      "has_children": false,
+      "animation_ids": [
+        "anim_side_front"
+      ],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "button_side_rear",
+      "parent_id": "mouse_root",
+      "component_group": "external_housing",
+      "material_type": "mat_shell_matte_black",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-003",
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": true,
+      "has_children": false,
+      "animation_ids": [
+        "anim_side_rear"
+      ],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "button_power_dpi",
+      "parent_id": "shell_lower",
+      "component_group": "external_housing",
+      "material_type": "mat_polymer_internal",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-004",
+        "REF-005",
+        "REF-013"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": true,
+      "has_children": false,
+      "animation_ids": [
+        "anim_power_dpi"
+      ],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "sensor_surround",
+      "parent_id": "shell_lower",
+      "component_group": "external_housing",
+      "material_type": "mat_polymer_internal",
+      "reference_status": "RECONSTRUCTED",
+      "reference_sources": [
+        "REF-004"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "ptfe_front",
+      "parent_id": "shell_lower",
+      "component_group": "external_housing",
+      "material_type": "mat_ptfe",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-004",
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "ptfe_rear",
+      "parent_id": "shell_lower",
+      "component_group": "external_housing",
+      "material_type": "mat_ptfe",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-004",
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "frame_internal",
+      "parent_id": "mouse_root",
+      "component_group": "mechanical_structure",
+      "material_type": "mat_polymer_internal",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": true,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "switch_left",
+      "parent_id": "pcb_switches_scroll",
+      "component_group": "click_system",
+      "material_type": "mat_polymer_internal",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": [
+        "anchor_switch_left"
+      ]
+    },
+    {
+      "component_id": "switch_right",
+      "parent_id": "pcb_switches_scroll",
+      "component_group": "click_system",
+      "material_type": "mat_polymer_internal",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": [
+        "anchor_switch_right"
+      ]
+    },
+    {
+      "component_id": "switch_side_front",
+      "parent_id": "pcb_side_buttons",
+      "component_group": "click_system",
+      "material_type": "mat_polymer_internal",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": [
+        "anchor_side_button_front"
+      ]
+    },
+    {
+      "component_id": "switch_side_rear",
+      "parent_id": "pcb_side_buttons",
+      "component_group": "click_system",
+      "material_type": "mat_polymer_internal",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": [
+        "anchor_side_button_rear"
+      ]
+    },
+    {
+      "component_id": "scroll_wheel",
+      "parent_id": "frame_internal",
+      "component_group": "scroll_system",
+      "material_type": "mat_rubber",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": true,
+      "has_children": true,
+      "animation_ids": [
+        "anim_click_middle",
+        "anim_scroll_forward",
+        "anim_scroll_backward"
+      ],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "scroll_axle",
+      "parent_id": "scroll_wheel",
+      "component_group": "scroll_system",
+      "material_type": "mat_polymer_internal",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "scroll_encoder",
+      "parent_id": "pcb_switches_scroll",
+      "component_group": "scroll_system",
+      "material_type": "mat_polymer_internal",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": [
+        "anchor_scroll_encoder"
+      ]
+    },
+    {
+      "component_id": "switch_middle",
+      "parent_id": "pcb_switches_scroll",
+      "component_group": "scroll_system",
+      "material_type": "mat_polymer_internal",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": [
+        "anchor_switch_middle"
+      ]
+    },
+    {
+      "component_id": "pcb_main",
+      "parent_id": "mouse_root",
+      "component_group": "main_pcb",
+      "material_type": "mat_solder_mask",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-005",
+        "REF-010",
+        "REF-013"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": true,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "pcb_smd_group",
+      "parent_id": "pcb_main",
+      "component_group": "main_pcb",
+      "material_type": "mat_ceramic",
+      "reference_status": "RECONSTRUCTED",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "mcu_main",
+      "parent_id": "pcb_main",
+      "component_group": "main_pcb",
+      "material_type": "mat_ic_package",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-005",
+        "REF-009"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": [
+        "anchor_mcu_power",
+        "anchor_mcu_data"
+      ]
+    },
+    {
+      "component_id": "crystal_main",
+      "parent_id": "pcb_main",
+      "component_group": "main_pcb",
+      "material_type": "mat_nickel",
+      "reference_status": "RECONSTRUCTED",
+      "reference_sources": [
+        "REF-009"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "optical_sensor",
+      "parent_id": "pcb_main",
+      "component_group": "optical_system",
+      "material_type": "mat_ic_package",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-001",
+        "REF-005",
+        "REF-010",
+        "REF-013"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": [
+        "anchor_sensor_power",
+        "anchor_sensor_data",
+        "anchor_sensor_clock",
+        "anchor_optical_emitter",
+        "anchor_optical_receiver"
+      ]
+    },
+    {
+      "component_id": "optical_lens",
+      "parent_id": "mouse_root",
+      "component_group": "optical_system",
+      "material_type": "mat_optical_polymer",
+      "reference_status": "EDUCATIONAL_APPROXIMATION",
+      "reference_sources": [
+        "REF-004",
+        "REF-013"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": [
+        "anchor_optical_lens"
+      ]
+    },
+    {
+      "component_id": "antenna",
+      "parent_id": "pcb_main",
+      "component_group": "wireless_system",
+      "material_type": "mat_steel",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-005",
+        "REF-013"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": [
+        "anchor_antenna"
+      ]
+    },
+    {
+      "component_id": "rf_components",
+      "parent_id": "pcb_main",
+      "component_group": "wireless_system",
+      "material_type": "mat_ceramic",
+      "reference_status": "EDUCATIONAL_APPROXIMATION",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": [
+        "anchor_wireless_output"
+      ]
+    },
+    {
+      "component_id": "battery",
+      "parent_id": "mouse_root",
+      "component_group": "power_system",
+      "material_type": "mat_battery_wrap",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-005",
+        "REF-009"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": true,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "battery_connector",
+      "parent_id": "pcb_main",
+      "component_group": "power_system",
+      "material_type": "mat_polymer_internal",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-005",
+        "REF-013"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": [
+        "anchor_battery_connector"
+      ]
+    },
+    {
+      "component_id": "battery_wire_positive",
+      "parent_id": "battery",
+      "component_group": "power_system",
+      "material_type": "mat_cable_insulation",
+      "reference_status": "RECONSTRUCTED",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": [
+        "anchor_battery_positive"
+      ]
+    },
+    {
+      "component_id": "battery_wire_negative",
+      "parent_id": "battery",
+      "component_group": "power_system",
+      "material_type": "mat_cable_insulation",
+      "reference_status": "RECONSTRUCTED",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": [
+        "anchor_battery_negative"
+      ]
+    },
+    {
+      "component_id": "power_management_ic",
+      "parent_id": "pcb_main",
+      "component_group": "power_system",
+      "material_type": "mat_ic_package",
+      "reference_status": "EDUCATIONAL_APPROXIMATION",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": [
+        "anchor_power_input",
+        "anchor_power_management"
+      ]
+    },
+    {
+      "component_id": "usb_c_port",
+      "parent_id": "pcb_main",
+      "component_group": "power_system",
+      "material_type": "mat_nickel",
+      "reference_status": "RECONSTRUCTED",
+      "reference_sources": [
+        "REF-003",
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": [
+        "anchor_usb_power",
+        "anchor_usb_data"
+      ]
+    },
+    {
+      "component_id": "screw_001",
+      "parent_id": "mouse_root",
+      "component_group": "fasteners",
+      "material_type": "mat_steel",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-004",
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "screw_002",
+      "parent_id": "mouse_root",
+      "component_group": "fasteners",
+      "material_type": "mat_steel",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-004",
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "pcb_switches_scroll",
+      "parent_id": "frame_internal",
+      "component_group": "main_pcb",
+      "material_type": "mat_solder_mask",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": true,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "pcb_side_buttons",
+      "parent_id": "frame_internal",
+      "component_group": "main_pcb",
+      "material_type": "mat_solder_mask",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": true,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "ffc_main_cable",
+      "parent_id": "pcb_main",
+      "component_group": "main_pcb",
+      "material_type": "mat_cable_insulation",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "status_led_diffuser",
+      "parent_id": "shell_upper",
+      "component_group": "external_housing",
+      "material_type": "mat_optical_polymer",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "ptfe_sensor_ring",
+      "parent_id": "shell_lower",
+      "component_group": "external_housing",
+      "material_type": "mat_ptfe",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-004",
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "battery_wire_sense",
+      "parent_id": "battery",
+      "component_group": "power_system",
+      "material_type": "mat_cable_insulation",
+      "reference_status": "RECONSTRUCTED",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "screw_003",
+      "parent_id": "mouse_root",
+      "component_group": "fasteners",
+      "material_type": "mat_steel",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-004",
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "screw_004",
+      "parent_id": "mouse_root",
+      "component_group": "fasteners",
+      "material_type": "mat_steel",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-004",
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "screw_pcb_001",
+      "parent_id": "pcb_main",
+      "component_group": "fasteners",
+      "material_type": "mat_steel",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "screw_pcb_002",
+      "parent_id": "pcb_main",
+      "component_group": "fasteners",
+      "material_type": "mat_steel",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "screw_pcb_003",
+      "parent_id": "pcb_main",
+      "component_group": "fasteners",
+      "material_type": "mat_steel",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": []
+    },
+    {
+      "component_id": "screw_pcb_004",
+      "parent_id": "pcb_main",
+      "component_group": "fasteners",
+      "material_type": "mat_steel",
+      "reference_status": "VERIFIED",
+      "reference_sources": [
+        "REF-005"
+      ],
+      "selectable": true,
+      "explodable": true,
+      "isolatable": true,
+      "interactive": false,
+      "has_children": false,
+      "animation_ids": [],
+      "anchor_ids": []
+    }
+  ]
+}

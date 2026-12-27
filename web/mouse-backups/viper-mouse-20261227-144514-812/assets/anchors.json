@@ -1,0 +1,438 @@
+{
+  "coordinate_space": "component_pivot_local",
+  "axes": "GLB (+Y up, +Z nose), metres",
+  "anchors": [
+    {
+      "anchor_id": "anchor_battery_positive",
+      "component_id": "battery_wire_positive",
+      "local_position": [
+        0.0067398,
+        0.0024644,
+        -0.0086299
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Battery supply, start of the power path",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_battery_negative",
+      "component_id": "battery_wire_negative",
+      "local_position": [
+        0.0070077,
+        0.0023624,
+        -0.0086622
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Battery return",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_battery_connector",
+      "component_id": "battery_connector",
+      "local_position": [
+        0.0,
+        0.00183,
+        0.00017
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Where battery power reaches the board",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_power_input",
+      "component_id": "power_management_ic",
+      "local_position": [
+        0.0008814,
+        0.0003907,
+        -0.0011562
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Power entering the management stage",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_power_management",
+      "component_id": "power_management_ic",
+      "local_position": [
+        -0.0005876,
+        0.0003907,
+        0.0006607
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Power management stage",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_sensor_power",
+      "component_id": "optical_sensor",
+      "local_position": [
+        -0.004871,
+        0.000903,
+        -0.006272
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Power arriving at the sensor",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_sensor_data",
+      "component_id": "optical_sensor",
+      "local_position": [
+        -0.004871,
+        0.000903,
+        0.002488
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Motion information leaving the sensor",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_sensor_clock",
+      "component_id": "optical_sensor",
+      "local_position": [
+        -0.004871,
+        0.000903,
+        0.005992
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Timing reference at the sensor",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_mcu_power",
+      "component_id": "mcu_main",
+      "local_position": [
+        0.002457,
+        0.0004275,
+        0.001404
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Power arriving at the controller",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_mcu_data",
+      "component_id": "mcu_main",
+      "local_position": [
+        0.001755,
+        0.0004275,
+        -0.002106
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Information arriving at the controller",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_switch_left",
+      "component_id": "switch_left",
+      "local_position": [
+        0.0,
+        0.005631,
+        0.0
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Left switch state",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_switch_right",
+      "component_id": "switch_right",
+      "local_position": [
+        0.0,
+        0.005631,
+        0.0
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Right switch state",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_switch_middle",
+      "component_id": "switch_middle",
+      "local_position": [
+        0.0,
+        0.0043491,
+        0.0
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Middle switch state",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_scroll_encoder",
+      "component_id": "scroll_encoder",
+      "local_position": [
+        0.0,
+        0.0069511,
+        0.0
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Scroll step signal",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_side_button_front",
+      "component_id": "switch_side_front",
+      "local_position": [
+        0.0,
+        0.0031,
+        0.0
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Front side switch state",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_side_button_rear",
+      "component_id": "switch_side_rear",
+      "local_position": [
+        0.0,
+        0.0031,
+        0.0
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Rear side switch state",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_usb_power",
+      "component_id": "usb_c_port",
+      "local_position": [
+        0.0022,
+        -0.00048,
+        0.0039392
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "External power entering",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_usb_data",
+      "component_id": "usb_c_port",
+      "local_position": [
+        -0.0022,
+        -0.00048,
+        0.0039392
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Wired data",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_wireless_output",
+      "component_id": "rf_components",
+      "local_position": [
+        -0.0184357,
+        0.000445,
+        0.0346929
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Radio signal leaving the controller stage",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_antenna",
+      "component_id": "antenna",
+      "local_position": [
+        0.0003858,
+        0.0001,
+        0.0035028
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Radio signal leaving the product",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_optical_emitter",
+      "component_id": "optical_sensor",
+      "local_position": [
+        0.00176,
+        -0.00115,
+        -0.00569
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Light source position",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_optical_lens",
+      "component_id": "optical_lens",
+      "local_position": [
+        0.0,
+        0.001325,
+        -0.0001
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Centre of the lens",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_surface_reflection",
+      "component_id": "shell_lower",
+      "local_position": [
+        0.0,
+        0.0,
+        0.0035
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Point on the desk surface below the sensor",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    },
+    {
+      "anchor_id": "anchor_optical_receiver",
+      "component_id": "optical_sensor",
+      "local_position": [
+        -0.00084,
+        -0.00115,
+        -0.00099
+      ],
+      "local_rotation": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "coordinate_space": "component_pivot_local",
+      "intended_function": "Light-sensitive area of the sensor",
+      "reference_status": "EDUCATIONAL_APPROXIMATION"
+    }
+  ]
+}

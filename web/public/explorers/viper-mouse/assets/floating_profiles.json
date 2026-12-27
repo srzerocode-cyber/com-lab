@@ -1,0 +1,716 @@
+{
+  "contract_version": "1.0.0",
+  "levels": {
+    "off": 0,
+    "subtle": 0.5,
+    "normal": 1,
+    "cinematic": 1.6
+  },
+  "components": {
+    "shell_upper": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.16,
+      "phase_rad": 0.0,
+      "weight": 1
+    },
+    "shell_lower": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.245,
+      "phase_rad": 2.4,
+      "weight": 1
+    },
+    "button_left": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.177,
+      "phase_rad": 4.7999,
+      "weight": 1
+    },
+    "button_right": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.262,
+      "phase_rad": 0.9167,
+      "weight": 1
+    },
+    "button_side_front": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.194,
+      "phase_rad": 3.3167,
+      "weight": 1
+    },
+    "button_side_rear": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.279,
+      "phase_rad": 5.7166,
+      "weight": 1
+    },
+    "button_power_dpi": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.211,
+      "phase_rad": 1.8334,
+      "weight": 1
+    },
+    "sensor_surround": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.296,
+      "phase_rad": 4.2334,
+      "weight": 1
+    },
+    "ptfe_front": {
+      "amp_m": [
+        0.0002,
+        0.0005,
+        0.0002
+      ],
+      "rot_deg": [
+        0.12,
+        0.06,
+        0.12
+      ],
+      "freq_hz": 0.228,
+      "phase_rad": 0.3501,
+      "weight": 1
+    },
+    "ptfe_rear": {
+      "amp_m": [
+        0.0002,
+        0.0005,
+        0.0002
+      ],
+      "rot_deg": [
+        0.12,
+        0.06,
+        0.12
+      ],
+      "freq_hz": 0.16,
+      "phase_rad": 2.7501,
+      "weight": 1
+    },
+    "frame_internal": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.245,
+      "phase_rad": 5.1501,
+      "weight": 1
+    },
+    "switch_left": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.177,
+      "phase_rad": 1.2669,
+      "weight": 0
+    },
+    "switch_right": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.262,
+      "phase_rad": 3.6668,
+      "weight": 0
+    },
+    "switch_side_front": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.194,
+      "phase_rad": 6.0668,
+      "weight": 0
+    },
+    "switch_side_rear": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.279,
+      "phase_rad": 2.1836,
+      "weight": 0
+    },
+    "scroll_wheel": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.211,
+      "phase_rad": 4.5835,
+      "weight": 1
+    },
+    "scroll_axle": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.296,
+      "phase_rad": 0.7003,
+      "weight": 0
+    },
+    "scroll_encoder": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.228,
+      "phase_rad": 3.1003,
+      "weight": 0
+    },
+    "switch_middle": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.16,
+      "phase_rad": 5.5002,
+      "weight": 0
+    },
+    "pcb_main": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.245,
+      "phase_rad": 1.617,
+      "weight": 1
+    },
+    "pcb_smd_group": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.177,
+      "phase_rad": 4.017,
+      "weight": 0
+    },
+    "mcu_main": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.262,
+      "phase_rad": 0.1337,
+      "weight": 0
+    },
+    "crystal_main": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.194,
+      "phase_rad": 2.5337,
+      "weight": 0
+    },
+    "optical_sensor": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.279,
+      "phase_rad": 4.9337,
+      "weight": 0
+    },
+    "optical_lens": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.211,
+      "phase_rad": 1.0504,
+      "weight": 1
+    },
+    "antenna": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.296,
+      "phase_rad": 3.4504,
+      "weight": 0
+    },
+    "rf_components": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.228,
+      "phase_rad": 5.8504,
+      "weight": 0
+    },
+    "battery": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.16,
+      "phase_rad": 1.9671,
+      "weight": 1
+    },
+    "battery_connector": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.245,
+      "phase_rad": 4.3671,
+      "weight": 0
+    },
+    "battery_wire_positive": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.177,
+      "phase_rad": 0.4839,
+      "weight": 0
+    },
+    "battery_wire_negative": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.262,
+      "phase_rad": 2.8839,
+      "weight": 0
+    },
+    "power_management_ic": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.194,
+      "phase_rad": 5.2838,
+      "weight": 0
+    },
+    "usb_c_port": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.279,
+      "phase_rad": 1.4006,
+      "weight": 0
+    },
+    "screw_001": {
+      "amp_m": [
+        0.0002,
+        0.0005,
+        0.0002
+      ],
+      "rot_deg": [
+        0.12,
+        0.06,
+        0.12
+      ],
+      "freq_hz": 0.211,
+      "phase_rad": 3.8006,
+      "weight": 1
+    },
+    "screw_002": {
+      "amp_m": [
+        0.0002,
+        0.0005,
+        0.0002
+      ],
+      "rot_deg": [
+        0.12,
+        0.06,
+        0.12
+      ],
+      "freq_hz": 0.296,
+      "phase_rad": 6.2005,
+      "weight": 1
+    },
+    "pcb_switches_scroll": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.228,
+      "phase_rad": 2.3173,
+      "weight": 0.4
+    },
+    "pcb_side_buttons": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.16,
+      "phase_rad": 4.7173,
+      "weight": 1
+    },
+    "ffc_main_cable": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.245,
+      "phase_rad": 0.834,
+      "weight": 1
+    },
+    "status_led_diffuser": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.177,
+      "phase_rad": 3.234,
+      "weight": 1
+    },
+    "ptfe_sensor_ring": {
+      "amp_m": [
+        0.0002,
+        0.0005,
+        0.0002
+      ],
+      "rot_deg": [
+        0.12,
+        0.06,
+        0.12
+      ],
+      "freq_hz": 0.262,
+      "phase_rad": 5.634,
+      "weight": 1
+    },
+    "battery_wire_sense": {
+      "amp_m": [
+        0.0002,
+        0.0007,
+        0.0002
+      ],
+      "rot_deg": [
+        0.2,
+        0.1,
+        0.16
+      ],
+      "freq_hz": 0.194,
+      "phase_rad": 1.7507,
+      "weight": 0
+    },
+    "screw_003": {
+      "amp_m": [
+        0.0002,
+        0.0005,
+        0.0002
+      ],
+      "rot_deg": [
+        0.12,
+        0.06,
+        0.12
+      ],
+      "freq_hz": 0.279,
+      "phase_rad": 4.1507,
+      "weight": 1
+    },
+    "screw_004": {
+      "amp_m": [
+        0.0002,
+        0.0005,
+        0.0002
+      ],
+      "rot_deg": [
+        0.12,
+        0.06,
+        0.12
+      ],
+      "freq_hz": 0.211,
+      "phase_rad": 0.2675,
+      "weight": 1
+    },
+    "screw_pcb_001": {
+      "amp_m": [
+        0.0002,
+        0.0005,
+        0.0002
+      ],
+      "rot_deg": [
+        0.12,
+        0.06,
+        0.12
+      ],
+      "freq_hz": 0.296,
+      "phase_rad": 2.6674,
+      "weight": 0
+    },
+    "screw_pcb_002": {
+      "amp_m": [
+        0.0002,
+        0.0005,
+        0.0002
+      ],
+      "rot_deg": [
+        0.12,
+        0.06,
+        0.12
+      ],
+      "freq_hz": 0.228,
+      "phase_rad": 5.0674,
+      "weight": 0
+    },
+    "screw_pcb_003": {
+      "amp_m": [
+        0.0002,
+        0.0005,
+        0.0002
+      ],
+      "rot_deg": [
+        0.12,
+        0.06,
+        0.12
+      ],
+      "freq_hz": 0.16,
+      "phase_rad": 1.1842,
+      "weight": 0
+    },
+    "screw_pcb_004": {
+      "amp_m": [
+        0.0002,
+        0.0005,
+        0.0002
+      ],
+      "rot_deg": [
+        0.12,
+        0.06,
+        0.12
+      ],
+      "freq_hz": 0.245,
+      "phase_rad": 3.5841,
+      "weight": 0
+    }
+  }
+}

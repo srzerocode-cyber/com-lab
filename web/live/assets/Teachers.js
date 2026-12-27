@@ -1,0 +1,1 @@
+import{t}from"./AccountManager.js";import{Rr as e}from"./shared.js";var n=e();function r(){return n.jsx(t,{type:`teacher`,title:`บัญชีครู`,noun:`ครู`})}export{r as default};

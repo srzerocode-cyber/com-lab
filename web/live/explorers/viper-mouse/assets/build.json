@@ -1,0 +1,9 @@
+{
+  "standin": false,
+  "models": {
+    "high": "mouse_web_high.glb",
+    "balanced": "mouse_web_balanced.glb",
+    "low": "mouse_web_low.glb"
+  },
+  "cameras": true
+}

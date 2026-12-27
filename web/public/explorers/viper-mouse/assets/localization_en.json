@@ -1,0 +1,408 @@
+{
+  "language": "en",
+  "groups": {
+    "external_housing": "External Housing",
+    "mechanical_structure": "Mechanical Structure",
+    "click_system": "Click System",
+    "scroll_system": "Scroll System",
+    "main_pcb": "Main PCB",
+    "optical_system": "Optical System",
+    "power_system": "Power System",
+    "wireless_system": "Wireless System",
+    "fasteners": "Fasteners"
+  },
+  "materials": {
+    "mat_shell_matte_black": "Rigid plastic, matte finish",
+    "mat_polymer_internal": "Engineering plastic",
+    "mat_ptfe": "PTFE",
+    "mat_rubber": "Rubber",
+    "mat_solder_mask": "Copper-clad glass fibre with solder mask",
+    "mat_ceramic": "Ceramic and metal",
+    "mat_ic_package": "Silicon in a resin package",
+    "mat_nickel": "Nickel-plated metal",
+    "mat_optical_polymer": "Clear optical plastic",
+    "mat_copper": "Copper",
+    "mat_battery_wrap": "Lithium-ion cell in a film wrap",
+    "mat_cable_insulation": "Insulated copper",
+    "mat_steel": "Steel"
+  },
+  "components": {
+    "mouse_root": {
+      "name": "Razer Viper V3 Pro Wireless Mouse",
+      "function": "Takes hand movement, clicks and wheel turns and sends them to the computer as commands.",
+      "principle": "The sensor and switches turn what the hand does into information. The microcontroller combines it and sends it by radio or USB cable.",
+      "relation": "Pick a part from the list or click the model to see its details."
+    },
+    "shell_upper": {
+      "name": "Upper Shell",
+      "function": "Supports the palm and protects the parts inside.",
+      "principle": "A thin plastic shell with a continuous curve spreads pressure well, so it is stiff without being thick.",
+      "relation": "Joins the lower shell with screws and snap clips."
+    },
+    "shell_lower": {
+      "name": "Lower Shell",
+      "function": "Carries the circuit board and battery, and faces the desk.",
+      "principle": "Posts and walls inside fix the position of every part, above all the distance from the sensor to the desk.",
+      "relation": "Holds the feet, lens, main board and upper shell."
+    },
+    "button_left": {
+      "name": "Left Main Button",
+      "function": "Takes the index finger's press and passes it to the left switch.",
+      "principle": "The button plate works as a lever. Pressing its end turns it slightly about its mount, so the inner tab pushes the switch.",
+      "relation": "Presses the left optical switch below it.",
+      "note": "The travel in the animation is an estimate chosen so that you can see it."
+    },
+    "button_right": {
+      "name": "Right Main Button",
+      "function": "Takes the middle finger's press and passes it to the right switch.",
+      "principle": "The same lever as on the left. The plates are separate so that pressing one does not disturb the other.",
+      "relation": "Presses the right optical switch below it.",
+      "note": "The travel in the animation is an estimate chosen so that you can see it."
+    },
+    "button_side_front": {
+      "name": "Front Side Button",
+      "function": "An extra thumb button, often used for \"forward\".",
+      "principle": "Pressing it inwards pushes the small switch behind it.",
+      "relation": "Works with the front side switch."
+    },
+    "button_side_rear": {
+      "name": "Rear Side Button",
+      "function": "An extra thumb button, often used for \"back\".",
+      "principle": "Pressing it inwards pushes the small switch behind it.",
+      "relation": "Works with the rear side switch."
+    },
+    "button_power_dpi": {
+      "name": "Power and DPI Button",
+      "function": "Turns the mouse on or off and changes the sensitivity level.",
+      "principle": "One button can do several jobs because the microcontroller tells a short press from a long one.",
+      "relation": "Sits under the mouse beside the sensor opening.",
+      "note": "DPI says how many points the pointer moves for one inch of hand movement."
+    },
+    "sensor_surround": {
+      "name": "Sensor Surround",
+      "function": "Frames the sensor opening and helps to keep its distance from the desk.",
+      "principle": "The distance from lens to desk has to stay constant for a sharp image of the surface.",
+      "relation": "Surrounds the lens and sensor on the lower shell."
+    },
+    "ptfe_front": {
+      "name": "Front PTFE Foot",
+      "function": "Lets the mouse glide smoothly and evenly.",
+      "principle": "PTFE is a plastic with very low friction, so the mouse starts and stops easily.",
+      "relation": "Stuck under the lower shell, covering the front screws."
+    },
+    "ptfe_rear": {
+      "name": "Rear PTFE Foot",
+      "function": "Carries the rear of the mouse and helps it to glide.",
+      "principle": "A wide contact area spreads the pressure, so the mouse does not sink into the pad.",
+      "relation": "Stuck under the lower shell, covering the rear screws."
+    },
+    "frame_internal": {
+      "name": "Internal Frame",
+      "function": "Holds the wheel, switches and small boards in place.",
+      "principle": "A stiff frame keeps the gap between button and switch constant, so every press feels the same.",
+      "relation": "Sits above the main board and carries the switch board."
+    },
+    "switch_left": {
+      "name": "Left Optical Switch",
+      "function": "Detects a press of the left button.",
+      "principle": "It has a light source and a light receiver inside. Pressing changes the light's path, so the receiver knows the button is down.",
+      "relation": "Takes the push from the left button and reports its state to the microcontroller.",
+      "note": "Metal contacts can bounce and send a repeated signal. Using light avoids this."
+    },
+    "switch_right": {
+      "name": "Right Optical Switch",
+      "function": "Detects a press of the right button.",
+      "principle": "Uses light instead of metal contacts, like the left switch.",
+      "relation": "Takes the push from the right button and reports its state to the microcontroller."
+    },
+    "switch_side_front": {
+      "name": "Front Side Switch",
+      "function": "Detects a press of the front side button.",
+      "principle": "Pressing it changes the state of its circuit. Letting go changes it back.",
+      "relation": "Sits on the side button board."
+    },
+    "switch_side_rear": {
+      "name": "Rear Side Switch",
+      "function": "Detects a press of the rear side button.",
+      "principle": "Pressing it changes the state of its circuit. Letting go changes it back.",
+      "relation": "Sits on the side button board."
+    },
+    "scroll_wheel": {
+      "name": "Scroll Wheel",
+      "function": "Scrolls the page, and clicks when pressed.",
+      "principle": "The rubber wheel turns on its axle. Each step you feel is one scroll step.",
+      "relation": "Turns the encoder and presses the middle switch."
+    },
+    "scroll_axle": {
+      "name": "Scroll Axle",
+      "function": "The centre line the wheel turns on. It passes the turn to the encoder.",
+      "principle": "The end of the axle fits into the encoder's hole, so both turn together.",
+      "relation": "Connects the wheel to the encoder."
+    },
+    "scroll_encoder": {
+      "name": "Scroll Encoder",
+      "function": "Turns wheel rotation into signal steps.",
+      "principle": "It makes two signals that are slightly out of step. Which one comes first tells the direction.",
+      "relation": "Takes the turn from the axle and sends steps to the microcontroller.",
+      "note": "This two-signal principle is common to rotary encoders in general."
+    },
+    "switch_middle": {
+      "name": "Middle Click Switch",
+      "function": "Detects a press on the scroll wheel.",
+      "principle": "The whole wheel moves down slightly and presses the switch.",
+      "relation": "Takes the push from the wheel and reports to the microcontroller."
+    },
+    "pcb_main": {
+      "name": "Main Circuit Board",
+      "function": "Holds the main electronic parts and connects them.",
+      "principle": "Thin copper tracks on an insulating sheet do the job of wires.",
+      "relation": "Carries the microcontroller, sensor, USB-C port and antenna.",
+      "note": "Some copper tracks in the model are rebuilt from photos. They are not the maker's circuit design."
+    },
+    "pcb_smd_group": {
+      "name": "Small Surface Parts",
+      "function": "Keep power and signals on the board steady.",
+      "principle": "Resistors limit current, capacitors smooth out ripples and inductors help to filter.",
+      "relation": "Spread around the chips on the main board."
+    },
+    "mcu_main": {
+      "name": "Main Microcontroller",
+      "function": "The brain of the mouse. It gathers data from the sensor and all buttons.",
+      "principle": "It runs its program in cycles: read, combine into a report, send.",
+      "relation": "Connected to the sensor, switches, encoder and radio stage."
+    },
+    "crystal_main": {
+      "name": "Clock Crystal",
+      "function": "Gives the circuit an accurate beat.",
+      "principle": "The crystal vibrates at a steady rate when driven by electricity. The circuit uses this as its clock.",
+      "relation": "Sits close to the microcontroller."
+    },
+    "optical_sensor": {
+      "name": "Optical Motion Sensor",
+      "function": "Finds which way the mouse moved and how far.",
+      "principle": "It takes tiny pictures of the surface one after another and compares neighbours to find the shift.",
+      "relation": "Receives light through the lens and sends movement values to the microcontroller.",
+      "note": "The images and light in the simulation show the principle. They are not real sensor data."
+    },
+    "optical_lens": {
+      "name": "Optical Lens",
+      "function": "Focuses the light reflected from the desk into a sharp image on the sensor.",
+      "principle": "The curved surface of a clear material bends light so that it meets at the image area.",
+      "relation": "Sits between the desk and the sensor."
+    },
+    "antenna": {
+      "name": "Antenna",
+      "function": "Sends and receives radio waves between the mouse and the receiver at the computer.",
+      "principle": "Current that changes direction very fast in a conductor sends out radio waves.",
+      "relation": "Gets its signal from the radio stage on the main board."
+    },
+    "rf_components": {
+      "name": "Radio Stage Parts",
+      "function": "Prepare the signal before it reaches the antenna.",
+      "principle": "They match the circuit to the antenna so that as little energy as possible bounces back.",
+      "relation": "Sit between the microcontroller and the antenna."
+    },
+    "battery": {
+      "name": "Rechargeable Battery",
+      "function": "Stores energy for wireless use.",
+      "principle": "Lithium ions move between two electrodes, one way in use and back when charging.",
+      "relation": "Joined to the main board by wires and a connector.",
+      "note": "Never pierce, bend or open a real battery. It can catch fire."
+    },
+    "battery_connector": {
+      "name": "Battery Connector",
+      "function": "Joins the battery wires to the board.",
+      "principle": "Springy metal contacts grip each other, and the shape helps to stop it going in the wrong way round.",
+      "relation": "Takes the battery wires and passes power to the power stage."
+    },
+    "battery_wire_positive": {
+      "name": "Battery Positive Wire",
+      "function": "Brings power from the battery's positive side into the circuit.",
+      "principle": "Many fine copper strands inside insulation let the wire bend without breaking.",
+      "relation": "Runs from the battery to its connector."
+    },
+    "battery_wire_negative": {
+      "name": "Battery Negative Wire",
+      "function": "The way back to the battery for the current.",
+      "principle": "Current flows only in a complete loop, so there has to be a way out and a way back.",
+      "relation": "Runs from the battery to its connector."
+    },
+    "power_management_ic": {
+      "name": "Power Management Chip",
+      "function": "Gives each part suitable power and looks after charging.",
+      "principle": "It keeps its output steady even while the battery runs down.",
+      "relation": "Takes power from the battery or USB-C and feeds the microcontroller and sensor."
+    },
+    "usb_c_port": {
+      "name": "USB-C Port",
+      "function": "Takes the cable for charging and wired use.",
+      "principle": "Its contacts are arranged symmetrically, so the plug works either way up.",
+      "relation": "Sits at the front of the mouse, fixed to the main board."
+    },
+    "screw_001": {
+      "name": "Front Left Screw",
+      "function": "Holds the lower shell to the upper shell.",
+      "principle": "The thread turns a twist into a clamping force between parts.",
+      "relation": "Hidden under the front foot."
+    },
+    "screw_002": {
+      "name": "Front Right Screw",
+      "function": "Holds the lower shell to the upper shell.",
+      "principle": "The thread turns a twist into a clamping force between parts.",
+      "relation": "Hidden under the front foot."
+    },
+    "pcb_switches_scroll": {
+      "name": "Switch Circuit Board",
+      "function": "Carries the left and right switches and the wheel parts.",
+      "principle": "It is separate from the main board so that the switches sit right under the buttons.",
+      "relation": "Mounted on the internal frame and joined to the main board by a ribbon cable."
+    },
+    "pcb_side_buttons": {
+      "name": "Side Button Circuit Board",
+      "function": "Carries both side button switches.",
+      "principle": "It stands upright so that the switches face the side buttons.",
+      "relation": "Sits behind the two side buttons."
+    },
+    "ffc_main_cable": {
+      "name": "Ribbon Cable",
+      "function": "Carries power and signals between the main board and the board on the frame.",
+      "principle": "Several flat conductors lie side by side in a film, so it is thin and bends.",
+      "relation": "Plugs into a connector on the main board."
+    },
+    "status_led_diffuser": {
+      "name": "Status Light Window",
+      "function": "Shows the state of the mouse, such as battery or sensitivity level.",
+      "principle": "A translucent plastic piece spreads the light of an LED into a soft dot.",
+      "relation": "Sits under the upper shell near the wheel."
+    },
+    "ptfe_sensor_ring": {
+      "name": "PTFE Sensor Ring",
+      "function": "Keeps the sensor area at a constant distance from the desk and lets it glide.",
+      "principle": "Support all round the sensor stops a soft mouse pad from bulging towards the lens.",
+      "relation": "Stuck under the lower shell around the sensor opening."
+    },
+    "battery_wire_sense": {
+      "name": "Battery Third Wire",
+      "function": "The third, white wire seen in teardown photos.",
+      "principle": "Lithium batteries often use a third wire to watch the temperature or condition of the cell.",
+      "relation": "Runs from the battery to the same connector as the positive and negative wires.",
+      "note": "The real job of this wire in this product is not known. No document confirms it."
+    },
+    "screw_003": {
+      "name": "Rear Left Screw",
+      "function": "Holds the lower shell to the upper shell.",
+      "principle": "The thread turns a twist into a clamping force between parts.",
+      "relation": "Hidden under the rear foot."
+    },
+    "screw_004": {
+      "name": "Rear Right Screw",
+      "function": "Holds the lower shell to the upper shell.",
+      "principle": "The thread turns a twist into a clamping force between parts.",
+      "relation": "Hidden under the rear foot."
+    },
+    "screw_pcb_001": {
+      "name": "Circuit Board Screw 1",
+      "function": "Holds the main board firmly to the lower shell.",
+      "principle": "A board that cannot move keeps the sensor at a constant distance from the desk.",
+      "relation": "Goes through the main board into a post on the lower shell."
+    },
+    "screw_pcb_002": {
+      "name": "Circuit Board Screw 2",
+      "function": "Holds the main board firmly to the lower shell.",
+      "principle": "A board that cannot move keeps the sensor at a constant distance from the desk.",
+      "relation": "Goes through the main board into a post on the lower shell."
+    },
+    "screw_pcb_003": {
+      "name": "Circuit Board Screw 3",
+      "function": "Holds the main board firmly to the lower shell.",
+      "principle": "A board that cannot move keeps the sensor at a constant distance from the desk.",
+      "relation": "Goes through the main board into a post on the lower shell."
+    },
+    "screw_pcb_004": {
+      "name": "Circuit Board Screw 4",
+      "function": "Holds the main board firmly to the lower shell.",
+      "principle": "A board that cannot move keeps the sensor at a constant distance from the desk.",
+      "relation": "Goes through the main board into a post on the lower shell."
+    }
+  },
+  "sequences": {
+    "sim_power_flow": {
+      "title": "Power flow",
+      "captions": [
+        "The battery sends energy along its wire to the connector.",
+        "The power stage takes it in and keeps it steady.",
+        "The steady power feeds the microcontroller and the sensor."
+      ]
+    },
+    "sim_usb_charge": {
+      "title": "USB-C charging",
+      "captions": [
+        "Energy from the cable enters at the USB-C port.",
+        "The power stage controls charging safely.",
+        "The energy is stored in the battery."
+      ]
+    },
+    "sim_optical_tracking": {
+      "title": "Optical tracking",
+      "captions": [
+        "The light source shines on the surface.",
+        "Light reflects from the surface up through the lens.",
+        "The lens focuses it into an image on the receiver.",
+        "The sensor compares two neighbouring images and sends the shift."
+      ]
+    },
+    "sim_click_left": {
+      "title": "Left click",
+      "captions": [
+        "The button presses the switch, its state changes and the microcontroller reads it."
+      ]
+    },
+    "sim_click_right": {
+      "title": "Right click",
+      "captions": [
+        "The button presses the switch, its state changes and the microcontroller reads it."
+      ]
+    },
+    "sim_click_middle": {
+      "title": "Middle click",
+      "captions": [
+        "The wheel moves down onto its switch and the microcontroller reads it."
+      ]
+    },
+    "sim_scroll": {
+      "title": "Scroll",
+      "captions": [
+        "The wheel turns and the encoder sends steps to the microcontroller."
+      ]
+    },
+    "sim_side_front": {
+      "title": "Front side button",
+      "captions": [
+        "The side button presses its small switch and the microcontroller reads it."
+      ]
+    },
+    "sim_side_rear": {
+      "title": "Rear side button",
+      "captions": [
+        "The side button presses its small switch and the microcontroller reads it."
+      ]
+    },
+    "sim_wireless": {
+      "title": "Wireless report",
+      "captions": [
+        "The microcontroller combines the data into one report.",
+        "The radio stage passes the report to the antenna.",
+        "The antenna sends radio waves to the receiver at the computer."
+      ]
+    },
+    "sim_full": {
+      "title": "The whole system",
+      "captions": [
+        "The sensor sees the surface by reflected light.",
+        "The sensor sends the movement to the microcontroller.",
+        "The user clicks and the switch reports its new state.",
+        "All data is combined into a report and sent by radio."
+      ]
+    }
+  }
+}

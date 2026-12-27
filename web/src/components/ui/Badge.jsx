@@ -1,0 +1,4 @@
+// ป้ายสถานะ tone: neutral, good, wait, bad
+export default function Badge({ tone = 'neutral', children }) {
+  return <span className={`badge badge--${tone}`}>{children}</span>;
+}

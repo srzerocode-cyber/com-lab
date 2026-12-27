@@ -1,0 +1,478 @@
+{
+  "contract_version": "1.0.0",
+  "total_s": 4.0,
+  "status": "EDUCATIONAL_APPROXIMATION",
+  "note": "Order follows the real strip-down. Distances are chosen for reading, not measured.",
+  "components": {
+    "shell_upper": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.072,
+      "delay_s": 1.0,
+      "duration_s": 2.2
+    },
+    "shell_lower": {
+      "direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "distance_m": 0.034,
+      "delay_s": 1.0,
+      "duration_s": 2.0
+    },
+    "button_left": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.098,
+      "delay_s": 0.7,
+      "duration_s": 2.2
+    },
+    "button_right": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.098,
+      "delay_s": 0.78,
+      "duration_s": 2.2
+    },
+    "button_side_front": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "distance_m": 0.026,
+      "delay_s": 0.4,
+      "duration_s": 1.5
+    },
+    "button_side_rear": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "distance_m": 0.026,
+      "delay_s": 0.48,
+      "duration_s": 1.5
+    },
+    "button_power_dpi": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.012,
+      "delay_s": 2.3,
+      "duration_s": 1.5
+    },
+    "sensor_surround": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.009,
+      "delay_s": 2.3,
+      "duration_s": 1.5
+    },
+    "ptfe_front": {
+      "direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "distance_m": 0.024,
+      "delay_s": 0,
+      "duration_s": 1.4
+    },
+    "ptfe_rear": {
+      "direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "distance_m": 0.024,
+      "delay_s": 0.08,
+      "duration_s": 1.4
+    },
+    "frame_internal": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.026,
+      "delay_s": 1.4,
+      "duration_s": 2.0
+    },
+    "switch_left": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.006,
+      "delay_s": 2.5,
+      "duration_s": 1.4
+    },
+    "switch_right": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.006,
+      "delay_s": 2.5,
+      "duration_s": 1.4
+    },
+    "switch_side_front": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "distance_m": 0.006,
+      "delay_s": 2.5,
+      "duration_s": 1.4
+    },
+    "switch_side_rear": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "distance_m": 0.006,
+      "delay_s": 2.5,
+      "duration_s": 1.4
+    },
+    "scroll_wheel": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.026,
+      "delay_s": 1.95,
+      "duration_s": 1.8
+    },
+    "scroll_axle": {
+      "direction": [
+        -0.9995503,
+        0.0299865,
+        0.0
+      ],
+      "distance_m": 0.013,
+      "delay_s": 1.1,
+      "duration_s": 1.3
+    },
+    "scroll_encoder": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.006,
+      "delay_s": 2.5,
+      "duration_s": 1.4
+    },
+    "switch_middle": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.006,
+      "delay_s": 2.5,
+      "duration_s": 1.4
+    },
+    "pcb_main": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.0,
+      "delay_s": 0,
+      "duration_s": 4.0
+    },
+    "pcb_smd_group": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.0,
+      "delay_s": 0,
+      "duration_s": 4.0
+    },
+    "mcu_main": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.0,
+      "delay_s": 0,
+      "duration_s": 4.0
+    },
+    "crystal_main": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.0,
+      "delay_s": 0,
+      "duration_s": 4.0
+    },
+    "optical_sensor": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.0,
+      "delay_s": 0,
+      "duration_s": 4.0
+    },
+    "optical_lens": {
+      "direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "distance_m": 0.014,
+      "delay_s": 1.8,
+      "duration_s": 1.8
+    },
+    "antenna": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.0,
+      "delay_s": 0,
+      "duration_s": 4.0
+    },
+    "rf_components": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.0,
+      "delay_s": 0,
+      "duration_s": 4.0
+    },
+    "battery": {
+      "direction": [
+        0.0,
+        0.624695,
+        -0.7808688
+      ],
+      "distance_m": 0.026,
+      "delay_s": 1.5,
+      "duration_s": 1.8
+    },
+    "battery_connector": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.0,
+      "delay_s": 0,
+      "duration_s": 4.0
+    },
+    "battery_wire_positive": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.0,
+      "delay_s": 0,
+      "duration_s": 4.0
+    },
+    "battery_wire_negative": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.0,
+      "delay_s": 0,
+      "duration_s": 4.0
+    },
+    "power_management_ic": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.0,
+      "delay_s": 0,
+      "duration_s": 4.0
+    },
+    "usb_c_port": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.0,
+      "delay_s": 0,
+      "duration_s": 4.0
+    },
+    "screw_001": {
+      "direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "distance_m": 0.048,
+      "delay_s": 0.5,
+      "duration_s": 2.1
+    },
+    "screw_002": {
+      "direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "distance_m": 0.048,
+      "delay_s": 0.56,
+      "duration_s": 2.1
+    },
+    "pcb_switches_scroll": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.013,
+      "delay_s": 2.0,
+      "duration_s": 1.8
+    },
+    "pcb_side_buttons": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "distance_m": 0.015,
+      "delay_s": 2.1,
+      "duration_s": 1.6
+    },
+    "ffc_main_cable": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.007,
+      "delay_s": 2.5,
+      "duration_s": 1.4
+    },
+    "status_led_diffuser": {
+      "direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "distance_m": 0.008,
+      "delay_s": 2.4,
+      "duration_s": 1.4
+    },
+    "ptfe_sensor_ring": {
+      "direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "distance_m": 0.024,
+      "delay_s": 0.16,
+      "duration_s": 1.4
+    },
+    "battery_wire_sense": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.0,
+      "delay_s": 0,
+      "duration_s": 4.0
+    },
+    "screw_003": {
+      "direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "distance_m": 0.048,
+      "delay_s": 0.62,
+      "duration_s": 2.1
+    },
+    "screw_004": {
+      "direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "distance_m": 0.048,
+      "delay_s": 0.68,
+      "duration_s": 2.1
+    },
+    "screw_pcb_001": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.011,
+      "delay_s": 2.0,
+      "duration_s": 1.6
+    },
+    "screw_pcb_002": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.011,
+      "delay_s": 2.06,
+      "duration_s": 1.6
+    },
+    "screw_pcb_003": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.011,
+      "delay_s": 2.12,
+      "duration_s": 1.6
+    },
+    "screw_pcb_004": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "distance_m": 0.011,
+      "delay_s": 2.18,
+      "duration_s": 1.6
+    }
+  }
+}

@@ -1,0 +1,1 @@
+import{Qt as e,Rr as t}from"./shared.js";var n=t();function r({value:t}){if(t==null)return`-`;let r=Number(t);return n.jsxs(`span`,{className:r>0?`gain`:r<0?`loss`:``,children:[r>0&&`+`,e(r)]})}export{r as t};

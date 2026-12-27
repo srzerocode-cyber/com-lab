@@ -1,0 +1,706 @@
+{
+  "contract_version": "1.0.0",
+  "notice": "Educational functional approximation. Not a schematic.",
+  "facts": {
+    "battery_mah": {
+      "value": 306,
+      "basis": "label",
+      "source": [
+        "REF-005",
+        "REF-009"
+      ]
+    },
+    "battery_v": {
+      "value": 3.87,
+      "basis": "label",
+      "source": [
+        "REF-005",
+        "REF-009"
+      ]
+    },
+    "battery_wh": {
+      "value": 1.185,
+      "basis": "label",
+      "source": [
+        "REF-005",
+        "REF-009"
+      ]
+    },
+    "input_v": {
+      "value": 5,
+      "basis": "label",
+      "source": [
+        "REF-004"
+      ]
+    },
+    "input_ma": {
+      "value": 200,
+      "basis": "label",
+      "source": [
+        "REF-004"
+      ]
+    },
+    "battery_life_h": {
+      "value": {
+        "1000": 95,
+        "2000": 62,
+        "4000": 40,
+        "8000": 17
+      },
+      "basis": "maker",
+      "source": [
+        "REF-001"
+      ]
+    },
+    "click_actuation_ms": {
+      "value": 0.2,
+      "basis": "maker",
+      "source": [
+        "REF-001"
+      ]
+    }
+  },
+  "paths": {
+    "battery_to_connector": {
+      "source_anchor": "anchor_battery_positive",
+      "destination_anchor": "anchor_battery_connector",
+      "related_components": [
+        "battery",
+        "battery_wire_positive",
+        "battery_connector"
+      ],
+      "control_points": [
+        [
+          0.3,
+          0.12,
+          0
+        ],
+        [
+          0.7,
+          0.12,
+          0
+        ]
+      ],
+      "category": "power",
+      "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+    },
+    "connector_to_power_stage": {
+      "source_anchor": "anchor_battery_connector",
+      "destination_anchor": "anchor_power_input",
+      "related_components": [
+        "battery_connector",
+        "power_management_ic"
+      ],
+      "control_points": [
+        [
+          0.3,
+          0.25,
+          0
+        ],
+        [
+          0.7,
+          0.25,
+          0
+        ]
+      ],
+      "category": "power",
+      "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+    },
+    "power_stage": {
+      "source_anchor": "anchor_power_input",
+      "destination_anchor": "anchor_power_management",
+      "related_components": [
+        "power_management_ic"
+      ],
+      "control_points": [],
+      "category": "power",
+      "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+    },
+    "power_to_mcu": {
+      "source_anchor": "anchor_power_management",
+      "destination_anchor": "anchor_mcu_power",
+      "related_components": [
+        "power_management_ic",
+        "mcu_main"
+      ],
+      "control_points": [
+        [
+          0.3,
+          0.25,
+          0
+        ],
+        [
+          0.7,
+          0.25,
+          0
+        ]
+      ],
+      "category": "power",
+      "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+    },
+    "power_to_sensor": {
+      "source_anchor": "anchor_power_management",
+      "destination_anchor": "anchor_sensor_power",
+      "related_components": [
+        "power_management_ic",
+        "optical_sensor"
+      ],
+      "control_points": [
+        [
+          0.3,
+          0.25,
+          0.15
+        ],
+        [
+          0.7,
+          0.25,
+          0.15
+        ]
+      ],
+      "category": "power",
+      "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+    },
+    "usb_to_power_stage": {
+      "source_anchor": "anchor_usb_power",
+      "destination_anchor": "anchor_power_management",
+      "related_components": [
+        "usb_c_port",
+        "power_management_ic"
+      ],
+      "control_points": [
+        [
+          0.3,
+          0.25,
+          0
+        ],
+        [
+          0.7,
+          0.25,
+          0
+        ]
+      ],
+      "category": "power",
+      "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+    },
+    "power_stage_to_connector": {
+      "source_anchor": "anchor_power_management",
+      "destination_anchor": "anchor_battery_connector",
+      "related_components": [
+        "power_management_ic",
+        "battery_connector"
+      ],
+      "control_points": [
+        [
+          0.3,
+          0.25,
+          0
+        ],
+        [
+          0.7,
+          0.25,
+          0
+        ]
+      ],
+      "category": "power",
+      "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+    },
+    "connector_to_battery": {
+      "source_anchor": "anchor_battery_connector",
+      "destination_anchor": "anchor_battery_positive",
+      "related_components": [
+        "battery_connector",
+        "battery_wire_positive",
+        "battery"
+      ],
+      "control_points": [
+        [
+          0.3,
+          0.12,
+          0
+        ],
+        [
+          0.7,
+          0.12,
+          0
+        ]
+      ],
+      "category": "power",
+      "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+    },
+    "light_to_surface": {
+      "source_anchor": "anchor_optical_emitter",
+      "destination_anchor": "anchor_surface_reflection",
+      "related_components": [
+        "optical_sensor"
+      ],
+      "control_points": [],
+      "category": "light",
+      "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+    },
+    "surface_to_lens": {
+      "source_anchor": "anchor_surface_reflection",
+      "destination_anchor": "anchor_optical_lens",
+      "related_components": [
+        "optical_lens"
+      ],
+      "control_points": [],
+      "category": "light",
+      "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+    },
+    "lens_to_receiver": {
+      "source_anchor": "anchor_optical_lens",
+      "destination_anchor": "anchor_optical_receiver",
+      "related_components": [
+        "optical_lens",
+        "optical_sensor"
+      ],
+      "control_points": [],
+      "category": "light",
+      "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+    },
+    "sensor_to_mcu": {
+      "source_anchor": "anchor_sensor_data",
+      "destination_anchor": "anchor_mcu_data",
+      "related_components": [
+        "optical_sensor",
+        "mcu_main"
+      ],
+      "control_points": [
+        [
+          0.3,
+          0.25,
+          0
+        ],
+        [
+          0.7,
+          0.25,
+          0
+        ]
+      ],
+      "category": "signal",
+      "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+    },
+    "left_to_mcu": {
+      "source_anchor": "anchor_switch_left",
+      "destination_anchor": "anchor_mcu_data",
+      "related_components": [
+        "switch_left",
+        "mcu_main"
+      ],
+      "control_points": [
+        [
+          0.3,
+          0.3,
+          0
+        ],
+        [
+          0.7,
+          0.3,
+          0
+        ]
+      ],
+      "category": "signal",
+      "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+    },
+    "right_to_mcu": {
+      "source_anchor": "anchor_switch_right",
+      "destination_anchor": "anchor_mcu_data",
+      "related_components": [
+        "switch_right",
+        "mcu_main"
+      ],
+      "control_points": [
+        [
+          0.3,
+          0.3,
+          0
+        ],
+        [
+          0.7,
+          0.3,
+          0
+        ]
+      ],
+      "category": "signal",
+      "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+    },
+    "middle_to_mcu": {
+      "source_anchor": "anchor_switch_middle",
+      "destination_anchor": "anchor_mcu_data",
+      "related_components": [
+        "switch_middle",
+        "mcu_main"
+      ],
+      "control_points": [
+        [
+          0.3,
+          0.3,
+          0
+        ],
+        [
+          0.7,
+          0.3,
+          0
+        ]
+      ],
+      "category": "signal",
+      "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+    },
+    "scroll_to_mcu": {
+      "source_anchor": "anchor_scroll_encoder",
+      "destination_anchor": "anchor_mcu_data",
+      "related_components": [
+        "scroll_encoder",
+        "mcu_main"
+      ],
+      "control_points": [
+        [
+          0.3,
+          0.3,
+          0
+        ],
+        [
+          0.7,
+          0.3,
+          0
+        ]
+      ],
+      "category": "signal",
+      "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+    },
+    "side_front_to_mcu": {
+      "source_anchor": "anchor_side_button_front",
+      "destination_anchor": "anchor_mcu_data",
+      "related_components": [
+        "switch_side_front",
+        "mcu_main"
+      ],
+      "control_points": [
+        [
+          0.3,
+          0.3,
+          0
+        ],
+        [
+          0.7,
+          0.3,
+          0
+        ]
+      ],
+      "category": "signal",
+      "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+    },
+    "side_rear_to_mcu": {
+      "source_anchor": "anchor_side_button_rear",
+      "destination_anchor": "anchor_mcu_data",
+      "related_components": [
+        "switch_side_rear",
+        "mcu_main"
+      ],
+      "control_points": [
+        [
+          0.3,
+          0.3,
+          0
+        ],
+        [
+          0.7,
+          0.3,
+          0
+        ]
+      ],
+      "category": "signal",
+      "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+    },
+    "mcu_to_radio": {
+      "source_anchor": "anchor_mcu_data",
+      "destination_anchor": "anchor_wireless_output",
+      "related_components": [
+        "mcu_main",
+        "rf_components"
+      ],
+      "control_points": [
+        [
+          0.3,
+          0.35,
+          0
+        ],
+        [
+          0.7,
+          0.35,
+          0
+        ]
+      ],
+      "category": "signal",
+      "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+    },
+    "radio_to_antenna": {
+      "source_anchor": "anchor_wireless_output",
+      "destination_anchor": "anchor_antenna",
+      "related_components": [
+        "rf_components",
+        "antenna"
+      ],
+      "control_points": [
+        [
+          0.3,
+          0.35,
+          0
+        ],
+        [
+          0.7,
+          0.35,
+          0
+        ]
+      ],
+      "category": "radio",
+      "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+    }
+  },
+  "sequences": {
+    "sim_power_flow": {
+      "duration_s": 6,
+      "loop": true,
+      "steps": [
+        {
+          "path": "battery_to_connector",
+          "start_s": 0,
+          "duration_s": 6,
+          "caption": 0
+        },
+        {
+          "path": "connector_to_power_stage",
+          "start_s": 1,
+          "duration_s": 5,
+          "caption": 1
+        },
+        {
+          "path": "power_stage",
+          "start_s": 1.6,
+          "duration_s": 4.4,
+          "caption": 1
+        },
+        {
+          "path": "power_to_mcu",
+          "start_s": 2.6,
+          "duration_s": 3.4,
+          "caption": 2
+        },
+        {
+          "path": "power_to_sensor",
+          "start_s": 2.6,
+          "duration_s": 3.4,
+          "caption": 2
+        }
+      ]
+    },
+    "sim_usb_charge": {
+      "duration_s": 6,
+      "loop": true,
+      "steps": [
+        {
+          "path": "usb_to_power_stage",
+          "start_s": 0,
+          "duration_s": 6,
+          "caption": 0
+        },
+        {
+          "path": "power_stage_to_connector",
+          "start_s": 1.6,
+          "duration_s": 4.4,
+          "caption": 1
+        },
+        {
+          "path": "connector_to_battery",
+          "start_s": 3,
+          "duration_s": 3,
+          "caption": 2
+        }
+      ]
+    },
+    "sim_optical_tracking": {
+      "duration_s": 8,
+      "loop": true,
+      "tracking": true,
+      "steps": [
+        {
+          "path": "light_to_surface",
+          "start_s": 0,
+          "duration_s": 8,
+          "caption": 0
+        },
+        {
+          "path": "surface_to_lens",
+          "start_s": 1.6,
+          "duration_s": 6.4,
+          "caption": 1
+        },
+        {
+          "path": "lens_to_receiver",
+          "start_s": 3.2,
+          "duration_s": 4.8,
+          "caption": 2
+        },
+        {
+          "path": "sensor_to_mcu",
+          "start_s": 4.8,
+          "duration_s": 3.2,
+          "caption": 3
+        }
+      ]
+    },
+    "sim_click_left": {
+      "duration_s": 2.4,
+      "loop": false,
+      "clip": "anim_click_left",
+      "steps": [
+        {
+          "path": "left_to_mcu",
+          "start_s": 0.2,
+          "duration_s": 1.6,
+          "caption": 0
+        }
+      ]
+    },
+    "sim_click_right": {
+      "duration_s": 2.4,
+      "loop": false,
+      "clip": "anim_click_right",
+      "steps": [
+        {
+          "path": "right_to_mcu",
+          "start_s": 0.2,
+          "duration_s": 1.6,
+          "caption": 0
+        }
+      ]
+    },
+    "sim_click_middle": {
+      "duration_s": 2.4,
+      "loop": false,
+      "clip": "anim_click_middle",
+      "steps": [
+        {
+          "path": "middle_to_mcu",
+          "start_s": 0.2,
+          "duration_s": 1.6,
+          "caption": 0
+        }
+      ]
+    },
+    "sim_scroll": {
+      "duration_s": 2.8,
+      "loop": false,
+      "clip": "anim_scroll_forward",
+      "steps": [
+        {
+          "path": "scroll_to_mcu",
+          "start_s": 0.1,
+          "duration_s": 2.4,
+          "caption": 0
+        }
+      ]
+    },
+    "sim_side_front": {
+      "duration_s": 2.4,
+      "loop": false,
+      "clip": "anim_side_front",
+      "steps": [
+        {
+          "path": "side_front_to_mcu",
+          "start_s": 0.2,
+          "duration_s": 1.6,
+          "caption": 0
+        }
+      ]
+    },
+    "sim_side_rear": {
+      "duration_s": 2.4,
+      "loop": false,
+      "clip": "anim_side_rear",
+      "steps": [
+        {
+          "path": "side_rear_to_mcu",
+          "start_s": 0.2,
+          "duration_s": 1.6,
+          "caption": 0
+        }
+      ]
+    },
+    "sim_wireless": {
+      "duration_s": 6,
+      "loop": true,
+      "steps": [
+        {
+          "path": "sensor_to_mcu",
+          "start_s": 0,
+          "duration_s": 2.4,
+          "caption": 0
+        },
+        {
+          "path": "mcu_to_radio",
+          "start_s": 1.6,
+          "duration_s": 4.4,
+          "caption": 1
+        },
+        {
+          "path": "radio_to_antenna",
+          "start_s": 3,
+          "duration_s": 3,
+          "caption": 2
+        }
+      ]
+    },
+    "sim_full": {
+      "duration_s": 12,
+      "loop": false,
+      "tracking": true,
+      "steps": [
+        {
+          "path": "light_to_surface",
+          "start_s": 0,
+          "duration_s": 5,
+          "caption": 0
+        },
+        {
+          "path": "surface_to_lens",
+          "start_s": 0.8,
+          "duration_s": 4.2,
+          "caption": 0
+        },
+        {
+          "path": "lens_to_receiver",
+          "start_s": 1.6,
+          "duration_s": 3.4,
+          "caption": 0
+        },
+        {
+          "path": "sensor_to_mcu",
+          "start_s": 2.6,
+          "duration_s": 3,
+          "caption": 1
+        },
+        {
+          "path": "left_to_mcu",
+          "start_s": 5.8,
+          "duration_s": 2.2,
+          "caption": 2
+        },
+        {
+          "path": "mcu_to_radio",
+          "start_s": 8,
+          "duration_s": 4,
+          "caption": 3
+        },
+        {
+          "path": "radio_to_antenna",
+          "start_s": 8.8,
+          "duration_s": 3.2,
+          "caption": 3
+        }
+      ],
+      "clip": "anim_click_left",
+      "clip_start_s": 5.6
+    }
+  }
+}

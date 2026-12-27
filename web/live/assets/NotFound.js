@@ -1,0 +1,1 @@
+import{n}from"./index.js";import{Rr as t,zt as e}from"./shared.js";var r=t();function i(){return r.jsx(n,{title:`ไม่พบหน้านี้`,note:`ลิงก์อาจถูกเปลี่ยนหรือพิมพ์ผิด`,children:r.jsx(e,{to:`/`,className:`button--wide`,children:`ไปหน้าหลัก`})})}export{i as default};
