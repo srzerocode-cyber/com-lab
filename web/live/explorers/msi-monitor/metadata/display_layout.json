@@ -1,0 +1,88 @@
+{
+ "schema": "comlab.display_layout/1.0.0",
+ "units": "mm, Blender Z-up, front face y=0, desk z=0",
+ "panel": {
+  "resolution": [
+   1920,
+   1080
+  ],
+  "active_area_mm": [
+   543.744,
+   302.616
+  ],
+  "pixel_pitch_mm": [
+   0.2832,
+   0.2802
+  ],
+  "active_x": [
+   -271.872,
+   271.872
+  ],
+  "active_z": [
+   109.6,
+   412.216
+  ],
+  "reference_status": {
+   "size": "VERIFIED",
+   "vertical_position": "RECONSTRUCTED"
+  }
+ },
+ "envelope_mm": {
+  "with_stand": [
+   557.29,
+   220.1,
+   418.55
+  ],
+  "without_stand": [
+   557.29,
+   65.52,
+   326.85
+  ],
+  "reference_status": "VERIFIED"
+ },
+ "screen_uv": "u 0..1 = viewer left to right, v 0..1 = bottom to top, upright",
+ "vesa": {
+  "pitch_mm": [
+   100,
+   100
+  ],
+  "centres": [
+   [
+    -50,
+    202.2
+   ],
+   [
+    50,
+    202.2
+   ],
+   [
+    -50,
+    302.2
+   ],
+   [
+    50,
+    302.2
+   ]
+  ],
+  "pitch_status": "VERIFIED",
+  "position_status": "RECONSTRUCTED"
+ },
+ "ports": {
+  "opening_direction": "down",
+  "order_from_centre": [
+   "hdmi_1",
+   "hdmi_2",
+   "dp_1",
+   "headphone_out"
+  ],
+  "x_mm": {
+   "hdmi_1": -75,
+   "hdmi_2": -96.2,
+   "dp_1": -117.6,
+   "headphone_out": -135.4,
+   "ac_inlet": 74
+  },
+  "order_status": "VERIFIED",
+  "position_status": "RECONSTRUCTED"
+ }
+}

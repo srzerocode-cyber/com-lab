@@ -1,0 +1,6253 @@
+{
+ "schema": "comlab.anchors/1.0.0",
+ "count": 347,
+ "notice": "Logical anchors for teaching. None corresponds to a verified electrical pin.",
+ "anchors": [
+  {
+   "anchor_id": "anchor_esc_emitter",
+   "component_id": "sense_esc",
+   "parent_node": "sense_esc",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_esc_receiver",
+   "component_id": "sense_esc",
+   "parent_node": "sense_esc",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_esc_sample",
+   "component_id": "sense_esc",
+   "parent_node": "sense_esc",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_esc_moving_feature",
+   "component_id": "stem_esc",
+   "parent_node": "stem_esc",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f1_emitter",
+   "component_id": "sense_f1",
+   "parent_node": "sense_f1",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f1_receiver",
+   "component_id": "sense_f1",
+   "parent_node": "sense_f1",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f1_sample",
+   "component_id": "sense_f1",
+   "parent_node": "sense_f1",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f1_moving_feature",
+   "component_id": "stem_f1",
+   "parent_node": "stem_f1",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f2_emitter",
+   "component_id": "sense_f2",
+   "parent_node": "sense_f2",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f2_receiver",
+   "component_id": "sense_f2",
+   "parent_node": "sense_f2",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f2_sample",
+   "component_id": "sense_f2",
+   "parent_node": "sense_f2",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f2_moving_feature",
+   "component_id": "stem_f2",
+   "parent_node": "stem_f2",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f3_emitter",
+   "component_id": "sense_f3",
+   "parent_node": "sense_f3",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f3_receiver",
+   "component_id": "sense_f3",
+   "parent_node": "sense_f3",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f3_sample",
+   "component_id": "sense_f3",
+   "parent_node": "sense_f3",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f3_moving_feature",
+   "component_id": "stem_f3",
+   "parent_node": "stem_f3",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f4_emitter",
+   "component_id": "sense_f4",
+   "parent_node": "sense_f4",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f4_receiver",
+   "component_id": "sense_f4",
+   "parent_node": "sense_f4",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f4_sample",
+   "component_id": "sense_f4",
+   "parent_node": "sense_f4",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f4_moving_feature",
+   "component_id": "stem_f4",
+   "parent_node": "stem_f4",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f5_emitter",
+   "component_id": "sense_f5",
+   "parent_node": "sense_f5",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f5_receiver",
+   "component_id": "sense_f5",
+   "parent_node": "sense_f5",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f5_sample",
+   "component_id": "sense_f5",
+   "parent_node": "sense_f5",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f5_moving_feature",
+   "component_id": "stem_f5",
+   "parent_node": "stem_f5",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f6_emitter",
+   "component_id": "sense_f6",
+   "parent_node": "sense_f6",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f6_receiver",
+   "component_id": "sense_f6",
+   "parent_node": "sense_f6",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f6_sample",
+   "component_id": "sense_f6",
+   "parent_node": "sense_f6",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f6_moving_feature",
+   "component_id": "stem_f6",
+   "parent_node": "stem_f6",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f7_emitter",
+   "component_id": "sense_f7",
+   "parent_node": "sense_f7",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f7_receiver",
+   "component_id": "sense_f7",
+   "parent_node": "sense_f7",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f7_sample",
+   "component_id": "sense_f7",
+   "parent_node": "sense_f7",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f7_moving_feature",
+   "component_id": "stem_f7",
+   "parent_node": "stem_f7",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f8_emitter",
+   "component_id": "sense_f8",
+   "parent_node": "sense_f8",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f8_receiver",
+   "component_id": "sense_f8",
+   "parent_node": "sense_f8",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f8_sample",
+   "component_id": "sense_f8",
+   "parent_node": "sense_f8",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f8_moving_feature",
+   "component_id": "stem_f8",
+   "parent_node": "stem_f8",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f9_emitter",
+   "component_id": "sense_f9",
+   "parent_node": "sense_f9",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f9_receiver",
+   "component_id": "sense_f9",
+   "parent_node": "sense_f9",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f9_sample",
+   "component_id": "sense_f9",
+   "parent_node": "sense_f9",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f9_moving_feature",
+   "component_id": "stem_f9",
+   "parent_node": "stem_f9",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f10_emitter",
+   "component_id": "sense_f10",
+   "parent_node": "sense_f10",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f10_receiver",
+   "component_id": "sense_f10",
+   "parent_node": "sense_f10",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f10_sample",
+   "component_id": "sense_f10",
+   "parent_node": "sense_f10",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f10_moving_feature",
+   "component_id": "stem_f10",
+   "parent_node": "stem_f10",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f11_emitter",
+   "component_id": "sense_f11",
+   "parent_node": "sense_f11",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f11_receiver",
+   "component_id": "sense_f11",
+   "parent_node": "sense_f11",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f11_sample",
+   "component_id": "sense_f11",
+   "parent_node": "sense_f11",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f11_moving_feature",
+   "component_id": "stem_f11",
+   "parent_node": "stem_f11",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f12_emitter",
+   "component_id": "sense_f12",
+   "parent_node": "sense_f12",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f12_receiver",
+   "component_id": "sense_f12",
+   "parent_node": "sense_f12",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f12_sample",
+   "component_id": "sense_f12",
+   "parent_node": "sense_f12",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f12_moving_feature",
+   "component_id": "stem_f12",
+   "parent_node": "stem_f12",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_grave_emitter",
+   "component_id": "sense_grave",
+   "parent_node": "sense_grave",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_grave_receiver",
+   "component_id": "sense_grave",
+   "parent_node": "sense_grave",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_grave_sample",
+   "component_id": "sense_grave",
+   "parent_node": "sense_grave",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_grave_moving_feature",
+   "component_id": "stem_grave",
+   "parent_node": "stem_grave",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_1_emitter",
+   "component_id": "sense_1",
+   "parent_node": "sense_1",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_1_receiver",
+   "component_id": "sense_1",
+   "parent_node": "sense_1",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_1_sample",
+   "component_id": "sense_1",
+   "parent_node": "sense_1",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_1_moving_feature",
+   "component_id": "stem_1",
+   "parent_node": "stem_1",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_2_emitter",
+   "component_id": "sense_2",
+   "parent_node": "sense_2",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_2_receiver",
+   "component_id": "sense_2",
+   "parent_node": "sense_2",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_2_sample",
+   "component_id": "sense_2",
+   "parent_node": "sense_2",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_2_moving_feature",
+   "component_id": "stem_2",
+   "parent_node": "stem_2",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_3_emitter",
+   "component_id": "sense_3",
+   "parent_node": "sense_3",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_3_receiver",
+   "component_id": "sense_3",
+   "parent_node": "sense_3",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_3_sample",
+   "component_id": "sense_3",
+   "parent_node": "sense_3",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_3_moving_feature",
+   "component_id": "stem_3",
+   "parent_node": "stem_3",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_4_emitter",
+   "component_id": "sense_4",
+   "parent_node": "sense_4",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_4_receiver",
+   "component_id": "sense_4",
+   "parent_node": "sense_4",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_4_sample",
+   "component_id": "sense_4",
+   "parent_node": "sense_4",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_4_moving_feature",
+   "component_id": "stem_4",
+   "parent_node": "stem_4",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_5_emitter",
+   "component_id": "sense_5",
+   "parent_node": "sense_5",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_5_receiver",
+   "component_id": "sense_5",
+   "parent_node": "sense_5",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_5_sample",
+   "component_id": "sense_5",
+   "parent_node": "sense_5",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_5_moving_feature",
+   "component_id": "stem_5",
+   "parent_node": "stem_5",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_6_emitter",
+   "component_id": "sense_6",
+   "parent_node": "sense_6",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_6_receiver",
+   "component_id": "sense_6",
+   "parent_node": "sense_6",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_6_sample",
+   "component_id": "sense_6",
+   "parent_node": "sense_6",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_6_moving_feature",
+   "component_id": "stem_6",
+   "parent_node": "stem_6",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_7_emitter",
+   "component_id": "sense_7",
+   "parent_node": "sense_7",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_7_receiver",
+   "component_id": "sense_7",
+   "parent_node": "sense_7",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_7_sample",
+   "component_id": "sense_7",
+   "parent_node": "sense_7",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_7_moving_feature",
+   "component_id": "stem_7",
+   "parent_node": "stem_7",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_8_emitter",
+   "component_id": "sense_8",
+   "parent_node": "sense_8",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_8_receiver",
+   "component_id": "sense_8",
+   "parent_node": "sense_8",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_8_sample",
+   "component_id": "sense_8",
+   "parent_node": "sense_8",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_8_moving_feature",
+   "component_id": "stem_8",
+   "parent_node": "stem_8",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_9_emitter",
+   "component_id": "sense_9",
+   "parent_node": "sense_9",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_9_receiver",
+   "component_id": "sense_9",
+   "parent_node": "sense_9",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_9_sample",
+   "component_id": "sense_9",
+   "parent_node": "sense_9",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_9_moving_feature",
+   "component_id": "stem_9",
+   "parent_node": "stem_9",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_0_emitter",
+   "component_id": "sense_0",
+   "parent_node": "sense_0",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_0_receiver",
+   "component_id": "sense_0",
+   "parent_node": "sense_0",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_0_sample",
+   "component_id": "sense_0",
+   "parent_node": "sense_0",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_0_moving_feature",
+   "component_id": "stem_0",
+   "parent_node": "stem_0",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_minus_emitter",
+   "component_id": "sense_minus",
+   "parent_node": "sense_minus",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_minus_receiver",
+   "component_id": "sense_minus",
+   "parent_node": "sense_minus",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_minus_sample",
+   "component_id": "sense_minus",
+   "parent_node": "sense_minus",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_minus_moving_feature",
+   "component_id": "stem_minus",
+   "parent_node": "stem_minus",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_equal_emitter",
+   "component_id": "sense_equal",
+   "parent_node": "sense_equal",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_equal_receiver",
+   "component_id": "sense_equal",
+   "parent_node": "sense_equal",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_equal_sample",
+   "component_id": "sense_equal",
+   "parent_node": "sense_equal",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_equal_moving_feature",
+   "component_id": "stem_equal",
+   "parent_node": "stem_equal",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_backspace_emitter",
+   "component_id": "sense_backspace",
+   "parent_node": "sense_backspace",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_backspace_receiver",
+   "component_id": "sense_backspace",
+   "parent_node": "sense_backspace",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_backspace_sample",
+   "component_id": "sense_backspace",
+   "parent_node": "sense_backspace",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_backspace_moving_feature",
+   "component_id": "stem_backspace",
+   "parent_node": "stem_backspace",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_tab_emitter",
+   "component_id": "sense_tab",
+   "parent_node": "sense_tab",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_tab_receiver",
+   "component_id": "sense_tab",
+   "parent_node": "sense_tab",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_tab_sample",
+   "component_id": "sense_tab",
+   "parent_node": "sense_tab",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_tab_moving_feature",
+   "component_id": "stem_tab",
+   "parent_node": "stem_tab",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_q_emitter",
+   "component_id": "sense_q",
+   "parent_node": "sense_q",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_q_receiver",
+   "component_id": "sense_q",
+   "parent_node": "sense_q",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_q_sample",
+   "component_id": "sense_q",
+   "parent_node": "sense_q",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_q_moving_feature",
+   "component_id": "stem_q",
+   "parent_node": "stem_q",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_w_emitter",
+   "component_id": "sense_w",
+   "parent_node": "sense_w",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_w_receiver",
+   "component_id": "sense_w",
+   "parent_node": "sense_w",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_w_sample",
+   "component_id": "sense_w",
+   "parent_node": "sense_w",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_w_moving_feature",
+   "component_id": "stem_w",
+   "parent_node": "stem_w",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_e_emitter",
+   "component_id": "sense_e",
+   "parent_node": "sense_e",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_e_receiver",
+   "component_id": "sense_e",
+   "parent_node": "sense_e",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_e_sample",
+   "component_id": "sense_e",
+   "parent_node": "sense_e",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_e_moving_feature",
+   "component_id": "stem_e",
+   "parent_node": "stem_e",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_r_emitter",
+   "component_id": "sense_r",
+   "parent_node": "sense_r",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_r_receiver",
+   "component_id": "sense_r",
+   "parent_node": "sense_r",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_r_sample",
+   "component_id": "sense_r",
+   "parent_node": "sense_r",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_r_moving_feature",
+   "component_id": "stem_r",
+   "parent_node": "stem_r",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_t_emitter",
+   "component_id": "sense_t",
+   "parent_node": "sense_t",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_t_receiver",
+   "component_id": "sense_t",
+   "parent_node": "sense_t",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_t_sample",
+   "component_id": "sense_t",
+   "parent_node": "sense_t",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_t_moving_feature",
+   "component_id": "stem_t",
+   "parent_node": "stem_t",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_y_emitter",
+   "component_id": "sense_y",
+   "parent_node": "sense_y",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_y_receiver",
+   "component_id": "sense_y",
+   "parent_node": "sense_y",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_y_sample",
+   "component_id": "sense_y",
+   "parent_node": "sense_y",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_y_moving_feature",
+   "component_id": "stem_y",
+   "parent_node": "stem_y",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_u_emitter",
+   "component_id": "sense_u",
+   "parent_node": "sense_u",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_u_receiver",
+   "component_id": "sense_u",
+   "parent_node": "sense_u",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_u_sample",
+   "component_id": "sense_u",
+   "parent_node": "sense_u",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_u_moving_feature",
+   "component_id": "stem_u",
+   "parent_node": "stem_u",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_i_emitter",
+   "component_id": "sense_i",
+   "parent_node": "sense_i",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_i_receiver",
+   "component_id": "sense_i",
+   "parent_node": "sense_i",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_i_sample",
+   "component_id": "sense_i",
+   "parent_node": "sense_i",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_i_moving_feature",
+   "component_id": "stem_i",
+   "parent_node": "stem_i",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_o_emitter",
+   "component_id": "sense_o",
+   "parent_node": "sense_o",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_o_receiver",
+   "component_id": "sense_o",
+   "parent_node": "sense_o",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_o_sample",
+   "component_id": "sense_o",
+   "parent_node": "sense_o",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_o_moving_feature",
+   "component_id": "stem_o",
+   "parent_node": "stem_o",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_p_emitter",
+   "component_id": "sense_p",
+   "parent_node": "sense_p",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_p_receiver",
+   "component_id": "sense_p",
+   "parent_node": "sense_p",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_p_sample",
+   "component_id": "sense_p",
+   "parent_node": "sense_p",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_p_moving_feature",
+   "component_id": "stem_p",
+   "parent_node": "stem_p",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_bracket_left_emitter",
+   "component_id": "sense_bracket_left",
+   "parent_node": "sense_bracket_left",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_bracket_left_receiver",
+   "component_id": "sense_bracket_left",
+   "parent_node": "sense_bracket_left",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_bracket_left_sample",
+   "component_id": "sense_bracket_left",
+   "parent_node": "sense_bracket_left",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_bracket_left_moving_feature",
+   "component_id": "stem_bracket_left",
+   "parent_node": "stem_bracket_left",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_bracket_right_emitter",
+   "component_id": "sense_bracket_right",
+   "parent_node": "sense_bracket_right",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_bracket_right_receiver",
+   "component_id": "sense_bracket_right",
+   "parent_node": "sense_bracket_right",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_bracket_right_sample",
+   "component_id": "sense_bracket_right",
+   "parent_node": "sense_bracket_right",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_bracket_right_moving_feature",
+   "component_id": "stem_bracket_right",
+   "parent_node": "stem_bracket_right",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_backslash_emitter",
+   "component_id": "sense_backslash",
+   "parent_node": "sense_backslash",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_backslash_receiver",
+   "component_id": "sense_backslash",
+   "parent_node": "sense_backslash",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_backslash_sample",
+   "component_id": "sense_backslash",
+   "parent_node": "sense_backslash",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_backslash_moving_feature",
+   "component_id": "stem_backslash",
+   "parent_node": "stem_backslash",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_caps_emitter",
+   "component_id": "sense_caps",
+   "parent_node": "sense_caps",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_caps_receiver",
+   "component_id": "sense_caps",
+   "parent_node": "sense_caps",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_caps_sample",
+   "component_id": "sense_caps",
+   "parent_node": "sense_caps",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_caps_moving_feature",
+   "component_id": "stem_caps",
+   "parent_node": "stem_caps",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_a_emitter",
+   "component_id": "sense_a",
+   "parent_node": "sense_a",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_a_receiver",
+   "component_id": "sense_a",
+   "parent_node": "sense_a",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_a_sample",
+   "component_id": "sense_a",
+   "parent_node": "sense_a",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_a_moving_feature",
+   "component_id": "stem_a",
+   "parent_node": "stem_a",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_s_emitter",
+   "component_id": "sense_s",
+   "parent_node": "sense_s",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_s_receiver",
+   "component_id": "sense_s",
+   "parent_node": "sense_s",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_s_sample",
+   "component_id": "sense_s",
+   "parent_node": "sense_s",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_s_moving_feature",
+   "component_id": "stem_s",
+   "parent_node": "stem_s",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_d_emitter",
+   "component_id": "sense_d",
+   "parent_node": "sense_d",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_d_receiver",
+   "component_id": "sense_d",
+   "parent_node": "sense_d",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_d_sample",
+   "component_id": "sense_d",
+   "parent_node": "sense_d",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_d_moving_feature",
+   "component_id": "stem_d",
+   "parent_node": "stem_d",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f_emitter",
+   "component_id": "sense_f",
+   "parent_node": "sense_f",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f_receiver",
+   "component_id": "sense_f",
+   "parent_node": "sense_f",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f_sample",
+   "component_id": "sense_f",
+   "parent_node": "sense_f",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_f_moving_feature",
+   "component_id": "stem_f",
+   "parent_node": "stem_f",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_g_emitter",
+   "component_id": "sense_g",
+   "parent_node": "sense_g",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_g_receiver",
+   "component_id": "sense_g",
+   "parent_node": "sense_g",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_g_sample",
+   "component_id": "sense_g",
+   "parent_node": "sense_g",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_g_moving_feature",
+   "component_id": "stem_g",
+   "parent_node": "stem_g",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_h_emitter",
+   "component_id": "sense_h",
+   "parent_node": "sense_h",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_h_receiver",
+   "component_id": "sense_h",
+   "parent_node": "sense_h",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_h_sample",
+   "component_id": "sense_h",
+   "parent_node": "sense_h",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_h_moving_feature",
+   "component_id": "stem_h",
+   "parent_node": "stem_h",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_j_emitter",
+   "component_id": "sense_j",
+   "parent_node": "sense_j",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_j_receiver",
+   "component_id": "sense_j",
+   "parent_node": "sense_j",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_j_sample",
+   "component_id": "sense_j",
+   "parent_node": "sense_j",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_j_moving_feature",
+   "component_id": "stem_j",
+   "parent_node": "stem_j",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_k_emitter",
+   "component_id": "sense_k",
+   "parent_node": "sense_k",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_k_receiver",
+   "component_id": "sense_k",
+   "parent_node": "sense_k",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_k_sample",
+   "component_id": "sense_k",
+   "parent_node": "sense_k",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_k_moving_feature",
+   "component_id": "stem_k",
+   "parent_node": "stem_k",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_l_emitter",
+   "component_id": "sense_l",
+   "parent_node": "sense_l",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_l_receiver",
+   "component_id": "sense_l",
+   "parent_node": "sense_l",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_l_sample",
+   "component_id": "sense_l",
+   "parent_node": "sense_l",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_l_moving_feature",
+   "component_id": "stem_l",
+   "parent_node": "stem_l",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_semicolon_emitter",
+   "component_id": "sense_semicolon",
+   "parent_node": "sense_semicolon",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_semicolon_receiver",
+   "component_id": "sense_semicolon",
+   "parent_node": "sense_semicolon",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_semicolon_sample",
+   "component_id": "sense_semicolon",
+   "parent_node": "sense_semicolon",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_semicolon_moving_feature",
+   "component_id": "stem_semicolon",
+   "parent_node": "stem_semicolon",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_quote_emitter",
+   "component_id": "sense_quote",
+   "parent_node": "sense_quote",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_quote_receiver",
+   "component_id": "sense_quote",
+   "parent_node": "sense_quote",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_quote_sample",
+   "component_id": "sense_quote",
+   "parent_node": "sense_quote",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_quote_moving_feature",
+   "component_id": "stem_quote",
+   "parent_node": "stem_quote",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_enter_emitter",
+   "component_id": "sense_enter",
+   "parent_node": "sense_enter",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_enter_receiver",
+   "component_id": "sense_enter",
+   "parent_node": "sense_enter",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_enter_sample",
+   "component_id": "sense_enter",
+   "parent_node": "sense_enter",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_enter_moving_feature",
+   "component_id": "stem_enter",
+   "parent_node": "stem_enter",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_shift_left_emitter",
+   "component_id": "sense_shift_left",
+   "parent_node": "sense_shift_left",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_shift_left_receiver",
+   "component_id": "sense_shift_left",
+   "parent_node": "sense_shift_left",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_shift_left_sample",
+   "component_id": "sense_shift_left",
+   "parent_node": "sense_shift_left",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_shift_left_moving_feature",
+   "component_id": "stem_shift_left",
+   "parent_node": "stem_shift_left",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_z_emitter",
+   "component_id": "sense_z",
+   "parent_node": "sense_z",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_z_receiver",
+   "component_id": "sense_z",
+   "parent_node": "sense_z",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_z_sample",
+   "component_id": "sense_z",
+   "parent_node": "sense_z",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_z_moving_feature",
+   "component_id": "stem_z",
+   "parent_node": "stem_z",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_x_emitter",
+   "component_id": "sense_x",
+   "parent_node": "sense_x",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_x_receiver",
+   "component_id": "sense_x",
+   "parent_node": "sense_x",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_x_sample",
+   "component_id": "sense_x",
+   "parent_node": "sense_x",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_x_moving_feature",
+   "component_id": "stem_x",
+   "parent_node": "stem_x",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_c_emitter",
+   "component_id": "sense_c",
+   "parent_node": "sense_c",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_c_receiver",
+   "component_id": "sense_c",
+   "parent_node": "sense_c",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_c_sample",
+   "component_id": "sense_c",
+   "parent_node": "sense_c",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_c_moving_feature",
+   "component_id": "stem_c",
+   "parent_node": "stem_c",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_v_emitter",
+   "component_id": "sense_v",
+   "parent_node": "sense_v",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_v_receiver",
+   "component_id": "sense_v",
+   "parent_node": "sense_v",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_v_sample",
+   "component_id": "sense_v",
+   "parent_node": "sense_v",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_v_moving_feature",
+   "component_id": "stem_v",
+   "parent_node": "stem_v",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_b_emitter",
+   "component_id": "sense_b",
+   "parent_node": "sense_b",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_b_receiver",
+   "component_id": "sense_b",
+   "parent_node": "sense_b",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_b_sample",
+   "component_id": "sense_b",
+   "parent_node": "sense_b",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_b_moving_feature",
+   "component_id": "stem_b",
+   "parent_node": "stem_b",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_n_emitter",
+   "component_id": "sense_n",
+   "parent_node": "sense_n",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_n_receiver",
+   "component_id": "sense_n",
+   "parent_node": "sense_n",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_n_sample",
+   "component_id": "sense_n",
+   "parent_node": "sense_n",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_n_moving_feature",
+   "component_id": "stem_n",
+   "parent_node": "stem_n",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_m_emitter",
+   "component_id": "sense_m",
+   "parent_node": "sense_m",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_m_receiver",
+   "component_id": "sense_m",
+   "parent_node": "sense_m",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_m_sample",
+   "component_id": "sense_m",
+   "parent_node": "sense_m",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_m_moving_feature",
+   "component_id": "stem_m",
+   "parent_node": "stem_m",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_comma_emitter",
+   "component_id": "sense_comma",
+   "parent_node": "sense_comma",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_comma_receiver",
+   "component_id": "sense_comma",
+   "parent_node": "sense_comma",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_comma_sample",
+   "component_id": "sense_comma",
+   "parent_node": "sense_comma",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_comma_moving_feature",
+   "component_id": "stem_comma",
+   "parent_node": "stem_comma",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_period_emitter",
+   "component_id": "sense_period",
+   "parent_node": "sense_period",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_period_receiver",
+   "component_id": "sense_period",
+   "parent_node": "sense_period",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_period_sample",
+   "component_id": "sense_period",
+   "parent_node": "sense_period",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_period_moving_feature",
+   "component_id": "stem_period",
+   "parent_node": "stem_period",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_slash_emitter",
+   "component_id": "sense_slash",
+   "parent_node": "sense_slash",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_slash_receiver",
+   "component_id": "sense_slash",
+   "parent_node": "sense_slash",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_slash_sample",
+   "component_id": "sense_slash",
+   "parent_node": "sense_slash",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_slash_moving_feature",
+   "component_id": "stem_slash",
+   "parent_node": "stem_slash",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_shift_right_emitter",
+   "component_id": "sense_shift_right",
+   "parent_node": "sense_shift_right",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_shift_right_receiver",
+   "component_id": "sense_shift_right",
+   "parent_node": "sense_shift_right",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_shift_right_sample",
+   "component_id": "sense_shift_right",
+   "parent_node": "sense_shift_right",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_shift_right_moving_feature",
+   "component_id": "stem_shift_right",
+   "parent_node": "stem_shift_right",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_ctrl_left_emitter",
+   "component_id": "sense_ctrl_left",
+   "parent_node": "sense_ctrl_left",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_ctrl_left_receiver",
+   "component_id": "sense_ctrl_left",
+   "parent_node": "sense_ctrl_left",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_ctrl_left_sample",
+   "component_id": "sense_ctrl_left",
+   "parent_node": "sense_ctrl_left",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_ctrl_left_moving_feature",
+   "component_id": "stem_ctrl_left",
+   "parent_node": "stem_ctrl_left",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_win_emitter",
+   "component_id": "sense_win",
+   "parent_node": "sense_win",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_win_receiver",
+   "component_id": "sense_win",
+   "parent_node": "sense_win",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_win_sample",
+   "component_id": "sense_win",
+   "parent_node": "sense_win",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_win_moving_feature",
+   "component_id": "stem_win",
+   "parent_node": "stem_win",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_alt_left_emitter",
+   "component_id": "sense_alt_left",
+   "parent_node": "sense_alt_left",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_alt_left_receiver",
+   "component_id": "sense_alt_left",
+   "parent_node": "sense_alt_left",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_alt_left_sample",
+   "component_id": "sense_alt_left",
+   "parent_node": "sense_alt_left",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_alt_left_moving_feature",
+   "component_id": "stem_alt_left",
+   "parent_node": "stem_alt_left",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_space_emitter",
+   "component_id": "sense_space",
+   "parent_node": "sense_space",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_space_receiver",
+   "component_id": "sense_space",
+   "parent_node": "sense_space",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_space_sample",
+   "component_id": "sense_space",
+   "parent_node": "sense_space",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_space_moving_feature",
+   "component_id": "stem_space",
+   "parent_node": "stem_space",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_alt_right_emitter",
+   "component_id": "sense_alt_right",
+   "parent_node": "sense_alt_right",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_alt_right_receiver",
+   "component_id": "sense_alt_right",
+   "parent_node": "sense_alt_right",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_alt_right_sample",
+   "component_id": "sense_alt_right",
+   "parent_node": "sense_alt_right",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_alt_right_moving_feature",
+   "component_id": "stem_alt_right",
+   "parent_node": "stem_alt_right",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_fn_emitter",
+   "component_id": "sense_fn",
+   "parent_node": "sense_fn",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_fn_receiver",
+   "component_id": "sense_fn",
+   "parent_node": "sense_fn",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_fn_sample",
+   "component_id": "sense_fn",
+   "parent_node": "sense_fn",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_fn_moving_feature",
+   "component_id": "stem_fn",
+   "parent_node": "stem_fn",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_menu_emitter",
+   "component_id": "sense_menu",
+   "parent_node": "sense_menu",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_menu_receiver",
+   "component_id": "sense_menu",
+   "parent_node": "sense_menu",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_menu_sample",
+   "component_id": "sense_menu",
+   "parent_node": "sense_menu",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_menu_moving_feature",
+   "component_id": "stem_menu",
+   "parent_node": "stem_menu",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_ctrl_right_emitter",
+   "component_id": "sense_ctrl_right",
+   "parent_node": "sense_ctrl_right",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_ctrl_right_receiver",
+   "component_id": "sense_ctrl_right",
+   "parent_node": "sense_ctrl_right",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_ctrl_right_sample",
+   "component_id": "sense_ctrl_right",
+   "parent_node": "sense_ctrl_right",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_ctrl_right_moving_feature",
+   "component_id": "stem_ctrl_right",
+   "parent_node": "stem_ctrl_right",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_ins_emitter",
+   "component_id": "sense_ins",
+   "parent_node": "sense_ins",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_ins_receiver",
+   "component_id": "sense_ins",
+   "parent_node": "sense_ins",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_ins_sample",
+   "component_id": "sense_ins",
+   "parent_node": "sense_ins",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_ins_moving_feature",
+   "component_id": "stem_ins",
+   "parent_node": "stem_ins",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_home_emitter",
+   "component_id": "sense_home",
+   "parent_node": "sense_home",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_home_receiver",
+   "component_id": "sense_home",
+   "parent_node": "sense_home",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_home_sample",
+   "component_id": "sense_home",
+   "parent_node": "sense_home",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_home_moving_feature",
+   "component_id": "stem_home",
+   "parent_node": "stem_home",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_pgup_emitter",
+   "component_id": "sense_pgup",
+   "parent_node": "sense_pgup",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_pgup_receiver",
+   "component_id": "sense_pgup",
+   "parent_node": "sense_pgup",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_pgup_sample",
+   "component_id": "sense_pgup",
+   "parent_node": "sense_pgup",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_pgup_moving_feature",
+   "component_id": "stem_pgup",
+   "parent_node": "stem_pgup",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_del_emitter",
+   "component_id": "sense_del",
+   "parent_node": "sense_del",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_del_receiver",
+   "component_id": "sense_del",
+   "parent_node": "sense_del",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_del_sample",
+   "component_id": "sense_del",
+   "parent_node": "sense_del",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_del_moving_feature",
+   "component_id": "stem_del",
+   "parent_node": "stem_del",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_end_emitter",
+   "component_id": "sense_end",
+   "parent_node": "sense_end",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_end_receiver",
+   "component_id": "sense_end",
+   "parent_node": "sense_end",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_end_sample",
+   "component_id": "sense_end",
+   "parent_node": "sense_end",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_end_moving_feature",
+   "component_id": "stem_end",
+   "parent_node": "stem_end",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_pgdn_emitter",
+   "component_id": "sense_pgdn",
+   "parent_node": "sense_pgdn",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_pgdn_receiver",
+   "component_id": "sense_pgdn",
+   "parent_node": "sense_pgdn",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_pgdn_sample",
+   "component_id": "sense_pgdn",
+   "parent_node": "sense_pgdn",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_pgdn_moving_feature",
+   "component_id": "stem_pgdn",
+   "parent_node": "stem_pgdn",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_up_emitter",
+   "component_id": "sense_up",
+   "parent_node": "sense_up",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_up_receiver",
+   "component_id": "sense_up",
+   "parent_node": "sense_up",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_up_sample",
+   "component_id": "sense_up",
+   "parent_node": "sense_up",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_up_moving_feature",
+   "component_id": "stem_up",
+   "parent_node": "stem_up",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_left_emitter",
+   "component_id": "sense_left",
+   "parent_node": "sense_left",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_left_receiver",
+   "component_id": "sense_left",
+   "parent_node": "sense_left",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_left_sample",
+   "component_id": "sense_left",
+   "parent_node": "sense_left",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_left_moving_feature",
+   "component_id": "stem_left",
+   "parent_node": "stem_left",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_down_emitter",
+   "component_id": "sense_down",
+   "parent_node": "sense_down",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_down_receiver",
+   "component_id": "sense_down",
+   "parent_node": "sense_down",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_down_sample",
+   "component_id": "sense_down",
+   "parent_node": "sense_down",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_down_moving_feature",
+   "component_id": "stem_down",
+   "parent_node": "stem_down",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_right_emitter",
+   "component_id": "sense_right",
+   "parent_node": "sense_right",
+   "local_position": [
+    -4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light source for depth sensing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_right_receiver",
+   "component_id": "sense_right",
+   "parent_node": "sense_right",
+   "local_position": [
+    4.6,
+    -2.4,
+    0.75
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual light receiver",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_right_sample",
+   "component_id": "sense_right",
+   "parent_node": "sense_right",
+   "local_position": [
+    4.6,
+    -5.6,
+    0.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Conceptual sampled-value hand-off to the bus",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_right_moving_feature",
+   "component_id": "stem_right",
+   "parent_node": "stem_right",
+   "local_position": [
+    0,
+    0,
+    -0.7
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving feature whose depth changes the optical signal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_usb_vbus",
+   "component_id": "usb_c_port",
+   "parent_node": "usb_c_port__float",
+   "local_position": [
+    -2.0,
+    0.2,
+    0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "5 V supply entry (functional)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_usb_data",
+   "component_id": "usb_c_port",
+   "parent_node": "usb_c_port__float",
+   "local_position": [
+    1.0,
+    0.2,
+    0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "USB data exit (functional)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_power_distribution",
+   "component_id": "ic_power",
+   "parent_node": "pcb_main__float",
+   "local_position": [
+    -86,
+    38,
+    -6.4
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Power distribution (functional)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_mcu_power",
+   "component_id": "mcu_main",
+   "parent_node": "pcb_main__float",
+   "local_position": [
+    34.1,
+    38.2,
+    -6.4
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Controller supply (functional)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_mcu_input",
+   "component_id": "mcu_main",
+   "parent_node": "pcb_main__float",
+   "local_position": [
+    38.1,
+    34.2,
+    -6.4
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Controller sample input (functional)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_mcu_report",
+   "component_id": "mcu_main",
+   "parent_node": "pcb_main__float",
+   "local_position": [
+    38.1,
+    42.2,
+    -6.4
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Controller report output (functional)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_rgb_power",
+   "component_id": "ic_led_driver_1",
+   "parent_node": "pcb_main__float",
+   "local_position": [
+    -38,
+    38,
+    -6.4
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Lighting supply (functional)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_dial_input",
+   "component_id": "dial_board",
+   "parent_node": "dial_board__float",
+   "local_position": [
+    -5,
+    0,
+    1.8
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Dial encoder signal (functional)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_media_input",
+   "component_id": "button_media",
+   "parent_node": "button_media__float",
+   "local_position": [
+    0,
+    0,
+    -2.4
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Media button signal (functional)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_macro_input",
+   "component_id": "button_macro",
+   "parent_node": "button_macro__float",
+   "local_position": [
+    0,
+    0,
+    -2.4
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Macro button signal (functional)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_status_output",
+   "component_id": "status_panel",
+   "parent_node": "status_panel__float",
+   "local_position": [
+    0,
+    -1.8,
+    -0.2
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Indicator output (functional)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  }
+ ]
+}

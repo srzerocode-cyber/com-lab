@@ -1,0 +1,259 @@
+{
+ "schema": "comlab.signal_paths/1.0.0",
+ "notice": "Functional teaching paths for a later stage. Not a netlist. No voltage, current or protocol is implied. The internal XLR path is unknown; whether it passes any circuit is not documented. Evaluate anchors in world space every frame.",
+ "paths": [
+  {
+   "path_id": "voice_to_filter",
+   "route": "both",
+   "source_anchor": "anchor_voice",
+   "destination_anchor": "anchor_filter",
+   "related_components": [
+    "context_voice",
+    "pop_filter"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "acoustic",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "filter_to_inlet",
+   "route": "both",
+   "source_anchor": "anchor_filter",
+   "destination_anchor": "anchor_inlet",
+   "related_components": [
+    "pop_filter",
+    "grille"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "acoustic",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "inlet_to_diaphragm",
+   "route": "both",
+   "source_anchor": "anchor_inlet",
+   "destination_anchor": "anchor_diaphragm",
+   "related_components": [
+    "grille",
+    "capsule_dynamic"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "acoustic",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "capsule_to_input",
+   "route": "usb",
+   "source_anchor": "anchor_capsule_signal",
+   "destination_anchor": "anchor_input_stage",
+   "related_components": [
+    "capsule_dynamic",
+    "edu_input_stage"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "analog",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "input_to_adc",
+   "route": "usb",
+   "source_anchor": "anchor_input_stage",
+   "destination_anchor": "anchor_adc",
+   "related_components": [
+    "edu_input_stage",
+    "edu_adc"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "analog",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "adc_to_dsp",
+   "route": "usb",
+   "source_anchor": "anchor_adc",
+   "destination_anchor": "anchor_dsp",
+   "related_components": [
+    "edu_adc",
+    "edu_dsp"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "digital",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "dsp_to_usb",
+   "route": "usb",
+   "source_anchor": "anchor_dsp",
+   "destination_anchor": "anchor_usb_audio",
+   "related_components": [
+    "edu_dsp",
+    "edu_usb_audio"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "digital",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "usb_to_port",
+   "route": "usb",
+   "source_anchor": "anchor_usb_audio",
+   "destination_anchor": "anchor_usb_port",
+   "related_components": [
+    "edu_usb_audio",
+    "usb_c"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "digital",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "port_to_host",
+   "route": "usb",
+   "source_anchor": "anchor_usb_port",
+   "destination_anchor": "anchor_host",
+   "related_components": [
+    "usb_c"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "digital",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "monitor_branch",
+   "route": "usb",
+   "source_anchor": "anchor_dsp",
+   "destination_anchor": "anchor_monitor",
+   "related_components": [
+    "edu_dsp",
+    "edu_monitor_amp"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "monitor",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "monitor_to_jack",
+   "route": "usb",
+   "source_anchor": "anchor_monitor",
+   "destination_anchor": "anchor_headphone_jack",
+   "related_components": [
+    "edu_monitor_amp",
+    "headphones_out"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "monitor",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "capsule_to_xlr",
+   "route": "xlr",
+   "source_anchor": "anchor_capsule_signal",
+   "destination_anchor": "anchor_xlr_out",
+   "related_components": [
+    "capsule_dynamic",
+    "xlr_out"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "analog",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "xlr_to_interface",
+   "route": "xlr",
+   "source_anchor": "anchor_xlr_out",
+   "destination_anchor": "anchor_external_interface",
+   "related_components": [
+    "xlr_out"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "analog",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "usb_power",
+   "route": "usb",
+   "source_anchor": "anchor_usb_port",
+   "destination_anchor": "anchor_usb_power",
+   "related_components": [
+    "usb_c",
+    "edu_power"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "power",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "power_to_ring",
+   "route": "usb",
+   "source_anchor": "anchor_usb_power",
+   "destination_anchor": "anchor_ring_driver",
+   "related_components": [
+    "edu_power",
+    "edu_ring_driver"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "power",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "desk_to_mount",
+   "route": "both",
+   "source_anchor": "anchor_desk",
+   "destination_anchor": "anchor_mount",
+   "related_components": [
+    "stand_base",
+    "mount_arm"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "vibration",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "mount_to_isolator",
+   "route": "both",
+   "source_anchor": "anchor_mount",
+   "destination_anchor": "anchor_isolator",
+   "related_components": [
+    "mount_arm",
+    "shock_absorber"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "vibration",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  }
+ ]
+}

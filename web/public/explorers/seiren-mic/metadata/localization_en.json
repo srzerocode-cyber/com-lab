@@ -1,0 +1,530 @@
+{
+ "locale": "en",
+ "ui": {
+  "app": "Interactive Hardware Explorer",
+  "back": "Back to lesson",
+  "autorotate": "Auto Rotate",
+  "resetcam": "Reset Camera",
+  "fullscreen": "Fullscreen",
+  "components": "Components",
+  "details": "Details",
+  "search": "Search components",
+  "noresult": "No matching component",
+  "assemble": "Assemble",
+  "explode": "Explode",
+  "distance": "Separation",
+  "play": "Play",
+  "pause": "Pause",
+  "replay": "Replay",
+  "speed": "Speed",
+  "floating": "Floating",
+  "off": "Off",
+  "subtle": "Subtle",
+  "normal": "Normal",
+  "cinematic": "Cinematic",
+  "xray": "X-Ray",
+  "cutaway": "Cutaway",
+  "isolate": "Isolate",
+  "hide": "Hide",
+  "showall": "Show all",
+  "reset": "Reset all",
+  "tab_view": "View",
+  "tab_signal": "Signals",
+  "camera": "Camera",
+  "light": "Lighting",
+  "quality": "Quality",
+  "high": "High",
+  "balanced": "Balanced",
+  "low": "Low",
+  "mode": "View mode",
+  "cutpos": "Cut position",
+  "soon": "Not available yet",
+  "soon_note": "These simulations come in a later stage. The connection points are already in the model.",
+  "category_l": "Group",
+  "function_l": "Function",
+  "principle_l": "How it works",
+  "material_l": "Material",
+  "UNKNOWN": "Unknown",
+  "pick": "Choose a component from the list or tap the model.",
+  "tryit": "Check yourself",
+  "loading": "Loading the model",
+  "error": "The model could not be loaded",
+  "retry": "Try again",
+  "intro_play": "Product reveal",
+  "skip": "Skip",
+  "items": "items",
+  "selected": "Selected",
+  "close": "Close",
+  "restored": "Returned to the assembled position",
+  "lesson_unlinked": "This is a preview and is not linked to a lesson yet.",
+  "select_first": "Select a component first",
+  "focus": "Zoom to component",
+  "mm": "mm",
+  "m_product": "Product",
+  "m_inspect": "Assembled inspection",
+  "m_cine": "Exploded",
+  "m_float": "Floating exploded",
+  "m_xray": "X-ray",
+  "m_cut": "Cutaway",
+  "m_iso": "Isolation",
+  "m_macro": "Macro",
+  "m_sig": "Signal flow (not available yet)",
+  "cam_free": "Free view",
+  "cam_hero": "Hero",
+  "cam_three_quarter": "Three-quarter",
+  "cam_front": "Front",
+  "cam_rear": "Rear",
+  "cam_left": "Left",
+  "cam_right": "Right",
+  "cam_top": "Top",
+  "cam_bottom": "Bottom",
+  "cam_exploded": "Exploded",
+  "l_clean_engineering": "Clean",
+  "l_premium_dark": "Dark studio",
+  "l_macro_electronics": "Macro electronics",
+  "l_neutral_inspection": "Neutral inspection",
+  "category": "Audio Input Devices",
+  "tab_mic": "Speak",
+  "tab_io": "Connect",
+  "tab_cap": "Capsule",
+  "place": "Direction and distance",
+  "gain": "Gain",
+  "mute": "Mute",
+  "filter": "Air and vibration",
+  "p_front": "Front",
+  "p_side": "Side",
+  "p_rear": "Rear",
+  "preset_note": "All three are 30 cm away.",
+  "angle": "Angle from axis",
+  "dist": "Distance",
+  "tilt": "Tilt",
+  "cm": "cm",
+  "pattern": "Show pickup pattern",
+  "voice": "Voice",
+  "v_soft": "Soft",
+  "v_normal": "Normal",
+  "v_loud": "Loud",
+  "gain_l": "Gain",
+  "b_voice": "Voice",
+  "b_room": "Background",
+  "b_out": "Sent out",
+  "b_wind": "Air at the capsule",
+  "b_shake": "Vibration at the capsule",
+  "z_low": "Too quiet",
+  "z_low_w": "Point the top end at the mouth or move closer first, then add gain.",
+  "z_target": "Good level",
+  "z_target_w": "The voice is in the target range with room above it.",
+  "z_peak": "Too loud",
+  "z_peak_w": "The level hits the top. Lower the gain or move back a little.",
+  "z_muted": "Muted",
+  "z_muted_w": "Nothing is sent, even while you speak. Tap again to return to the same gain.",
+  "z_filter": "Filter is on",
+  "z_filter_w": "Press Air burst, then take the filter off and try again.",
+  "z_bare": "Filter is off",
+  "z_bare_w": "More air reaches the capsule, so p and b sounds make a thump.",
+  "z_tap": "The tap travels up the stand",
+  "z_tap_w": "The shock absorber reduces it before the capsule. The foam filter does not help here.",
+  "ring_l": "Ring",
+  "ring_off": "off",
+  "ring_ready": "green, ready",
+  "ring_muted": "red, muted",
+  "ring_peak": "orange, too loud (example colour)",
+  "do_mute": "Tap to mute",
+  "do_unmute": "Tap to unmute",
+  "do_filter": "Remove filter",
+  "do_burst": "Air burst",
+  "do_tap": "Tap the desk",
+  "pick_lesson": "Choose a lesson on the left to begin.",
+  "n_place": "The heart shape is an ideal model. Speaking very close also makes low sounds stronger.",
+  "n_rear": "The microphone body is in the way behind, so the distance starts at 20 cm.",
+  "n_gain": "Drag the wheel on the end plate or use the slider. The numbers are a teaching scale, not decibels.",
+  "n_mute": "This lesson uses USB. A reviewer reports that the control does not work over XLR.",
+  "n_filter": "The air and vibration are simulated and enlarged so you can see them.",
+  "plug": "Choose a cable",
+  "port": "Plug into",
+  "io_usb": "USB-C",
+  "io_xlr": "XLR",
+  "io_hp": "3.5 mm",
+  "unplug": "Unplug all",
+  "route": "Show audio route",
+  "c_idle": "Nothing connected",
+  "c_idle_w": "Choose a cable, then the port you think it fits.",
+  "c_moving": "Plugging in",
+  "c_moving_w": "The plug moves straight along the port axis.",
+  "c_bad": "The plug and port do not match",
+  "c_bad_w": "Compare the shape and size, then try again. The plug stopped before touching. Never force a real plug.",
+  "c_usb": "Connected to the computer by USB-C",
+  "c_usb_w": "The microphone makes digital audio itself. Gain, mute and the ring light are available.",
+  "c_xlr": "Connected to an audio interface by XLR",
+  "c_xlr_w": "Set the gain on the interface. A reviewer reports that the ring light and mute control do not work.",
+  "c_hp": "Headphones connected",
+  "c_hp_w": "Listen to yourself while USB-C is connected.",
+  "c_hpwait": "Connect USB-C first",
+  "c_hpwait_w": "This lesson uses the headphone port with USB-C only. Its use with XLR is not confirmed.",
+  "n_io": "This lesson uses USB-C or XLR one at a time, because sources disagree about using both.",
+  "n_route": "The route inside the microphone shows functions, not the real wiring.",
+  "open_cap": "Open the moving-coil model",
+  "close_macro": "Back to the microphone",
+  "cycle": "Scrub one cycle",
+  "cap_play": "Play slowly",
+  "cap_pause": "Pause",
+  "ch_x": "Coil position",
+  "ch_e": "Induced voltage",
+  "k_mid": "Passing the middle: fastest, so the voltage is highest.",
+  "k_end": "At the end it stops for a moment, so the voltage is zero.",
+  "k_move": "The coil is moving in the magnetic field.",
+  "macro_note": "Generic dynamic capsule. The travel is enlarged and slowed down. The magnet stays still.",
+  "inset": "Capsule model (enlarged)",
+  "cap_intro": "The diaphragm and coil move together. Scrub to find where the voltage is highest.",
+  "f_pressure": "Acoustic Pressure and Induced Voltage",
+  "f_flow": "USB Audio / XLR Signal Flow",
+  "f_dsp": "DSP Comparison / Monitoring",
+  "f_seq": "Full Operating Sequence",
+  "VERIFIED": "Verified",
+  "RECONSTRUCTED": "Reconstructed",
+  "EDUCATIONAL_APPROXIMATION": "Educational approximation",
+  "intro_t": "Speak into the top end, not the side",
+  "intro": "This microphone hears best from its top end. Sound passes the filter and grille, moves the capsule, then leaves by USB-C or XLR.",
+  "q1": "If the level is low because the microphone faces the wrong way, what should you adjust before adding gain?",
+  "q1a": "Add gain first",
+  "q1b": "Turn the top end to the mouth",
+  "q1ok": "Correct. The voice gets louder without raising the background.",
+  "q1no": "Not quite. Gain raises the background too. Try the direction and distance lesson.",
+  "q2": "Which cable connects directly to a computer?",
+  "q2a": "USB-C",
+  "q2b": "XLR",
+  "q2ok": "Correct. USB-C sends digital audio straight to the computer.",
+  "q2no": "Not quite. XLR needs an audio interface first.",
+  "q3": "Which part reduces vibration from tapping the desk?",
+  "q3a": "Pop filter",
+  "q3b": "Internal shock absorber",
+  "q3ok": "Correct. It sits between the capsule and its holder.",
+  "q3no": "Not quite. The filter deals with air. Tap the desk and follow the vibration.",
+  "viewport": "3D microphone model. Drag to rotate, scroll to zoom.",
+  "notice": "Teaching model. The position and size of internal parts may differ from the real microphone.",
+  "trademark": "Educational model. Not made or endorsed by Razer. This page does not use your microphone or record sound.",
+  "m_clear": "Transparent body",
+  "m_place": "Placement and gain",
+  "m_capsule": "Moving-coil model",
+  "cam_board_macro": "Audio board",
+  "cam_coil": "Moving-coil cutaway",
+  "cam_dial_mute": "Dial and mute",
+  "cam_filter_on": "Filter on",
+  "cam_filter_off": "Filter off",
+  "cam_absorber": "Shock absorber",
+  "cam_ports": "USB-C, XLR and headphone ports",
+  "cam_axis": "Inlet and pickup axis"
+ },
+ "groups": {
+  "inlet": "Pop Filter and Inlet",
+  "capsule": "Dynamic Capsule and Shock Absorber",
+  "body": "Body, Stand and Pivot",
+  "controls": "Gain, Mute and Chroma Ring",
+  "ports": "USB-C, XLR and Headphone Monitoring",
+  "board": "Audio Electronics",
+  "edu": "Educational Cutaways",
+  "context": "Lesson devices"
+ },
+ "components": {
+  "mic_root": {
+   "name": "Complete microphone",
+   "description": "Razer Seiren V3 Pro: a dynamic microphone with a 30 mm cardioid capsule that connects by USB-C or XLR.",
+   "principle": "Sound enters at the top end, not the side, so the top must point at the mouth.",
+   "notice": "Confirmed by the manufacturer."
+  },
+  "pop_filter": {
+   "name": "Removable pop filter",
+   "description": "Foam cover that slides off the grille. It slows bursts of air from sounds such as p and b.",
+   "principle": "Take the filter off and compare the air burst. Then tap the virtual desk and see which part reduces the vibration.",
+   "notice": "Rebuilt from photographs, the maker's animation and measurements. It may differ slightly from the real part."
+  },
+  "grille": {
+   "name": "Grille and sound inlet",
+   "description": "Protects the capsule and lets sound through. The size was measured from photographs; the hole count is approximate.",
+   "principle": "The side openings help the microphone to be directional.",
+   "notice": "Rebuilt from photographs, the maker's animation and measurements. It may differ slightly from the real part."
+  },
+  "capsule_dynamic": {
+   "name": "30 mm dynamic capsule",
+   "description": "Turns sound into a small electrical signal. The 30 mm size and the cardioid pattern are published; the outer shape follows the maker's animation.",
+   "principle": "Sound moves a diaphragm and coil inside a magnetic field, which induces a voltage.",
+   "notice": "Rebuilt from photographs, the maker's animation and measurements. It may differ slightly from the real part."
+  },
+  "shock_absorber": {
+   "name": "Internal shock absorber",
+   "description": "Soft ring between the capsule and its holder. It reduces vibration that travels through the desk and stand.",
+   "principle": "The absorber deals with vibration from the desk. The filter deals with air. They do different jobs.",
+   "notice": "Rebuilt from photographs, the maker's animation and measurements. It may differ slightly from the real part."
+  },
+  "capsule_holder": {
+   "name": "Capsule holder",
+   "description": "Tube that carries the capsule and absorber inside the grille.",
+   "principle": "",
+   "notice": "Rebuilt from photographs, the maker's animation and measurements. It may differ slightly from the real part."
+  },
+  "mic_body": {
+   "name": "One-piece body",
+   "description": "Razer describes a zinc unibody. In this model the parts leave through its two open ends; the body is never split.",
+   "principle": "",
+   "notice": "Rebuilt from photographs, the maker's animation and measurements. It may differ slightly from the real part."
+  },
+  "logo_engraving": {
+   "name": "RAZER lettering",
+   "description": "Lettering on the side of the body. The strokes were redrawn from photographs.",
+   "principle": "",
+   "notice": "Rebuilt from photographs, the maker's animation and measurements. It may differ slightly from the real part."
+  },
+  "mount_pivot": {
+   "name": "Tilting microphone unit",
+   "description": "Everything that turns on the clamp knob axis. Razer does not publish the tilt range.",
+   "principle": "",
+   "notice": "Rebuilt from photographs, the maker's animation and measurements. It may differ slightly from the real part."
+  },
+  "mount_arm": {
+   "name": "Mount arm",
+   "description": "Bent arm between the clamp and the stand.",
+   "principle": "",
+   "notice": "Rebuilt from photographs, the maker's animation and measurements. It may differ slightly from the real part."
+  },
+  "clamp_knob": {
+   "name": "Clamp knob",
+   "description": "Loosen it to tilt the microphone, then tighten it to hold the angle.",
+   "principle": "",
+   "notice": "Rebuilt from photographs, the maker's animation and measurements. It may differ slightly from the real part."
+  },
+  "pivot_washer": {
+   "name": "Pivot washers",
+   "description": "Stepped spacer between the body and the arm.",
+   "principle": "",
+   "notice": "Rebuilt from photographs, the maker's animation and measurements. It may differ slightly from the real part."
+  },
+  "stand_base": {
+   "name": "Desk base",
+   "description": "Round weighted-looking base, about 117 mm across in photographs.",
+   "principle": "",
+   "notice": "Rebuilt from photographs, the maker's animation and measurements. It may differ slightly from the real part."
+  },
+  "base_foot": {
+   "name": "Underside pad",
+   "description": "Soft pad under the base. No photograph of the underside was available, so its shape is assumed.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "base_stud": {
+   "name": "Threaded stud",
+   "description": "Screw thread that joins base and arm. A reviewer reports a 5/8-inch, 27-thread mount with an adapter.",
+   "principle": "",
+   "notice": "Rebuilt from photographs, the maker's animation and measurements. It may differ slightly from the real part."
+  },
+  "lock_ring": {
+   "name": "Lock ring",
+   "description": "Tightens the arm on the stand thread.",
+   "principle": "",
+   "notice": "Rebuilt from photographs, the maker's animation and measurements. It may differ slightly from the real part."
+  },
+  "gain_dial": {
+   "name": "Gain dial",
+   "description": "Small textured wheel in a slot on the end plate, below the mute control. It sets the input level over USB.",
+   "principle": "Gain raises the voice and the background together, so fix the position before adding gain.",
+   "notice": "Rebuilt from photographs, the maker's animation and measurements. It may differ slightly from the real part."
+  },
+  "mute_control": {
+   "name": "Tap-to-mute control",
+   "description": "Touch area on the front. Razer lists tap-to-mute; a reviewer reports that it works over USB only.",
+   "principle": "",
+   "notice": "Rebuilt from photographs, the maker's animation and measurements. It may differ slightly from the real part."
+  },
+  "chroma_ring": {
+   "name": "Chroma light ring",
+   "description": "Shows status with light. A reviewer counted 12 zones and saw red when muted. Other colours in this model are examples.",
+   "principle": "The ring is powered by USB, so it stays dark with XLR alone.",
+   "notice": "Rebuilt from photographs, the maker's animation and measurements. It may differ slightly from the real part."
+  },
+  "rear_plate": {
+   "name": "End plate",
+   "description": "Holds the gain wheel and the three connectors.",
+   "principle": "",
+   "notice": "Rebuilt from photographs, the maker's animation and measurements. It may differ slightly from the real part."
+  },
+  "rear_ring": {
+   "name": "Ribbed end ring",
+   "description": "Ribbed ring around the end plate.",
+   "principle": "",
+   "notice": "Rebuilt from photographs, the maker's animation and measurements. It may differ slightly from the real part."
+  },
+  "usb_c": {
+   "name": "USB-C port",
+   "description": "Carries digital audio to the computer and power to the microphone.",
+   "principle": "The microphone converts the sound to digital itself, so no audio interface is needed.",
+   "notice": "Rebuilt from photographs, the maker's animation and measurements. It may differ slightly from the real part."
+  },
+  "xlr_out": {
+   "name": "XLR output",
+   "description": "Sends an analog signal to an external audio interface or mixer. Pin functions are not labelled here.",
+   "principle": "The interface amplifies and converts the signal, so gain is set there.",
+   "notice": "Rebuilt from photographs, the maker's animation and measurements. It may differ slightly from the real part."
+  },
+  "headphones_out": {
+   "name": "3.5 mm headphone port",
+   "description": "For listening to the microphone while it is connected by USB.",
+   "principle": "This is an output for listening. It does not send sound into the computer.",
+   "notice": "Rebuilt from photographs, the maker's animation and measurements. It may differ slightly from the real part."
+  },
+  "edu_audio_electronics": {
+   "name": "Audio board",
+   "description": "Teaching board with functional blocks. No photograph of the real circuit was found.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "edu_input_stage": {
+   "name": "Input stage",
+   "description": "Raises the small capsule signal.",
+   "principle": "If the signal is already overloaded here, 32-bit float recording cannot repair it.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "edu_adc": {
+   "name": "Analog-to-digital converter",
+   "description": "Turns the changing voltage into numbers.",
+   "principle": "32-bit float is a way to store numbers. It is not a sample rate and not gain.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "edu_dsp": {
+   "name": "Digital processing",
+   "description": "Razer lists onboard processing such as a compressor and limiter. The chip and its place are not known.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "edu_usb_audio": {
+   "name": "USB audio",
+   "description": "Sends the audio data to the computer.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "edu_monitor_amp": {
+   "name": "Headphone amplifier",
+   "description": "Drives the headphone port.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "edu_power": {
+   "name": "USB power",
+   "description": "Takes power from USB for the digital parts and the light ring.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "edu_ring_driver": {
+   "name": "Ring light control",
+   "description": "Controls the lights in the ring.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "edu_ring_led_board": {
+   "name": "Light board",
+   "description": "Twelve lights behind the ring. The number of zones is reported by a reviewer; the board shape is assumed.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "edu_io_board": {
+   "name": "Connector board",
+   "description": "Carries the connectors behind the end plate.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "edu_diaphragm": {
+   "name": "Diaphragm",
+   "description": "Thin sheet that moves with changes in air pressure.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "edu_coil": {
+   "name": "Moving coil",
+   "description": "Coil fixed to the diaphragm. Its movement in the magnetic gap induces a voltage.",
+   "principle": "The voltage follows the speed of the coil: highest in the middle, zero at the ends where it stops for a moment.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "edu_magnet": {
+   "name": "Fixed magnet",
+   "description": "Stays still and supplies the magnetic field.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "edu_pole_piece": {
+   "name": "Iron pole pieces",
+   "description": "Guide the field to the narrow ring gap around the coil.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "edu_surround": {
+   "name": "Flexible surround",
+   "description": "Lets the diaphragm move while its outer edge stays fixed.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "edu_support": {
+   "name": "Support ring",
+   "description": "Holds the outer edge and the magnet system.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "edu_leads": {
+   "name": "Signal wires",
+   "description": "Carry the induced signal away from the coil.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "edu_pickup_axis": {
+   "name": "Pickup axis",
+   "description": "Direction from which the microphone hears best: straight out of the top end.",
+   "principle": "",
+   "notice": "Confirmed by the manufacturer."
+  },
+  "edu_cardioid": {
+   "name": "Cardioid pattern",
+   "description": "Ideal heart-shaped pattern: full at the front, half at the side, zero at the rear. A real microphone changes with frequency.",
+   "principle": "Sound from away from the axis is picked up less. Speaking very close makes low sounds stronger.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "context_voice": {
+   "name": "Virtual voice",
+   "description": "Marks where the mouth would be. No sound is recorded.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "context_usb_plug": {
+   "name": "USB-C plug",
+   "description": "Plug for a direct computer connection.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "context_xlr_plug": {
+   "name": "XLR plug",
+   "description": "Plug for an analog connection to an audio interface.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "context_headphone_plug": {
+   "name": "3.5 mm plug",
+   "description": "Plug of the headphones.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "context_computer": {
+   "name": "Computer",
+   "description": "Generic laptop. Not part of the microphone.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "context_audio_interface": {
+   "name": "Audio interface",
+   "description": "Generic interface that amplifies and converts an XLR signal.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  },
+  "context_headphones": {
+   "name": "Headphones",
+   "description": "Generic headphones for monitoring.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real microphone."
+  }
+ }
+}

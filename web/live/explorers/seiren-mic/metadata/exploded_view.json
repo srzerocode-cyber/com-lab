@@ -1,0 +1,1034 @@
+{
+ "schema": "comlab.exploded_view/1.0.0",
+ "units": "mm, Blender Z-up",
+ "note": "offset(t)=explode_vector*ease((t-w0)/(w1-w0)); ease=quintic smoothstep",
+ "stages": {
+  "0": "assembled, tilt and filter state stored",
+  "0.25": "pop filter withdrawn along the inlet axis, body starts to turn level",
+  "0.5": "grille withdrawn, clamp hardware separated, body clear of its supports, base fixed",
+  "0.75": "capsule, isolation and end plate leave through the real openings of the one-piece body",
+  "1": "all evidenced assemblies and the labelled educational boards separated"
+ },
+ "components": [
+  {
+   "component_id": "stand_base",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "base_foot",
+   "parent": "stand_base__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "base_stud",
+   "parent": "stand_base__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    8
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "lock_ring",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    8
+   ],
+   "explode_vector": [
+    0,
+    0,
+    10
+   ],
+   "explode_window": [
+    0.42,
+    0.72
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0,
+    "freq": 0.2
+   }
+  },
+  {
+   "component_id": "mount_arm",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    126
+   ],
+   "explode_vector": [
+    -46,
+    0,
+    24
+   ],
+   "explode_window": [
+    0.34,
+    0.7
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.06,
+    "rot": 0.1,
+    "freq": 0.16
+   }
+  },
+  {
+   "component_id": "clamp_knob",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    126
+   ],
+   "explode_vector": [
+    -84,
+    0,
+    24
+   ],
+   "explode_window": [
+    0.3,
+    0.66
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.12,
+    "freq": 0.24
+   }
+  },
+  {
+   "component_id": "pivot_washer",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    126
+   ],
+   "explode_vector": [
+    -20,
+    0,
+    24
+   ],
+   "explode_window": [
+    0.36,
+    0.72
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.1,
+    "freq": 0.27
+   }
+  },
+  {
+   "component_id": "mount_pivot",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    126
+   ],
+   "explode_vector": [
+    48,
+    0,
+    60
+   ],
+   "explode_window": [
+    0.24,
+    0.62
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.06,
+    "rot": 0.1,
+    "freq": 0.12
+   },
+   "explode_tilt_deg": 90,
+   "tilt_window": [
+    0.12,
+    0.56
+   ]
+  },
+  {
+   "component_id": "mic_body",
+   "parent": "mount_pivot__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.08,
+    "freq": 0.14
+   }
+  },
+  {
+   "component_id": "logo_engraving",
+   "parent": "mic_body__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "mute_control",
+   "parent": "mic_body__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    -24,
+    0
+   ],
+   "explode_window": [
+    0.56,
+    0.86
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.1,
+    "freq": 0.26
+   }
+  },
+  {
+   "component_id": "chroma_ring",
+   "parent": "mount_pivot__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    13
+   ],
+   "explode_window": [
+    0.5,
+    0.82
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.14,
+    "freq": 0.18
+   }
+  },
+  {
+   "component_id": "grille",
+   "parent": "mount_pivot__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    100
+   ],
+   "explode_window": [
+    0.22,
+    0.66
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.07,
+    "rot": 0.12,
+    "freq": 0.17
+   }
+  },
+  {
+   "component_id": "pop_filter",
+   "parent": "mount_pivot__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    184
+   ],
+   "explode_window": [
+    0,
+    0.52
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.08,
+    "rot": 0.12,
+    "freq": 0.13
+   }
+  },
+  {
+   "component_id": "rear_plate",
+   "parent": "mount_pivot__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    -98
+   ],
+   "explode_window": [
+    0.46,
+    0.86
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.06,
+    "rot": 0.12,
+    "freq": 0.19
+   }
+  },
+  {
+   "component_id": "rear_ring",
+   "parent": "rear_plate__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "gain_dial",
+   "parent": "rear_plate__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    -11.6,
+    -33.25
+   ],
+   "explode_vector": [
+    0,
+    -20,
+    -6
+   ],
+   "explode_window": [
+    0.72,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.12,
+    "freq": 0.25
+   }
+  },
+  {
+   "component_id": "usb_c",
+   "parent": "rear_plate__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    14,
+    -2.4,
+    -42.35
+   ],
+   "explode_vector": [
+    0,
+    0,
+    20
+   ],
+   "explode_window": [
+    0.74,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.04,
+    "rot": 0,
+    "freq": 0.21
+   }
+  },
+  {
+   "component_id": "headphones_out",
+   "parent": "rear_plate__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    -13.5,
+    -1.4,
+    -42.35
+   ],
+   "explode_vector": [
+    0,
+    0,
+    20
+   ],
+   "explode_window": [
+    0.76,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.04,
+    "rot": 0,
+    "freq": 0.23
+   }
+  },
+  {
+   "component_id": "xlr_out",
+   "parent": "rear_plate__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0.3,
+    9.3,
+    -42.35
+   ],
+   "explode_vector": [
+    0,
+    0,
+    20
+   ],
+   "explode_window": [
+    0.78,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.04,
+    "rot": 0,
+    "freq": 0.17
+   }
+  },
+  {
+   "component_id": "capsule_holder",
+   "parent": "mount_pivot__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    20
+   ],
+   "explode_window": [
+    0.46,
+    0.82
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.06,
+    "rot": 0.12,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "shock_absorber",
+   "parent": "mount_pivot__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    27
+   ],
+   "explode_window": [
+    0.42,
+    0.78
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.06,
+    "rot": 0.14,
+    "freq": 0.2
+   }
+  },
+  {
+   "component_id": "capsule_dynamic",
+   "parent": "mount_pivot__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    61.20000000000001
+   ],
+   "explode_vector": [
+    0,
+    0,
+    38
+   ],
+   "explode_window": [
+    0.38,
+    0.74
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.07,
+    "rot": 0.14,
+    "freq": 0.18
+   }
+  },
+  {
+   "component_id": "edu_ring_led_board",
+   "parent": "mount_pivot__pivot",
+   "kind": "edu_board",
+   "assembly_position": [
+    0,
+    0,
+    28.850000000000005
+   ],
+   "explode_vector": [
+    0,
+    0,
+    7.5
+   ],
+   "explode_window": [
+    0.52,
+    0.84
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.12,
+    "freq": 0.22
+   }
+  },
+  {
+   "component_id": "edu_audio_electronics",
+   "parent": "mount_pivot__pivot",
+   "kind": "edu_board",
+   "assembly_position": [
+    0,
+    0,
+    2.5
+   ],
+   "explode_vector": [
+    0,
+    0,
+    -70
+   ],
+   "explode_window": [
+    0.52,
+    0.94
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.06,
+    "rot": 0.12,
+    "freq": 0.16
+   }
+  },
+  {
+   "component_id": "edu_input_stage",
+   "parent": "edu_audio_electronics__pivot",
+   "kind": "edu_board",
+   "assembly_position": [
+    0,
+    -10.5,
+    12.0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_adc",
+   "parent": "edu_audio_electronics__pivot",
+   "kind": "edu_board",
+   "assembly_position": [
+    0,
+    -11.5,
+    1.2
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_dsp",
+   "parent": "edu_audio_electronics__pivot",
+   "kind": "edu_board",
+   "assembly_position": [
+    0,
+    1.6,
+    1.0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_usb_audio",
+   "parent": "edu_audio_electronics__pivot",
+   "kind": "edu_board",
+   "assembly_position": [
+    0,
+    11.0,
+    -9.0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_monitor_amp",
+   "parent": "edu_audio_electronics__pivot",
+   "kind": "edu_board",
+   "assembly_position": [
+    0,
+    -10.0,
+    -11.5
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_power",
+   "parent": "edu_audio_electronics__pivot",
+   "kind": "edu_board",
+   "assembly_position": [
+    0,
+    1.6,
+    -12.6
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_ring_driver",
+   "parent": "edu_audio_electronics__pivot",
+   "kind": "edu_board",
+   "assembly_position": [
+    0,
+    10.8,
+    11.0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_io_board",
+   "parent": "mount_pivot__pivot",
+   "kind": "edu_board",
+   "assembly_position": [
+    0,
+    0,
+    -24.8
+   ],
+   "explode_vector": [
+    0,
+    0,
+    -80
+   ],
+   "explode_window": [
+    0.5,
+    0.9
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.06,
+    "rot": 0.12,
+    "freq": 0.21
+   }
+  },
+  {
+   "component_id": "edu_pickup_axis",
+   "parent": "mount_pivot__pivot",
+   "kind": "edu_overlay",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_cardioid",
+   "parent": "mount_pivot__pivot",
+   "kind": "edu_overlay",
+   "assembly_position": [
+    0,
+    0,
+    127.45000000000002
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  }
+ ]
+}

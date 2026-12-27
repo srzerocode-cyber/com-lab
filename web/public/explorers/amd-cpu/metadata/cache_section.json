@@ -1,0 +1,127 @@
+{
+ "schema": "comlab.cache_section/1.0.0",
+ "units": "mm (enlarged, not to scale)",
+ "reference_status": "EDUCATIONAL_APPROXIMATION",
+ "documented": "The extra SRAM sits on the substrate side of one compute die; the compute die is nearer the lid. The other CCD has no extra SRAM.",
+ "not_documented": [
+  "layer thickness",
+  "joint pitch and count",
+  "through-silicon via layout",
+  "internal spacers"
+ ],
+ "bond_note": "In the real part the stack is permanently bonded; the gap shown here only teaches the order.",
+ "l3_mb": {
+  "ccd_cache": {
+   "base": 32,
+   "extra": 64,
+   "total": 96
+  },
+  "ccd_standard": {
+   "base": 32,
+   "extra": 0,
+   "total": 32
+  }
+ },
+ "layers": [
+  {
+   "component_id": "edu_section_substrate",
+   "order": 1,
+   "rest_z": [
+    0,
+    7
+   ],
+   "spread_z": 0,
+   "group": "cpu"
+  },
+  {
+   "component_id": "edu_section_vcache",
+   "order": 2,
+   "rest_z": [
+    8,
+    13
+   ],
+   "spread_z": 9,
+   "group": "cpu"
+  },
+  {
+   "component_id": "edu_section_bond",
+   "order": 3,
+   "rest_z": [
+    13,
+    13.7
+   ],
+   "spread_z": 14,
+   "group": "cpu"
+  },
+  {
+   "component_id": "edu_section_compute_cache",
+   "order": 4,
+   "rest_z": [
+    13.7,
+    20
+   ],
+   "spread_z": 19,
+   "group": "cpu"
+  },
+  {
+   "component_id": "edu_section_compute_standard",
+   "order": 5,
+   "rest_z": [
+    8,
+    20
+   ],
+   "spread_z": 19,
+   "group": "cpu"
+  },
+  {
+   "component_id": "edu_section_tim",
+   "order": 6,
+   "rest_z": [
+    20,
+    21.6
+   ],
+   "spread_z": 25,
+   "group": "cpu"
+  },
+  {
+   "component_id": "edu_section_ihs",
+   "order": 7,
+   "rest_z": [
+    21.6,
+    34
+   ],
+   "spread_z": 31,
+   "group": "cpu"
+  },
+  {
+   "component_id": "edu_section_tim_external",
+   "order": 8,
+   "rest_z": [
+    34,
+    35.2
+   ],
+   "spread_z": 37,
+   "group": "context"
+  },
+  {
+   "component_id": "edu_section_cooler",
+   "order": 9,
+   "rest_z": [
+    35.2,
+    46
+   ],
+   "spread_z": 43,
+   "group": "context"
+  },
+  {
+   "component_id": "edu_section_heat",
+   "order": 10,
+   "rest_z": [
+    0,
+    0
+   ],
+   "spread_z": 0,
+   "group": "heat"
+  }
+ ]
+}

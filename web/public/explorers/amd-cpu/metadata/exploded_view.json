@@ -1,0 +1,1580 @@
+{
+ "schema": "comlab.exploded_view/1.0.0",
+ "units": "mm, Blender Z-up",
+ "note": "offset(t)=explode_vector*ease((t-w0)/(w1-w0)); ease=quintic smoothstep",
+ "stages": {
+  "0": "assembled",
+  "0.25": "lid raised with its engraving",
+  "0.5": "thermal interface and dies exposed",
+  "0.75": "three functional groups lifted",
+  "1": "stacked-cache inset open (gap exaggerated; permanently bonded in the real part)"
+ },
+ "components": [
+  {
+   "component_id": "substrate",
+   "parent": "package_frame",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.0,
+    "rot": 0.0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "pin1_mark",
+   "parent": "substrate__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "land_array",
+   "parent": "substrate__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "passive_group",
+   "parent": "substrate__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "encapsulant",
+   "parent": "substrate__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "ihs",
+   "parent": "package_frame",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    30
+   ],
+   "explode_window": [
+    0,
+    0.3
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.08,
+    "rot": 0.15,
+    "freq": 0.16
+   }
+  },
+  {
+   "component_id": "ihs_adhesive",
+   "parent": "substrate__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "die_underfill",
+   "parent": "substrate__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "tim_internal",
+   "parent": "package_frame",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    20.5
+   ],
+   "explode_window": [
+    0.1,
+    0.42
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.12,
+    "freq": 0.21
+   }
+  },
+  {
+   "component_id": "ccd_cache",
+   "parent": "package_frame",
+   "kind": "physical",
+   "assembly_position": [
+    -4.73645137342242,
+    -8.908685968819599,
+    0
+   ],
+   "explode_vector": [
+    -5.5,
+    -1.5,
+    12.6
+   ],
+   "explode_window": [
+    0.28,
+    0.72
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.06,
+    "rot": 0.14,
+    "freq": 0.18
+   }
+  },
+  {
+   "component_id": "vcache_64",
+   "parent": "ccd_cache__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    -5.2
+   ],
+   "explode_window": [
+    0.74,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.0,
+    "rot": 0.0,
+    "freq": 0.18
+   }
+  },
+  {
+   "component_id": "ccd_standard",
+   "parent": "package_frame",
+   "kind": "physical",
+   "assembly_position": [
+    4.766146993318485,
+    -8.908685968819599,
+    0
+   ],
+   "explode_vector": [
+    5.5,
+    -1.5,
+    12.6
+   ],
+   "explode_window": [
+    0.31,
+    0.74
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.06,
+    "rot": 0.14,
+    "freq": 0.22
+   }
+  },
+  {
+   "component_id": "iod",
+   "parent": "package_frame",
+   "kind": "physical",
+   "assembly_position": [
+    0.014847809948032697,
+    3.429844097995545,
+    0
+   ],
+   "explode_vector": [
+    0,
+    5.0,
+    7.6
+   ],
+   "explode_window": [
+    0.34,
+    0.75
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.06,
+    "rot": 0.12,
+    "freq": 0.16
+   }
+  },
+  {
+   "component_id": "edu_core_map_cache",
+   "parent": "ccd_cache__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_cache_core_0",
+   "parent": "edu_core_map_cache__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    -2.8281254639940614,
+    2.718958797327395,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_cache_core_0_threads",
+   "parent": "edu_cache_core_0__pivot",
+   "kind": "edu_smt",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_cache_core_1",
+   "parent": "edu_core_map_cache__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    -2.8281254639940614,
+    0.9063195991091315,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_cache_core_1_threads",
+   "parent": "edu_cache_core_1__pivot",
+   "kind": "edu_smt",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_cache_core_2",
+   "parent": "edu_core_map_cache__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    -2.8281254639940614,
+    -0.9063195991091315,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_cache_core_2_threads",
+   "parent": "edu_cache_core_2__pivot",
+   "kind": "edu_smt",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_cache_core_3",
+   "parent": "edu_core_map_cache__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    -2.8281254639940614,
+    -2.7189587973273945,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_cache_core_3_threads",
+   "parent": "edu_cache_core_3__pivot",
+   "kind": "edu_smt",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_cache_core_4",
+   "parent": "edu_core_map_cache__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    2.8281254639940614,
+    2.718958797327395,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_cache_core_4_threads",
+   "parent": "edu_cache_core_4__pivot",
+   "kind": "edu_smt",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_cache_core_5",
+   "parent": "edu_core_map_cache__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    2.8281254639940614,
+    0.9063195991091315,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_cache_core_5_threads",
+   "parent": "edu_cache_core_5__pivot",
+   "kind": "edu_smt",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_cache_core_6",
+   "parent": "edu_core_map_cache__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    2.8281254639940614,
+    -0.9063195991091315,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_cache_core_6_threads",
+   "parent": "edu_cache_core_6__pivot",
+   "kind": "edu_smt",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_cache_core_7",
+   "parent": "edu_core_map_cache__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    2.8281254639940614,
+    -2.7189587973273945,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_cache_core_7_threads",
+   "parent": "edu_cache_core_7__pivot",
+   "kind": "edu_smt",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_l3_cache",
+   "parent": "edu_core_map_cache__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_core_map_standard",
+   "parent": "ccd_standard__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_standard_core_0",
+   "parent": "edu_core_map_standard__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    -2.8281254639940614,
+    2.718958797327395,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_standard_core_0_threads",
+   "parent": "edu_standard_core_0__pivot",
+   "kind": "edu_smt",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_standard_core_1",
+   "parent": "edu_core_map_standard__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    -2.8281254639940614,
+    0.9063195991091315,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_standard_core_1_threads",
+   "parent": "edu_standard_core_1__pivot",
+   "kind": "edu_smt",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_standard_core_2",
+   "parent": "edu_core_map_standard__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    -2.8281254639940614,
+    -0.9063195991091315,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_standard_core_2_threads",
+   "parent": "edu_standard_core_2__pivot",
+   "kind": "edu_smt",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_standard_core_3",
+   "parent": "edu_core_map_standard__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    -2.8281254639940614,
+    -2.7189587973273945,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_standard_core_3_threads",
+   "parent": "edu_standard_core_3__pivot",
+   "kind": "edu_smt",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_standard_core_4",
+   "parent": "edu_core_map_standard__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    2.8281254639940614,
+    2.718958797327395,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_standard_core_4_threads",
+   "parent": "edu_standard_core_4__pivot",
+   "kind": "edu_smt",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_standard_core_5",
+   "parent": "edu_core_map_standard__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    2.8281254639940614,
+    0.9063195991091315,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_standard_core_5_threads",
+   "parent": "edu_standard_core_5__pivot",
+   "kind": "edu_smt",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_standard_core_6",
+   "parent": "edu_core_map_standard__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    2.8281254639940614,
+    -0.9063195991091315,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_standard_core_6_threads",
+   "parent": "edu_standard_core_6__pivot",
+   "kind": "edu_smt",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_standard_core_7",
+   "parent": "edu_core_map_standard__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    2.8281254639940614,
+    -2.7189587973273945,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_standard_core_7_threads",
+   "parent": "edu_standard_core_7__pivot",
+   "kind": "edu_smt",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_l3_standard",
+   "parent": "edu_core_map_standard__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_iod_map",
+   "parent": "iod__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_fabric",
+   "parent": "edu_iod_map__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    0.0,
+    -3.45,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_memory_controller",
+   "parent": "edu_iod_map__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    -4.05,
+    1.2249999999999999,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_pcie_controller",
+   "parent": "edu_iod_map__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    4.05,
+    1.2249999999999999,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "edu_display_graphics",
+   "parent": "edu_iod_map__pivot",
+   "kind": "edu",
+   "assembly_position": [
+    0.0,
+    1.2249999999999999,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  }
+ ]
+}

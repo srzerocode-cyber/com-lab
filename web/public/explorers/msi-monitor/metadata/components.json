@@ -1,0 +1,1716 @@
+{
+ "schema": "comlab.components/1.0.0",
+ "id_version": 1,
+ "groups": {
+  "housing": [
+   "External Housing",
+   "ตัวเครื่องภายนอก"
+  ],
+  "mechanical": [
+   "Mechanical Structure",
+   "โครงสร้างกลไก"
+  ],
+  "stand": [
+   "Stand, Hinge and VESA",
+   "ขาตั้ง บานพับ และ VESA"
+  ],
+  "osd": [
+   "OSD Controls and Indicator",
+   "ปุ่มเมนูและไฟสถานะ"
+  ],
+  "main": [
+   "Main PCB",
+   "แผงวงจรหลัก"
+  ],
+  "lcd": [
+   "LCD Optical System",
+   "ระบบแสงของจอ LCD"
+  ],
+  "power": [
+   "Power System",
+   "ระบบไฟเลี้ยง"
+  ],
+  "video": [
+   "Video Inputs and Headphone Output",
+   "ช่องรับภาพและช่องหูฟัง"
+  ],
+  "fasteners": [
+   "Fasteners",
+   "สกรูและตัวยึด"
+  ]
+ },
+ "count": 62,
+ "components": [
+  {
+   "component_id": "monitor_root",
+   "parent_id": null,
+   "component_group": "housing",
+   "display_name_en": "Complete monitor",
+   "display_name_th": "จอมอนิเตอร์ทั้งเครื่อง",
+   "description_en": "The whole MSI MAG 255F X24. The 557.29 x 220.10 x 418.55 mm envelope with stand is published by MSI.",
+   "description_th": "จอ MSI MAG 255F X24 ทั้งเครื่อง ขนาดรวมขาตั้ง 557.29 x 220.10 x 418.55 มม. มาจากข้อมูลของ MSI",
+   "material_type": "Assembly",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_spec",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "front",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "monitor_root"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "display_body",
+   "parent_id": "presentation_root",
+   "component_group": "housing",
+   "display_name_en": "Display body",
+   "display_name_th": "ตัวจอ",
+   "description_en": "Everything above the stand. It tilts as one unit around the hinge.",
+   "description_th": "ทุกส่วนที่อยู่เหนือขาตั้ง ก้มและเงยไปพร้อมกันรอบบานพับ",
+   "material_type": "Assembly",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_spec",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "front",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "display_body"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "tilt_sweep"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "bezel_front",
+   "parent_id": "body_frame",
+   "component_group": "housing",
+   "display_name_en": "Front frame",
+   "display_name_th": "กรอบหน้า",
+   "description_en": "Slim frame around the panel and the outer side walls.",
+   "description_th": "กรอบบางรอบแผงจอ รวมถึงผนังด้านข้างของตัวเครื่อง",
+   "material_type": "Moulded polymer",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "front",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "bezel_front"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "chin_trim",
+   "parent_id": "body_frame",
+   "component_group": "housing",
+   "display_name_en": "Lower trim",
+   "display_name_th": "แถบขอบล่าง",
+   "description_en": "Lower strip that carries the MSI wordmark.",
+   "description_th": "แถบด้านล่างที่มีชื่อ MSI",
+   "material_type": "Moulded polymer",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "front",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "chin_trim"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "shell_rear",
+   "parent_id": "body_frame",
+   "component_group": "housing",
+   "display_name_en": "Rear cover",
+   "display_name_th": "ฝาหลัง",
+   "description_en": "Main rear cover with the vent channel and the recessed lower area.",
+   "description_th": "ฝาหลังหลัก มีร่องระบายอากาศและส่วนเว้าด้านล่างสำหรับช่องต่อสาย",
+   "material_type": "Moulded polymer",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "shell_rear"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "shell_upper_plate",
+   "parent_id": "body_frame",
+   "component_group": "housing",
+   "display_name_en": "Upper rear panel",
+   "display_name_th": "แผ่นฝาหลังด้านบน",
+   "description_en": "Panel with a brushed-look finish at the upper rear corner.",
+   "description_th": "แผ่นลายขัดที่มุมบนของฝาหลัง",
+   "material_type": "Moulded polymer, brushed look",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "shell_upper_plate"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "shell_side_panel",
+   "parent_id": "body_frame",
+   "component_group": "housing",
+   "display_name_en": "Side rear panel",
+   "display_name_th": "แผ่นฝาหลังด้านข้าง",
+   "description_en": "Side panel that carries the security slot.",
+   "description_th": "แผ่นด้านข้างของฝาหลัง มีช่องคล้องสายล็อก",
+   "material_type": "Moulded polymer, brushed look",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "shell_side_panel"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "rating_label",
+   "parent_id": "body_frame",
+   "component_group": "housing",
+   "display_name_en": "Rating label area",
+   "display_name_th": "ตำแหน่งป้ายข้อมูลเครื่อง",
+   "description_en": "Label position from the photographs. The text is left blank on purpose.",
+   "description_th": "ตำแหน่งป้ายตามภาพถ่าย เว้นข้อความไว้โดยตั้งใจ เพราะไม่มีข้อมูลที่ยืนยันได้",
+   "material_type": "Printed film",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "rating_label"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "rear_emblem",
+   "parent_id": "body_frame",
+   "component_group": "housing",
+   "display_name_en": "Rear emblem",
+   "display_name_th": "ตราด้านหลัง",
+   "description_en": "Simplified shield mark at the photographed position. It is not a copy of the original artwork.",
+   "description_th": "ตราโล่แบบย่อในตำแหน่งตามภาพถ่าย ไม่ใช่สำเนาของตราจริง",
+   "material_type": "Print",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "rear_emblem"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "kensington_slot",
+   "parent_id": "body_frame",
+   "component_group": "housing",
+   "display_name_en": "Security lock slot",
+   "display_name_th": "ช่องล็อกกันขโมย",
+   "description_en": "Slot for a security cable.",
+   "description_th": "ช่องสำหรับคล้องสายล็อกกันขโมย",
+   "material_type": "Steel, polymer",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery",
+    "msi_manual"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "kensington_slot"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "chassis_plate",
+   "parent_id": "body_frame",
+   "component_group": "mechanical",
+   "display_name_en": "Internal metal chassis",
+   "display_name_th": "โครงโลหะภายใน",
+   "description_en": "Pressed sheet that stiffens the display and carries the boards.",
+   "description_th": "แผ่นโลหะขึ้นรูปที่เสริมความแข็งแรงและเป็นที่ยึดแผงวงจร",
+   "material_type": "Steel sheet",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "chassis_plate"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "hinge_bracket",
+   "parent_id": "body_frame",
+   "component_group": "mechanical",
+   "display_name_en": "Hinge bracket",
+   "display_name_th": "แผ่นยึดบานพับ",
+   "description_en": "Connects the display body to the hinge shaft.",
+   "description_th": "ยึดตัวจอเข้ากับแกนบานพับ",
+   "material_type": "Steel sheet",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "hinge_bracket"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "harness_video",
+   "parent_id": "body_frame",
+   "component_group": "mechanical",
+   "display_name_en": "Panel cable",
+   "display_name_th": "สายแพรส่งภาพ",
+   "description_en": "Carries image data from the main board to the panel electronics.",
+   "description_th": "ส่งข้อมูลภาพจากแผงวงจรหลักไปยังวงจรของแผงจอ",
+   "material_type": "Flat flexible cable",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "harness_video"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_video_out"
+   ]
+  },
+  {
+   "component_id": "harness_power",
+   "parent_id": "body_frame",
+   "component_group": "mechanical",
+   "display_name_en": "Board power harness",
+   "display_name_th": "ชุดสายไฟเลี้ยงแผงวงจร",
+   "description_en": "Carries low-voltage supply to the main board.",
+   "description_th": "ส่งไฟเลี้ยงแรงดันต่ำไปยังแผงวงจรหลัก",
+   "material_type": "Insulated wire",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "harness_power"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "harness_backlight",
+   "parent_id": "body_frame",
+   "component_group": "mechanical",
+   "display_name_en": "Backlight harness",
+   "display_name_th": "ชุดสายไฟส่องหลัง",
+   "description_en": "Connects the backlight driver to the light source in the panel.",
+   "description_th": "เชื่อมวงจรขับไฟส่องหลังกับแหล่งกำเนิดแสงในแผงจอ",
+   "material_type": "Insulated wire",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "harness_backlight"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "harness_osd",
+   "parent_id": "body_frame",
+   "component_group": "mechanical",
+   "display_name_en": "Control harness",
+   "display_name_th": "ชุดสายปุ่มควบคุม",
+   "description_en": "Connects the menu key and the status light to the main board.",
+   "description_th": "เชื่อมปุ่มเมนูและไฟสถานะกับแผงวงจรหลัก",
+   "material_type": "Insulated wire",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "harness_osd"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "base_main",
+   "parent_id": "stand_group",
+   "component_group": "stand",
+   "display_name_en": "Stand base",
+   "display_name_th": "ฐานขาตั้ง",
+   "description_en": "V-shaped base. Its wide footprint keeps the monitor stable.",
+   "description_th": "ฐานรูปตัว V พื้นที่ฐานกว้างช่วยให้จอตั้งได้มั่นคง",
+   "material_type": "Moulded polymer",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "front",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "base_main"
+   ],
+   "animation_ids": [
+    "float_loop",
+    "stand_reveal"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "base_feet",
+   "parent_id": "stand_group",
+   "component_group": "stand",
+   "display_name_en": "Base pads",
+   "display_name_th": "แผ่นยางใต้ฐาน",
+   "description_en": "Pads that grip the desk. Their exact layout is not visible in the references.",
+   "description_th": "แผ่นยางกันลื่น ตำแหน่งจริงมองไม่เห็นในภาพอ้างอิง",
+   "material_type": "Rubber",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "below",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "base_feet"
+   ],
+   "animation_ids": [
+    "float_loop",
+    "stand_reveal"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "stand_neck",
+   "parent_id": "stand_group",
+   "component_group": "stand",
+   "display_name_en": "Stand neck",
+   "display_name_th": "คอขาตั้ง",
+   "description_en": "Fixed column between the base and the hinge. This stand has no height, swivel or portrait adjustment.",
+   "description_th": "เสาระหว่างฐานกับบานพับ ขาตั้งรุ่นนี้ปรับความสูง หมุนซ้ายขวา หรือหมุนแนวตั้งไม่ได้",
+   "material_type": "Moulded polymer",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "stand_neck"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "stand_reveal"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "cable_clip",
+   "parent_id": "stand_group",
+   "component_group": "stand",
+   "display_name_en": "Cable holder",
+   "display_name_th": "ที่เก็บสาย",
+   "description_en": "Loop behind the neck that gathers the cables.",
+   "description_th": "ห่วงด้านหลังคอขาตั้ง ใช้รวบสาย",
+   "material_type": "Moulded polymer",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "cable_clip"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "stand_reveal"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "stand_latch",
+   "parent_id": "body_frame",
+   "component_group": "stand",
+   "display_name_en": "Stand release",
+   "display_name_th": "ปุ่มปลดขาตั้ง",
+   "description_en": "Release for the stand, above the neck.",
+   "description_th": "ปุ่มปลดขาตั้ง อยู่เหนือคอขาตั้ง",
+   "material_type": "Moulded polymer",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery",
+    "msi_manual"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "stand_latch"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "tilt_hinge",
+   "parent_id": "stand_group",
+   "component_group": "stand",
+   "display_name_en": "Tilt hinge",
+   "display_name_th": "บานพับก้มเงย",
+   "description_en": "Friction hinge. The -5 to +20 degree range is published; the parts inside are a teaching model.",
+   "description_th": "บานพับแบบฝืด ช่วงก้มเงย -5 ถึง +20 องศามาจากข้อมูลของ MSI ส่วนชิ้นส่วนภายในเป็นแบบจำลอง",
+   "material_type": "Steel",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "msi_spec"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "tilt_hinge"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "stand_reveal"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "vesa_mount",
+   "parent_id": "body_frame",
+   "component_group": "stand",
+   "display_name_en": "VESA mount, 100 x 100 mm",
+   "display_name_th": "จุดยึด VESA 100 x 100 มม.",
+   "description_en": "Four mounting points, 100 mm apart in both directions. The spacing is published; the inserts are a teaching model.",
+   "description_th": "จุดยึดสี่จุด ห่างกัน 100 มม. ทั้งแนวนอนและแนวตั้ง ระยะมาจากข้อมูลของ MSI ส่วนปลอกเกลียวภายในเป็นแบบจำลอง",
+   "material_type": "Threaded metal inserts",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_spec"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "vesa_mount"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "osd_control",
+   "parent_id": "body_frame",
+   "component_group": "osd",
+   "display_name_en": "Menu joystick (Navi key)",
+   "display_name_th": "ปุ่มจอยสติ๊กเมนู (Navi key)",
+   "description_en": "Red key that opens the on-screen menu, moves in four directions and switches the monitor on.",
+   "description_th": "ปุ่มสีแดงสำหรับเปิดเมนูบนจอ เลื่อนได้สี่ทิศ และใช้เปิดเครื่อง",
+   "material_type": "Moulded polymer",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery",
+    "msi_manual"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "view_hint": "osd",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "osd_control"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "source_change"
+   ],
+   "anchor_ids": [
+    "anchor_osd"
+   ]
+  },
+  {
+   "component_id": "osd_board",
+   "parent_id": "body_frame",
+   "component_group": "osd",
+   "display_name_en": "Key board",
+   "display_name_th": "แผงวงจรปุ่ม",
+   "description_en": "Small board behind the menu joystick.",
+   "description_th": "แผงวงจรเล็กด้านหลังปุ่มจอยสติ๊ก",
+   "material_type": "Circuit board",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "osd_board"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "status_led",
+   "parent_id": "body_frame",
+   "component_group": "osd",
+   "display_name_en": "Status light",
+   "display_name_th": "ไฟสถานะ",
+   "description_en": "White when an image is shown, orange without a signal, according to the manual.",
+   "description_th": "ตามคู่มือ สีขาวคือกำลังแสดงภาพ สีส้มคือไม่มีสัญญาณ",
+   "material_type": "Light lens",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_manual"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "view_hint": "below",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "status_led"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_status_led"
+   ]
+  },
+  {
+   "component_id": "main_board",
+   "parent_id": "body_frame",
+   "component_group": "main",
+   "display_name_en": "Main (video) board",
+   "display_name_th": "แผงวงจรหลัก (ภาพ)",
+   "description_en": "Receives video, processes it and controls the panel.",
+   "description_th": "รับสัญญาณภาพ ประมวลผล และควบคุมแผงจอ",
+   "material_type": "Circuit board",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "main_board"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_scaler",
+   "parent_id": "main_board__float",
+   "component_group": "main",
+   "display_name_en": "Scaler (image processor)",
+   "display_name_th": "ชิปสเกลเลอร์ (ประมวลผลภาพ)",
+   "description_en": "Selects the input, fits the image to 1920 x 1080 and draws the menu.",
+   "description_th": "เลือกช่องสัญญาณ ปรับภาพให้พอดีกับ 1920 x 1080 และวาดเมนูบนจอ",
+   "material_type": "Chip package",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "edu_scaler"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_input_select",
+    "anchor_scaler"
+   ]
+  },
+  {
+   "component_id": "edu_frame_memory",
+   "parent_id": "main_board__float",
+   "component_group": "main",
+   "display_name_en": "Frame memory",
+   "display_name_th": "หน่วยความจำภาพ",
+   "description_en": "Holds image data while it is processed.",
+   "description_th": "เก็บข้อมูลภาพชั่วคราวระหว่างประมวลผล",
+   "material_type": "Chip package",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "edu_frame_memory"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_logic_supply",
+   "parent_id": "main_board__float",
+   "component_group": "main",
+   "display_name_en": "Logic supply",
+   "display_name_th": "วงจรจ่ายไฟให้ชิป",
+   "description_en": "Turns the board supply into the lower voltages that chips need.",
+   "description_th": "แปลงไฟเลี้ยงของแผงให้เป็นแรงดันต่ำที่ชิปต้องใช้",
+   "material_type": "Regulator parts",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "edu_logic_supply"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_logic_supply"
+   ]
+  },
+  {
+   "component_id": "lcd_module",
+   "parent_id": "body_frame",
+   "component_group": "lcd",
+   "display_name_en": "LCD module",
+   "display_name_th": "ชุดแผงจอ LCD",
+   "description_en": "Complete panel with backlight. It stays in one piece here; use the cross-section to see the layers.",
+   "description_th": "แผงจอพร้อมไฟส่องหลัง ในโมเดลนี้ไม่แยกออก ให้ดูชั้นภายในจากภาพผ่าชั้นจอ",
+   "material_type": "Glass, films, metal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "msi_spec"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "front",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "lcd_module"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_backlight",
+    "anchor_lc_cell",
+    "anchor_rgb_filter"
+   ]
+  },
+  {
+   "component_id": "screen_active",
+   "parent_id": "lcd_module__float",
+   "component_group": "lcd",
+   "display_name_en": "Active display area",
+   "display_name_th": "พื้นที่แสดงภาพ",
+   "description_en": "24.5-inch class area, 543.744 x 302.616 mm, with 1920 x 1080 pixels.",
+   "description_th": "พื้นที่แสดงภาพ 543.744 x 302.616 มม. มี 1920 x 1080 พิกเซล",
+   "material_type": "Anti-glare surface",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "view_hint": "front",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "screen_active"
+   ],
+   "animation_ids": [
+    "float_loop",
+    "pixel_zoom"
+   ],
+   "anchor_ids": [
+    "anchor_viewer"
+   ]
+  },
+  {
+   "component_id": "edu_timing",
+   "parent_id": "lcd_module__float",
+   "component_group": "lcd",
+   "display_name_en": "Panel timing board",
+   "display_name_th": "แผงวงจรจับจังหวะภาพ",
+   "description_en": "Tells each pixel row when to take new data.",
+   "description_th": "กำหนดจังหวะให้พิกเซลแต่ละแถวรับข้อมูลใหม่",
+   "material_type": "Circuit board",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "edu_timing"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_timing"
+   ]
+  },
+  {
+   "component_id": "edu_panel_driver",
+   "parent_id": "lcd_module__float",
+   "component_group": "lcd",
+   "display_name_en": "Panel drivers",
+   "display_name_th": "วงจรขับแผงจอ",
+   "description_en": "Turn data into control voltages for the pixel columns.",
+   "description_th": "แปลงข้อมูลเป็นแรงดันควบคุมพิกเซลแต่ละคอลัมน์",
+   "material_type": "Flexible film",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "edu_panel_driver"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_panel_driver"
+   ]
+  },
+  {
+   "component_id": "edu_reflector",
+   "parent_id": "ips_cutaway_root",
+   "component_group": "lcd",
+   "display_name_en": "Reflector sheet",
+   "display_name_th": "แผ่นสะท้อนแสง",
+   "description_en": "Sends stray light back towards the viewer.",
+   "description_th": "สะท้อนแสงที่ย้อนไปด้านหลังให้กลับมาทางผู้ชม",
+   "material_type": "Reflective sheet",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "view_hint": "ips",
+   "asset": "ips_cutaway.glb",
+   "nodes": [
+    "edu_reflector"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_backlight_source",
+   "parent_id": "ips_cutaway_root",
+   "component_group": "lcd",
+   "display_name_en": "Light guide and LEDs",
+   "display_name_th": "แผ่นนำแสงและแถว LED",
+   "description_en": "Spreads LED light over the whole area. The layout is a concept.",
+   "description_th": "กระจายแสงจาก LED ให้ทั่วแผ่น การจัดวางเป็นแนวคิดเพื่ออธิบาย",
+   "material_type": "Light guide, LEDs",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "view_hint": "ips",
+   "asset": "ips_cutaway.glb",
+   "nodes": [
+    "edu_backlight_source"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_diffuser",
+   "parent_id": "ips_cutaway_root",
+   "component_group": "lcd",
+   "display_name_en": "Diffuser",
+   "display_name_th": "แผ่นกระจายแสง",
+   "description_en": "Smooths bright spots.",
+   "description_th": "เกลี่ยแสงให้สม่ำเสมอ ไม่เห็นเป็นจุด",
+   "material_type": "Film",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "view_hint": "ips",
+   "asset": "ips_cutaway.glb",
+   "nodes": [
+    "edu_diffuser"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_prism_film",
+   "parent_id": "ips_cutaway_root",
+   "component_group": "lcd",
+   "display_name_en": "Prism film",
+   "display_name_th": "แผ่นปริซึม",
+   "description_en": "Tiny ridges steer light towards the viewer.",
+   "description_th": "สันเล็ก ๆ บนแผ่นช่วยบีบแสงให้พุ่งไปทางผู้ชม",
+   "material_type": "Film",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "view_hint": "ips",
+   "asset": "ips_cutaway.glb",
+   "nodes": [
+    "edu_prism_film"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_polarizer_rear",
+   "parent_id": "ips_cutaway_root",
+   "component_group": "lcd",
+   "display_name_en": "Rear polariser",
+   "display_name_th": "โพลาไรเซอร์ด้านหลัง",
+   "description_en": "Lets through light that vibrates in one direction.",
+   "description_th": "ยอมให้แสงที่สั่นในทิศเดียวผ่านไปได้",
+   "material_type": "Film",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "view_hint": "ips",
+   "asset": "ips_cutaway.glb",
+   "nodes": [
+    "edu_polarizer_rear"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_tft_array",
+   "parent_id": "ips_cutaway_root",
+   "component_group": "lcd",
+   "display_name_en": "TFT glass",
+   "display_name_th": "กระจก TFT",
+   "description_en": "Glass with one tiny switch for every sub-pixel.",
+   "description_th": "กระจกที่มีสวิตช์ขนาดเล็กสำหรับจุดสีย่อยแต่ละจุด",
+   "material_type": "Glass, thin films",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "view_hint": "ips",
+   "asset": "ips_cutaway.glb",
+   "nodes": [
+    "edu_tft_array"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_lc_cell",
+   "parent_id": "ips_cutaway_root",
+   "component_group": "lcd",
+   "display_name_en": "Liquid-crystal layer",
+   "display_name_th": "ชั้นผลึกเหลว",
+   "description_en": "Molecules that turn the direction of polarised light.",
+   "description_th": "โมเลกุลที่เปลี่ยนทิศการสั่นของแสง",
+   "material_type": "Liquid crystal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "view_hint": "ips",
+   "asset": "ips_cutaway.glb",
+   "nodes": [
+    "edu_lc_cell"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_pixel_rgb",
+   "parent_id": "ips_cutaway_root",
+   "component_group": "lcd",
+   "display_name_en": "RGB sub-pixels",
+   "display_name_th": "จุดสีย่อย RGB",
+   "description_en": "Red, green and blue filters. Three of them make one pixel.",
+   "description_th": "ฟิลเตอร์สีแดง เขียว น้ำเงิน สามจุดรวมเป็นหนึ่งพิกเซล",
+   "material_type": "Colour filter",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "view_hint": "ips",
+   "asset": "ips_cutaway.glb",
+   "nodes": [
+    "edu_pixel_rgb"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_polarizer_front",
+   "parent_id": "ips_cutaway_root",
+   "component_group": "lcd",
+   "display_name_en": "Front polariser",
+   "display_name_th": "โพลาไรเซอร์ด้านหน้า",
+   "description_en": "Blocks or passes light depending on how the crystal turned it.",
+   "description_th": "กั้นหรือปล่อยแสง ขึ้นกับว่าผลึกเหลวหมุนทิศของแสงไปเท่าใด",
+   "material_type": "Film",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "view_hint": "ips",
+   "asset": "ips_cutaway.glb",
+   "nodes": [
+    "edu_polarizer_front"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_surface",
+   "parent_id": "ips_cutaway_root",
+   "component_group": "lcd",
+   "display_name_en": "Anti-glare surface",
+   "display_name_th": "ผิวหน้าลดแสงสะท้อน",
+   "description_en": "Fine texture that scatters reflections.",
+   "description_th": "ผิวละเอียดที่ช่วยกระจายแสงสะท้อน",
+   "material_type": "Treated surface",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "msi_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "view_hint": "ips",
+   "asset": "ips_cutaway.glb",
+   "nodes": [
+    "edu_surface"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "power_board",
+   "parent_id": "body_frame",
+   "component_group": "power",
+   "display_name_en": "Power board",
+   "display_name_th": "แผงวงจรจ่ายไฟ",
+   "description_en": "Turns mains electricity into the low voltages used inside. Never open a real monitor: capacitors can stay charged.",
+   "description_th": "แปลงไฟบ้านเป็นไฟแรงดันต่ำที่ใช้ในเครื่อง ห้ามเปิดฝาจอจริง เพราะตัวเก็บประจุอาจยังมีไฟค้าง",
+   "material_type": "Circuit board",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "power_board"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_psu"
+   ]
+  },
+  {
+   "component_id": "ac_inlet",
+   "parent_id": "power_board__float",
+   "component_group": "power",
+   "display_name_en": "Power inlet",
+   "display_name_th": "ช่องเสียบสายไฟ",
+   "description_en": "Socket for the power cord.",
+   "description_th": "ช่องเสียบสายไฟเข้าเครื่อง",
+   "material_type": "Polymer, metal",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "below",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "ac_inlet"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_ac_in"
+   ]
+  },
+  {
+   "component_id": "psu_fuse",
+   "parent_id": "power_board__float",
+   "component_group": "power",
+   "display_name_en": "Input fuse",
+   "display_name_th": "ฟิวส์ขาเข้า",
+   "description_en": "Opens the circuit if too much current flows.",
+   "description_th": "ตัดวงจรเมื่อกระแสไหลมากผิดปกติ",
+   "material_type": "Fuse",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "psu_fuse"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "psu_input_filter",
+   "parent_id": "power_board__float",
+   "component_group": "power",
+   "display_name_en": "Input filter",
+   "display_name_th": "วงจรกรองขาเข้า",
+   "description_en": "Reduces electrical noise in both directions.",
+   "description_th": "ลดสัญญาณรบกวนทั้งขาเข้าและขาออก",
+   "material_type": "Coil, film capacitor",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "psu_input_filter"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "psu_rectifier",
+   "parent_id": "power_board__float",
+   "component_group": "power",
+   "display_name_en": "Rectifier",
+   "display_name_th": "วงจรเรียงกระแส",
+   "description_en": "Changes alternating current into one direction.",
+   "description_th": "เปลี่ยนไฟกระแสสลับให้ไหลทิศเดียว",
+   "material_type": "Diode bridge",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "psu_rectifier"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "psu_bulk_cap",
+   "parent_id": "power_board__float",
+   "component_group": "power",
+   "display_name_en": "Bulk capacitor",
+   "display_name_th": "ตัวเก็บประจุหลัก",
+   "description_en": "Stores energy and smooths the rectified supply.",
+   "description_th": "เก็บพลังงานและทำให้ไฟที่เรียงแล้วเรียบขึ้น",
+   "material_type": "Capacitor",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "psu_bulk_cap"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "psu_switch",
+   "parent_id": "power_board__float",
+   "component_group": "power",
+   "display_name_en": "Switching transistor and heatsink",
+   "display_name_th": "ทรานซิสเตอร์สวิตช์และแผ่นระบายความร้อน",
+   "description_en": "Switches the supply on and off very quickly.",
+   "description_th": "เปิดปิดไฟด้วยความเร็วสูงเพื่อส่งพลังงานเข้าหม้อแปลง",
+   "material_type": "Transistor, aluminium",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "psu_switch"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "psu_transformer",
+   "parent_id": "power_board__float",
+   "component_group": "power",
+   "display_name_en": "Transformer",
+   "display_name_th": "หม้อแปลง",
+   "description_en": "Passes energy to the low-voltage side without a direct electrical connection.",
+   "description_th": "ส่งพลังงานไปฝั่งแรงดันต่ำ โดยไม่มีสายต่อถึงกันโดยตรง",
+   "material_type": "Ferrite, copper",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "psu_transformer"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "psu_output_caps",
+   "parent_id": "power_board__float",
+   "component_group": "power",
+   "display_name_en": "Output capacitors",
+   "display_name_th": "ตัวเก็บประจุขาออก",
+   "description_en": "Smooth the low-voltage supply.",
+   "description_th": "ทำให้ไฟแรงดันต่ำเรียบขึ้น",
+   "material_type": "Capacitors",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "psu_output_caps"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_backlight",
+   "parent_id": "power_board__float",
+   "component_group": "power",
+   "display_name_en": "Backlight driver",
+   "display_name_th": "วงจรขับไฟส่องหลัง",
+   "description_en": "Controls how bright the backlight is.",
+   "description_th": "ควบคุมความสว่างของไฟส่องหลัง",
+   "material_type": "Driver parts",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "edu_backlight"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_backlight_supply"
+   ]
+  },
+  {
+   "component_id": "hdmi_1",
+   "parent_id": "main_board__float",
+   "component_group": "video",
+   "display_name_en": "HDMI 1",
+   "display_name_th": "ช่อง HDMI 1",
+   "description_en": "First HDMI input. The port order and position come from MSI pictures.",
+   "description_th": "ช่องรับภาพ HDMI ช่องแรก ลำดับและตำแหน่งมาจากภาพของ MSI",
+   "material_type": "Metal shell",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_spec",
+    "msi_gallery",
+    "msi_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "view_hint": "below",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "hdmi_1"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_hdmi_1"
+   ]
+  },
+  {
+   "component_id": "hdmi_2",
+   "parent_id": "main_board__float",
+   "component_group": "video",
+   "display_name_en": "HDMI 2",
+   "display_name_th": "ช่อง HDMI 2",
+   "description_en": "Second HDMI input.",
+   "description_th": "ช่องรับภาพ HDMI ช่องที่สอง",
+   "material_type": "Metal shell",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_spec",
+    "msi_gallery",
+    "msi_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "view_hint": "below",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "hdmi_2"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_hdmi_2"
+   ]
+  },
+  {
+   "component_id": "dp_1",
+   "parent_id": "main_board__float",
+   "component_group": "video",
+   "display_name_en": "DisplayPort",
+   "display_name_th": "ช่อง DisplayPort",
+   "description_en": "DisplayPort input. One corner is cut, so the plug fits only one way.",
+   "description_th": "ช่องรับภาพ DisplayPort มีมุมตัดหนึ่งมุม จึงเสียบได้ทางเดียว",
+   "material_type": "Metal shell",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_spec",
+    "msi_gallery",
+    "msi_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "view_hint": "below",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "dp_1"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_dp_1"
+   ]
+  },
+  {
+   "component_id": "headphone_out",
+   "parent_id": "main_board__float",
+   "component_group": "video",
+   "display_name_en": "Headphone output",
+   "display_name_th": "ช่องหูฟัง",
+   "description_en": "Plays the sound that arrives with the video signal.",
+   "description_th": "ส่งเสียงที่มากับสัญญาณภาพออกไปยังหูฟัง",
+   "material_type": "Metal, polymer",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_spec",
+    "msi_gallery",
+    "msi_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "below",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "headphone_out"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_audio_out"
+   ]
+  },
+  {
+   "component_id": "plug_hdmi",
+   "parent_id": "body_frame",
+   "component_group": "video",
+   "display_name_en": "HDMI plug for the exercise",
+   "display_name_th": "หัวสาย HDMI สำหรับฝึก",
+   "description_en": "Plug used in the connection exercise.",
+   "description_th": "หัวสายที่ใช้ในแบบฝึกเสียบสาย",
+   "material_type": "Metal, polymer",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "view_hint": "below",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "plug_hdmi"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "hdmi_insert"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "plug_dp",
+   "parent_id": "body_frame",
+   "component_group": "video",
+   "display_name_en": "DisplayPort plug for the exercise",
+   "display_name_th": "หัวสาย DisplayPort สำหรับฝึก",
+   "description_en": "Plug used in the connection exercise.",
+   "description_th": "หัวสายที่ใช้ในแบบฝึกเสียบสาย",
+   "material_type": "Metal, polymer",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "view_hint": "below",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "plug_dp"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "dp_insert"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "plug_ac",
+   "parent_id": "body_frame",
+   "component_group": "video",
+   "display_name_en": "Power plug for the exercise",
+   "display_name_th": "หัวสายไฟสำหรับฝึก",
+   "description_en": "Appears when the virtual monitor is switched on.",
+   "description_th": "ปรากฏเมื่อเปิดจอจำลอง",
+   "material_type": "Polymer",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "below",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "plug_ac"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "ac_insert"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "board_screws",
+   "parent_id": "body_frame",
+   "component_group": "fasteners",
+   "display_name_en": "Board screws",
+   "display_name_th": "สกรูยึดแผงวงจร",
+   "description_en": "Eight screws hold the two boards in this model.",
+   "description_th": "ในโมเดลนี้ใช้สกรูแปดตัวยึดแผงวงจรสองแผง",
+   "material_type": "Steel",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "view_hint": "rear",
+   "asset": "monitor_web_*.glb",
+   "nodes": [
+    "board_screws"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  }
+ ]
+}

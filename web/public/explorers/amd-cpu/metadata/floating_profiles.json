@@ -1,0 +1,66 @@
+{
+ "schema": "comlab.floating/1.0.0",
+ "levels": {
+  "off": 0,
+  "subtle": 0.6,
+  "normal": 1,
+  "cinematic": 1.5
+ },
+ "default": "subtle",
+ "formula": "offset = level * state_weight * amp * sin(2*pi*freq*t + phase); phase = index * 2.399963",
+ "bounds_mm": 0.12,
+ "bounds_deg": 0.5,
+ "rules": [
+  "selected component weight 0.1",
+  "zero during alignment, comparison, core view, side section, macro cameras and reduced motion",
+  "parts fixed to the substrate never float apart from it",
+  "stacked cache floats with its compute die"
+ ],
+ "assembled_idle": {
+  "levels": [
+   "subtle",
+   "normal",
+   "cinematic"
+  ],
+  "lift_mm": 0.15,
+  "yaw_deg": 0.35,
+  "frequency_hz": 0.16
+ },
+ "profiles": [
+  {
+   "component_id": "ihs",
+   "amplitude_mm": 0.08,
+   "rotation_deg": 0.24,
+   "frequency_hz": 0.16,
+   "phase": 0
+  },
+  {
+   "component_id": "tim_internal",
+   "amplitude_mm": 0.05,
+   "rotation_deg": 0.192,
+   "frequency_hz": 0.21,
+   "phase": 2.4
+  },
+  {
+   "component_id": "ccd_cache",
+   "amplitude_mm": 0.06,
+   "rotation_deg": 0.224,
+   "frequency_hz": 0.18,
+   "phase": 4.7999
+  },
+  {
+   "component_id": "ccd_standard",
+   "amplitude_mm": 0.06,
+   "rotation_deg": 0.224,
+   "frequency_hz": 0.22,
+   "phase": 0.9167
+  },
+  {
+   "component_id": "iod",
+   "amplitude_mm": 0.06,
+   "rotation_deg": 0.192,
+   "frequency_hz": 0.16,
+   "phase": 3.3167
+  }
+ ]
+}

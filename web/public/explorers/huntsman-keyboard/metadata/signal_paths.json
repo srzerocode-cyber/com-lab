@@ -1,0 +1,2301 @@
+{
+ "schema": "comlab.signal_paths/1.0.0",
+ "notice": "Functional teaching paths. Not a netlist. Evaluate anchors in world space every frame so paths follow explosion and floating.",
+ "paths": [
+  {
+   "path_id": "usb_power_in",
+   "source_anchor": "anchor_usb_vbus",
+   "destination_anchor": "anchor_power_distribution",
+   "related_components": [
+    "usb_c_port",
+    "usb_board",
+    "ic_power"
+   ],
+   "control_points": [
+    [
+     0,
+     -14,
+     3
+    ]
+   ],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "power",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "mcu_power",
+   "source_anchor": "anchor_power_distribution",
+   "destination_anchor": "anchor_mcu_power",
+   "related_components": [
+    "ic_power",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "power",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "rgb_power",
+   "source_anchor": "anchor_power_distribution",
+   "destination_anchor": "anchor_rgb_power",
+   "related_components": [
+    "ic_power",
+    "ic_led_driver_1"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "power",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_esc",
+   "source_anchor": "anchor_esc_emitter",
+   "destination_anchor": "anchor_esc_receiver",
+   "related_components": [
+    "sense_esc",
+    "stem_esc"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_esc",
+   "source_anchor": "anchor_esc_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_esc",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_f1",
+   "source_anchor": "anchor_f1_emitter",
+   "destination_anchor": "anchor_f1_receiver",
+   "related_components": [
+    "sense_f1",
+    "stem_f1"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_f1",
+   "source_anchor": "anchor_f1_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_f1",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_f2",
+   "source_anchor": "anchor_f2_emitter",
+   "destination_anchor": "anchor_f2_receiver",
+   "related_components": [
+    "sense_f2",
+    "stem_f2"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_f2",
+   "source_anchor": "anchor_f2_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_f2",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_f3",
+   "source_anchor": "anchor_f3_emitter",
+   "destination_anchor": "anchor_f3_receiver",
+   "related_components": [
+    "sense_f3",
+    "stem_f3"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_f3",
+   "source_anchor": "anchor_f3_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_f3",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_f4",
+   "source_anchor": "anchor_f4_emitter",
+   "destination_anchor": "anchor_f4_receiver",
+   "related_components": [
+    "sense_f4",
+    "stem_f4"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_f4",
+   "source_anchor": "anchor_f4_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_f4",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_f5",
+   "source_anchor": "anchor_f5_emitter",
+   "destination_anchor": "anchor_f5_receiver",
+   "related_components": [
+    "sense_f5",
+    "stem_f5"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_f5",
+   "source_anchor": "anchor_f5_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_f5",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_f6",
+   "source_anchor": "anchor_f6_emitter",
+   "destination_anchor": "anchor_f6_receiver",
+   "related_components": [
+    "sense_f6",
+    "stem_f6"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_f6",
+   "source_anchor": "anchor_f6_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_f6",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_f7",
+   "source_anchor": "anchor_f7_emitter",
+   "destination_anchor": "anchor_f7_receiver",
+   "related_components": [
+    "sense_f7",
+    "stem_f7"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_f7",
+   "source_anchor": "anchor_f7_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_f7",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_f8",
+   "source_anchor": "anchor_f8_emitter",
+   "destination_anchor": "anchor_f8_receiver",
+   "related_components": [
+    "sense_f8",
+    "stem_f8"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_f8",
+   "source_anchor": "anchor_f8_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_f8",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_f9",
+   "source_anchor": "anchor_f9_emitter",
+   "destination_anchor": "anchor_f9_receiver",
+   "related_components": [
+    "sense_f9",
+    "stem_f9"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_f9",
+   "source_anchor": "anchor_f9_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_f9",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_f10",
+   "source_anchor": "anchor_f10_emitter",
+   "destination_anchor": "anchor_f10_receiver",
+   "related_components": [
+    "sense_f10",
+    "stem_f10"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_f10",
+   "source_anchor": "anchor_f10_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_f10",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_f11",
+   "source_anchor": "anchor_f11_emitter",
+   "destination_anchor": "anchor_f11_receiver",
+   "related_components": [
+    "sense_f11",
+    "stem_f11"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_f11",
+   "source_anchor": "anchor_f11_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_f11",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_f12",
+   "source_anchor": "anchor_f12_emitter",
+   "destination_anchor": "anchor_f12_receiver",
+   "related_components": [
+    "sense_f12",
+    "stem_f12"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_f12",
+   "source_anchor": "anchor_f12_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_f12",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_grave",
+   "source_anchor": "anchor_grave_emitter",
+   "destination_anchor": "anchor_grave_receiver",
+   "related_components": [
+    "sense_grave",
+    "stem_grave"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_grave",
+   "source_anchor": "anchor_grave_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_grave",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_1",
+   "source_anchor": "anchor_1_emitter",
+   "destination_anchor": "anchor_1_receiver",
+   "related_components": [
+    "sense_1",
+    "stem_1"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_1",
+   "source_anchor": "anchor_1_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_1",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_2",
+   "source_anchor": "anchor_2_emitter",
+   "destination_anchor": "anchor_2_receiver",
+   "related_components": [
+    "sense_2",
+    "stem_2"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_2",
+   "source_anchor": "anchor_2_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_2",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_3",
+   "source_anchor": "anchor_3_emitter",
+   "destination_anchor": "anchor_3_receiver",
+   "related_components": [
+    "sense_3",
+    "stem_3"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_3",
+   "source_anchor": "anchor_3_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_3",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_4",
+   "source_anchor": "anchor_4_emitter",
+   "destination_anchor": "anchor_4_receiver",
+   "related_components": [
+    "sense_4",
+    "stem_4"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_4",
+   "source_anchor": "anchor_4_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_4",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_5",
+   "source_anchor": "anchor_5_emitter",
+   "destination_anchor": "anchor_5_receiver",
+   "related_components": [
+    "sense_5",
+    "stem_5"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_5",
+   "source_anchor": "anchor_5_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_5",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_6",
+   "source_anchor": "anchor_6_emitter",
+   "destination_anchor": "anchor_6_receiver",
+   "related_components": [
+    "sense_6",
+    "stem_6"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_6",
+   "source_anchor": "anchor_6_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_6",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_7",
+   "source_anchor": "anchor_7_emitter",
+   "destination_anchor": "anchor_7_receiver",
+   "related_components": [
+    "sense_7",
+    "stem_7"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_7",
+   "source_anchor": "anchor_7_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_7",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_8",
+   "source_anchor": "anchor_8_emitter",
+   "destination_anchor": "anchor_8_receiver",
+   "related_components": [
+    "sense_8",
+    "stem_8"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_8",
+   "source_anchor": "anchor_8_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_8",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_9",
+   "source_anchor": "anchor_9_emitter",
+   "destination_anchor": "anchor_9_receiver",
+   "related_components": [
+    "sense_9",
+    "stem_9"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_9",
+   "source_anchor": "anchor_9_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_9",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_0",
+   "source_anchor": "anchor_0_emitter",
+   "destination_anchor": "anchor_0_receiver",
+   "related_components": [
+    "sense_0",
+    "stem_0"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_0",
+   "source_anchor": "anchor_0_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_0",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_minus",
+   "source_anchor": "anchor_minus_emitter",
+   "destination_anchor": "anchor_minus_receiver",
+   "related_components": [
+    "sense_minus",
+    "stem_minus"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_minus",
+   "source_anchor": "anchor_minus_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_minus",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_equal",
+   "source_anchor": "anchor_equal_emitter",
+   "destination_anchor": "anchor_equal_receiver",
+   "related_components": [
+    "sense_equal",
+    "stem_equal"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_equal",
+   "source_anchor": "anchor_equal_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_equal",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_backspace",
+   "source_anchor": "anchor_backspace_emitter",
+   "destination_anchor": "anchor_backspace_receiver",
+   "related_components": [
+    "sense_backspace",
+    "stem_backspace"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_backspace",
+   "source_anchor": "anchor_backspace_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_backspace",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_tab",
+   "source_anchor": "anchor_tab_emitter",
+   "destination_anchor": "anchor_tab_receiver",
+   "related_components": [
+    "sense_tab",
+    "stem_tab"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_tab",
+   "source_anchor": "anchor_tab_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_tab",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_q",
+   "source_anchor": "anchor_q_emitter",
+   "destination_anchor": "anchor_q_receiver",
+   "related_components": [
+    "sense_q",
+    "stem_q"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_q",
+   "source_anchor": "anchor_q_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_q",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_w",
+   "source_anchor": "anchor_w_emitter",
+   "destination_anchor": "anchor_w_receiver",
+   "related_components": [
+    "sense_w",
+    "stem_w"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_w",
+   "source_anchor": "anchor_w_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_w",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_e",
+   "source_anchor": "anchor_e_emitter",
+   "destination_anchor": "anchor_e_receiver",
+   "related_components": [
+    "sense_e",
+    "stem_e"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_e",
+   "source_anchor": "anchor_e_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_e",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_r",
+   "source_anchor": "anchor_r_emitter",
+   "destination_anchor": "anchor_r_receiver",
+   "related_components": [
+    "sense_r",
+    "stem_r"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_r",
+   "source_anchor": "anchor_r_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_r",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_t",
+   "source_anchor": "anchor_t_emitter",
+   "destination_anchor": "anchor_t_receiver",
+   "related_components": [
+    "sense_t",
+    "stem_t"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_t",
+   "source_anchor": "anchor_t_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_t",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_y",
+   "source_anchor": "anchor_y_emitter",
+   "destination_anchor": "anchor_y_receiver",
+   "related_components": [
+    "sense_y",
+    "stem_y"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_y",
+   "source_anchor": "anchor_y_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_y",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_u",
+   "source_anchor": "anchor_u_emitter",
+   "destination_anchor": "anchor_u_receiver",
+   "related_components": [
+    "sense_u",
+    "stem_u"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_u",
+   "source_anchor": "anchor_u_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_u",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_i",
+   "source_anchor": "anchor_i_emitter",
+   "destination_anchor": "anchor_i_receiver",
+   "related_components": [
+    "sense_i",
+    "stem_i"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_i",
+   "source_anchor": "anchor_i_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_i",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_o",
+   "source_anchor": "anchor_o_emitter",
+   "destination_anchor": "anchor_o_receiver",
+   "related_components": [
+    "sense_o",
+    "stem_o"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_o",
+   "source_anchor": "anchor_o_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_o",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_p",
+   "source_anchor": "anchor_p_emitter",
+   "destination_anchor": "anchor_p_receiver",
+   "related_components": [
+    "sense_p",
+    "stem_p"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_p",
+   "source_anchor": "anchor_p_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_p",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_bracket_left",
+   "source_anchor": "anchor_bracket_left_emitter",
+   "destination_anchor": "anchor_bracket_left_receiver",
+   "related_components": [
+    "sense_bracket_left",
+    "stem_bracket_left"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_bracket_left",
+   "source_anchor": "anchor_bracket_left_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_bracket_left",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_bracket_right",
+   "source_anchor": "anchor_bracket_right_emitter",
+   "destination_anchor": "anchor_bracket_right_receiver",
+   "related_components": [
+    "sense_bracket_right",
+    "stem_bracket_right"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_bracket_right",
+   "source_anchor": "anchor_bracket_right_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_bracket_right",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_backslash",
+   "source_anchor": "anchor_backslash_emitter",
+   "destination_anchor": "anchor_backslash_receiver",
+   "related_components": [
+    "sense_backslash",
+    "stem_backslash"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_backslash",
+   "source_anchor": "anchor_backslash_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_backslash",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_caps",
+   "source_anchor": "anchor_caps_emitter",
+   "destination_anchor": "anchor_caps_receiver",
+   "related_components": [
+    "sense_caps",
+    "stem_caps"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_caps",
+   "source_anchor": "anchor_caps_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_caps",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_a",
+   "source_anchor": "anchor_a_emitter",
+   "destination_anchor": "anchor_a_receiver",
+   "related_components": [
+    "sense_a",
+    "stem_a"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_a",
+   "source_anchor": "anchor_a_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_a",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_s",
+   "source_anchor": "anchor_s_emitter",
+   "destination_anchor": "anchor_s_receiver",
+   "related_components": [
+    "sense_s",
+    "stem_s"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_s",
+   "source_anchor": "anchor_s_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_s",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_d",
+   "source_anchor": "anchor_d_emitter",
+   "destination_anchor": "anchor_d_receiver",
+   "related_components": [
+    "sense_d",
+    "stem_d"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_d",
+   "source_anchor": "anchor_d_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_d",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_f",
+   "source_anchor": "anchor_f_emitter",
+   "destination_anchor": "anchor_f_receiver",
+   "related_components": [
+    "sense_f",
+    "stem_f"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_f",
+   "source_anchor": "anchor_f_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_f",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_g",
+   "source_anchor": "anchor_g_emitter",
+   "destination_anchor": "anchor_g_receiver",
+   "related_components": [
+    "sense_g",
+    "stem_g"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_g",
+   "source_anchor": "anchor_g_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_g",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_h",
+   "source_anchor": "anchor_h_emitter",
+   "destination_anchor": "anchor_h_receiver",
+   "related_components": [
+    "sense_h",
+    "stem_h"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_h",
+   "source_anchor": "anchor_h_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_h",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_j",
+   "source_anchor": "anchor_j_emitter",
+   "destination_anchor": "anchor_j_receiver",
+   "related_components": [
+    "sense_j",
+    "stem_j"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_j",
+   "source_anchor": "anchor_j_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_j",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_k",
+   "source_anchor": "anchor_k_emitter",
+   "destination_anchor": "anchor_k_receiver",
+   "related_components": [
+    "sense_k",
+    "stem_k"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_k",
+   "source_anchor": "anchor_k_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_k",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_l",
+   "source_anchor": "anchor_l_emitter",
+   "destination_anchor": "anchor_l_receiver",
+   "related_components": [
+    "sense_l",
+    "stem_l"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_l",
+   "source_anchor": "anchor_l_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_l",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_semicolon",
+   "source_anchor": "anchor_semicolon_emitter",
+   "destination_anchor": "anchor_semicolon_receiver",
+   "related_components": [
+    "sense_semicolon",
+    "stem_semicolon"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_semicolon",
+   "source_anchor": "anchor_semicolon_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_semicolon",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_quote",
+   "source_anchor": "anchor_quote_emitter",
+   "destination_anchor": "anchor_quote_receiver",
+   "related_components": [
+    "sense_quote",
+    "stem_quote"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_quote",
+   "source_anchor": "anchor_quote_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_quote",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_enter",
+   "source_anchor": "anchor_enter_emitter",
+   "destination_anchor": "anchor_enter_receiver",
+   "related_components": [
+    "sense_enter",
+    "stem_enter"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_enter",
+   "source_anchor": "anchor_enter_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_enter",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_shift_left",
+   "source_anchor": "anchor_shift_left_emitter",
+   "destination_anchor": "anchor_shift_left_receiver",
+   "related_components": [
+    "sense_shift_left",
+    "stem_shift_left"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_shift_left",
+   "source_anchor": "anchor_shift_left_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_shift_left",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_z",
+   "source_anchor": "anchor_z_emitter",
+   "destination_anchor": "anchor_z_receiver",
+   "related_components": [
+    "sense_z",
+    "stem_z"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_z",
+   "source_anchor": "anchor_z_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_z",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_x",
+   "source_anchor": "anchor_x_emitter",
+   "destination_anchor": "anchor_x_receiver",
+   "related_components": [
+    "sense_x",
+    "stem_x"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_x",
+   "source_anchor": "anchor_x_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_x",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_c",
+   "source_anchor": "anchor_c_emitter",
+   "destination_anchor": "anchor_c_receiver",
+   "related_components": [
+    "sense_c",
+    "stem_c"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_c",
+   "source_anchor": "anchor_c_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_c",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_v",
+   "source_anchor": "anchor_v_emitter",
+   "destination_anchor": "anchor_v_receiver",
+   "related_components": [
+    "sense_v",
+    "stem_v"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_v",
+   "source_anchor": "anchor_v_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_v",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_b",
+   "source_anchor": "anchor_b_emitter",
+   "destination_anchor": "anchor_b_receiver",
+   "related_components": [
+    "sense_b",
+    "stem_b"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_b",
+   "source_anchor": "anchor_b_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_b",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_n",
+   "source_anchor": "anchor_n_emitter",
+   "destination_anchor": "anchor_n_receiver",
+   "related_components": [
+    "sense_n",
+    "stem_n"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_n",
+   "source_anchor": "anchor_n_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_n",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_m",
+   "source_anchor": "anchor_m_emitter",
+   "destination_anchor": "anchor_m_receiver",
+   "related_components": [
+    "sense_m",
+    "stem_m"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_m",
+   "source_anchor": "anchor_m_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_m",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_comma",
+   "source_anchor": "anchor_comma_emitter",
+   "destination_anchor": "anchor_comma_receiver",
+   "related_components": [
+    "sense_comma",
+    "stem_comma"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_comma",
+   "source_anchor": "anchor_comma_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_comma",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_period",
+   "source_anchor": "anchor_period_emitter",
+   "destination_anchor": "anchor_period_receiver",
+   "related_components": [
+    "sense_period",
+    "stem_period"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_period",
+   "source_anchor": "anchor_period_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_period",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_slash",
+   "source_anchor": "anchor_slash_emitter",
+   "destination_anchor": "anchor_slash_receiver",
+   "related_components": [
+    "sense_slash",
+    "stem_slash"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_slash",
+   "source_anchor": "anchor_slash_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_slash",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_shift_right",
+   "source_anchor": "anchor_shift_right_emitter",
+   "destination_anchor": "anchor_shift_right_receiver",
+   "related_components": [
+    "sense_shift_right",
+    "stem_shift_right"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_shift_right",
+   "source_anchor": "anchor_shift_right_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_shift_right",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_ctrl_left",
+   "source_anchor": "anchor_ctrl_left_emitter",
+   "destination_anchor": "anchor_ctrl_left_receiver",
+   "related_components": [
+    "sense_ctrl_left",
+    "stem_ctrl_left"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_ctrl_left",
+   "source_anchor": "anchor_ctrl_left_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_ctrl_left",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_win",
+   "source_anchor": "anchor_win_emitter",
+   "destination_anchor": "anchor_win_receiver",
+   "related_components": [
+    "sense_win",
+    "stem_win"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_win",
+   "source_anchor": "anchor_win_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_win",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_alt_left",
+   "source_anchor": "anchor_alt_left_emitter",
+   "destination_anchor": "anchor_alt_left_receiver",
+   "related_components": [
+    "sense_alt_left",
+    "stem_alt_left"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_alt_left",
+   "source_anchor": "anchor_alt_left_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_alt_left",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_space",
+   "source_anchor": "anchor_space_emitter",
+   "destination_anchor": "anchor_space_receiver",
+   "related_components": [
+    "sense_space",
+    "stem_space"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_space",
+   "source_anchor": "anchor_space_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_space",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_alt_right",
+   "source_anchor": "anchor_alt_right_emitter",
+   "destination_anchor": "anchor_alt_right_receiver",
+   "related_components": [
+    "sense_alt_right",
+    "stem_alt_right"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_alt_right",
+   "source_anchor": "anchor_alt_right_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_alt_right",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_fn",
+   "source_anchor": "anchor_fn_emitter",
+   "destination_anchor": "anchor_fn_receiver",
+   "related_components": [
+    "sense_fn",
+    "stem_fn"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_fn",
+   "source_anchor": "anchor_fn_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_fn",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_menu",
+   "source_anchor": "anchor_menu_emitter",
+   "destination_anchor": "anchor_menu_receiver",
+   "related_components": [
+    "sense_menu",
+    "stem_menu"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_menu",
+   "source_anchor": "anchor_menu_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_menu",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_ctrl_right",
+   "source_anchor": "anchor_ctrl_right_emitter",
+   "destination_anchor": "anchor_ctrl_right_receiver",
+   "related_components": [
+    "sense_ctrl_right",
+    "stem_ctrl_right"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_ctrl_right",
+   "source_anchor": "anchor_ctrl_right_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_ctrl_right",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_ins",
+   "source_anchor": "anchor_ins_emitter",
+   "destination_anchor": "anchor_ins_receiver",
+   "related_components": [
+    "sense_ins",
+    "stem_ins"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_ins",
+   "source_anchor": "anchor_ins_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_ins",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_home",
+   "source_anchor": "anchor_home_emitter",
+   "destination_anchor": "anchor_home_receiver",
+   "related_components": [
+    "sense_home",
+    "stem_home"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_home",
+   "source_anchor": "anchor_home_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_home",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_pgup",
+   "source_anchor": "anchor_pgup_emitter",
+   "destination_anchor": "anchor_pgup_receiver",
+   "related_components": [
+    "sense_pgup",
+    "stem_pgup"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_pgup",
+   "source_anchor": "anchor_pgup_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_pgup",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_del",
+   "source_anchor": "anchor_del_emitter",
+   "destination_anchor": "anchor_del_receiver",
+   "related_components": [
+    "sense_del",
+    "stem_del"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_del",
+   "source_anchor": "anchor_del_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_del",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_end",
+   "source_anchor": "anchor_end_emitter",
+   "destination_anchor": "anchor_end_receiver",
+   "related_components": [
+    "sense_end",
+    "stem_end"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_end",
+   "source_anchor": "anchor_end_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_end",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_pgdn",
+   "source_anchor": "anchor_pgdn_emitter",
+   "destination_anchor": "anchor_pgdn_receiver",
+   "related_components": [
+    "sense_pgdn",
+    "stem_pgdn"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_pgdn",
+   "source_anchor": "anchor_pgdn_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_pgdn",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_up",
+   "source_anchor": "anchor_up_emitter",
+   "destination_anchor": "anchor_up_receiver",
+   "related_components": [
+    "sense_up",
+    "stem_up"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_up",
+   "source_anchor": "anchor_up_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_up",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_left",
+   "source_anchor": "anchor_left_emitter",
+   "destination_anchor": "anchor_left_receiver",
+   "related_components": [
+    "sense_left",
+    "stem_left"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_left",
+   "source_anchor": "anchor_left_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_left",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_down",
+   "source_anchor": "anchor_down_emitter",
+   "destination_anchor": "anchor_down_receiver",
+   "related_components": [
+    "sense_down",
+    "stem_down"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_down",
+   "source_anchor": "anchor_down_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_down",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sense_right",
+   "source_anchor": "anchor_right_emitter",
+   "destination_anchor": "anchor_right_receiver",
+   "related_components": [
+    "sense_right",
+    "stem_right"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "optical",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "sample_right",
+   "source_anchor": "anchor_right_sample",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "sense_right",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "dial_input",
+   "source_anchor": "anchor_dial_input",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "dial_board",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "media_input",
+   "source_anchor": "anchor_media_input",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "button_media",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "macro_input",
+   "source_anchor": "anchor_macro_input",
+   "destination_anchor": "anchor_mcu_input",
+   "related_components": [
+    "button_macro",
+    "mcu_main"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "input",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "usb_report",
+   "source_anchor": "anchor_mcu_report",
+   "destination_anchor": "anchor_usb_data",
+   "related_components": [
+    "mcu_main",
+    "usb_c_port"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "usb",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "status_output",
+   "source_anchor": "anchor_mcu_report",
+   "destination_anchor": "anchor_status_output",
+   "related_components": [
+    "mcu_main",
+    "status_panel"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "output",
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  }
+ ]
+}

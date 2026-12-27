@@ -1,0 +1,402 @@
+{
+ "schema": "comlab.camera_presets/1.0.0",
+ "units": "mm, Z-up, sensor 36 mm",
+ "presets": {
+  "hero": {
+   "position": [
+    -250,
+    -560,
+    370
+   ],
+   "target": [
+    4,
+    -2,
+    8
+   ],
+   "focal_length_mm": 62,
+   "fov_h_deg": 32.38,
+   "focus_distance": 712.0,
+   "near": 1,
+   "far": 20000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 35,
+    "max_distance": 1800
+   }
+  },
+  "three_quarter": {
+   "position": [
+    330,
+    -470,
+    330
+   ],
+   "target": [
+    6,
+    0,
+    6
+   ],
+   "focal_length_mm": 58,
+   "fov_h_deg": 34.48,
+   "focus_distance": 656.4,
+   "near": 1,
+   "far": 20000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 35,
+    "max_distance": 1800
+   }
+  },
+  "front": {
+   "position": [
+    0,
+    -900,
+    60
+   ],
+   "target": [
+    0,
+    0,
+    10
+   ],
+   "focal_length_mm": 78,
+   "fov_h_deg": 25.99,
+   "focus_distance": 901.4,
+   "near": 1,
+   "far": 20000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 35,
+    "max_distance": 1800
+   }
+  },
+  "rear": {
+   "position": [
+    0,
+    900,
+    90
+   ],
+   "target": [
+    0,
+    0,
+    8
+   ],
+   "focal_length_mm": 78,
+   "fov_h_deg": 25.99,
+   "focus_distance": 903.7,
+   "near": 1,
+   "far": 20000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 35,
+    "max_distance": 1800
+   }
+  },
+  "top": {
+   "position": [
+    0,
+    0,
+    1500
+   ],
+   "target": [
+    0,
+    0,
+    10
+   ],
+   "focal_length_mm": 135,
+   "fov_h_deg": 15.19,
+   "focus_distance": 1490.0,
+   "near": 1,
+   "far": 20000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 35,
+    "max_distance": 1800
+   }
+  },
+  "bottom": {
+   "position": [
+    0,
+    0,
+    -1500
+   ],
+   "target": [
+    0,
+    0,
+    0
+   ],
+   "focal_length_mm": 135,
+   "fov_h_deg": 15.19,
+   "focus_distance": 1500.0,
+   "near": 1,
+   "far": 20000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 35,
+    "max_distance": 1800
+   }
+  },
+  "left": {
+   "position": [
+    -900,
+    0,
+    26
+   ],
+   "target": [
+    0,
+    0,
+    12
+   ],
+   "focal_length_mm": 172,
+   "fov_h_deg": 11.95,
+   "focus_distance": 900.1,
+   "near": 1,
+   "far": 20000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 35,
+    "max_distance": 1800
+   }
+  },
+  "right": {
+   "position": [
+    900,
+    0,
+    26
+   ],
+   "target": [
+    0,
+    0,
+    12
+   ],
+   "focal_length_mm": 172,
+   "fov_h_deg": 11.95,
+   "focus_distance": 900.1,
+   "near": 1,
+   "far": 20000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 35,
+    "max_distance": 1800
+   }
+  },
+  "exploded": {
+   "position": [
+    -440,
+    -740,
+    470
+   ],
+   "target": [
+    6,
+    4,
+    66
+   ],
+   "focal_length_mm": 62,
+   "fov_h_deg": 32.38,
+   "focus_distance": 956.9,
+   "near": 1,
+   "far": 20000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 35,
+    "max_distance": 1800
+   }
+  },
+  "pcb_macro": {
+   "position": [
+    74,
+    108,
+    -62
+   ],
+   "target": [
+    43,
+    37,
+    9
+   ],
+   "focal_length_mm": 62,
+   "fov_h_deg": 32.38,
+   "focus_distance": 105.1,
+   "near": 1,
+   "far": 20000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 35,
+    "max_distance": 1800
+   }
+  },
+  "w_cutaway": {
+   "position": [
+    -150,
+    -95,
+    55
+   ],
+   "target": [
+    -112,
+    8,
+    14
+   ],
+   "focal_length_mm": 70,
+   "fov_h_deg": 28.84,
+   "focus_distance": 117.2,
+   "near": 1,
+   "far": 20000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 35,
+    "max_distance": 1800
+   }
+  },
+  "space_stabilizer": {
+   "position": [
+    -118,
+    -190,
+    92
+   ],
+   "target": [
+    -58,
+    -48,
+    13
+   ],
+   "focal_length_mm": 72,
+   "fov_h_deg": 28.07,
+   "focus_distance": 173.2,
+   "near": 1,
+   "far": 20000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 35,
+    "max_distance": 1800
+   }
+  },
+  "switch_macro": {
+   "position": [
+    -20,
+    -42,
+    62
+   ],
+   "target": [
+    9,
+    14,
+    16
+   ],
+   "focal_length_mm": 70,
+   "fov_h_deg": 28.84,
+   "focus_distance": 78.1,
+   "near": 1,
+   "far": 20000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 35,
+    "max_distance": 1800
+   }
+  },
+  "dial_macro": {
+   "position": [
+    108,
+    -32,
+    92
+   ],
+   "target": [
+    152,
+    46,
+    20
+   ],
+   "focal_length_mm": 60,
+   "fov_h_deg": 33.4,
+   "focus_distance": 114.9,
+   "near": 1,
+   "far": 20000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 35,
+    "max_distance": 1800
+   }
+  },
+  "usb_c_cable": {
+   "position": [
+    -232,
+    188,
+    70
+   ],
+   "target": [
+    -144,
+    70,
+    6
+   ],
+   "focal_length_mm": 60,
+   "fov_h_deg": 33.4,
+   "focus_distance": 160.5,
+   "near": 1,
+   "far": 20000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 35,
+    "max_distance": 1800
+   }
+  },
+  "usb_c_macro": {
+   "position": [
+    -120,
+    170,
+    -40
+   ],
+   "target": [
+    -144,
+    46,
+    5
+   ],
+   "focal_length_mm": 75,
+   "fov_h_deg": 26.99,
+   "focus_distance": 134.1,
+   "near": 1,
+   "far": 20000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 35,
+    "max_distance": 1800
+   }
+  },
+  "keycap_macro": {
+   "position": [
+    -160,
+    -90,
+    95
+   ],
+   "target": [
+    -112,
+    4,
+    20
+   ],
+   "focal_length_mm": 75,
+   "fov_h_deg": 26.99,
+   "focus_distance": 129.5,
+   "near": 1,
+   "far": 20000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 35,
+    "max_distance": 1800
+   }
+  },
+  "screw_macro": {
+   "position": [
+    -26,
+    -40,
+    60
+   ],
+   "target": [
+    -24,
+    6,
+    14
+   ],
+   "focal_length_mm": 90,
+   "fov_h_deg": 22.62,
+   "focus_distance": 65.1,
+   "near": 1,
+   "far": 20000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 35,
+    "max_distance": 1800
+   }
+  }
+ }
+}

@@ -1,0 +1,710 @@
+{
+ "schema": "comlab.camera_presets/1.0.0",
+ "units": "mm, Z-up, sensor 36 mm",
+ "presets": {
+  "hero": {
+   "position": [
+    330,
+    -640,
+    300
+   ],
+   "target": [
+    0,
+    0,
+    132
+   ],
+   "focal_length_mm": 70,
+   "fov_h_deg": 28.84,
+   "focus_distance": 739.4,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "three_quarter": {
+   "position": [
+    -400,
+    -620,
+    290
+   ],
+   "target": [
+    0,
+    0,
+    130
+   ],
+   "focal_length_mm": 70,
+   "fov_h_deg": 28.84,
+   "focus_distance": 755.0,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "front": {
+   "position": [
+    0,
+    -1500,
+    130
+   ],
+   "target": [
+    0,
+    0,
+    128
+   ],
+   "focal_length_mm": 150,
+   "fov_h_deg": 13.69,
+   "focus_distance": 1500.0,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "rear": {
+   "position": [
+    0,
+    1500,
+    130
+   ],
+   "target": [
+    0,
+    0,
+    128
+   ],
+   "focal_length_mm": 150,
+   "fov_h_deg": 13.69,
+   "focus_distance": 1500.0,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "left": {
+   "position": [
+    -1500,
+    0,
+    130
+   ],
+   "target": [
+    0,
+    0,
+    128
+   ],
+   "focal_length_mm": 150,
+   "fov_h_deg": 13.69,
+   "focus_distance": 1500.0,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "right": {
+   "position": [
+    1500,
+    0,
+    130
+   ],
+   "target": [
+    0,
+    0,
+    128
+   ],
+   "focal_length_mm": 150,
+   "fov_h_deg": 13.69,
+   "focus_distance": 1500.0,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "top": {
+   "position": [
+    0,
+    0,
+    1300
+   ],
+   "target": [
+    0,
+    0,
+    120
+   ],
+   "focal_length_mm": 190,
+   "fov_h_deg": 10.82,
+   "focus_distance": 1180.0,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "bottom": {
+   "position": [
+    0,
+    0,
+    -1200
+   ],
+   "target": [
+    0,
+    0,
+    0
+   ],
+   "focal_length_mm": 190,
+   "fov_h_deg": 10.82,
+   "focus_distance": 1200.0,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "official_front": {
+   "position": [
+    0,
+    -1660,
+    250
+   ],
+   "target": [
+    0,
+    0,
+    150
+   ],
+   "focal_length_mm": 150,
+   "fov_h_deg": 13.69,
+   "focus_distance": 1663.0,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "end_plate": {
+   "position": [
+    -60,
+    -190,
+    -60
+   ],
+   "target": [
+    0,
+    0,
+    86
+   ],
+   "focal_length_mm": 78,
+   "fov_h_deg": 25.99,
+   "focus_distance": 247.0,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "end_plate_flat": {
+   "position": [
+    0,
+    0,
+    -900
+   ],
+   "target": [
+    0,
+    0,
+    80
+   ],
+   "focal_length_mm": 300,
+   "fov_h_deg": 6.87,
+   "focus_distance": 980.0,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "dial_mute": {
+   "position": [
+    60,
+    -250,
+    60
+   ],
+   "target": [
+    0,
+    -20,
+    104
+   ],
+   "focal_length_mm": 80,
+   "fov_h_deg": 25.36,
+   "focus_distance": 241.7,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "knob_macro": {
+   "position": [
+    -250,
+    -120,
+    170
+   ],
+   "target": [
+    -40,
+    0,
+    126
+   ],
+   "focal_length_mm": 85,
+   "fov_h_deg": 23.91,
+   "focus_distance": 245.8,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "ring_macro": {
+   "position": [
+    130,
+    -170,
+    190
+   ],
+   "target": [
+    0,
+    0,
+    158
+   ],
+   "focal_length_mm": 80,
+   "fov_h_deg": 25.36,
+   "focus_distance": 216.4,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "grille_macro": {
+   "position": [
+    200,
+    -260,
+    260
+   ],
+   "target": [
+    0,
+    0,
+    205
+   ],
+   "focal_length_mm": 80,
+   "fov_h_deg": 25.36,
+   "focus_distance": 332.6,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "inlet_top": {
+   "position": [
+    120,
+    -230,
+    400
+   ],
+   "target": [
+    0,
+    0,
+    225
+   ],
+   "focal_length_mm": 70,
+   "fov_h_deg": 28.84,
+   "focus_distance": 312.9,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "base_macro": {
+   "position": [
+    190,
+    -300,
+    90
+   ],
+   "target": [
+    0,
+    0,
+    28
+   ],
+   "focal_length_mm": 75,
+   "fov_h_deg": 26.99,
+   "focus_distance": 360.5,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "logo_macro": {
+   "position": [
+    260,
+    -60,
+    150
+   ],
+   "target": [
+    10,
+    0,
+    124
+   ],
+   "focal_length_mm": 85,
+   "fov_h_deg": 23.91,
+   "focus_distance": 258.4,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "context": {
+   "position": [
+    60,
+    -900,
+    420
+   ],
+   "target": [
+    20,
+    40,
+    90
+   ],
+   "focal_length_mm": 58,
+   "fov_h_deg": 34.48,
+   "focus_distance": 997.0,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "plugs": {
+   "position": [
+    -90,
+    -130,
+    20
+   ],
+   "target": [
+    0,
+    0,
+    -20
+   ],
+   "focal_length_mm": 70,
+   "fov_h_deg": 28.84,
+   "focus_distance": 163.1,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "place_lesson": {
+   "position": [
+    1150,
+    130,
+    290
+   ],
+   "target": [
+    0,
+    95,
+    140
+   ],
+   "focal_length_mm": 62,
+   "fov_h_deg": 32.38,
+   "focus_distance": 1160.3,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "place_wide": {
+   "position": [
+    1700,
+    130,
+    400
+   ],
+   "target": [
+    0,
+    95,
+    262
+   ],
+   "focal_length_mm": 62,
+   "fov_h_deg": 32.38,
+   "focus_distance": 1706.0,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "dial_lesson": {
+   "position": [
+    90,
+    -400,
+    95
+   ],
+   "target": [
+    4,
+    -8,
+    128
+   ],
+   "focal_length_mm": 66,
+   "fov_h_deg": 30.51,
+   "focus_distance": 402.7,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "connect_lesson": {
+   "position": [
+    90,
+    -640,
+    60
+   ],
+   "target": [
+    95,
+    -20,
+    108
+   ],
+   "focal_length_mm": 44,
+   "fov_h_deg": 44.5,
+   "focus_distance": 621.9,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "axis_lesson": {
+   "position": [
+    520,
+    520,
+    520
+   ],
+   "target": [
+    0,
+    110,
+    190
+   ],
+   "focal_length_mm": 52,
+   "fov_h_deg": 38.19,
+   "focus_distance": 739.9,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "ports_macro": {
+   "position": [
+    40,
+    -330,
+    40
+   ],
+   "target": [
+    0,
+    -34,
+    96
+   ],
+   "focal_length_mm": 85,
+   "fov_h_deg": 23.91,
+   "focus_distance": 303.9,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "filter_lesson": {
+   "position": [
+    620,
+    -520,
+    330
+   ],
+   "target": [
+    20,
+    10,
+    158
+   ],
+   "focal_length_mm": 52,
+   "fov_h_deg": 38.19,
+   "focus_distance": 818.8,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "transducer": {
+   "position": [
+    95,
+    -120,
+    85
+   ],
+   "target": [
+    0,
+    0,
+    -3
+   ],
+   "focal_length_mm": 62,
+   "fov_h_deg": 32.38,
+   "focus_distance": 176.5,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "exploded": {
+   "position": [
+    980,
+    -260,
+    330
+   ],
+   "target": [
+    48,
+    72,
+    142
+   ],
+   "focal_length_mm": 55,
+   "fov_h_deg": 36.24,
+   "focus_distance": 1007.1,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "exploded_front": {
+   "position": [
+    1250,
+    55,
+    215
+   ],
+   "target": [
+    48,
+    55,
+    165
+   ],
+   "focal_length_mm": 62,
+   "fov_h_deg": 32.38,
+   "focus_distance": 1203.0,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "capsule_macro": {
+   "position": [
+    190,
+    -150,
+    250
+   ],
+   "target": [
+    0,
+    0,
+    190
+   ],
+   "focal_length_mm": 80,
+   "fov_h_deg": 25.36,
+   "focus_distance": 249.4,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  },
+  "board_macro": {
+   "position": [
+    60,
+    -190,
+    150
+   ],
+   "target": [
+    0,
+    0,
+    125
+   ],
+   "focal_length_mm": 75,
+   "fov_h_deg": 26.99,
+   "focus_distance": 200.8,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 8,
+    "max_distance": 700
+   }
+  }
+ }
+}

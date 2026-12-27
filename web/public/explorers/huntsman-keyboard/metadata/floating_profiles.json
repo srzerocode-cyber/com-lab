@@ -1,0 +1,187 @@
+{
+ "schema": "comlab.floating/1.0.0",
+ "levels": {
+  "off": 0,
+  "subtle": 1,
+  "normal": 1.6,
+  "cinematic": 2.4
+ },
+ "default": "subtle",
+ "formula": "offset = level * state_weight * amp * sin(2*pi*freq*t + phase); phase = index * 2.399963",
+ "bounds_mm": 3,
+ "rules": [
+  "selected component weight 0.1",
+  "zero during depth measurement, reassembly and reduced motion",
+  "PCB parts never float apart from the PCB"
+ ],
+ "profiles": [
+  {
+   "component_id": "plate_top",
+   "amplitude_mm": 0.45,
+   "rotation_deg": 0.08,
+   "frequency_hz": 0.16,
+   "phase": 0
+  },
+  {
+   "component_id": "case_lower",
+   "amplitude_mm": 0.25,
+   "rotation_deg": 0.04,
+   "frequency_hz": 0.13,
+   "phase": 2.4
+  },
+  {
+   "component_id": "foot_pads",
+   "amplitude_mm": 0.3,
+   "rotation_deg": 0.05,
+   "frequency_hz": 0.2,
+   "phase": 4.7999
+  },
+  {
+   "component_id": "foot_left",
+   "amplitude_mm": 0.4,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.22,
+   "phase": 0.9167
+  },
+  {
+   "component_id": "foot_right",
+   "amplitude_mm": 0.4,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.22,
+   "phase": 3.3167
+  },
+  {
+   "component_id": "underside_label",
+   "amplitude_mm": 0.6,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.18,
+   "phase": 5.7166
+  },
+  {
+   "component_id": "caps_row_ctrl",
+   "amplitude_mm": 0.75,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.19,
+   "phase": 1.8334
+  },
+  {
+   "component_id": "caps_row_z",
+   "amplitude_mm": 0.75,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.202,
+   "phase": 4.2334
+  },
+  {
+   "component_id": "caps_row_a",
+   "amplitude_mm": 0.75,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.214,
+   "phase": 0.3501
+  },
+  {
+   "component_id": "caps_row_q",
+   "amplitude_mm": 0.75,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.226,
+   "phase": 2.7501
+  },
+  {
+   "component_id": "caps_row_num",
+   "amplitude_mm": 0.75,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.238,
+   "phase": 5.1501
+  },
+  {
+   "component_id": "caps_row_fn",
+   "amplitude_mm": 0.75,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.25,
+   "phase": 1.2669
+  },
+  {
+   "component_id": "switch_array",
+   "amplitude_mm": 0.6,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.175,
+   "phase": 3.6668
+  },
+  {
+   "component_id": "stabilizer_array",
+   "amplitude_mm": 0.6,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.17,
+   "phase": 6.0668
+  },
+  {
+   "component_id": "dial_main",
+   "amplitude_mm": 0.7,
+   "rotation_deg": 0.2,
+   "frequency_hz": 0.23,
+   "phase": 2.1836
+  },
+  {
+   "component_id": "button_macro",
+   "amplitude_mm": 0.6,
+   "rotation_deg": 0.15,
+   "frequency_hz": 0.21,
+   "phase": 4.5835
+  },
+  {
+   "component_id": "button_media",
+   "amplitude_mm": 0.6,
+   "rotation_deg": 0.15,
+   "frequency_hz": 0.21,
+   "phase": 0.7003
+  },
+  {
+   "component_id": "status_panel",
+   "amplitude_mm": 0.5,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.2,
+   "phase": 3.1003
+  },
+  {
+   "component_id": "fasteners",
+   "amplitude_mm": 0.5,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.24,
+   "phase": 5.5002
+  },
+  {
+   "component_id": "pcb_main",
+   "amplitude_mm": 0.45,
+   "rotation_deg": 0.08,
+   "frequency_hz": 0.15,
+   "phase": 1.617
+  },
+  {
+   "component_id": "usb_board",
+   "amplitude_mm": 0.5,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.2,
+   "phase": 4.017
+  },
+  {
+   "component_id": "usb_c_port",
+   "amplitude_mm": 0.6,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.18,
+   "phase": 0.1337
+  },
+  {
+   "component_id": "dial_board",
+   "amplitude_mm": 0.5,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.21,
+   "phase": 2.5337
+  },
+  {
+   "component_id": "usb_c_cable",
+   "amplitude_mm": 0.6,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.16,
+   "phase": 4.9337
+  }
+ ]
+}

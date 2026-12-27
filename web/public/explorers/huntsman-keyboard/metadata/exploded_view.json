@@ -1,0 +1,603 @@
+{
+ "schema": "comlab.exploded_view/1.0.0",
+ "units": "mm",
+ "note": "offset(t)=explode_vector*ease((t-w0)/(w1-w0)); ease=quintic smoothstep; plate_frame-local axes",
+ "components": [
+  {
+   "component_id": "plate_top",
+   "parent": "plate_frame",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    62
+   ],
+   "explode_window": [
+    0.28,
+    0.88
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.45,
+    "rot": 0.08,
+    "freq": 0.16
+   }
+  },
+  {
+   "component_id": "case_lower",
+   "parent": "plate_frame",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.25,
+    "rot": 0.04,
+    "freq": 0.13
+   }
+  },
+  {
+   "component_id": "foot_pads",
+   "parent": "underside_frame",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    -16
+   ],
+   "explode_window": [
+    0.0,
+    0.45
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.3,
+    "rot": 0.05,
+    "freq": 0.2
+   }
+  },
+  {
+   "component_id": "foot_left",
+   "parent": "underside_frame",
+   "assembly_position": [
+    -112.0,
+    47.0,
+    1.5
+   ],
+   "explode_vector": [
+    0,
+    0,
+    -26
+   ],
+   "explode_window": [
+    0.0,
+    0.5
+   ],
+   "pivot": [
+    0,
+    11.0,
+    2.2
+   ],
+   "floating": {
+    "amp": 0.4,
+    "rot": 0.1,
+    "freq": 0.22
+   }
+  },
+  {
+   "component_id": "foot_right",
+   "parent": "underside_frame",
+   "assembly_position": [
+    112.0,
+    47.0,
+    1.5
+   ],
+   "explode_vector": [
+    0,
+    0,
+    -26
+   ],
+   "explode_window": [
+    0.0,
+    0.5
+   ],
+   "pivot": [
+    0,
+    11.0,
+    2.2
+   ],
+   "floating": {
+    "amp": 0.4,
+    "rot": 0.1,
+    "freq": 0.22
+   }
+  },
+  {
+   "component_id": "underside_label",
+   "parent": "underside_frame",
+   "assembly_position": [
+    0,
+    49,
+    1.5
+   ],
+   "explode_vector": [
+    0,
+    0,
+    -9
+   ],
+   "explode_window": [
+    0,
+    0.4
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.6,
+    "rot": 0.12,
+    "freq": 0.18
+   }
+  },
+  {
+   "component_id": "caps_row_ctrl",
+   "parent": "plate_frame",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    128
+   ],
+   "explode_window": [
+    0.0,
+    0.52
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.75,
+    "rot": 0.1,
+    "freq": 0.19
+   }
+  },
+  {
+   "component_id": "caps_row_z",
+   "parent": "plate_frame",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    128
+   ],
+   "explode_window": [
+    0.012,
+    0.54
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.75,
+    "rot": 0.1,
+    "freq": 0.202
+   }
+  },
+  {
+   "component_id": "caps_row_a",
+   "parent": "plate_frame",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    128
+   ],
+   "explode_window": [
+    0.024,
+    0.56
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.75,
+    "rot": 0.1,
+    "freq": 0.214
+   }
+  },
+  {
+   "component_id": "caps_row_q",
+   "parent": "plate_frame",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    128
+   ],
+   "explode_window": [
+    0.036000000000000004,
+    0.5800000000000001
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.75,
+    "rot": 0.1,
+    "freq": 0.226
+   }
+  },
+  {
+   "component_id": "caps_row_num",
+   "parent": "plate_frame",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    128
+   ],
+   "explode_window": [
+    0.048,
+    0.6
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.75,
+    "rot": 0.1,
+    "freq": 0.238
+   }
+  },
+  {
+   "component_id": "caps_row_fn",
+   "parent": "plate_frame",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    128
+   ],
+   "explode_window": [
+    0.06,
+    0.62
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.75,
+    "rot": 0.1,
+    "freq": 0.25
+   }
+  },
+  {
+   "component_id": "switch_array",
+   "parent": "plate_frame",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    94
+   ],
+   "explode_window": [
+    0.17,
+    0.78
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.6,
+    "rot": 0.1,
+    "freq": 0.175
+   }
+  },
+  {
+   "component_id": "stabilizer_array",
+   "parent": "plate_frame",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    94
+   ],
+   "explode_window": [
+    0.18,
+    0.8
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.6,
+    "rot": 0.1,
+    "freq": 0.17
+   }
+  },
+  {
+   "component_id": "dial_main",
+   "parent": "plate_frame",
+   "assembly_position": [
+    171.0,
+    50.483,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    112
+   ],
+   "explode_window": [
+    0.08,
+    0.7
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.7,
+    "rot": 0.2,
+    "freq": 0.23
+   }
+  },
+  {
+   "component_id": "button_macro",
+   "parent": "plate_frame",
+   "assembly_position": [
+    126.587,
+    50.483,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    104
+   ],
+   "explode_window": [
+    0.1,
+    0.72
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.6,
+    "rot": 0.15,
+    "freq": 0.21
+   }
+  },
+  {
+   "component_id": "button_media",
+   "parent": "plate_frame",
+   "assembly_position": [
+    145.637,
+    50.483,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    104
+   ],
+   "explode_window": [
+    0.1,
+    0.72
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.6,
+    "rot": 0.15,
+    "freq": 0.21
+   }
+  },
+  {
+   "component_id": "status_panel",
+   "parent": "plate_frame",
+   "assembly_position": [
+    145.637,
+    -12.383,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    82
+   ],
+   "explode_window": [
+    0.16,
+    0.78
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.5,
+    "rot": 0.12,
+    "freq": 0.2
+   }
+  },
+  {
+   "component_id": "fasteners",
+   "parent": "plate_frame",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    112
+   ],
+   "explode_window": [
+    0.12,
+    0.72
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.5,
+    "rot": 0.1,
+    "freq": 0.24
+   }
+  },
+  {
+   "component_id": "pcb_main",
+   "parent": "plate_frame",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    30
+   ],
+   "explode_window": [
+    0.38,
+    0.98
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.45,
+    "rot": 0.08,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "usb_board",
+   "parent": "plate_frame",
+   "assembly_position": [
+    -146.0,
+    43.400000000000006,
+    -10.8
+   ],
+   "explode_vector": [
+    0,
+    0,
+    15
+   ],
+   "explode_window": [
+    0.44,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.5,
+    "rot": 0.12,
+    "freq": 0.2
+   }
+  },
+  {
+   "component_id": "usb_c_port",
+   "parent": "usb_board__float",
+   "assembly_position": [
+    0,
+    0.05,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.6,
+    "rot": 0.12,
+    "freq": 0.18
+   }
+  },
+  {
+   "component_id": "dial_board",
+   "parent": "plate_frame",
+   "assembly_position": [
+    171.0,
+    50.483,
+    -10.4
+   ],
+   "explode_vector": [
+    0,
+    0,
+    18
+   ],
+   "explode_window": [
+    0.42,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.5,
+    "rot": 0.12,
+    "freq": 0.21
+   }
+  },
+  {
+   "component_id": "usb_c_cable",
+   "parent": "plate_frame",
+   "assembly_position": [
+    -146.0,
+    43.75000000000001,
+    -10.8
+   ],
+   "explode_vector": [
+    0,
+    70,
+    0
+   ],
+   "explode_window": [
+    0.0,
+    0.4
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.6,
+    "rot": 0.1,
+    "freq": 0.16
+   }
+  }
+ ]
+}

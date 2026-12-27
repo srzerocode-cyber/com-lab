@@ -1,0 +1,3371 @@
+{
+ "schema": "comlab.components/1.0.0",
+ "id_version": 1,
+ "groups": {
+  "housing": [
+   "External Housing",
+   "ตัวเครื่องภายนอก"
+  ],
+  "mechanical": [
+   "Mechanical Structure",
+   "โครงสร้างกลไก"
+  ],
+  "keycaps": [
+   "Keycaps and Stabilizers",
+   "คีย์แคปและตัวกันโคลง"
+  ],
+  "dial": [
+   "Dial and Media Controls",
+   "ปุ่มหมุนและปุ่มมีเดีย"
+  ],
+  "pcb": [
+   "Main PCB",
+   "แผงวงจรหลัก"
+  ],
+  "optical": [
+   "Optical System",
+   "ระบบตรวจจับด้วยแสง"
+  ],
+  "power": [
+   "Power System",
+   "ระบบจ่ายไฟ"
+  ],
+  "usb": [
+   "USB Data and RGB Indicators",
+   "ข้อมูล USB และไฟ RGB"
+  ],
+  "fasteners": [
+   "Fasteners",
+   "ตัวยึด"
+  ]
+ },
+ "count": 115,
+ "components": [
+  {
+   "component_id": "case_lower",
+   "parent_id": "plate_frame",
+   "component_group": "housing",
+   "display_name_en": "Lower case",
+   "display_name_th": "ฝาล่างของตัวเครื่อง",
+   "description_en": "ABS shell that carries the board and closes the underside.",
+   "description_th": "โครงพลาสติก ABS ด้านล่าง ทำหน้าที่รองรับแผงวงจรและปิดด้านใต้คีย์บอร์ด",
+   "material_type": "ABS",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "igorslab_review",
+    "razer_side_elevation"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "case_lower"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "plate_top",
+   "parent_id": "plate_frame",
+   "component_group": "housing",
+   "display_name_en": "Aluminium top plate",
+   "display_name_th": "เพลตอะลูมิเนียมด้านบน",
+   "description_en": "Brushed 5052 aluminium alloy; both the visible top surface and the switch mount.",
+   "description_th": "แผ่นอะลูมิเนียมอัลลอย 5052 ผิวปัดลาย เป็นทั้งผิวด้านบนและตัวยึดสวิตช์",
+   "material_type": "5052 aluminium",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "razer_product",
+    "razer_us_gallery",
+    "igorslab_review"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "plate_top"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "underside_label",
+   "parent_id": "underside_frame",
+   "component_group": "housing",
+   "display_name_en": "Underside label",
+   "display_name_th": "ป้ายข้อมูลใต้เครื่อง",
+   "description_en": "Model strip between the two kickstands.",
+   "description_th": "แถบป้ายระบุชื่อรุ่น อยู่ระหว่างขาตั้งทั้งสองข้าง",
+   "material_type": "Polymer film",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "igorslab_review"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "underside_label"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "switch_array",
+   "parent_id": "plate_frame",
+   "component_group": "mechanical",
+   "display_name_en": "84-switch array",
+   "display_name_th": "ชุดสวิตช์ 84 ตัว",
+   "description_en": "Low-profile analog optical switches, one per key.",
+   "description_th": "สวิตช์ออปติคัลอนาล็อกแบบเตี้ย หนึ่งตัวต่อหนึ่งปุ่ม",
+   "material_type": "Clear and black polymer",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery",
+    "razer_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "switch_array"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "foot_left",
+   "parent_id": "underside_frame",
+   "component_group": "mechanical",
+   "display_name_en": "Left kickstand",
+   "display_name_th": "ขาตั้งซ้าย",
+   "description_en": "Two-stage fold-out foot that raises the typing angle.",
+   "description_th": "ขาตั้งพับได้สองระดับ สำหรับเพิ่มความชันของคีย์บอร์ด",
+   "material_type": "ABS and rubber",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_master_guide",
+    "igorslab_review"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "foot_left"
+   ],
+   "animation_ids": [
+    "kickstand_open"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "foot_right",
+   "parent_id": "underside_frame",
+   "component_group": "mechanical",
+   "display_name_en": "Right kickstand",
+   "display_name_th": "ขาตั้งขวา",
+   "description_en": "Two-stage foot, used together with the left one.",
+   "description_th": "ขาตั้งพับได้สองระดับ ทำงานคู่กับขาตั้งซ้าย",
+   "material_type": "ABS and rubber",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_master_guide",
+    "igorslab_review"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "foot_right"
+   ],
+   "animation_ids": [
+    "kickstand_open"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "foot_pads",
+   "parent_id": "underside_frame",
+   "component_group": "mechanical",
+   "display_name_en": "Rubber feet",
+   "display_name_th": "แผ่นยางกันลื่น",
+   "description_en": "Five pads: three at the front, two at the rear.",
+   "description_th": "แผ่นยาง 5 ชิ้น ด้านหน้า 3 ชิ้น ด้านหลัง 2 ชิ้น",
+   "material_type": "Rubber",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "igorslab_review"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "foot_pads"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "stab_space",
+   "parent_id": "pcb_main",
+   "component_group": "keycaps",
+   "display_name_en": "Space stabilizer",
+   "display_name_th": "ตัวกันโคลงปุ่ม Space",
+   "description_en": "Wire and end supports for the long Space key.",
+   "description_th": "ลวดและแกนรองรับที่ปลายทั้งสองข้างของปุ่ม Space",
+   "material_type": "Polymer and steel wire",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery",
+    "rtings_review"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "stab_space"
+   ],
+   "animation_ids": [
+    "space_off_center"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "stab_backspace",
+   "parent_id": "pcb_main",
+   "component_group": "keycaps",
+   "display_name_en": "Backspace stabilizer",
+   "display_name_th": "ตัวกันโคลงปุ่ม Backspace",
+   "description_en": "Wire and supports for a key 2 units wide or more.",
+   "description_th": "ชุดลวดและแกนรองรับสำหรับปุ่มที่กว้างตั้งแต่ 2 หน่วยขึ้นไป",
+   "material_type": "Polymer and steel wire",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "rtings_review"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "stab_backspace"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "stab_enter",
+   "parent_id": "pcb_main",
+   "component_group": "keycaps",
+   "display_name_en": "Enter stabilizer",
+   "display_name_th": "ตัวกันโคลงปุ่ม Enter",
+   "description_en": "Wire and supports for a key 2 units wide or more.",
+   "description_th": "ชุดลวดและแกนรองรับสำหรับปุ่มที่กว้างตั้งแต่ 2 หน่วยขึ้นไป",
+   "material_type": "Polymer and steel wire",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "rtings_review"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "stab_enter"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "stab_shift_left",
+   "parent_id": "pcb_main",
+   "component_group": "keycaps",
+   "display_name_en": "left Shift stabilizer",
+   "display_name_th": "ตัวกันโคลงปุ่ม Shift ซ้าย",
+   "description_en": "Wire and supports for a key 2 units wide or more.",
+   "description_th": "ชุดลวดและแกนรองรับสำหรับปุ่มที่กว้างตั้งแต่ 2 หน่วยขึ้นไป",
+   "material_type": "Polymer and steel wire",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "rtings_review"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "stab_shift_left"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "stab_shift_right",
+   "parent_id": "pcb_main",
+   "component_group": "keycaps",
+   "display_name_en": "right Shift stabilizer",
+   "display_name_th": "ตัวกันโคลงปุ่ม Shift ขวา",
+   "description_en": "Wire and supports for a key 2 units wide or more.",
+   "description_th": "ชุดลวดและแกนรองรับสำหรับปุ่มที่กว้างตั้งแต่ 2 หน่วยขึ้นไป",
+   "material_type": "Polymer and steel wire",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "rtings_review"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "stab_shift_right"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "dial_main",
+   "parent_id": "plate_frame",
+   "component_group": "dial",
+   "display_name_en": "Digital dial",
+   "display_name_th": "ปุ่มหมุนดิจิทัล",
+   "description_en": "Knurled multi-function dial with a light ring; volume by default.",
+   "description_th": "ปุ่มหมุนอเนกประสงค์ผิวลายกันลื่น มีวงแหวนไฟด้านบน ค่าเริ่มต้นใช้ปรับระดับเสียง",
+   "material_type": "Knurled metal",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "razer_master_guide",
+    "razer_us_gallery",
+    "razer_side_elevation"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "dial_main"
+   ],
+   "animation_ids": [
+    "dial_turn"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "button_media",
+   "parent_id": "plate_frame",
+   "component_group": "dial",
+   "display_name_en": "Media button",
+   "display_name_th": "ปุ่มมีเดีย",
+   "description_en": "Press: play or pause. Double: next. Triple: previous.",
+   "description_th": "กดหนึ่งครั้งเพื่อเล่นหรือหยุด กดสองครั้งเพื่อข้ามเพลง กดสามครั้งเพื่อย้อนกลับ",
+   "material_type": "Turned metal",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "razer_master_guide",
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "button_media"
+   ],
+   "animation_ids": [
+    "media_press"
+   ],
+   "anchor_ids": [
+    "anchor_media_input"
+   ]
+  },
+  {
+   "component_id": "button_macro",
+   "parent_id": "plate_frame",
+   "component_group": "dial",
+   "display_name_en": "Macro button",
+   "display_name_th": "ปุ่มมาโคร",
+   "description_en": "Remappable button; opens the Game Bar by default.",
+   "description_th": "ปุ่มที่ตั้งค่าได้ ค่าเริ่มต้นเปิด Game Bar",
+   "material_type": "Turned metal",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "razer_master_guide",
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "button_macro"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_macro_input"
+   ]
+  },
+  {
+   "component_id": "pcb_main",
+   "parent_id": "plate_frame",
+   "component_group": "pcb",
+   "display_name_en": "Main PCB",
+   "display_name_th": "แผงวงจรหลัก",
+   "description_en": "Board that carries sensors, lighting and the controller.",
+   "description_th": "แผงวงจรที่รวมเซนเซอร์ ไฟ และตัวควบคุม",
+   "material_type": "FR-4, copper, solder mask",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "igorslab_review"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "pcb_main"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "mcu_main",
+   "parent_id": "pcb_main",
+   "component_group": "pcb",
+   "display_name_en": "Microcontroller",
+   "display_name_th": "ไมโครคอนโทรลเลอร์",
+   "description_en": "Reads key depth, decides, and prepares USB reports.",
+   "description_th": "ชิปที่อ่านค่าระยะกด ตัดสินใจ และเตรียมข้อมูล USB",
+   "material_type": "Epoxy package",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "mcu_main"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_mcu_power",
+    "anchor_mcu_input",
+    "anchor_mcu_report"
+   ]
+  },
+  {
+   "component_id": "crystal_main",
+   "parent_id": "pcb_main",
+   "component_group": "pcb",
+   "display_name_en": "Clock crystal",
+   "display_name_th": "คริสตัลกำเนิดสัญญาณนาฬิกา",
+   "description_en": "Gives the controller a steady time base.",
+   "description_th": "ให้จังหวะเวลาที่คงที่แก่ตัวควบคุม",
+   "material_type": "Ceramic and metal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "crystal_main"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "ic_led_driver_1",
+   "parent_id": "pcb_main",
+   "component_group": "pcb",
+   "display_name_en": "LED driver ICs",
+   "display_name_th": "ชิปขับไฟ LED",
+   "description_en": "Control the brightness of each key light.",
+   "description_th": "ชิปที่ควบคุมความสว่างของไฟแต่ละปุ่ม",
+   "material_type": "Epoxy package",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "ic_led_driver_1",
+    "ic_led_driver_2"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_rgb_power"
+   ]
+  },
+  {
+   "component_id": "smd_passives",
+   "parent_id": "pcb_main",
+   "component_group": "pcb",
+   "display_name_en": "Passive parts and test points",
+   "display_name_th": "ตัวต้านทาน ตัวเก็บประจุ และจุดทดสอบ",
+   "description_en": "Small parts that keep the circuit stable.",
+   "description_th": "ชิ้นส่วนขนาดเล็กที่ช่วยให้วงจรทำงานเสถียร",
+   "material_type": "Ceramic, tin",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "smd_passives",
+    "test_points"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "dial_board",
+   "parent_id": "plate_frame",
+   "component_group": "pcb",
+   "display_name_en": "Dial encoder board",
+   "display_name_th": "บอร์ดเข้ารหัสปุ่มหมุน",
+   "description_en": "Turns rotation into digital signals.",
+   "description_th": "แปลงการหมุนเป็นสัญญาณดิจิทัล",
+   "material_type": "FR-4",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "dial_board",
+    "fpc_dial"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_dial_input"
+   ]
+  },
+  {
+   "component_id": "sense_w",
+   "parent_id": "key_w",
+   "component_group": "optical",
+   "display_name_en": "Light emitter and receiver (W)",
+   "display_name_th": "ตัวส่งและตัวรับแสง (W)",
+   "description_en": "Optical pair used to measure the depth of W.",
+   "description_th": "คู่อุปกรณ์แสงที่ใช้วัดระยะกดของปุ่ม W",
+   "material_type": "Optical polymer",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "razer_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "sense_w"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_w_emitter",
+    "anchor_w_receiver",
+    "anchor_w_sample"
+   ]
+  },
+  {
+   "component_id": "stem_w",
+   "parent_id": "key_w",
+   "component_group": "optical",
+   "display_name_en": "Switch stem (W)",
+   "display_name_th": "แกนสวิตช์ปุ่ม W",
+   "description_en": "The part that moves down with the W keycap.",
+   "description_th": "ชิ้นส่วนที่เลื่อนลงพร้อมคีย์แคปเมื่อกดปุ่ม W",
+   "material_type": "Polymer",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "stem_w",
+    "cap_w"
+   ],
+   "animation_ids": [
+    "key_w_press",
+    "key_w_release"
+   ],
+   "anchor_ids": [
+    "anchor_w_moving_feature"
+   ]
+  },
+  {
+   "component_id": "housing_w",
+   "parent_id": "key_w",
+   "component_group": "optical",
+   "display_name_en": "Switch housing (W)",
+   "display_name_th": "ตัวเรือนสวิตช์ (W)",
+   "description_en": "Clear frame with a raised black block; spreads the RGB light.",
+   "description_th": "ตัวเรือนใสพร้อมบล็อกดำตรงกลาง ช่วยกระจายแสง RGB",
+   "material_type": "Clear and black polymer",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "housing_w"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "ic_power",
+   "parent_id": "pcb_main",
+   "component_group": "power",
+   "display_name_en": "Power regulator",
+   "display_name_th": "วงจรปรับแรงดัน",
+   "description_en": "Converts USB power for the internal circuits.",
+   "description_th": "รับไฟจาก USB แล้วปรับให้เหมาะกับวงจรภายใน",
+   "material_type": "Epoxy package",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "ic_power"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_power_distribution"
+   ]
+  },
+  {
+   "component_id": "usb_board",
+   "parent_id": "plate_frame",
+   "component_group": "power",
+   "display_name_en": "USB port board",
+   "display_name_th": "บอร์ดพอร์ต USB",
+   "description_en": "Small board that holds the port at the height of the recess.",
+   "description_th": "บอร์ดเล็กที่ยึดพอร์ต USB-C ให้อยู่ในระดับช่องเสียบ",
+   "material_type": "FR-4",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "usb_board",
+    "fpc_usb"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "usb_c_port",
+   "parent_id": "usb_board__float",
+   "component_group": "usb",
+   "display_name_en": "USB-C port",
+   "display_name_th": "พอร์ต USB-C",
+   "description_en": "Detachable connection in a rear recess.",
+   "description_th": "ช่องต่อสายแบบถอดได้ อยู่ในร่องด้านหลังใต้เครื่อง",
+   "material_type": "Nickel-plated steel, gold contacts",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_master_guide",
+    "igorslab_review"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "usb_c_port"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_usb_vbus",
+    "anchor_usb_data"
+   ]
+  },
+  {
+   "component_id": "usb_c_cable",
+   "parent_id": "plate_frame",
+   "component_group": "usb",
+   "display_name_en": "Braided USB-C cable",
+   "display_name_th": "สาย USB-C แบบถัก",
+   "description_en": "Detachable braided cable, USB-A at the computer end. Only the first section is modelled.",
+   "description_th": "สายถักแบบถอดได้ ปลายฝั่งคอมพิวเตอร์เป็น USB-A แบบจำลองแสดงเพียงช่วงต้นของสาย",
+   "material_type": "Braided sleeve",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "razer_product",
+    "razer_master_guide",
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "usb_c_cable"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "status_panel",
+   "parent_id": "plate_frame",
+   "component_group": "usb",
+   "display_name_en": "Status indicator panel",
+   "display_name_th": "แถบไฟแสดงสถานะ",
+   "description_en": "Five status icons and ten LED dots.",
+   "description_th": "ไอคอนสถานะ 5 ตัวและไฟ LED 10 จุด",
+   "material_type": "Gloss polymer",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "razer_master_guide",
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "status_panel"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_status_output"
+   ]
+  },
+  {
+   "component_id": "rgb_w",
+   "parent_id": "pcb_main",
+   "component_group": "usb",
+   "display_name_en": "RGB light (W)",
+   "display_name_th": "ไฟ RGB ของปุ่ม W",
+   "description_en": "LED that shines through the clear housing and the legend.",
+   "description_th": "LED ที่ส่องผ่านตัวเรือนใสและตัวอักษรบนคีย์แคป",
+   "material_type": "Ceramic package",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "razer_us_gallery",
+    "razer_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "rgb_w"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "fasteners",
+   "parent_id": "plate_frame",
+   "component_group": "fasteners",
+   "display_name_en": "Plate screws",
+   "display_name_th": "สกรูยึดเพลต",
+   "description_en": "Screws hidden under the keycaps; one is visible in the official photo.",
+   "description_th": "สกรูที่ซ่อนอยู่ใต้คีย์แคป เห็นชัดจากภาพทางการหนึ่งตัว",
+   "material_type": "Black-coated steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "nodes": [
+    "fasteners"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "key_esc",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Esc key",
+   "display_name_th": "ปุ่ม Esc",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_esc",
+    "cap_esc",
+    "sense_esc",
+    "rgb_esc"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_esc_emitter",
+    "anchor_esc_receiver",
+    "anchor_esc_sample"
+   ]
+  },
+  {
+   "component_id": "key_f1",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "F1 key",
+   "display_name_th": "ปุ่ม F1",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_f1",
+    "cap_f1",
+    "sense_f1",
+    "rgb_f1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_f1_emitter",
+    "anchor_f1_receiver",
+    "anchor_f1_sample"
+   ]
+  },
+  {
+   "component_id": "key_f2",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "F2 key",
+   "display_name_th": "ปุ่ม F2",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_f2",
+    "cap_f2",
+    "sense_f2",
+    "rgb_f2"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_f2_emitter",
+    "anchor_f2_receiver",
+    "anchor_f2_sample"
+   ]
+  },
+  {
+   "component_id": "key_f3",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "F3 key",
+   "display_name_th": "ปุ่ม F3",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_f3",
+    "cap_f3",
+    "sense_f3",
+    "rgb_f3"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_f3_emitter",
+    "anchor_f3_receiver",
+    "anchor_f3_sample"
+   ]
+  },
+  {
+   "component_id": "key_f4",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "F4 key",
+   "display_name_th": "ปุ่ม F4",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_f4",
+    "cap_f4",
+    "sense_f4",
+    "rgb_f4"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_f4_emitter",
+    "anchor_f4_receiver",
+    "anchor_f4_sample"
+   ]
+  },
+  {
+   "component_id": "key_f5",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "F5 key",
+   "display_name_th": "ปุ่ม F5",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_f5",
+    "cap_f5",
+    "sense_f5",
+    "rgb_f5"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_f5_emitter",
+    "anchor_f5_receiver",
+    "anchor_f5_sample"
+   ]
+  },
+  {
+   "component_id": "key_f6",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "F6 key",
+   "display_name_th": "ปุ่ม F6",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_f6",
+    "cap_f6",
+    "sense_f6",
+    "rgb_f6"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_f6_emitter",
+    "anchor_f6_receiver",
+    "anchor_f6_sample"
+   ]
+  },
+  {
+   "component_id": "key_f7",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "F7 key",
+   "display_name_th": "ปุ่ม F7",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_f7",
+    "cap_f7",
+    "sense_f7",
+    "rgb_f7"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_f7_emitter",
+    "anchor_f7_receiver",
+    "anchor_f7_sample"
+   ]
+  },
+  {
+   "component_id": "key_f8",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "F8 key",
+   "display_name_th": "ปุ่ม F8",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_f8",
+    "cap_f8",
+    "sense_f8",
+    "rgb_f8"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_f8_emitter",
+    "anchor_f8_receiver",
+    "anchor_f8_sample"
+   ]
+  },
+  {
+   "component_id": "key_f9",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "F9 key",
+   "display_name_th": "ปุ่ม F9",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_f9",
+    "cap_f9",
+    "sense_f9",
+    "rgb_f9"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_f9_emitter",
+    "anchor_f9_receiver",
+    "anchor_f9_sample"
+   ]
+  },
+  {
+   "component_id": "key_f10",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "F10 key",
+   "display_name_th": "ปุ่ม F10",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_f10",
+    "cap_f10",
+    "sense_f10",
+    "rgb_f10"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_f10_emitter",
+    "anchor_f10_receiver",
+    "anchor_f10_sample"
+   ]
+  },
+  {
+   "component_id": "key_f11",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "F11 key",
+   "display_name_th": "ปุ่ม F11",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_f11",
+    "cap_f11",
+    "sense_f11",
+    "rgb_f11"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_f11_emitter",
+    "anchor_f11_receiver",
+    "anchor_f11_sample"
+   ]
+  },
+  {
+   "component_id": "key_f12",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "F12 key",
+   "display_name_th": "ปุ่ม F12",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_f12",
+    "cap_f12",
+    "sense_f12",
+    "rgb_f12"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_f12_emitter",
+    "anchor_f12_receiver",
+    "anchor_f12_sample"
+   ]
+  },
+  {
+   "component_id": "key_grave",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "` ~ key",
+   "display_name_th": "ปุ่ม ` ~",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_grave",
+    "cap_grave",
+    "sense_grave",
+    "rgb_grave"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_grave_emitter",
+    "anchor_grave_receiver",
+    "anchor_grave_sample"
+   ]
+  },
+  {
+   "component_id": "key_1",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "1 ! key",
+   "display_name_th": "ปุ่ม 1 !",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_1",
+    "cap_1",
+    "sense_1",
+    "rgb_1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_1_emitter",
+    "anchor_1_receiver",
+    "anchor_1_sample"
+   ]
+  },
+  {
+   "component_id": "key_2",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "2 @ key",
+   "display_name_th": "ปุ่ม 2 @",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_2",
+    "cap_2",
+    "sense_2",
+    "rgb_2"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_2_emitter",
+    "anchor_2_receiver",
+    "anchor_2_sample"
+   ]
+  },
+  {
+   "component_id": "key_3",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "3 # key",
+   "display_name_th": "ปุ่ม 3 #",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_3",
+    "cap_3",
+    "sense_3",
+    "rgb_3"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_3_emitter",
+    "anchor_3_receiver",
+    "anchor_3_sample"
+   ]
+  },
+  {
+   "component_id": "key_4",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "4 $ key",
+   "display_name_th": "ปุ่ม 4 $",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_4",
+    "cap_4",
+    "sense_4",
+    "rgb_4"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_4_emitter",
+    "anchor_4_receiver",
+    "anchor_4_sample"
+   ]
+  },
+  {
+   "component_id": "key_5",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "5 % key",
+   "display_name_th": "ปุ่ม 5 %",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_5",
+    "cap_5",
+    "sense_5",
+    "rgb_5"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_5_emitter",
+    "anchor_5_receiver",
+    "anchor_5_sample"
+   ]
+  },
+  {
+   "component_id": "key_6",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "6 ^ key",
+   "display_name_th": "ปุ่ม 6 ^",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_6",
+    "cap_6",
+    "sense_6",
+    "rgb_6"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_6_emitter",
+    "anchor_6_receiver",
+    "anchor_6_sample"
+   ]
+  },
+  {
+   "component_id": "key_7",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "7 & key",
+   "display_name_th": "ปุ่ม 7 &",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_7",
+    "cap_7",
+    "sense_7",
+    "rgb_7"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_7_emitter",
+    "anchor_7_receiver",
+    "anchor_7_sample"
+   ]
+  },
+  {
+   "component_id": "key_8",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "8 * key",
+   "display_name_th": "ปุ่ม 8 *",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_8",
+    "cap_8",
+    "sense_8",
+    "rgb_8"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_8_emitter",
+    "anchor_8_receiver",
+    "anchor_8_sample"
+   ]
+  },
+  {
+   "component_id": "key_9",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "9 ( key",
+   "display_name_th": "ปุ่ม 9 (",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_9",
+    "cap_9",
+    "sense_9",
+    "rgb_9"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_9_emitter",
+    "anchor_9_receiver",
+    "anchor_9_sample"
+   ]
+  },
+  {
+   "component_id": "key_0",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "0 ) key",
+   "display_name_th": "ปุ่ม 0 )",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_0",
+    "cap_0",
+    "sense_0",
+    "rgb_0"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_0_emitter",
+    "anchor_0_receiver",
+    "anchor_0_sample"
+   ]
+  },
+  {
+   "component_id": "key_minus",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "- _ key",
+   "display_name_th": "ปุ่ม - _",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_minus",
+    "cap_minus",
+    "sense_minus",
+    "rgb_minus"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_minus_emitter",
+    "anchor_minus_receiver",
+    "anchor_minus_sample"
+   ]
+  },
+  {
+   "component_id": "key_equal",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "= + key",
+   "display_name_th": "ปุ่ม = +",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_equal",
+    "cap_equal",
+    "sense_equal",
+    "rgb_equal"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_equal_emitter",
+    "anchor_equal_receiver",
+    "anchor_equal_sample"
+   ]
+  },
+  {
+   "component_id": "key_backspace",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Backspace key",
+   "display_name_th": "ปุ่ม Backspace",
+   "description_en": "2-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 2 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_backspace",
+    "cap_backspace",
+    "sense_backspace",
+    "rgb_backspace"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_backspace_emitter",
+    "anchor_backspace_receiver",
+    "anchor_backspace_sample"
+   ]
+  },
+  {
+   "component_id": "key_tab",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Tab key",
+   "display_name_th": "ปุ่ม Tab",
+   "description_en": "1.5-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1.5 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_tab",
+    "cap_tab",
+    "sense_tab",
+    "rgb_tab"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_tab_emitter",
+    "anchor_tab_receiver",
+    "anchor_tab_sample"
+   ]
+  },
+  {
+   "component_id": "key_q",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Q key",
+   "display_name_th": "ปุ่ม Q",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_q",
+    "cap_q",
+    "sense_q",
+    "rgb_q"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_q_emitter",
+    "anchor_q_receiver",
+    "anchor_q_sample"
+   ]
+  },
+  {
+   "component_id": "key_w",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "W key",
+   "display_name_th": "ปุ่ม W",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_w",
+    "cap_w",
+    "sense_w",
+    "rgb_w"
+   ],
+   "animation_ids": [
+    "key_w_press",
+    "key_w_release"
+   ],
+   "anchor_ids": [
+    "anchor_w_emitter",
+    "anchor_w_receiver",
+    "anchor_w_sample"
+   ]
+  },
+  {
+   "component_id": "key_e",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "E key",
+   "display_name_th": "ปุ่ม E",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_e",
+    "cap_e",
+    "sense_e",
+    "rgb_e"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_e_emitter",
+    "anchor_e_receiver",
+    "anchor_e_sample"
+   ]
+  },
+  {
+   "component_id": "key_r",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "R key",
+   "display_name_th": "ปุ่ม R",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_r",
+    "cap_r",
+    "sense_r",
+    "rgb_r"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_r_emitter",
+    "anchor_r_receiver",
+    "anchor_r_sample"
+   ]
+  },
+  {
+   "component_id": "key_t",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "T key",
+   "display_name_th": "ปุ่ม T",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_t",
+    "cap_t",
+    "sense_t",
+    "rgb_t"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_t_emitter",
+    "anchor_t_receiver",
+    "anchor_t_sample"
+   ]
+  },
+  {
+   "component_id": "key_y",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Y key",
+   "display_name_th": "ปุ่ม Y",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_y",
+    "cap_y",
+    "sense_y",
+    "rgb_y"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_y_emitter",
+    "anchor_y_receiver",
+    "anchor_y_sample"
+   ]
+  },
+  {
+   "component_id": "key_u",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "U key",
+   "display_name_th": "ปุ่ม U",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_u",
+    "cap_u",
+    "sense_u",
+    "rgb_u"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_u_emitter",
+    "anchor_u_receiver",
+    "anchor_u_sample"
+   ]
+  },
+  {
+   "component_id": "key_i",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "I key",
+   "display_name_th": "ปุ่ม I",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_i",
+    "cap_i",
+    "sense_i",
+    "rgb_i"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_i_emitter",
+    "anchor_i_receiver",
+    "anchor_i_sample"
+   ]
+  },
+  {
+   "component_id": "key_o",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "O key",
+   "display_name_th": "ปุ่ม O",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_o",
+    "cap_o",
+    "sense_o",
+    "rgb_o"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_o_emitter",
+    "anchor_o_receiver",
+    "anchor_o_sample"
+   ]
+  },
+  {
+   "component_id": "key_p",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "P key",
+   "display_name_th": "ปุ่ม P",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_p",
+    "cap_p",
+    "sense_p",
+    "rgb_p"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_p_emitter",
+    "anchor_p_receiver",
+    "anchor_p_sample"
+   ]
+  },
+  {
+   "component_id": "key_bracket_left",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "[ { key",
+   "display_name_th": "ปุ่ม [ {",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_bracket_left",
+    "cap_bracket_left",
+    "sense_bracket_left",
+    "rgb_bracket_left"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_bracket_left_emitter",
+    "anchor_bracket_left_receiver",
+    "anchor_bracket_left_sample"
+   ]
+  },
+  {
+   "component_id": "key_bracket_right",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "] } key",
+   "display_name_th": "ปุ่ม ] }",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_bracket_right",
+    "cap_bracket_right",
+    "sense_bracket_right",
+    "rgb_bracket_right"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_bracket_right_emitter",
+    "anchor_bracket_right_receiver",
+    "anchor_bracket_right_sample"
+   ]
+  },
+  {
+   "component_id": "key_backslash",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "\\ | key",
+   "display_name_th": "ปุ่ม \\ |",
+   "description_en": "1.5-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1.5 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_backslash",
+    "cap_backslash",
+    "sense_backslash",
+    "rgb_backslash"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_backslash_emitter",
+    "anchor_backslash_receiver",
+    "anchor_backslash_sample"
+   ]
+  },
+  {
+   "component_id": "key_caps",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Caps key",
+   "display_name_th": "ปุ่ม Caps",
+   "description_en": "1.75-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1.75 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_caps",
+    "cap_caps",
+    "sense_caps",
+    "rgb_caps"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_caps_emitter",
+    "anchor_caps_receiver",
+    "anchor_caps_sample"
+   ]
+  },
+  {
+   "component_id": "key_a",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "A key",
+   "display_name_th": "ปุ่ม A",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_a",
+    "cap_a",
+    "sense_a",
+    "rgb_a"
+   ],
+   "animation_ids": [
+    "pair_ad"
+   ],
+   "anchor_ids": [
+    "anchor_a_emitter",
+    "anchor_a_receiver",
+    "anchor_a_sample"
+   ]
+  },
+  {
+   "component_id": "key_s",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "S key",
+   "display_name_th": "ปุ่ม S",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_s",
+    "cap_s",
+    "sense_s",
+    "rgb_s"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_s_emitter",
+    "anchor_s_receiver",
+    "anchor_s_sample"
+   ]
+  },
+  {
+   "component_id": "key_d",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "D key",
+   "display_name_th": "ปุ่ม D",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_d",
+    "cap_d",
+    "sense_d",
+    "rgb_d"
+   ],
+   "animation_ids": [
+    "pair_ad"
+   ],
+   "anchor_ids": [
+    "anchor_d_emitter",
+    "anchor_d_receiver",
+    "anchor_d_sample"
+   ]
+  },
+  {
+   "component_id": "key_f",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "F key",
+   "display_name_th": "ปุ่ม F",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_f",
+    "cap_f",
+    "sense_f",
+    "rgb_f"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_f_emitter",
+    "anchor_f_receiver",
+    "anchor_f_sample"
+   ]
+  },
+  {
+   "component_id": "key_g",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "G key",
+   "display_name_th": "ปุ่ม G",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_g",
+    "cap_g",
+    "sense_g",
+    "rgb_g"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_g_emitter",
+    "anchor_g_receiver",
+    "anchor_g_sample"
+   ]
+  },
+  {
+   "component_id": "key_h",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "H key",
+   "display_name_th": "ปุ่ม H",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_h",
+    "cap_h",
+    "sense_h",
+    "rgb_h"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_h_emitter",
+    "anchor_h_receiver",
+    "anchor_h_sample"
+   ]
+  },
+  {
+   "component_id": "key_j",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "J key",
+   "display_name_th": "ปุ่ม J",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_j",
+    "cap_j",
+    "sense_j",
+    "rgb_j"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_j_emitter",
+    "anchor_j_receiver",
+    "anchor_j_sample"
+   ]
+  },
+  {
+   "component_id": "key_k",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "K key",
+   "display_name_th": "ปุ่ม K",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_k",
+    "cap_k",
+    "sense_k",
+    "rgb_k"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_k_emitter",
+    "anchor_k_receiver",
+    "anchor_k_sample"
+   ]
+  },
+  {
+   "component_id": "key_l",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "L key",
+   "display_name_th": "ปุ่ม L",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_l",
+    "cap_l",
+    "sense_l",
+    "rgb_l"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_l_emitter",
+    "anchor_l_receiver",
+    "anchor_l_sample"
+   ]
+  },
+  {
+   "component_id": "key_semicolon",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "; : key",
+   "display_name_th": "ปุ่ม ; :",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_semicolon",
+    "cap_semicolon",
+    "sense_semicolon",
+    "rgb_semicolon"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_semicolon_emitter",
+    "anchor_semicolon_receiver",
+    "anchor_semicolon_sample"
+   ]
+  },
+  {
+   "component_id": "key_quote",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "' \" key",
+   "display_name_th": "ปุ่ม ' \"",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_quote",
+    "cap_quote",
+    "sense_quote",
+    "rgb_quote"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_quote_emitter",
+    "anchor_quote_receiver",
+    "anchor_quote_sample"
+   ]
+  },
+  {
+   "component_id": "key_enter",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Enter key",
+   "display_name_th": "ปุ่ม Enter",
+   "description_en": "2.25-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 2.25 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_enter",
+    "cap_enter",
+    "sense_enter",
+    "rgb_enter"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_enter_emitter",
+    "anchor_enter_receiver",
+    "anchor_enter_sample"
+   ]
+  },
+  {
+   "component_id": "key_shift_left",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Shift (left) key",
+   "display_name_th": "ปุ่ม Shift (left)",
+   "description_en": "2.25-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 2.25 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_shift_left",
+    "cap_shift_left",
+    "sense_shift_left",
+    "rgb_shift_left"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_shift_left_emitter",
+    "anchor_shift_left_receiver",
+    "anchor_shift_left_sample"
+   ]
+  },
+  {
+   "component_id": "key_z",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Z key",
+   "display_name_th": "ปุ่ม Z",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_z",
+    "cap_z",
+    "sense_z",
+    "rgb_z"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_z_emitter",
+    "anchor_z_receiver",
+    "anchor_z_sample"
+   ]
+  },
+  {
+   "component_id": "key_x",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "X key",
+   "display_name_th": "ปุ่ม X",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_x",
+    "cap_x",
+    "sense_x",
+    "rgb_x"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_x_emitter",
+    "anchor_x_receiver",
+    "anchor_x_sample"
+   ]
+  },
+  {
+   "component_id": "key_c",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "C key",
+   "display_name_th": "ปุ่ม C",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_c",
+    "cap_c",
+    "sense_c",
+    "rgb_c"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_c_emitter",
+    "anchor_c_receiver",
+    "anchor_c_sample"
+   ]
+  },
+  {
+   "component_id": "key_v",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "V key",
+   "display_name_th": "ปุ่ม V",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_v",
+    "cap_v",
+    "sense_v",
+    "rgb_v"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_v_emitter",
+    "anchor_v_receiver",
+    "anchor_v_sample"
+   ]
+  },
+  {
+   "component_id": "key_b",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "B key",
+   "display_name_th": "ปุ่ม B",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_b",
+    "cap_b",
+    "sense_b",
+    "rgb_b"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_b_emitter",
+    "anchor_b_receiver",
+    "anchor_b_sample"
+   ]
+  },
+  {
+   "component_id": "key_n",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "N key",
+   "display_name_th": "ปุ่ม N",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_n",
+    "cap_n",
+    "sense_n",
+    "rgb_n"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_n_emitter",
+    "anchor_n_receiver",
+    "anchor_n_sample"
+   ]
+  },
+  {
+   "component_id": "key_m",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "M key",
+   "display_name_th": "ปุ่ม M",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_m",
+    "cap_m",
+    "sense_m",
+    "rgb_m"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_m_emitter",
+    "anchor_m_receiver",
+    "anchor_m_sample"
+   ]
+  },
+  {
+   "component_id": "key_comma",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": ", < key",
+   "display_name_th": "ปุ่ม , <",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_comma",
+    "cap_comma",
+    "sense_comma",
+    "rgb_comma"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_comma_emitter",
+    "anchor_comma_receiver",
+    "anchor_comma_sample"
+   ]
+  },
+  {
+   "component_id": "key_period",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": ". > key",
+   "display_name_th": "ปุ่ม . >",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_period",
+    "cap_period",
+    "sense_period",
+    "rgb_period"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_period_emitter",
+    "anchor_period_receiver",
+    "anchor_period_sample"
+   ]
+  },
+  {
+   "component_id": "key_slash",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "/ ? key",
+   "display_name_th": "ปุ่ม / ?",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_slash",
+    "cap_slash",
+    "sense_slash",
+    "rgb_slash"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_slash_emitter",
+    "anchor_slash_receiver",
+    "anchor_slash_sample"
+   ]
+  },
+  {
+   "component_id": "key_shift_right",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Shift (right) key",
+   "display_name_th": "ปุ่ม Shift (right)",
+   "description_en": "2.75-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 2.75 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_shift_right",
+    "cap_shift_right",
+    "sense_shift_right",
+    "rgb_shift_right"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_shift_right_emitter",
+    "anchor_shift_right_receiver",
+    "anchor_shift_right_sample"
+   ]
+  },
+  {
+   "component_id": "key_ctrl_left",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Ctrl (left) key",
+   "display_name_th": "ปุ่ม Ctrl (left)",
+   "description_en": "1.25-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1.25 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_ctrl_left",
+    "cap_ctrl_left",
+    "sense_ctrl_left",
+    "rgb_ctrl_left"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_ctrl_left_emitter",
+    "anchor_ctrl_left_receiver",
+    "anchor_ctrl_left_sample"
+   ]
+  },
+  {
+   "component_id": "key_win",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Windows key",
+   "display_name_th": "ปุ่ม Windows",
+   "description_en": "1.25-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1.25 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_win",
+    "cap_win",
+    "sense_win",
+    "rgb_win"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_win_emitter",
+    "anchor_win_receiver",
+    "anchor_win_sample"
+   ]
+  },
+  {
+   "component_id": "key_alt_left",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Alt (left) key",
+   "display_name_th": "ปุ่ม Alt (left)",
+   "description_en": "1.25-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1.25 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_alt_left",
+    "cap_alt_left",
+    "sense_alt_left",
+    "rgb_alt_left"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_alt_left_emitter",
+    "anchor_alt_left_receiver",
+    "anchor_alt_left_sample"
+   ]
+  },
+  {
+   "component_id": "key_space",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Space key",
+   "display_name_th": "ปุ่ม Space",
+   "description_en": "6.25-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 6.25 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_space",
+    "cap_space",
+    "sense_space",
+    "rgb_space"
+   ],
+   "animation_ids": [
+    "space_off_center"
+   ],
+   "anchor_ids": [
+    "anchor_space_emitter",
+    "anchor_space_receiver",
+    "anchor_space_sample"
+   ]
+  },
+  {
+   "component_id": "key_alt_right",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Alt (right) key",
+   "display_name_th": "ปุ่ม Alt (right)",
+   "description_en": "1.25-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1.25 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_alt_right",
+    "cap_alt_right",
+    "sense_alt_right",
+    "rgb_alt_right"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_alt_right_emitter",
+    "anchor_alt_right_receiver",
+    "anchor_alt_right_sample"
+   ]
+  },
+  {
+   "component_id": "key_fn",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Fn key",
+   "display_name_th": "ปุ่ม Fn",
+   "description_en": "1.25-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1.25 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_fn",
+    "cap_fn",
+    "sense_fn",
+    "rgb_fn"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_fn_emitter",
+    "anchor_fn_receiver",
+    "anchor_fn_sample"
+   ]
+  },
+  {
+   "component_id": "key_menu",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Menu key",
+   "display_name_th": "ปุ่ม Menu",
+   "description_en": "1.25-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1.25 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_menu",
+    "cap_menu",
+    "sense_menu",
+    "rgb_menu"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_menu_emitter",
+    "anchor_menu_receiver",
+    "anchor_menu_sample"
+   ]
+  },
+  {
+   "component_id": "key_ctrl_right",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Ctrl (right) key",
+   "display_name_th": "ปุ่ม Ctrl (right)",
+   "description_en": "1.25-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1.25 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_ctrl_right",
+    "cap_ctrl_right",
+    "sense_ctrl_right",
+    "rgb_ctrl_right"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_ctrl_right_emitter",
+    "anchor_ctrl_right_receiver",
+    "anchor_ctrl_right_sample"
+   ]
+  },
+  {
+   "component_id": "key_ins",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Ins key",
+   "display_name_th": "ปุ่ม Ins",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_ins",
+    "cap_ins",
+    "sense_ins",
+    "rgb_ins"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_ins_emitter",
+    "anchor_ins_receiver",
+    "anchor_ins_sample"
+   ]
+  },
+  {
+   "component_id": "key_home",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Home key",
+   "display_name_th": "ปุ่ม Home",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_home",
+    "cap_home",
+    "sense_home",
+    "rgb_home"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_home_emitter",
+    "anchor_home_receiver",
+    "anchor_home_sample"
+   ]
+  },
+  {
+   "component_id": "key_pgup",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Pg up key",
+   "display_name_th": "ปุ่ม Pg up",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_pgup",
+    "cap_pgup",
+    "sense_pgup",
+    "rgb_pgup"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_pgup_emitter",
+    "anchor_pgup_receiver",
+    "anchor_pgup_sample"
+   ]
+  },
+  {
+   "component_id": "key_del",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Del key",
+   "display_name_th": "ปุ่ม Del",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_del",
+    "cap_del",
+    "sense_del",
+    "rgb_del"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_del_emitter",
+    "anchor_del_receiver",
+    "anchor_del_sample"
+   ]
+  },
+  {
+   "component_id": "key_end",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "End key",
+   "display_name_th": "ปุ่ม End",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_end",
+    "cap_end",
+    "sense_end",
+    "rgb_end"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_end_emitter",
+    "anchor_end_receiver",
+    "anchor_end_sample"
+   ]
+  },
+  {
+   "component_id": "key_pgdn",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "Pg dn key",
+   "display_name_th": "ปุ่ม Pg dn",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_pgdn",
+    "cap_pgdn",
+    "sense_pgdn",
+    "rgb_pgdn"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_pgdn_emitter",
+    "anchor_pgdn_receiver",
+    "anchor_pgdn_sample"
+   ]
+  },
+  {
+   "component_id": "key_up",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "↑ key",
+   "display_name_th": "ปุ่ม ↑",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_up",
+    "cap_up",
+    "sense_up",
+    "rgb_up"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_up_emitter",
+    "anchor_up_receiver",
+    "anchor_up_sample"
+   ]
+  },
+  {
+   "component_id": "key_left",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "← key",
+   "display_name_th": "ปุ่ม ←",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_left",
+    "cap_left",
+    "sense_left",
+    "rgb_left"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_left_emitter",
+    "anchor_left_receiver",
+    "anchor_left_sample"
+   ]
+  },
+  {
+   "component_id": "key_down",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "↓ key",
+   "display_name_th": "ปุ่ม ↓",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_down",
+    "cap_down",
+    "sense_down",
+    "rgb_down"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_down_emitter",
+    "anchor_down_receiver",
+    "anchor_down_sample"
+   ]
+  },
+  {
+   "component_id": "key_right",
+   "parent_id": "switch_array",
+   "component_group": "keycaps",
+   "display_name_en": "→ key",
+   "display_name_th": "ปุ่ม →",
+   "description_en": "1-unit key with a textured doubleshot PBT cap.",
+   "description_th": "ปุ่มขนาด 1 หน่วย คีย์แคป PBT แบบฉีดสองชั้น ผิวหยาบกันมัน",
+   "material_type": "Doubleshot PBT",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_us_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "nodes": [
+    "key_right",
+    "cap_right",
+    "sense_right",
+    "rgb_right"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_right_emitter",
+    "anchor_right_receiver",
+    "anchor_right_sample"
+   ]
+  }
+ ]
+}

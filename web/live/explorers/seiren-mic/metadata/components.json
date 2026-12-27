@@ -1,0 +1,1370 @@
+{
+ "schema": "comlab.components/1.0.0",
+ "id_version": 1,
+ "groups": {
+  "inlet": [
+   "Pop Filter and Inlet",
+   "แผ่นกรองลมและช่องรับเสียง"
+  ],
+  "capsule": [
+   "Dynamic Capsule and Shock Absorber",
+   "แคปซูลไดนามิกและตัวซับแรงสั่น"
+  ],
+  "body": [
+   "Body, Stand and Pivot",
+   "ตัวไมค์ ขาตั้ง และจุดหมุน"
+  ],
+  "controls": [
+   "Gain, Mute and Chroma Ring",
+   "เกน ปุ่มปิดเสียง และวงแหวนไฟ"
+  ],
+  "ports": [
+   "USB-C, XLR and Headphone Monitoring",
+   "ช่อง USB-C, XLR และหูฟัง"
+  ],
+  "board": [
+   "Audio Electronics",
+   "วงจรเสียง"
+  ],
+  "edu": [
+   "Educational Cutaways",
+   "แบบจำลองเพื่อการเรียนรู้"
+  ],
+  "context": [
+   "Lesson devices",
+   "อุปกรณ์ประกอบบทเรียน"
+  ]
+ },
+ "count": 50,
+ "counts_by_kind": {
+  "assembly": 2,
+  "physical": 22,
+  "edu_board": 10,
+  "section": 7,
+  "overlay": 2,
+  "context": 7
+ },
+ "physical_count_note": "Boards, overlays, the enlarged capsule section and lesson devices are never part of the physical count.",
+ "components": [
+  {
+   "component_id": "mic_root",
+   "parent_id": null,
+   "component_group": "body",
+   "kind": "assembly",
+   "display_name_en": "Complete microphone",
+   "display_name_th": "ไมโครโฟนทั้งตัว",
+   "description_en": "Razer Seiren V3 Pro: a dynamic microphone with a 30 mm cardioid capsule that connects by USB-C or XLR.",
+   "description_th": "Razer Seiren V3 Pro เป็นไมค์ไดนามิก แคปซูล 30 มม. รับเสียงแบบคาร์ดิออยด์ ต่อได้ทั้ง USB-C และ XLR",
+   "material_type": "Assembly",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "razer_product",
+    "basic_tutorials_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "mic_root"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "pop_filter",
+   "parent_id": "mount_pivot",
+   "component_group": "inlet",
+   "kind": "physical",
+   "display_name_en": "Removable pop filter",
+   "display_name_th": "แผ่นกรองลมแบบถอดได้",
+   "description_en": "Foam cover that slides off the grille. It slows bursts of air from sounds such as p and b.",
+   "description_th": "โฟมครอบที่เลื่อนถอดออกจากตะแกรงได้ ช่วยชะลอลมจากเสียงอย่าง พ และ บ",
+   "material_type": "Foam",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_product",
+    "razer_animation",
+    "basic_tutorials_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "pop_filter"
+   ],
+   "animation_ids": [
+    "remove_filter"
+   ],
+   "anchor_ids": [
+    "anchor_voice",
+    "anchor_filter"
+   ]
+  },
+  {
+   "component_id": "grille",
+   "parent_id": "mount_pivot",
+   "component_group": "inlet",
+   "kind": "physical",
+   "display_name_en": "Grille and sound inlet",
+   "display_name_th": "ตะแกรงและช่องรับเสียง",
+   "description_en": "Protects the capsule and lets sound through. The size was measured from photographs; the hole count is approximate.",
+   "description_th": "ปกป้องแคปซูลและให้เสียงผ่าน ขนาดวัดจากภาพถ่าย ส่วนจำนวนรูเป็นค่าประมาณ",
+   "material_type": "Painted metal, steel mesh",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_animation",
+    "basic_tutorials_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "grille"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_inlet"
+   ]
+  },
+  {
+   "component_id": "capsule_dynamic",
+   "parent_id": "mount_pivot",
+   "component_group": "capsule",
+   "kind": "physical",
+   "display_name_en": "30 mm dynamic capsule",
+   "display_name_th": "แคปซูลไดนามิก 30 มม.",
+   "description_en": "Turns sound into a small electrical signal. The 30 mm size and the cardioid pattern are published; the outer shape follows the maker's animation.",
+   "description_th": "เปลี่ยนเสียงเป็นสัญญาณไฟฟ้าเล็ก ๆ ขนาด 30 มม. และรูปแบบคาร์ดิออยด์มีข้อมูลยืนยัน รูปทรงภายนอกอ้างอิงแอนิเมชันของผู้ผลิต",
+   "material_type": "Metal, membrane",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_product",
+    "razer_animation"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "capsule_dynamic"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_diaphragm",
+    "anchor_coil",
+    "anchor_magnet",
+    "anchor_capsule_signal"
+   ]
+  },
+  {
+   "component_id": "shock_absorber",
+   "parent_id": "mount_pivot",
+   "component_group": "capsule",
+   "kind": "physical",
+   "display_name_en": "Internal shock absorber",
+   "display_name_th": "ตัวซับแรงสั่นภายใน",
+   "description_en": "Soft ring between the capsule and its holder. It reduces vibration that travels through the desk and stand.",
+   "description_th": "วงแหวนนิ่มคั่นระหว่างแคปซูลกับฐานยึด ช่วยลดแรงสั่นที่ส่งมาทางโต๊ะและขาตั้ง",
+   "material_type": "Rubber-like polymer",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_product",
+    "razer_animation"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "shock_absorber"
+   ],
+   "animation_ids": [
+    "desk_tap"
+   ],
+   "anchor_ids": [
+    "anchor_isolator"
+   ]
+  },
+  {
+   "component_id": "capsule_holder",
+   "parent_id": "mount_pivot",
+   "component_group": "capsule",
+   "kind": "physical",
+   "display_name_en": "Capsule holder",
+   "display_name_th": "ฐานยึดแคปซูล",
+   "description_en": "Tube that carries the capsule and absorber inside the grille.",
+   "description_th": "ท่อที่รองรับแคปซูลและตัวซับแรงสั่นภายในตะแกรง",
+   "material_type": "Metal",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_animation"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "capsule_holder"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "mic_body",
+   "parent_id": "mount_pivot",
+   "component_group": "body",
+   "kind": "physical",
+   "display_name_en": "One-piece body",
+   "display_name_th": "ตัวเครื่องชิ้นเดียว",
+   "description_en": "Razer describes a zinc unibody. In this model the parts leave through its two open ends; the body is never split.",
+   "description_th": "Razer ระบุว่าเป็นตัวเครื่องสังกะสีชิ้นเดียว โมเดลนี้จึงถอดชิ้นส่วนออกทางปลายสองด้านโดยไม่ผ่าตัวเครื่อง",
+   "material_type": "Zinc alloy, painted",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_product",
+    "razer_animation",
+    "basic_tutorials_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "mic_body"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "logo_engraving",
+   "parent_id": "mic_body",
+   "component_group": "body",
+   "kind": "physical",
+   "display_name_en": "RAZER lettering",
+   "display_name_th": "ตัวอักษร RAZER",
+   "description_en": "Lettering on the side of the body. The strokes were redrawn from photographs.",
+   "description_th": "ตัวอักษรด้านข้างตัวเครื่อง วาดเส้นใหม่จากภาพถ่าย",
+   "material_type": "Surface mark",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_product",
+    "basic_tutorials_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "logo_engraving"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "mount_pivot",
+   "parent_id": "presentation_root",
+   "component_group": "body",
+   "kind": "assembly",
+   "display_name_en": "Tilting microphone unit",
+   "display_name_th": "ชุดไมค์ส่วนที่ก้มเงยได้",
+   "description_en": "Everything that turns on the clamp knob axis. Razer does not publish the tilt range.",
+   "description_th": "ทุกชิ้นที่หมุนไปพร้อมกันรอบแกนของลูกบิด ผู้ผลิตไม่ได้ระบุช่วงมุมที่หมุนได้",
+   "material_type": "Assembly",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_product",
+    "basic_tutorials_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "mount_pivot"
+   ],
+   "animation_ids": [
+    "tilt_mic"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "mount_arm",
+   "parent_id": "presentation_root",
+   "component_group": "body",
+   "kind": "physical",
+   "display_name_en": "Mount arm",
+   "display_name_th": "แขนยึด",
+   "description_en": "Bent arm between the clamp and the stand.",
+   "description_th": "แขนดัดโค้งที่เชื่อมจุดยึดกับขาตั้ง",
+   "material_type": "Metal, painted",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_animation",
+    "basic_tutorials_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "mount_arm"
+   ],
+   "animation_ids": [
+    "desk_tap"
+   ],
+   "anchor_ids": [
+    "anchor_mount"
+   ]
+  },
+  {
+   "component_id": "clamp_knob",
+   "parent_id": "presentation_root",
+   "component_group": "body",
+   "kind": "physical",
+   "display_name_en": "Clamp knob",
+   "display_name_th": "ลูกบิดล็อกมุม",
+   "description_en": "Loosen it to tilt the microphone, then tighten it to hold the angle.",
+   "description_th": "คลายเพื่อก้มเงยไมค์ แล้วขันให้แน่นเพื่อล็อกมุม",
+   "material_type": "Metal, knurled",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_animation",
+    "basic_tutorials_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "clamp_knob"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "pivot_washer",
+   "parent_id": "presentation_root",
+   "component_group": "body",
+   "kind": "physical",
+   "display_name_en": "Pivot washers",
+   "display_name_th": "แหวนรองจุดหมุน",
+   "description_en": "Stepped spacer between the body and the arm.",
+   "description_th": "แหวนรองระหว่างตัวไมค์กับแขน",
+   "material_type": "Polymer",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_animation",
+    "basic_tutorials_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "pivot_washer"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "stand_base",
+   "parent_id": "presentation_root",
+   "component_group": "body",
+   "kind": "physical",
+   "display_name_en": "Desk base",
+   "display_name_th": "ฐานตั้งโต๊ะ",
+   "description_en": "Round weighted-looking base, about 117 mm across in photographs.",
+   "description_th": "ฐานกลมสำหรับตั้งโต๊ะ วัดจากภาพถ่ายได้กว้างประมาณ 117 มม.",
+   "material_type": "Metal, painted",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "basic_tutorials_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "stand_base"
+   ],
+   "animation_ids": [
+    "desk_tap"
+   ],
+   "anchor_ids": [
+    "anchor_desk"
+   ]
+  },
+  {
+   "component_id": "base_foot",
+   "parent_id": "stand_base",
+   "component_group": "body",
+   "kind": "physical",
+   "display_name_en": "Underside pad",
+   "display_name_th": "แผ่นรองใต้ฐาน",
+   "description_en": "Soft pad under the base. No photograph of the underside was available, so its shape is assumed.",
+   "description_th": "แผ่นนิ่มใต้ฐาน ไม่มีภาพถ่ายใต้ฐาน รูปทรงจึงเป็นค่าสมมติ",
+   "material_type": "Rubber",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "basic_tutorials_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "base_foot"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "base_stud",
+   "parent_id": "stand_base",
+   "component_group": "body",
+   "kind": "physical",
+   "display_name_en": "Threaded stud",
+   "display_name_th": "เกลียวยึดขาตั้ง",
+   "description_en": "Screw thread that joins base and arm. A reviewer reports a 5/8-inch, 27-thread mount with an adapter.",
+   "description_th": "เกลียวที่ยึดฐานกับแขน ผู้รีวิวรายงานว่าเป็นเกลียว 5/8 นิ้ว 27 เกลียว พร้อมตัวแปลง",
+   "material_type": "Steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "basic_tutorials_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "base_stud"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "lock_ring",
+   "parent_id": "presentation_root",
+   "component_group": "body",
+   "kind": "physical",
+   "display_name_en": "Lock ring",
+   "display_name_th": "แหวนล็อก",
+   "description_en": "Tightens the arm on the stand thread.",
+   "description_th": "ขันเพื่อล็อกแขนไว้กับเกลียวขาตั้ง",
+   "material_type": "Metal, knurled",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "basic_tutorials_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "lock_ring"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "gain_dial",
+   "parent_id": "rear_plate",
+   "component_group": "controls",
+   "kind": "physical",
+   "display_name_en": "Gain dial",
+   "display_name_th": "ลูกล้อปรับเกน",
+   "description_en": "Small textured wheel in a slot on the end plate, below the mute control. It sets the input level over USB.",
+   "description_th": "ลูกล้อผิวขรุขระในร่องที่แผ่นท้าย ใต้ปุ่มปิดเสียง ใช้ปรับระดับสัญญาณเข้าเมื่อต่อ USB",
+   "material_type": "Polymer",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_product",
+    "basic_tutorials_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "gain_dial"
+   ],
+   "animation_ids": [
+    "adjust_gain"
+   ],
+   "anchor_ids": [
+    "anchor_gain"
+   ]
+  },
+  {
+   "component_id": "mute_control",
+   "parent_id": "mic_body",
+   "component_group": "controls",
+   "kind": "physical",
+   "display_name_en": "Tap-to-mute control",
+   "display_name_th": "ปุ่มแตะเพื่อปิดเสียง",
+   "description_en": "Touch area on the front. Razer lists tap-to-mute; a reviewer reports that it works over USB only.",
+   "description_th": "พื้นที่แตะด้านหน้า Razer ระบุว่าแตะเพื่อปิดเสียงได้ ผู้รีวิวรายงานว่าใช้ได้เฉพาะเมื่อต่อ USB",
+   "material_type": "Painted metal, light guide",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_product",
+    "basic_tutorials_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "mute_control"
+   ],
+   "animation_ids": [
+    "tap_mute"
+   ],
+   "anchor_ids": [
+    "anchor_mute"
+   ]
+  },
+  {
+   "component_id": "chroma_ring",
+   "parent_id": "mount_pivot",
+   "component_group": "controls",
+   "kind": "physical",
+   "display_name_en": "Chroma light ring",
+   "display_name_th": "วงแหวนไฟ Chroma",
+   "description_en": "Shows status with light. A reviewer counted 12 zones and saw red when muted. Other colours in this model are examples.",
+   "description_th": "แสดงสถานะด้วยไฟ ผู้รีวิวนับได้ 12 โซนและพบว่าเป็นสีแดงเมื่อปิดเสียง สีอื่นในโมเดลเป็นตัวอย่าง",
+   "material_type": "Light diffuser",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_product",
+    "razer_animation",
+    "basic_tutorials_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "chroma_ring"
+   ],
+   "animation_ids": [
+    "adjust_gain",
+    "tap_mute"
+   ],
+   "anchor_ids": [
+    "anchor_ring"
+   ]
+  },
+  {
+   "component_id": "rear_plate",
+   "parent_id": "mount_pivot",
+   "component_group": "ports",
+   "kind": "physical",
+   "display_name_en": "End plate",
+   "display_name_th": "แผ่นท้าย",
+   "description_en": "Holds the gain wheel and the three connectors.",
+   "description_th": "แผ่นที่รวมลูกล้อปรับเกนและช่องต่อทั้งสาม",
+   "material_type": "Painted metal",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "basic_tutorials_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "rear_plate"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "rear_ring",
+   "parent_id": "rear_plate",
+   "component_group": "ports",
+   "kind": "physical",
+   "display_name_en": "Ribbed end ring",
+   "display_name_th": "วงแหวนลายที่ปลาย",
+   "description_en": "Ribbed ring around the end plate.",
+   "description_th": "วงแหวนผิวลายรอบแผ่นท้าย",
+   "material_type": "Metal, knurled",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_animation",
+    "basic_tutorials_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "rear_ring"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "usb_c",
+   "parent_id": "rear_plate",
+   "component_group": "ports",
+   "kind": "physical",
+   "display_name_en": "USB-C port",
+   "display_name_th": "ช่อง USB-C",
+   "description_en": "Carries digital audio to the computer and power to the microphone.",
+   "description_th": "ส่งเสียงดิจิทัลไปคอมพิวเตอร์และรับไฟเลี้ยงไมค์",
+   "material_type": "Metal, polymer",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_product",
+    "basic_tutorials_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "usb_c"
+   ],
+   "animation_ids": [
+    "connect_usb"
+   ],
+   "anchor_ids": [
+    "anchor_host",
+    "anchor_usb_port"
+   ]
+  },
+  {
+   "component_id": "xlr_out",
+   "parent_id": "rear_plate",
+   "component_group": "ports",
+   "kind": "physical",
+   "display_name_en": "XLR output",
+   "display_name_th": "ช่อง XLR",
+   "description_en": "Sends an analog signal to an external audio interface or mixer. Pin functions are not labelled here.",
+   "description_th": "ส่งสัญญาณแอนะล็อกไปออดิโออินเทอร์เฟซหรือมิกเซอร์ โมเดลไม่ได้ระบุหน้าที่ของแต่ละขา",
+   "material_type": "Metal, polymer",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_product",
+    "basic_tutorials_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "xlr_out"
+   ],
+   "animation_ids": [
+    "connect_xlr"
+   ],
+   "anchor_ids": [
+    "anchor_xlr_out",
+    "anchor_external_interface"
+   ]
+  },
+  {
+   "component_id": "headphones_out",
+   "parent_id": "rear_plate",
+   "component_group": "ports",
+   "kind": "physical",
+   "display_name_en": "3.5 mm headphone port",
+   "display_name_th": "ช่องหูฟัง 3.5 มม.",
+   "description_en": "For listening to the microphone while it is connected by USB.",
+   "description_th": "ใช้ฟังเสียงจากไมค์ระหว่างต่อ USB",
+   "material_type": "Metal, polymer",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "razer_product",
+    "basic_tutorials_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "headphones_out"
+   ],
+   "animation_ids": [
+    "connect_headphones"
+   ],
+   "anchor_ids": [
+    "anchor_headphone_jack"
+   ]
+  },
+  {
+   "component_id": "edu_audio_electronics",
+   "parent_id": "mount_pivot",
+   "component_group": "board",
+   "kind": "edu_board",
+   "display_name_en": "Audio board",
+   "display_name_th": "แผงวงจรเสียง",
+   "description_en": "Teaching board with functional blocks. No photograph of the real circuit was found.",
+   "description_th": "แผงจำลองที่แบ่งตามหน้าที่ ยังไม่พบภาพถ่ายวงจรจริง",
+   "material_type": "Circuit board",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "edu_audio_electronics"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_input_stage",
+   "parent_id": "edu_audio_electronics",
+   "component_group": "board",
+   "kind": "edu_board",
+   "display_name_en": "Input stage",
+   "display_name_th": "ภาครับสัญญาณ",
+   "description_en": "Raises the small capsule signal.",
+   "description_th": "ขยายสัญญาณเล็ก ๆ จากแคปซูล",
+   "material_type": "Chip and parts",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "edu_input_stage"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_input_stage"
+   ]
+  },
+  {
+   "component_id": "edu_adc",
+   "parent_id": "edu_audio_electronics",
+   "component_group": "board",
+   "kind": "edu_board",
+   "display_name_en": "Analog-to-digital converter",
+   "display_name_th": "ตัวแปลงแอนะล็อกเป็นดิจิทัล",
+   "description_en": "Turns the changing voltage into numbers.",
+   "description_th": "เปลี่ยนแรงดันที่ขึ้นลงให้เป็นตัวเลข",
+   "material_type": "Chip",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "edu_adc"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_adc"
+   ]
+  },
+  {
+   "component_id": "edu_dsp",
+   "parent_id": "edu_audio_electronics",
+   "component_group": "board",
+   "kind": "edu_board",
+   "display_name_en": "Digital processing",
+   "display_name_th": "ตัวประมวลผลเสียงดิจิทัล",
+   "description_en": "Razer lists onboard processing such as a compressor and limiter. The chip and its place are not known.",
+   "description_th": "Razer ระบุว่ามีการประมวลผลในตัว เช่น คอมเพรสเซอร์และลิมิตเตอร์ แต่ไม่ทราบรุ่นและตำแหน่งของชิป",
+   "material_type": "Chip",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "razer_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "edu_dsp"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_dsp"
+   ]
+  },
+  {
+   "component_id": "edu_usb_audio",
+   "parent_id": "edu_audio_electronics",
+   "component_group": "board",
+   "kind": "edu_board",
+   "display_name_en": "USB audio",
+   "display_name_th": "ภาคเสียง USB",
+   "description_en": "Sends the audio data to the computer.",
+   "description_th": "ส่งข้อมูลเสียงไปยังคอมพิวเตอร์",
+   "material_type": "Chip",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "edu_usb_audio"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_usb_audio"
+   ]
+  },
+  {
+   "component_id": "edu_monitor_amp",
+   "parent_id": "edu_audio_electronics",
+   "component_group": "board",
+   "kind": "edu_board",
+   "display_name_en": "Headphone amplifier",
+   "display_name_th": "ภาคขยายหูฟัง",
+   "description_en": "Drives the headphone port.",
+   "description_th": "ขยายสัญญาณไปยังช่องหูฟัง",
+   "material_type": "Chip and parts",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "edu_monitor_amp"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_monitor"
+   ]
+  },
+  {
+   "component_id": "edu_power",
+   "parent_id": "edu_audio_electronics",
+   "component_group": "board",
+   "kind": "edu_board",
+   "display_name_en": "USB power",
+   "display_name_th": "ภาคจ่ายไฟจาก USB",
+   "description_en": "Takes power from USB for the digital parts and the light ring.",
+   "description_th": "รับไฟจาก USB ไปเลี้ยงวงจรดิจิทัลและวงแหวนไฟ",
+   "material_type": "Parts",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "edu_power"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_usb_power"
+   ]
+  },
+  {
+   "component_id": "edu_ring_driver",
+   "parent_id": "edu_audio_electronics",
+   "component_group": "board",
+   "kind": "edu_board",
+   "display_name_en": "Ring light control",
+   "display_name_th": "ตัวควบคุมวงแหวนไฟ",
+   "description_en": "Controls the lights in the ring.",
+   "description_th": "ควบคุมไฟในวงแหวน",
+   "material_type": "Chip",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "edu_ring_driver"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_ring_driver"
+   ]
+  },
+  {
+   "component_id": "edu_ring_led_board",
+   "parent_id": "mount_pivot",
+   "component_group": "board",
+   "kind": "edu_board",
+   "display_name_en": "Light board",
+   "display_name_th": "แผงไฟวงแหวน",
+   "description_en": "Twelve lights behind the ring. The number of zones is reported by a reviewer; the board shape is assumed.",
+   "description_th": "ไฟ 12 จุดหลังวงแหวน จำนวนโซนมาจากผู้รีวิว ส่วนรูปทรงแผงเป็นค่าสมมติ",
+   "material_type": "Circuit board, LEDs",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "basic_tutorials_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "edu_ring_led_board"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_io_board",
+   "parent_id": "mount_pivot",
+   "component_group": "board",
+   "kind": "edu_board",
+   "display_name_en": "Connector board",
+   "display_name_th": "แผงช่องต่อ",
+   "description_en": "Carries the connectors behind the end plate.",
+   "description_th": "แผงที่ยึดช่องต่อไว้หลังแผ่นท้าย",
+   "material_type": "Circuit board",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "edu_io_board"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_diaphragm",
+   "parent_id": "transducer_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Diaphragm",
+   "display_name_th": "ไดอะแฟรม",
+   "description_en": "Thin sheet that moves with changes in air pressure.",
+   "description_th": "แผ่นบางที่ขยับตามความดันอากาศที่เปลี่ยน",
+   "material_type": "Thin membrane",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "transducer.glb",
+   "nodes": [
+    "edu_diaphragm"
+   ],
+   "animation_ids": [
+    "inspect_capsule"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_coil",
+   "parent_id": "transducer_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Moving coil",
+   "display_name_th": "ขดลวดเคลื่อนที่",
+   "description_en": "Coil fixed to the diaphragm. Its movement in the magnetic gap induces a voltage.",
+   "description_th": "ขดลวดที่ติดกับไดอะแฟรม เมื่อขยับในช่องแม่เหล็กจะเกิดแรงดันไฟฟ้า",
+   "material_type": "Copper wire",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "transducer.glb",
+   "nodes": [
+    "edu_coil"
+   ],
+   "animation_ids": [
+    "inspect_capsule"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_magnet",
+   "parent_id": "transducer_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Fixed magnet",
+   "display_name_th": "แม่เหล็กถาวร",
+   "description_en": "Stays still and supplies the magnetic field.",
+   "description_th": "อยู่กับที่และสร้างสนามแม่เหล็ก",
+   "material_type": "Permanent magnet",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "transducer.glb",
+   "nodes": [
+    "edu_magnet"
+   ],
+   "animation_ids": [
+    "inspect_capsule"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_pole_piece",
+   "parent_id": "transducer_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Iron pole pieces",
+   "display_name_th": "แกนเหล็กนำสนามแม่เหล็ก",
+   "description_en": "Guide the field to the narrow ring gap around the coil.",
+   "description_th": "นำสนามแม่เหล็กไปยังช่องแคบรอบขดลวด",
+   "material_type": "Iron",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "transducer.glb",
+   "nodes": [
+    "edu_pole_piece"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_surround",
+   "parent_id": "transducer_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Flexible surround",
+   "display_name_th": "ขอบยืดหยุ่น",
+   "description_en": "Lets the diaphragm move while its outer edge stays fixed.",
+   "description_th": "ให้ไดอะแฟรมขยับได้ขณะที่ขอบนอกอยู่กับที่",
+   "material_type": "Flexible membrane",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "transducer.glb",
+   "nodes": [
+    "edu_surround"
+   ],
+   "animation_ids": [
+    "inspect_capsule"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_support",
+   "parent_id": "transducer_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Support ring",
+   "display_name_th": "วงรองรับ",
+   "description_en": "Holds the outer edge and the magnet system.",
+   "description_th": "ยึดขอบนอกและชุดแม่เหล็ก",
+   "material_type": "Support ring",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "transducer.glb",
+   "nodes": [
+    "edu_support"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_leads",
+   "parent_id": "transducer_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Signal wires",
+   "display_name_th": "สายสัญญาณ",
+   "description_en": "Carry the induced signal away from the coil.",
+   "description_th": "นำสัญญาณที่เกิดขึ้นออกจากขดลวด",
+   "material_type": "Wire",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "transducer.glb",
+   "nodes": [
+    "edu_leads"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_pickup_axis",
+   "parent_id": "mount_pivot",
+   "component_group": "edu",
+   "kind": "overlay",
+   "display_name_en": "Pickup axis",
+   "display_name_th": "แกนรับเสียง",
+   "description_en": "Direction from which the microphone hears best: straight out of the top end.",
+   "description_th": "ทิศที่ไมค์รับเสียงได้ดีที่สุด คือพุ่งตรงออกจากปลายด้านบน",
+   "material_type": "Teaching overlay",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "razer_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "edu_pickup_axis"
+   ],
+   "animation_ids": [
+    "place_source"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_cardioid",
+   "parent_id": "mount_pivot",
+   "component_group": "edu",
+   "kind": "overlay",
+   "display_name_en": "Cardioid pattern",
+   "display_name_th": "รูปแบบรับเสียงคาร์ดิออยด์",
+   "description_en": "Ideal heart-shaped pattern: full at the front, half at the side, zero at the rear. A real microphone changes with frequency.",
+   "description_th": "รูปหัวใจในอุดมคติ ด้านหน้ารับเต็ม ด้านข้างครึ่งหนึ่ง ด้านหลังเป็นศูนย์ ไมค์จริงเปลี่ยนไปตามความถี่",
+   "material_type": "Teaching overlay",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "razer_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "mic_web_*.glb",
+   "nodes": [
+    "edu_cardioid"
+   ],
+   "animation_ids": [
+    "place_source"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_voice",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Virtual voice",
+   "display_name_th": "แหล่งเสียงจำลอง",
+   "description_en": "Marks where the mouth would be. No sound is recorded.",
+   "description_th": "จุดแทนตำแหน่งปากผู้พูด หน้านี้ไม่ได้บันทึกเสียง",
+   "material_type": "Marker",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "context.glb",
+   "nodes": [
+    "context_voice"
+   ],
+   "animation_ids": [
+    "place_source"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_usb_plug",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "USB-C plug",
+   "display_name_th": "หัวสาย USB-C",
+   "description_en": "Plug for a direct computer connection.",
+   "description_th": "หัวสายสำหรับต่อเข้าคอมพิวเตอร์โดยตรง",
+   "material_type": "Metal, polymer",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "context.glb",
+   "nodes": [
+    "context_usb_plug"
+   ],
+   "animation_ids": [
+    "connect_usb"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_xlr_plug",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "XLR plug",
+   "display_name_th": "หัวสาย XLR",
+   "description_en": "Plug for an analog connection to an audio interface.",
+   "description_th": "หัวสายแอนะล็อกสำหรับต่อเข้าออดิโออินเทอร์เฟซ",
+   "material_type": "Metal, polymer",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "context.glb",
+   "nodes": [
+    "context_xlr_plug"
+   ],
+   "animation_ids": [
+    "connect_xlr"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_headphone_plug",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "3.5 mm plug",
+   "display_name_th": "หัวแจ็ก 3.5 มม.",
+   "description_en": "Plug of the headphones.",
+   "description_th": "หัวแจ็กของหูฟัง",
+   "material_type": "Metal, polymer",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "context.glb",
+   "nodes": [
+    "context_headphone_plug"
+   ],
+   "animation_ids": [
+    "connect_headphones"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_computer",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Computer",
+   "display_name_th": "คอมพิวเตอร์",
+   "description_en": "Generic laptop. Not part of the microphone.",
+   "description_th": "แล็ปท็อปทั่วไป ไม่ใช่ส่วนของไมโครโฟน",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "context.glb",
+   "nodes": [
+    "context_computer"
+   ],
+   "animation_ids": [
+    "connect_usb"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_audio_interface",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Audio interface",
+   "display_name_th": "ออดิโออินเทอร์เฟซ",
+   "description_en": "Generic interface that amplifies and converts an XLR signal.",
+   "description_th": "อินเทอร์เฟซทั่วไปที่ขยายและแปลงสัญญาณจาก XLR",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "context.glb",
+   "nodes": [
+    "context_audio_interface"
+   ],
+   "animation_ids": [
+    "connect_xlr"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_headphones",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Headphones",
+   "display_name_th": "หูฟัง",
+   "description_en": "Generic headphones for monitoring.",
+   "description_th": "หูฟังทั่วไปสำหรับฟังเสียงตัวเอง",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "context.glb",
+   "nodes": [
+    "context_headphones"
+   ],
+   "animation_ids": [
+    "connect_headphones"
+   ],
+   "anchor_ids": []
+  }
+ ]
+}

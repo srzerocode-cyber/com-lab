@@ -3,7 +3,7 @@
 // ไม่แปลงเป็น HTML ตรง จึงใส่สคริปต์แฝงไม่ได้
 import { lazy, Suspense } from 'react';
 import { Box, ChevronDown, Lightbulb } from 'lucide-react';
-import MouseExplorer from '@/components/learning/MouseExplorer';
+import ExplorerCard from '@/components/learning/ExplorerCard';
 import TypingFlow from '@/components/learning/TypingFlow';
 import { PageLoading } from '@/components/ui/States';
 
@@ -100,14 +100,34 @@ function Block({ block, showPlaceholders }) {
       </Suspense>
     );
   }
-  if (type === 'model' && text.trim() === 'แป้นพิมพ์และเมาส์') return <MouseExplorer />;
-  // ตำแหน่งที่ทีมพัฒนายังไม่ได้ใส่โมเดล เห็นเฉพาะครู
+  if (type === 'model' && text.trim() === 'แป้นพิมพ์และเมาส์') {
+    return (
+      <>
+        <ExplorerCard device="mouse" />
+        <ExplorerCard device="keyboard" />
+      </>
+    );
+  }
+  if (type === 'model' && text.trim() === 'ชั้นจอ LCD และไฟส่องหลัง') {
+    return <ExplorerCard device="monitor" />;
+  }
+  if (type === 'model' && text.trim() === 'หน่วยประมวลผลกลาง') {
+    return <ExplorerCard device="cpu" />;
+  }
   if (type === 'model') {
-    return showPlaceholders ? (
-      <p className="model-slot">
-        <Box size={18} aria-hidden /> <strong>{text}</strong> <small>พื้นที่สำหรับโมเดล 3D</small>
-      </p>
-    ) : null;
+    // ไมโครโฟนอยู่ท้ายหัวข้อเดียวกับกล้อง เพราะย่อหน้าก่อนหน้าพูดถึงทั้งสองอย่าง
+    const mic = text.trim() === 'เลนส์และเซนเซอร์กล้อง' && <ExplorerCard device="mic" />;
+    return (
+      <>
+        {/* ตำแหน่งที่ทีมพัฒนายังไม่ได้ใส่โมเดล เห็นเฉพาะครู */}
+        {showPlaceholders && (
+          <p className="model-slot">
+            <Box size={18} aria-hidden /> <strong>{text}</strong> <small>พื้นที่สำหรับโมเดล 3D</small>
+          </p>
+        )}
+        {mic}
+      </>
+    );
   }
   return <p>{inline(text)}</p>;
 }

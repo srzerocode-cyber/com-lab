@@ -1,0 +1,457 @@
+{
+ "schema": "comlab.anchors/1.0.0",
+ "count": 25,
+ "notice": "Logical anchors for teaching. None corresponds to a verified pin, voltage or signal.",
+ "anchors": [
+  {
+   "anchor_id": "anchor_voice",
+   "component_id": "pop_filter",
+   "parent_node": "mount_pivot__pivot",
+   "local_position": [
+    0,
+    0,
+    202.45
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Free-air point in front of the sound inlet",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_filter",
+   "component_id": "pop_filter",
+   "parent_node": "pop_filter__pivot",
+   "local_position": [
+    0,
+    0,
+    127.45
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Front face of the pop filter",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_inlet",
+   "component_id": "grille",
+   "parent_node": "grille__pivot",
+   "local_position": [
+    0,
+    0,
+    110.55
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Sound inlet in the grille cap",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_diaphragm",
+   "component_id": "capsule_dynamic",
+   "parent_node": "capsule_dynamic__pivot",
+   "local_position": [
+    0,
+    0,
+    17
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Diaphragm side of the capsule (position inside the capsule is conceptual)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_coil",
+   "component_id": "capsule_dynamic",
+   "parent_node": "capsule_dynamic__pivot",
+   "local_position": [
+    4,
+    0,
+    13
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Moving coil (concept)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_magnet",
+   "component_id": "capsule_dynamic",
+   "parent_node": "capsule_dynamic__pivot",
+   "local_position": [
+    0,
+    0,
+    10
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Stationary magnet (concept)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_capsule_signal",
+   "component_id": "capsule_dynamic",
+   "parent_node": "capsule_dynamic__pivot",
+   "local_position": [
+    0,
+    0,
+    -2
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Capsule signal leaves here (concept)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_input_stage",
+   "component_id": "edu_input_stage",
+   "parent_node": "edu_input_stage__pivot",
+   "local_position": [
+    2.4,
+    0,
+    0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Input conditioning (functional group, board position not evidenced)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_adc",
+   "component_id": "edu_adc",
+   "parent_node": "edu_adc__pivot",
+   "local_position": [
+    2.4,
+    0,
+    0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Analog-to-digital conversion (functional group, board position not evidenced)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_dsp",
+   "component_id": "edu_dsp",
+   "parent_node": "edu_dsp__pivot",
+   "local_position": [
+    2.4,
+    0,
+    0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Digital processing (functional group, board position not evidenced)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_usb_audio",
+   "component_id": "edu_usb_audio",
+   "parent_node": "edu_usb_audio__pivot",
+   "local_position": [
+    2.4,
+    0,
+    0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "USB audio (functional group, board position not evidenced)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_monitor",
+   "component_id": "edu_monitor_amp",
+   "parent_node": "edu_monitor_amp__pivot",
+   "local_position": [
+    2.4,
+    0,
+    0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Headphone monitoring branch (functional group, board position not evidenced)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_usb_power",
+   "component_id": "edu_power",
+   "parent_node": "edu_power__pivot",
+   "local_position": [
+    2.4,
+    0,
+    0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Power taken from USB (functional group, board position not evidenced)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_ring_driver",
+   "component_id": "edu_ring_driver",
+   "parent_node": "edu_ring_driver__pivot",
+   "local_position": [
+    2.4,
+    0,
+    0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Ring light control (functional group, board position not evidenced)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_host",
+   "component_id": "usb_c",
+   "parent_node": "usb_c__pivot",
+   "local_position": [
+    0,
+    0,
+    -70
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Towards the computer, outside the microphone",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_usb_port",
+   "component_id": "usb_c",
+   "parent_node": "usb_c__pivot",
+   "local_position": [
+    0,
+    0,
+    0.4
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "USB-C opening",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_xlr_out",
+   "component_id": "xlr_out",
+   "parent_node": "xlr_out__pivot",
+   "local_position": [
+    0,
+    0,
+    1.5
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "XLR analog output. Individual pins are not identified",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_external_interface",
+   "component_id": "xlr_out",
+   "parent_node": "xlr_out__pivot",
+   "local_position": [
+    0,
+    0,
+    -110
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Towards an external audio interface",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_headphone_jack",
+   "component_id": "headphones_out",
+   "parent_node": "headphones_out__pivot",
+   "local_position": [
+    0,
+    0,
+    0.2
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "3.5 mm monitoring output",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_gain",
+   "component_id": "gain_dial",
+   "parent_node": "gain_dial__pivot",
+   "local_position": [
+    0,
+    0,
+    -8.6
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Visible rim of the gain wheel",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_mute",
+   "component_id": "mute_control",
+   "parent_node": "mute_control__pivot",
+   "local_position": [
+    0,
+    -30.0,
+    -0.4
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Capacitive mute control",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_ring",
+   "component_id": "chroma_ring",
+   "parent_node": "chroma_ring__pivot",
+   "local_position": [
+    0,
+    -30.0,
+    33.05
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Status ring",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_desk",
+   "component_id": "stand_base",
+   "parent_node": "stand_base__pivot",
+   "local_position": [
+    0,
+    -35.25,
+    0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Desk contact plane",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_mount",
+   "component_id": "mount_arm",
+   "parent_node": "mount_arm__pivot",
+   "local_position": [
+    -35.4,
+    0,
+    -20
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Vibration path through the arm",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_isolator",
+   "component_id": "shock_absorber",
+   "parent_node": "shock_absorber__pivot",
+   "local_position": [
+    0,
+    -14.7,
+    59.5
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Elastic element between holder and capsule",
+   "reference_status": "RECONSTRUCTED"
+  }
+ ]
+}

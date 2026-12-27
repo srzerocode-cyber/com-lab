@@ -1,0 +1,950 @@
+{
+ "locale": "en",
+ "ui": {
+  "app": "Interactive Hardware Explorer",
+  "category": "Computer input devices",
+  "back": "Back to lesson",
+  "autorotate": "Auto rotate",
+  "resetcam": "Reset camera",
+  "fullscreen": "Full screen",
+  "components": "Components",
+  "details": "Details",
+  "search": "Search components",
+  "noresult": "No matching component",
+  "assemble": "Assemble",
+  "explode": "Explode",
+  "distance": "Separation",
+  "play": "Play",
+  "pause": "Pause",
+  "replay": "Replay",
+  "speed": "Speed",
+  "floating": "Floating",
+  "off": "Off",
+  "subtle": "Subtle",
+  "normal": "Normal",
+  "cinematic": "Cinematic",
+  "xray": "X-ray",
+  "transparent": "Clear case",
+  "cutaway": "Cutaway",
+  "isolate": "Isolate",
+  "hide": "Hide",
+  "showall": "Show all",
+  "reset": "Reset all",
+  "tab_view": "View",
+  "tab_mech": "Key mechanics",
+  "tab_signal": "Signals",
+  "key": "Key",
+  "depth": "Key depth",
+  "marker": "Actuation point",
+  "press": "Press",
+  "hold": "Hold",
+  "release": "Release",
+  "slow": "Slow replay",
+  "space_c": "Space centre",
+  "space_e": "Space edge",
+  "pair": "A + D",
+  "dial": "Dial",
+  "media": "Media button",
+  "cut_switch": "Switch cutaway",
+  "rgb": "RGB light",
+  "reached": "Actuation point reached",
+  "notreached": "Actuation point not reached",
+  "camera": "Camera",
+  "light": "Lighting",
+  "soon": "Not available yet",
+  "soon_note": "Signal simulation comes in a later stage. The model already carries the anchors for it.",
+  "optical": "Optical sensing",
+  "rapid": "Rapid Trigger",
+  "power": "Power flow",
+  "signal": "Signal flow",
+  "report": "USB report timeline",
+  "sequence": "Full operating sequence",
+  "category_l": "Category",
+  "function_l": "Function",
+  "principle_l": "How it works",
+  "relation_l": "Works with",
+  "material_l": "Material",
+  "evidence_l": "Evidence",
+  "VERIFIED": "Verified",
+  "RECONSTRUCTED": "Reconstructed from photos",
+  "EDUCATIONAL_APPROXIMATION": "Educational approximation",
+  "UNKNOWN": "Unknown",
+  "pick": "Choose a component from the list or tap the model",
+  "intro_t": "Analog optical keyboard",
+  "intro": "This keyboard uses light to measure how far each key is pressed, so you can choose the depth at which a key responds.",
+  "tryit": "Try it",
+  "try1": "Press W down 1 mm, then move the actuation point from 0.5 to 2 mm. Watch when the key reaches it.",
+  "loading": "Loading model",
+  "error": "The model could not be loaded",
+  "retry": "Try again",
+  "need_asm": "Assemble the keyboard to press keys, or open the switch cutaway",
+  "macro_note": "This section shows the principle. Some internal details are modelled for teaching.",
+  "close_macro": "Back to the keyboard",
+  "intro_play": "Product reveal",
+  "skip": "Skip",
+  "keys84": "All 84 keys",
+  "quality": "Quality",
+  "items": "items",
+  "mode": "View mode",
+  "m_product": "Product",
+  "m_inspect": "Assembled inspection",
+  "m_cine": "Cinematic exploded",
+  "m_float": "Floating exploded",
+  "m_xray": "X-ray",
+  "m_clear": "Transparent housing",
+  "m_cut": "Cutaway",
+  "m_iso": "Isolate selection",
+  "m_macro": "Macro inspection",
+  "m_mech": "Mechanical simulation",
+  "m_opt": "Optical system",
+  "m_sig": "Signal flow (not available yet)",
+  "cutpos": "Cut position",
+  "selected": "Selected",
+  "close": "Close",
+  "restored": "Back to the assembled position",
+  "lesson_unlinked": "This is a standalone preview and is not linked to a lesson",
+  "viewport": "3D keyboard model. Drag to rotate, scroll to zoom.",
+  "high": "High",
+  "balanced": "Balanced",
+  "low": "Light",
+  "cam_hero": "Main view",
+  "cam_three_quarter": "Right three-quarter",
+  "cam_front": "Front",
+  "cam_rear": "Rear",
+  "cam_top": "Top",
+  "cam_bottom": "Bottom",
+  "cam_left": "Left",
+  "cam_right": "Right",
+  "cam_exploded": "Exploded",
+  "cam_dial_macro": "Dial",
+  "cam_keycap_macro": "Keycap",
+  "cam_space_stabilizer": "Space key",
+  "cam_usb_c_cable": "USB-C port and cable",
+  "cam_free": "Free view",
+  "l_clean_engineering": "Bright",
+  "l_premium_dark": "Dark studio",
+  "l_macro_electronics": "Electronics",
+  "select_first": "Select a component first",
+  "focus": "Zoom to component",
+  "mm": "mm",
+  "trademark": "Educational model. Not made or endorsed by Razer."
+ },
+ "groups": {
+  "housing": "External Housing",
+  "mechanical": "Mechanical Structure",
+  "keycaps": "Keycaps and Stabilizers",
+  "dial": "Dial and Media Controls",
+  "pcb": "Main PCB",
+  "optical": "Optical System",
+  "power": "Power System",
+  "usb": "USB Data and RGB Indicators",
+  "fasteners": "Fasteners"
+ },
+ "components": {
+  "case_lower": {
+   "name": "Lower case",
+   "description": "ABS shell that carries the board and closes the underside.",
+   "principle": "A wedge of about 3.5 degrees keeps the front edge low so the wrist stays neutral.",
+   "relation": "Mates with the aluminium top; houses the USB-C recess and kickstands.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "plate_top": {
+   "name": "Aluminium top plate",
+   "description": "Brushed 5052 aluminium alloy; both the visible top surface and the switch mount.",
+   "principle": "Its stiffness keeps every switch on one plane while typing.",
+   "relation": "Switches seat in its square openings; the PCB sits below.",
+   "notice": "Supported by sources, but not factory CAD."
+  },
+  "underside_label": {
+   "name": "Underside label",
+   "description": "Model strip between the two kickstands.",
+   "principle": "Regulatory marks and serial numbers are intentionally omitted.",
+   "relation": "Fixed to the lower case.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "switch_array": {
+   "name": "84-switch array",
+   "description": "Low-profile analog optical switches, one per key.",
+   "principle": "2.8 mm total travel, read by light, so there is no electrical contact to wear.",
+   "relation": "Clipped to the plate and read by parts on the PCB.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "foot_left": {
+   "name": "Left kickstand",
+   "description": "Two-stage fold-out foot that raises the typing angle.",
+   "principle": "Rotates about a hinge at the rear of its recess; hinge internals are reconstructed.",
+   "relation": "Folds into the lower case.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "foot_right": {
+   "name": "Right kickstand",
+   "description": "Two-stage foot, used together with the left one.",
+   "principle": "Both sides must use the same stage or the board will rock.",
+   "relation": "Folds into the lower case.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "foot_pads": {
+   "name": "Rubber feet",
+   "description": "Five pads: three at the front, two at the rear.",
+   "principle": "Rubber friction stops the board from sliding.",
+   "relation": "Bonded to the lower case.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "stab_space": {
+   "name": "Space stabilizer",
+   "description": "Wire and end supports for the long Space key.",
+   "principle": "Pressing one end twists the wire, which pulls the other end down too.",
+   "relation": "Supports the cap together with the centre switch.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "stab_backspace": {
+   "name": "Backspace stabilizer",
+   "description": "Wire and supports for a key 2 units wide or more.",
+   "principle": "Same principle as Space with a shorter span.",
+   "relation": "Works with the switch; internal shape is modelled for teaching.",
+   "notice": "Educational approximation: the real internal design is not verified."
+  },
+  "stab_enter": {
+   "name": "Enter stabilizer",
+   "description": "Wire and supports for a key 2 units wide or more.",
+   "principle": "Same principle as Space with a shorter span.",
+   "relation": "Works with the switch; internal shape is modelled for teaching.",
+   "notice": "Educational approximation: the real internal design is not verified."
+  },
+  "stab_shift_left": {
+   "name": "left Shift stabilizer",
+   "description": "Wire and supports for a key 2 units wide or more.",
+   "principle": "Same principle as Space with a shorter span.",
+   "relation": "Works with the switch; internal shape is modelled for teaching.",
+   "notice": "Educational approximation: the real internal design is not verified."
+  },
+  "stab_shift_right": {
+   "name": "right Shift stabilizer",
+   "description": "Wire and supports for a key 2 units wide or more.",
+   "principle": "Same principle as Space with a shorter span.",
+   "relation": "Works with the switch; internal shape is modelled for teaching.",
+   "notice": "Educational approximation: the real internal design is not verified."
+  },
+  "dial_main": {
+   "name": "Digital dial",
+   "description": "Knurled multi-function dial with a light ring; volume by default.",
+   "principle": "Turn to raise or lower, press to act; it also adjusts actuation on the board.",
+   "relation": "Drives the encoder board; independent of key travel.",
+   "notice": "Supported by sources, but not factory CAD."
+  },
+  "button_media": {
+   "name": "Media button",
+   "description": "Press: play or pause. Double: next. Triple: previous.",
+   "principle": "The controller counts presses to choose the command.",
+   "relation": "Between the macro button and the dial.",
+   "notice": "Supported by sources, but not factory CAD."
+  },
+  "button_macro": {
+   "name": "Macro button",
+   "description": "Remappable button; opens the Game Bar by default.",
+   "principle": "Remapped in Razer Synapse.",
+   "relation": "Sits above the Insert key.",
+   "notice": "Supported by sources, but not factory CAD."
+  },
+  "pcb_main": {
+   "name": "Main PCB",
+   "description": "Board that carries sensors, lighting and the controller.",
+   "principle": "The visible routing is illustrative, not the real circuit.",
+   "relation": "Between the plate and the lower case.",
+   "notice": "Educational approximation: the real internal design is not verified."
+  },
+  "mcu_main": {
+   "name": "Microcontroller",
+   "description": "Reads key depth, decides, and prepares USB reports.",
+   "principle": "Samples the sensors repeatedly and compares depth with the chosen actuation point.",
+   "relation": "Takes optical data in, sends reports out. Real part number and position are unknown.",
+   "notice": "Educational approximation: the real internal design is not verified."
+  },
+  "crystal_main": {
+   "name": "Clock crystal",
+   "description": "Gives the controller a steady time base.",
+   "principle": "It vibrates at a constant frequency that paces the logic.",
+   "relation": "Placed beside the controller for teaching.",
+   "notice": "Educational approximation: the real internal design is not verified."
+  },
+  "ic_led_driver_1": {
+   "name": "LED driver ICs",
+   "description": "Control the brightness of each key light.",
+   "principle": "Switch the LEDs very quickly to set brightness and colour.",
+   "relation": "Commanded by the controller.",
+   "notice": "Educational approximation: the real internal design is not verified."
+  },
+  "smd_passives": {
+   "name": "Passive parts and test points",
+   "description": "Small parts that keep the circuit stable.",
+   "principle": "Capacitors smooth the supply; resistors limit current.",
+   "relation": "Spread over the underside of the PCB.",
+   "notice": "Educational approximation: the real internal design is not verified."
+  },
+  "dial_board": {
+   "name": "Dial encoder board",
+   "description": "Turns rotation into digital signals.",
+   "principle": "The encoder outputs steps that reveal direction and distance.",
+   "relation": "Below the dial; a separate board is an assumption.",
+   "notice": "Educational approximation: the real internal design is not verified."
+  },
+  "sense_w": {
+   "name": "Light emitter and receiver (W)",
+   "description": "Optical pair used to measure the depth of W.",
+   "principle": "As the stem descends the received light changes, giving a continuous depth reading.",
+   "relation": "Works with the stem and is separate from the visible RGB light.",
+   "notice": "Educational approximation: the real internal design is not verified."
+  },
+  "stem_w": {
+   "name": "Switch stem (W)",
+   "description": "The part that moves down with the W keycap.",
+   "principle": "Pressing W lowers the stem; the change in light reveals the depth.",
+   "relation": "Holds the cap with a cross post and slides in the housing.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "housing_w": {
+   "name": "Switch housing (W)",
+   "description": "Clear frame with a raised black block; spreads the RGB light.",
+   "principle": "Stays still while the stem slides inside it.",
+   "relation": "Locked into the plate opening.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "ic_power": {
+   "name": "Power regulator",
+   "description": "Converts USB power for the internal circuits.",
+   "principle": "Holds the supply steady. Internal voltages are not stated because they are unverified.",
+   "relation": "Between the USB port and the loads.",
+   "notice": "Educational approximation: the real internal design is not verified."
+  },
+  "usb_board": {
+   "name": "USB port board",
+   "description": "Small board that holds the port at the height of the recess.",
+   "principle": "The port sits lower than the main PCB, so a separate board is inferred.",
+   "relation": "Links power and data to the main PCB.",
+   "notice": "Educational approximation: the real internal design is not verified."
+  },
+  "usb_c_port": {
+   "name": "USB-C port",
+   "description": "Detachable connection in a rear recess.",
+   "principle": "Carries power and data in one connector.",
+   "relation": "Receives the cable; mounted on the port board.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "usb_c_cable": {
+   "name": "Braided USB-C cable",
+   "description": "Detachable braided cable, USB-A at the computer end. Only the first section is modelled.",
+   "principle": "At 8000 Hz the nominal report interval is 0.125 ms.",
+   "relation": "Links the keyboard and the computer.",
+   "notice": "Supported by sources, but not factory CAD."
+  },
+  "status_panel": {
+   "name": "Status indicator panel",
+   "description": "Five status icons and ten LED dots.",
+   "principle": "The ten dots show key depth or the actuation point during adjustment.",
+   "relation": "Driven by the controller.",
+   "notice": "Supported by sources, but not factory CAD."
+  },
+  "rgb_w": {
+   "name": "RGB light (W)",
+   "description": "LED that shines through the clear housing and the legend.",
+   "principle": "Mixes red, green and blue; it plays no part in depth sensing.",
+   "relation": "Below the light pipe of the switch.",
+   "notice": "Educational approximation: the real internal design is not verified."
+  },
+  "fasteners": {
+   "name": "Plate screws",
+   "description": "Screws hidden under the keycaps; one is visible in the official photo.",
+   "principle": "They clamp the plate to the lower case.",
+   "relation": "Positions of the other screws are reconstructed.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_esc": {
+   "name": "Esc key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_f1": {
+   "name": "F1 key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_f2": {
+   "name": "F2 key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_f3": {
+   "name": "F3 key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_f4": {
+   "name": "F4 key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_f5": {
+   "name": "F5 key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_f6": {
+   "name": "F6 key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_f7": {
+   "name": "F7 key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_f8": {
+   "name": "F8 key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_f9": {
+   "name": "F9 key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_f10": {
+   "name": "F10 key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_f11": {
+   "name": "F11 key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_f12": {
+   "name": "F12 key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_grave": {
+   "name": "` ~ key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_1": {
+   "name": "1 ! key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_2": {
+   "name": "2 @ key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_3": {
+   "name": "3 # key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_4": {
+   "name": "4 $ key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_5": {
+   "name": "5 % key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_6": {
+   "name": "6 ^ key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_7": {
+   "name": "7 & key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_8": {
+   "name": "8 * key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_9": {
+   "name": "9 ( key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_0": {
+   "name": "0 ) key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_minus": {
+   "name": "- _ key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_equal": {
+   "name": "= + key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_backspace": {
+   "name": "Backspace key",
+   "description": "2-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_tab": {
+   "name": "Tab key",
+   "description": "1.5-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_q": {
+   "name": "Q key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_w": {
+   "name": "W key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_e": {
+   "name": "E key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_r": {
+   "name": "R key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_t": {
+   "name": "T key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_y": {
+   "name": "Y key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_u": {
+   "name": "U key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_i": {
+   "name": "I key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_o": {
+   "name": "O key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_p": {
+   "name": "P key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_bracket_left": {
+   "name": "[ { key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_bracket_right": {
+   "name": "] } key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_backslash": {
+   "name": "\\ | key",
+   "description": "1.5-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_caps": {
+   "name": "Caps key",
+   "description": "1.75-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_a": {
+   "name": "A key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_s": {
+   "name": "S key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_d": {
+   "name": "D key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_f": {
+   "name": "F key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_g": {
+   "name": "G key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_h": {
+   "name": "H key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_j": {
+   "name": "J key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_k": {
+   "name": "K key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_l": {
+   "name": "L key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_semicolon": {
+   "name": "; : key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_quote": {
+   "name": "' \" key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_enter": {
+   "name": "Enter key",
+   "description": "2.25-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_shift_left": {
+   "name": "Shift (left) key",
+   "description": "2.25-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_z": {
+   "name": "Z key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_x": {
+   "name": "X key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_c": {
+   "name": "C key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_v": {
+   "name": "V key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_b": {
+   "name": "B key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_n": {
+   "name": "N key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_m": {
+   "name": "M key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_comma": {
+   "name": ", < key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_period": {
+   "name": ". > key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_slash": {
+   "name": "/ ? key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_shift_right": {
+   "name": "Shift (right) key",
+   "description": "2.75-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_ctrl_left": {
+   "name": "Ctrl (left) key",
+   "description": "1.25-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_win": {
+   "name": "Windows key",
+   "description": "1.25-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_alt_left": {
+   "name": "Alt (left) key",
+   "description": "1.25-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_space": {
+   "name": "Space key",
+   "description": "6.25-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_alt_right": {
+   "name": "Alt (right) key",
+   "description": "1.25-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_fn": {
+   "name": "Fn key",
+   "description": "1.25-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_menu": {
+   "name": "Menu key",
+   "description": "1.25-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_ctrl_right": {
+   "name": "Ctrl (right) key",
+   "description": "1.25-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_ins": {
+   "name": "Ins key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_home": {
+   "name": "Home key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_pgup": {
+   "name": "Pg up key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_del": {
+   "name": "Del key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_end": {
+   "name": "End key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_pgdn": {
+   "name": "Pg dn key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_up": {
+   "name": "↑ key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_left": {
+   "name": "← key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_down": {
+   "name": "↓ key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  },
+  "key_right": {
+   "name": "→ key",
+   "description": "1-unit key with a textured doubleshot PBT cap.",
+   "principle": "Travels 2.8 mm; actuation can be set from 0.1 to 2.8 mm.",
+   "relation": "Made of a cap, stem, housing, optical pair and RGB light.",
+   "notice": "Reconstructed from reference photographs; small dimensional errors are possible."
+  }
+ }
+}

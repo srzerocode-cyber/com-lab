@@ -1,0 +1,1239 @@
+{
+ "schema": "comlab.exploded_view/1.0.0",
+ "units": "mm, Blender Z-up",
+ "note": "offset(t)=explode_vector*ease((t-w0)/(w1-w0)); ease=quintic smoothstep",
+ "components": [
+  {
+   "component_id": "display_body",
+   "parent": "presentation_root",
+   "assembly_position": [
+    0,
+    44.0,
+    124.0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    118
+   ],
+   "explode_window": [
+    0.0,
+    0.26
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.35,
+    "rot": 0.0,
+    "freq": 0.14
+   }
+  },
+  {
+   "component_id": "shell_rear",
+   "parent": "body_frame",
+   "assembly_position": [
+    0,
+    40,
+    255
+   ],
+   "explode_vector": [
+    0,
+    430,
+    0
+   ],
+   "explode_window": [
+    0.24,
+    0.62
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.55,
+    "rot": 0.1,
+    "freq": 0.16
+   }
+  },
+  {
+   "component_id": "shell_upper_plate",
+   "parent": "body_frame",
+   "assembly_position": [
+    -120,
+    45,
+    370
+   ],
+   "explode_vector": [
+    0,
+    520,
+    0
+   ],
+   "explode_window": [
+    0.24,
+    0.56
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.6,
+    "rot": 0.12,
+    "freq": 0.19
+   }
+  },
+  {
+   "component_id": "shell_side_panel",
+   "parent": "body_frame",
+   "assembly_position": [
+    -230,
+    35,
+    220
+   ],
+   "explode_vector": [
+    -60,
+    470,
+    0
+   ],
+   "explode_window": [
+    0.24,
+    0.58
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.6,
+    "rot": 0.12,
+    "freq": 0.21
+   }
+  },
+  {
+   "component_id": "rating_label",
+   "parent": "body_frame",
+   "assembly_position": [
+    95,
+    25,
+    115
+   ],
+   "explode_vector": [
+    0,
+    455,
+    0
+   ],
+   "explode_window": [
+    0.24,
+    0.62
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.55,
+    "rot": 0.1,
+    "freq": 0.16
+   }
+  },
+  {
+   "component_id": "rear_emblem",
+   "parent": "body_frame",
+   "assembly_position": [
+    187.72083766051927,
+    60,
+    301.3168275394045
+   ],
+   "explode_vector": [
+    0,
+    470,
+    0
+   ],
+   "explode_window": [
+    0.24,
+    0.62
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.55,
+    "rot": 0.1,
+    "freq": 0.16
+   }
+  },
+  {
+   "component_id": "kensington_slot",
+   "parent": "body_frame",
+   "assembly_position": [
+    -232.99761250353959,
+    40,
+    144.5117951723238
+   ],
+   "explode_vector": [
+    -60,
+    445,
+    0
+   ],
+   "explode_window": [
+    0.26,
+    0.6
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.55,
+    "rot": 0.1,
+    "freq": 0.18
+   }
+  },
+  {
+   "component_id": "osd_control",
+   "parent": "body_frame",
+   "assembly_position": [
+    249.07835450384866,
+    30.388170496549957,
+    141.97680638385867
+   ],
+   "explode_vector": [
+    0,
+    390,
+    0
+   ],
+   "explode_window": [
+    0.4,
+    0.78
+   ],
+   "pivot": [
+    0,
+    -6,
+    0
+   ],
+   "floating": {
+    "amp": 0.6,
+    "rot": 0.2,
+    "freq": 0.24
+   }
+  },
+  {
+   "component_id": "status_led",
+   "parent": "body_frame",
+   "assembly_position": [
+    245.57835450384866,
+    9,
+    91.7
+   ],
+   "explode_vector": [
+    0,
+    -70,
+    -8
+   ],
+   "explode_window": [
+    0.7,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.5,
+    "rot": 0.1,
+    "freq": 0.22
+   }
+  },
+  {
+   "component_id": "bezel_front",
+   "parent": "body_frame",
+   "assembly_position": [
+    0,
+    8,
+    255
+   ],
+   "explode_vector": [
+    0,
+    -150,
+    0
+   ],
+   "explode_window": [
+    0.72,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.45,
+    "rot": 0.08,
+    "freq": 0.16
+   }
+  },
+  {
+   "component_id": "chin_trim",
+   "parent": "body_frame",
+   "assembly_position": [
+    0,
+    -1,
+    99
+   ],
+   "explode_vector": [
+    0,
+    -205,
+    0
+   ],
+   "explode_window": [
+    0.68,
+    0.96
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.5,
+    "rot": 0.08,
+    "freq": 0.19
+   }
+  },
+  {
+   "component_id": "lcd_module",
+   "parent": "body_frame",
+   "assembly_position": [
+    0,
+    8,
+    255
+   ],
+   "explode_vector": [
+    0,
+    -70,
+    0
+   ],
+   "explode_window": [
+    0.74,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.4,
+    "rot": 0.06,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "screen_active",
+   "parent": "lcd_module__float",
+   "assembly_position": [
+    0,
+    -6.95,
+    5.9080000000000155
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "base_main",
+   "parent": "stand_group",
+   "assembly_position": [
+    0,
+    30,
+    6
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    0.2
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  },
+  {
+   "component_id": "base_feet",
+   "parent": "stand_group",
+   "assembly_position": [
+    0,
+    30,
+    1.5
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    0.2
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  },
+  {
+   "component_id": "stand_neck",
+   "parent": "stand_group",
+   "assembly_position": [
+    0,
+    60,
+    70
+   ],
+   "explode_vector": [
+    0,
+    0,
+    34
+   ],
+   "explode_window": [
+    0.02,
+    0.26
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.35,
+    "rot": 0.05,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "cable_clip",
+   "parent": "stand_group",
+   "assembly_position": [
+    0,
+    92,
+    68
+   ],
+   "explode_vector": [
+    0,
+    46,
+    34
+   ],
+   "explode_window": [
+    0.0,
+    0.24
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.6,
+    "rot": 0.2,
+    "freq": 0.23
+   }
+  },
+  {
+   "component_id": "stand_latch",
+   "parent": "body_frame",
+   "assembly_position": [
+    0,
+    40,
+    146
+   ],
+   "explode_vector": [
+    0,
+    405,
+    0
+   ],
+   "explode_window": [
+    0.26,
+    0.62
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.55,
+    "rot": 0.12,
+    "freq": 0.2
+   }
+  },
+  {
+   "component_id": "chassis_plate",
+   "parent": "body_frame",
+   "assembly_position": [
+    0,
+    18,
+    232
+   ],
+   "explode_vector": [
+    0,
+    100,
+    0
+   ],
+   "explode_window": [
+    0.34,
+    0.74
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.45,
+    "rot": 0.07,
+    "freq": 0.15
+   }
+  },
+  {
+   "component_id": "vesa_mount",
+   "parent": "body_frame",
+   "assembly_position": [
+    0,
+    42,
+    252
+   ],
+   "explode_vector": [
+    0,
+    150,
+    0
+   ],
+   "explode_window": [
+    0.32,
+    0.7
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.45,
+    "rot": 0.07,
+    "freq": 0.16
+   }
+  },
+  {
+   "component_id": "main_board",
+   "parent": "body_frame",
+   "assembly_position": [
+    -113.5,
+    38.65,
+    214
+   ],
+   "explode_vector": [
+    0,
+    240,
+    0
+   ],
+   "explode_window": [
+    0.3,
+    0.68
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.5,
+    "rot": 0.08,
+    "freq": 0.18
+   }
+  },
+  {
+   "component_id": "edu_scaler",
+   "parent": "main_board__float",
+   "assembly_position": [
+    4.0,
+    1.0,
+    14
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  },
+  {
+   "component_id": "edu_frame_memory",
+   "parent": "main_board__float",
+   "assembly_position": [
+    -24.0,
+    1.0,
+    6
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  },
+  {
+   "component_id": "edu_logic_supply",
+   "parent": "main_board__float",
+   "assembly_position": [
+    27.0,
+    1.0,
+    -8
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  },
+  {
+   "component_id": "hdmi_1",
+   "parent": "main_board__float",
+   "assembly_position": [
+    38.5,
+    2.950000000000003,
+    -38.0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  },
+  {
+   "component_id": "hdmi_2",
+   "parent": "main_board__float",
+   "assembly_position": [
+    17.299999999999997,
+    2.950000000000003,
+    -38.0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  },
+  {
+   "component_id": "dp_1",
+   "parent": "main_board__float",
+   "assembly_position": [
+    -4.099999999999994,
+    2.950000000000003,
+    -38.0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  },
+  {
+   "component_id": "headphone_out",
+   "parent": "main_board__float",
+   "assembly_position": [
+    -21.900000000000006,
+    2.950000000000003,
+    -38.0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  },
+  {
+   "component_id": "power_board",
+   "parent": "body_frame",
+   "assembly_position": [
+    120,
+    30.6,
+    218
+   ],
+   "explode_vector": [
+    0,
+    240,
+    0
+   ],
+   "explode_window": [
+    0.3,
+    0.68
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.5,
+    "rot": 0.08,
+    "freq": 0.17
+   }
+  },
+  {
+   "component_id": "psu_transformer",
+   "parent": "power_board__float",
+   "assembly_position": [
+    -20,
+    6.0,
+    10
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  },
+  {
+   "component_id": "psu_bulk_cap",
+   "parent": "power_board__float",
+   "assembly_position": [
+    -44,
+    6.0,
+    14
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  },
+  {
+   "component_id": "psu_input_filter",
+   "parent": "power_board__float",
+   "assembly_position": [
+    -46,
+    6.0,
+    -9
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  },
+  {
+   "component_id": "psu_switch",
+   "parent": "power_board__float",
+   "assembly_position": [
+    -15,
+    6.0,
+    34
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  },
+  {
+   "component_id": "psu_fuse",
+   "parent": "power_board__float",
+   "assembly_position": [
+    -15,
+    6.0,
+    -37
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  },
+  {
+   "component_id": "psu_rectifier",
+   "parent": "power_board__float",
+   "assembly_position": [
+    -24,
+    6.0,
+    -22
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  },
+  {
+   "component_id": "psu_output_caps",
+   "parent": "power_board__float",
+   "assembly_position": [
+    9,
+    6.0,
+    2
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  },
+  {
+   "component_id": "edu_backlight",
+   "parent": "power_board__float",
+   "assembly_position": [
+    33,
+    6.0,
+    -24
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  },
+  {
+   "component_id": "board_screws",
+   "parent": "body_frame",
+   "assembly_position": [
+    0,
+    34,
+    214
+   ],
+   "explode_vector": [
+    0,
+    300,
+    0
+   ],
+   "explode_window": [
+    0.28,
+    0.6
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.5,
+    "rot": 0.1,
+    "freq": 0.24
+   }
+  },
+  {
+   "component_id": "ac_inlet",
+   "parent": "power_board__float",
+   "assembly_position": [
+    -46.0,
+    11.399999999999999,
+    -40.0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  },
+  {
+   "component_id": "edu_timing",
+   "parent": "lcd_module__float",
+   "assembly_position": [
+    0,
+    4.6,
+    -148
+   ],
+   "explode_vector": [
+    0,
+    34,
+    0
+   ],
+   "explode_window": [
+    0.74,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  },
+  {
+   "component_id": "edu_panel_driver",
+   "parent": "lcd_module__float",
+   "assembly_position": [
+    0,
+    0,
+    -158
+   ],
+   "explode_vector": [
+    0,
+    14,
+    0
+   ],
+   "explode_window": [
+    0.74,
+    1
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  },
+  {
+   "component_id": "osd_board",
+   "parent": "body_frame",
+   "assembly_position": [
+    249.07835450384866,
+    17.6,
+    141.97680638385867
+   ],
+   "explode_vector": [
+    0,
+    260,
+    0
+   ],
+   "explode_window": [
+    0.34,
+    0.74
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.5,
+    "rot": 0.12,
+    "freq": 0.21
+   }
+  },
+  {
+   "component_id": "hinge_bracket",
+   "parent": "body_frame",
+   "assembly_position": [
+    0,
+    30,
+    140
+   ],
+   "explode_vector": [
+    0,
+    130,
+    0
+   ],
+   "explode_window": [
+    0.3,
+    0.6
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.45,
+    "rot": 0.08,
+    "freq": 0.16
+   }
+  },
+  {
+   "component_id": "tilt_hinge",
+   "parent": "stand_group",
+   "assembly_position": [
+    0,
+    44.0,
+    124.0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    72
+   ],
+   "explode_window": [
+    0.0,
+    0.26
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.35,
+    "rot": 0.06,
+    "freq": 0.16
+   }
+  },
+  {
+   "component_id": "harness_video",
+   "parent": "body_frame",
+   "assembly_position": [
+    -50,
+    28,
+    170
+   ],
+   "explode_vector": [
+    0,
+    170,
+    0
+   ],
+   "explode_window": [
+    0.3,
+    0.66
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.55,
+    "rot": 0.12,
+    "freq": 0.2
+   }
+  },
+  {
+   "component_id": "harness_power",
+   "parent": "body_frame",
+   "assembly_position": [
+    0,
+    40,
+    236
+   ],
+   "explode_vector": [
+    0,
+    300,
+    0
+   ],
+   "explode_window": [
+    0.3,
+    0.66
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.55,
+    "rot": 0.12,
+    "freq": 0.2
+   }
+  },
+  {
+   "component_id": "harness_backlight",
+   "parent": "body_frame",
+   "assembly_position": [
+    166,
+    26,
+    150
+   ],
+   "explode_vector": [
+    0,
+    170,
+    0
+   ],
+   "explode_window": [
+    0.3,
+    0.66
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.55,
+    "rot": 0.12,
+    "freq": 0.2
+   }
+  },
+  {
+   "component_id": "harness_osd",
+   "parent": "body_frame",
+   "assembly_position": [
+    90,
+    24,
+    165
+   ],
+   "explode_vector": [
+    0,
+    170,
+    0
+   ],
+   "explode_window": [
+    0.3,
+    0.66
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0.55,
+    "rot": 0.12,
+    "freq": 0.2
+   }
+  },
+  {
+   "component_id": "plug_hdmi",
+   "parent": "body_frame",
+   "assembly_position": [
+    -75.0,
+    41.6,
+    150.0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    -70
+   ],
+   "explode_window": [
+    0,
+    0.22
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  },
+  {
+   "component_id": "plug_dp",
+   "parent": "body_frame",
+   "assembly_position": [
+    -117.6,
+    41.6,
+    150.0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    -70
+   ],
+   "explode_window": [
+    0,
+    0.22
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  },
+  {
+   "component_id": "plug_ac",
+   "parent": "body_frame",
+   "assembly_position": [
+    74.0,
+    42.0,
+    147.0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    -70
+   ],
+   "explode_window": [
+    0,
+    0.22
+   ],
+   "pivot": null,
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.1
+   }
+  }
+ ]
+}

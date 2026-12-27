@@ -1,0 +1,261 @@
+{
+ "schema": "comlab.signal_paths/1.0.0",
+ "notice": "Functional teaching paths for a later stage. Not a netlist. No voltage, current or protocol is implied. Evaluate anchors in world space every frame.",
+ "paths": [
+  {
+   "path_id": "ac_to_psu",
+   "source_anchor": "anchor_ac_in",
+   "destination_anchor": "anchor_psu",
+   "related_components": [
+    "ac_inlet",
+    "power_board"
+   ],
+   "control_points": [
+    [
+     0,
+     0,
+     20
+    ]
+   ],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "power",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "psu_to_logic",
+   "source_anchor": "anchor_psu",
+   "destination_anchor": "anchor_logic_supply",
+   "related_components": [
+    "power_board",
+    "harness_power",
+    "main_board"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "power",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "psu_to_backlight",
+   "source_anchor": "anchor_psu",
+   "destination_anchor": "anchor_backlight_supply",
+   "related_components": [
+    "power_board",
+    "edu_backlight"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "power",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "backlight_feed",
+   "source_anchor": "anchor_backlight_supply",
+   "destination_anchor": "anchor_backlight",
+   "related_components": [
+    "harness_backlight",
+    "lcd_module"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "power",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "hdmi_1_in",
+   "source_anchor": "anchor_hdmi_1",
+   "destination_anchor": "anchor_input_select",
+   "related_components": [
+    "hdmi_1",
+    "edu_scaler"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "video",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "hdmi_2_in",
+   "source_anchor": "anchor_hdmi_2",
+   "destination_anchor": "anchor_input_select",
+   "related_components": [
+    "hdmi_2",
+    "edu_scaler"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "video",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "dp_in",
+   "source_anchor": "anchor_dp_1",
+   "destination_anchor": "anchor_input_select",
+   "related_components": [
+    "dp_1",
+    "edu_scaler"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "video",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "select_to_scaler",
+   "source_anchor": "anchor_input_select",
+   "destination_anchor": "anchor_scaler",
+   "related_components": [
+    "edu_scaler"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "video",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "scaler_to_link",
+   "source_anchor": "anchor_scaler",
+   "destination_anchor": "anchor_video_out",
+   "related_components": [
+    "edu_scaler",
+    "harness_video"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "video",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "link_to_timing",
+   "source_anchor": "anchor_video_out",
+   "destination_anchor": "anchor_timing",
+   "related_components": [
+    "harness_video",
+    "edu_timing"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "video",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "timing_to_driver",
+   "source_anchor": "anchor_timing",
+   "destination_anchor": "anchor_panel_driver",
+   "related_components": [
+    "edu_timing",
+    "edu_panel_driver"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "video",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "driver_to_cell",
+   "source_anchor": "anchor_panel_driver",
+   "destination_anchor": "anchor_lc_cell",
+   "related_components": [
+    "edu_panel_driver",
+    "lcd_module"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "video",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "light_to_cell",
+   "source_anchor": "anchor_backlight",
+   "destination_anchor": "anchor_lc_cell",
+   "related_components": [
+    "lcd_module"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "light",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "cell_to_filter",
+   "source_anchor": "anchor_lc_cell",
+   "destination_anchor": "anchor_rgb_filter",
+   "related_components": [
+    "lcd_module"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "light",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "filter_to_viewer",
+   "source_anchor": "anchor_rgb_filter",
+   "destination_anchor": "anchor_viewer",
+   "related_components": [
+    "screen_active"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "light",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "osd_to_scaler",
+   "source_anchor": "anchor_osd",
+   "destination_anchor": "anchor_scaler",
+   "related_components": [
+    "osd_control",
+    "harness_osd",
+    "edu_scaler"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "control",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "scaler_to_led",
+   "source_anchor": "anchor_scaler",
+   "destination_anchor": "anchor_status_led",
+   "related_components": [
+    "edu_scaler",
+    "status_led"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "control",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "audio_out",
+   "source_anchor": "anchor_scaler",
+   "destination_anchor": "anchor_audio_out",
+   "related_components": [
+    "headphone_out"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "audio",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  }
+ ]
+}

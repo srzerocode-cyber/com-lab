@@ -1,0 +1,81 @@
+// การ์ดเปิดหน้าสำรวจอุปกรณ์ 3D แบบเต็มจอ ตัวหน้าอยู่ที่ public/explorers
+import { useEffect, useRef, useState } from 'react';
+import { Cpu, Keyboard, Mic, Monitor, Mouse } from 'lucide-react';
+import Button from '@/components/ui/Button';
+
+const devices = {
+  mouse: {
+    icon: Mouse,
+    name: 'เมาส์ไร้สาย Razer Viper V3 Pro',
+    detail: 'แยกเมาส์ดูข้างใน ลองกดปุ่ม และดูวิธีทำงานทีละขั้น',
+    action: 'เปิดดูเมาส์ 3D',
+    title: 'สำรวจเมาส์ 3D',
+    page: './explorers/viper-mouse/index.html',
+  },
+  keyboard: {
+    icon: Keyboard,
+    name: 'คีย์บอร์ด Razer Huntsman V3 Pro',
+    detail: 'แยกคีย์บอร์ดดูข้างใน ลองกดปุ่ม และดูวิธีทำงานทีละขั้น',
+    action: 'เปิดดูคีย์บอร์ด 3D',
+    title: 'สำรวจคีย์บอร์ด 3D',
+    page: './explorers/huntsman-keyboard/index.html',
+  },
+  monitor: {
+    icon: Monitor,
+    name: 'จอภาพ MSI MAG 255F X24',
+    detail: 'แยกจอดูข้างใน ลองเสียบสาย และดูว่าภาพบนจอเกิดขึ้นได้ยังไง',
+    action: 'เปิดดูจอภาพ 3D',
+    title: 'สำรวจจอภาพ 3D',
+    page: './explorers/msi-monitor/index.html',
+  },
+  cpu: {
+    icon: Cpu,
+    name: 'ซีพียู AMD Ryzen 9 9950X3D',
+    detail: 'เปิดฝาดูชิปข้างใน ลองวางลงซ็อกเก็ต และดูว่าคอร์หยิบข้อมูลยังไง',
+    action: 'เปิดดูซีพียู 3D',
+    title: 'สำรวจซีพียู 3D',
+    page: './explorers/amd-cpu/index.html',
+  },
+  mic: {
+    icon: Mic,
+    name: 'ไมโครโฟน Razer Seiren V3 Pro',
+    detail: 'แยกไมค์ดูข้างใน ลองปรับเกนและเสียบสาย และดูว่าเสียงกลายเป็นข้อมูลยังไง',
+    action: 'เปิดดูไมโครโฟน 3D',
+    title: 'สำรวจไมโครโฟน 3D',
+    page: './explorers/seiren-mic/index.html',
+  },
+};
+
+export default function ExplorerCard({ device }) {
+  const { icon: Icon, name, detail, action, title, page } = devices[device];
+  const dialog = useRef(null);
+  const [open, setOpen] = useState(false);
+
+  // ปุ่มกลับบทเรียนอยู่ในหน้าสำรวจ เมื่อกดจะส่งข้อความมาให้ปิด
+  useEffect(() => {
+    if (!open) return;
+    dialog.current.showModal();
+    const onMessage = (event) => {
+      if (event.origin === window.location.origin && event.data === 'comlab:close-explorer')
+        dialog.current.close();
+    };
+    window.addEventListener('message', onMessage);
+    return () => window.removeEventListener('message', onMessage);
+  }, [open]);
+
+  return (
+    <div className="explorer-card">
+      <Icon size={28} aria-hidden />
+      <div>
+        <strong>{name}</strong>
+        <p>{detail}</p>
+      </div>
+      <Button onClick={() => setOpen(true)}>{action}</Button>
+      {open && (
+        <dialog ref={dialog} className="explorer-dialog" aria-label={title} onClose={() => setOpen(false)}>
+          <iframe src={page} title={title} allow="fullscreen" />
+        </dialog>
+      )}
+    </div>
+  );
+}

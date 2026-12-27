@@ -1,0 +1,763 @@
+{
+ "schema": "comlab.instance_map/1.0.0",
+ "id_version": 1,
+ "note": "One physical key ID resolves to the same node family at every web quality level.",
+ "keys": {
+  "key_esc": {
+   "cap": "cap_esc",
+   "legend": "legend_esc",
+   "stem": "stem_esc",
+   "housing": "housing_esc",
+   "sense": "sense_esc",
+   "rgb": "rgb_esc",
+   "stabilizer": null
+  },
+  "key_f1": {
+   "cap": "cap_f1",
+   "legend": "legend_f1",
+   "stem": "stem_f1",
+   "housing": "housing_f1",
+   "sense": "sense_f1",
+   "rgb": "rgb_f1",
+   "stabilizer": null
+  },
+  "key_f2": {
+   "cap": "cap_f2",
+   "legend": "legend_f2",
+   "stem": "stem_f2",
+   "housing": "housing_f2",
+   "sense": "sense_f2",
+   "rgb": "rgb_f2",
+   "stabilizer": null
+  },
+  "key_f3": {
+   "cap": "cap_f3",
+   "legend": "legend_f3",
+   "stem": "stem_f3",
+   "housing": "housing_f3",
+   "sense": "sense_f3",
+   "rgb": "rgb_f3",
+   "stabilizer": null
+  },
+  "key_f4": {
+   "cap": "cap_f4",
+   "legend": "legend_f4",
+   "stem": "stem_f4",
+   "housing": "housing_f4",
+   "sense": "sense_f4",
+   "rgb": "rgb_f4",
+   "stabilizer": null
+  },
+  "key_f5": {
+   "cap": "cap_f5",
+   "legend": "legend_f5",
+   "stem": "stem_f5",
+   "housing": "housing_f5",
+   "sense": "sense_f5",
+   "rgb": "rgb_f5",
+   "stabilizer": null
+  },
+  "key_f6": {
+   "cap": "cap_f6",
+   "legend": "legend_f6",
+   "stem": "stem_f6",
+   "housing": "housing_f6",
+   "sense": "sense_f6",
+   "rgb": "rgb_f6",
+   "stabilizer": null
+  },
+  "key_f7": {
+   "cap": "cap_f7",
+   "legend": "legend_f7",
+   "stem": "stem_f7",
+   "housing": "housing_f7",
+   "sense": "sense_f7",
+   "rgb": "rgb_f7",
+   "stabilizer": null
+  },
+  "key_f8": {
+   "cap": "cap_f8",
+   "legend": "legend_f8",
+   "stem": "stem_f8",
+   "housing": "housing_f8",
+   "sense": "sense_f8",
+   "rgb": "rgb_f8",
+   "stabilizer": null
+  },
+  "key_f9": {
+   "cap": "cap_f9",
+   "legend": "legend_f9",
+   "stem": "stem_f9",
+   "housing": "housing_f9",
+   "sense": "sense_f9",
+   "rgb": "rgb_f9",
+   "stabilizer": null
+  },
+  "key_f10": {
+   "cap": "cap_f10",
+   "legend": "legend_f10",
+   "stem": "stem_f10",
+   "housing": "housing_f10",
+   "sense": "sense_f10",
+   "rgb": "rgb_f10",
+   "stabilizer": null
+  },
+  "key_f11": {
+   "cap": "cap_f11",
+   "legend": "legend_f11",
+   "stem": "stem_f11",
+   "housing": "housing_f11",
+   "sense": "sense_f11",
+   "rgb": "rgb_f11",
+   "stabilizer": null
+  },
+  "key_f12": {
+   "cap": "cap_f12",
+   "legend": "legend_f12",
+   "stem": "stem_f12",
+   "housing": "housing_f12",
+   "sense": "sense_f12",
+   "rgb": "rgb_f12",
+   "stabilizer": null
+  },
+  "key_grave": {
+   "cap": "cap_grave",
+   "legend": "legend_grave",
+   "stem": "stem_grave",
+   "housing": "housing_grave",
+   "sense": "sense_grave",
+   "rgb": "rgb_grave",
+   "stabilizer": null
+  },
+  "key_1": {
+   "cap": "cap_1",
+   "legend": "legend_1",
+   "stem": "stem_1",
+   "housing": "housing_1",
+   "sense": "sense_1",
+   "rgb": "rgb_1",
+   "stabilizer": null
+  },
+  "key_2": {
+   "cap": "cap_2",
+   "legend": "legend_2",
+   "stem": "stem_2",
+   "housing": "housing_2",
+   "sense": "sense_2",
+   "rgb": "rgb_2",
+   "stabilizer": null
+  },
+  "key_3": {
+   "cap": "cap_3",
+   "legend": "legend_3",
+   "stem": "stem_3",
+   "housing": "housing_3",
+   "sense": "sense_3",
+   "rgb": "rgb_3",
+   "stabilizer": null
+  },
+  "key_4": {
+   "cap": "cap_4",
+   "legend": "legend_4",
+   "stem": "stem_4",
+   "housing": "housing_4",
+   "sense": "sense_4",
+   "rgb": "rgb_4",
+   "stabilizer": null
+  },
+  "key_5": {
+   "cap": "cap_5",
+   "legend": "legend_5",
+   "stem": "stem_5",
+   "housing": "housing_5",
+   "sense": "sense_5",
+   "rgb": "rgb_5",
+   "stabilizer": null
+  },
+  "key_6": {
+   "cap": "cap_6",
+   "legend": "legend_6",
+   "stem": "stem_6",
+   "housing": "housing_6",
+   "sense": "sense_6",
+   "rgb": "rgb_6",
+   "stabilizer": null
+  },
+  "key_7": {
+   "cap": "cap_7",
+   "legend": "legend_7",
+   "stem": "stem_7",
+   "housing": "housing_7",
+   "sense": "sense_7",
+   "rgb": "rgb_7",
+   "stabilizer": null
+  },
+  "key_8": {
+   "cap": "cap_8",
+   "legend": "legend_8",
+   "stem": "stem_8",
+   "housing": "housing_8",
+   "sense": "sense_8",
+   "rgb": "rgb_8",
+   "stabilizer": null
+  },
+  "key_9": {
+   "cap": "cap_9",
+   "legend": "legend_9",
+   "stem": "stem_9",
+   "housing": "housing_9",
+   "sense": "sense_9",
+   "rgb": "rgb_9",
+   "stabilizer": null
+  },
+  "key_0": {
+   "cap": "cap_0",
+   "legend": "legend_0",
+   "stem": "stem_0",
+   "housing": "housing_0",
+   "sense": "sense_0",
+   "rgb": "rgb_0",
+   "stabilizer": null
+  },
+  "key_minus": {
+   "cap": "cap_minus",
+   "legend": "legend_minus",
+   "stem": "stem_minus",
+   "housing": "housing_minus",
+   "sense": "sense_minus",
+   "rgb": "rgb_minus",
+   "stabilizer": null
+  },
+  "key_equal": {
+   "cap": "cap_equal",
+   "legend": "legend_equal",
+   "stem": "stem_equal",
+   "housing": "housing_equal",
+   "sense": "sense_equal",
+   "rgb": "rgb_equal",
+   "stabilizer": null
+  },
+  "key_backspace": {
+   "cap": "cap_backspace",
+   "legend": "legend_backspace",
+   "stem": "stem_backspace",
+   "housing": "housing_backspace",
+   "sense": "sense_backspace",
+   "rgb": "rgb_backspace",
+   "stabilizer": "stab_backspace"
+  },
+  "key_tab": {
+   "cap": "cap_tab",
+   "legend": "legend_tab",
+   "stem": "stem_tab",
+   "housing": "housing_tab",
+   "sense": "sense_tab",
+   "rgb": "rgb_tab",
+   "stabilizer": null
+  },
+  "key_q": {
+   "cap": "cap_q",
+   "legend": "legend_q",
+   "stem": "stem_q",
+   "housing": "housing_q",
+   "sense": "sense_q",
+   "rgb": "rgb_q",
+   "stabilizer": null
+  },
+  "key_w": {
+   "cap": "cap_w",
+   "legend": "legend_w",
+   "stem": "stem_w",
+   "housing": "housing_w",
+   "sense": "sense_w",
+   "rgb": "rgb_w",
+   "stabilizer": null
+  },
+  "key_e": {
+   "cap": "cap_e",
+   "legend": "legend_e",
+   "stem": "stem_e",
+   "housing": "housing_e",
+   "sense": "sense_e",
+   "rgb": "rgb_e",
+   "stabilizer": null
+  },
+  "key_r": {
+   "cap": "cap_r",
+   "legend": "legend_r",
+   "stem": "stem_r",
+   "housing": "housing_r",
+   "sense": "sense_r",
+   "rgb": "rgb_r",
+   "stabilizer": null
+  },
+  "key_t": {
+   "cap": "cap_t",
+   "legend": "legend_t",
+   "stem": "stem_t",
+   "housing": "housing_t",
+   "sense": "sense_t",
+   "rgb": "rgb_t",
+   "stabilizer": null
+  },
+  "key_y": {
+   "cap": "cap_y",
+   "legend": "legend_y",
+   "stem": "stem_y",
+   "housing": "housing_y",
+   "sense": "sense_y",
+   "rgb": "rgb_y",
+   "stabilizer": null
+  },
+  "key_u": {
+   "cap": "cap_u",
+   "legend": "legend_u",
+   "stem": "stem_u",
+   "housing": "housing_u",
+   "sense": "sense_u",
+   "rgb": "rgb_u",
+   "stabilizer": null
+  },
+  "key_i": {
+   "cap": "cap_i",
+   "legend": "legend_i",
+   "stem": "stem_i",
+   "housing": "housing_i",
+   "sense": "sense_i",
+   "rgb": "rgb_i",
+   "stabilizer": null
+  },
+  "key_o": {
+   "cap": "cap_o",
+   "legend": "legend_o",
+   "stem": "stem_o",
+   "housing": "housing_o",
+   "sense": "sense_o",
+   "rgb": "rgb_o",
+   "stabilizer": null
+  },
+  "key_p": {
+   "cap": "cap_p",
+   "legend": "legend_p",
+   "stem": "stem_p",
+   "housing": "housing_p",
+   "sense": "sense_p",
+   "rgb": "rgb_p",
+   "stabilizer": null
+  },
+  "key_bracket_left": {
+   "cap": "cap_bracket_left",
+   "legend": "legend_bracket_left",
+   "stem": "stem_bracket_left",
+   "housing": "housing_bracket_left",
+   "sense": "sense_bracket_left",
+   "rgb": "rgb_bracket_left",
+   "stabilizer": null
+  },
+  "key_bracket_right": {
+   "cap": "cap_bracket_right",
+   "legend": "legend_bracket_right",
+   "stem": "stem_bracket_right",
+   "housing": "housing_bracket_right",
+   "sense": "sense_bracket_right",
+   "rgb": "rgb_bracket_right",
+   "stabilizer": null
+  },
+  "key_backslash": {
+   "cap": "cap_backslash",
+   "legend": "legend_backslash",
+   "stem": "stem_backslash",
+   "housing": "housing_backslash",
+   "sense": "sense_backslash",
+   "rgb": "rgb_backslash",
+   "stabilizer": null
+  },
+  "key_caps": {
+   "cap": "cap_caps",
+   "legend": "legend_caps",
+   "stem": "stem_caps",
+   "housing": "housing_caps",
+   "sense": "sense_caps",
+   "rgb": "rgb_caps",
+   "stabilizer": null
+  },
+  "key_a": {
+   "cap": "cap_a",
+   "legend": "legend_a",
+   "stem": "stem_a",
+   "housing": "housing_a",
+   "sense": "sense_a",
+   "rgb": "rgb_a",
+   "stabilizer": null
+  },
+  "key_s": {
+   "cap": "cap_s",
+   "legend": "legend_s",
+   "stem": "stem_s",
+   "housing": "housing_s",
+   "sense": "sense_s",
+   "rgb": "rgb_s",
+   "stabilizer": null
+  },
+  "key_d": {
+   "cap": "cap_d",
+   "legend": "legend_d",
+   "stem": "stem_d",
+   "housing": "housing_d",
+   "sense": "sense_d",
+   "rgb": "rgb_d",
+   "stabilizer": null
+  },
+  "key_f": {
+   "cap": "cap_f",
+   "legend": "legend_f",
+   "stem": "stem_f",
+   "housing": "housing_f",
+   "sense": "sense_f",
+   "rgb": "rgb_f",
+   "stabilizer": null
+  },
+  "key_g": {
+   "cap": "cap_g",
+   "legend": "legend_g",
+   "stem": "stem_g",
+   "housing": "housing_g",
+   "sense": "sense_g",
+   "rgb": "rgb_g",
+   "stabilizer": null
+  },
+  "key_h": {
+   "cap": "cap_h",
+   "legend": "legend_h",
+   "stem": "stem_h",
+   "housing": "housing_h",
+   "sense": "sense_h",
+   "rgb": "rgb_h",
+   "stabilizer": null
+  },
+  "key_j": {
+   "cap": "cap_j",
+   "legend": "legend_j",
+   "stem": "stem_j",
+   "housing": "housing_j",
+   "sense": "sense_j",
+   "rgb": "rgb_j",
+   "stabilizer": null
+  },
+  "key_k": {
+   "cap": "cap_k",
+   "legend": "legend_k",
+   "stem": "stem_k",
+   "housing": "housing_k",
+   "sense": "sense_k",
+   "rgb": "rgb_k",
+   "stabilizer": null
+  },
+  "key_l": {
+   "cap": "cap_l",
+   "legend": "legend_l",
+   "stem": "stem_l",
+   "housing": "housing_l",
+   "sense": "sense_l",
+   "rgb": "rgb_l",
+   "stabilizer": null
+  },
+  "key_semicolon": {
+   "cap": "cap_semicolon",
+   "legend": "legend_semicolon",
+   "stem": "stem_semicolon",
+   "housing": "housing_semicolon",
+   "sense": "sense_semicolon",
+   "rgb": "rgb_semicolon",
+   "stabilizer": null
+  },
+  "key_quote": {
+   "cap": "cap_quote",
+   "legend": "legend_quote",
+   "stem": "stem_quote",
+   "housing": "housing_quote",
+   "sense": "sense_quote",
+   "rgb": "rgb_quote",
+   "stabilizer": null
+  },
+  "key_enter": {
+   "cap": "cap_enter",
+   "legend": "legend_enter",
+   "stem": "stem_enter",
+   "housing": "housing_enter",
+   "sense": "sense_enter",
+   "rgb": "rgb_enter",
+   "stabilizer": "stab_enter"
+  },
+  "key_shift_left": {
+   "cap": "cap_shift_left",
+   "legend": "legend_shift_left",
+   "stem": "stem_shift_left",
+   "housing": "housing_shift_left",
+   "sense": "sense_shift_left",
+   "rgb": "rgb_shift_left",
+   "stabilizer": "stab_shift_left"
+  },
+  "key_z": {
+   "cap": "cap_z",
+   "legend": "legend_z",
+   "stem": "stem_z",
+   "housing": "housing_z",
+   "sense": "sense_z",
+   "rgb": "rgb_z",
+   "stabilizer": null
+  },
+  "key_x": {
+   "cap": "cap_x",
+   "legend": "legend_x",
+   "stem": "stem_x",
+   "housing": "housing_x",
+   "sense": "sense_x",
+   "rgb": "rgb_x",
+   "stabilizer": null
+  },
+  "key_c": {
+   "cap": "cap_c",
+   "legend": "legend_c",
+   "stem": "stem_c",
+   "housing": "housing_c",
+   "sense": "sense_c",
+   "rgb": "rgb_c",
+   "stabilizer": null
+  },
+  "key_v": {
+   "cap": "cap_v",
+   "legend": "legend_v",
+   "stem": "stem_v",
+   "housing": "housing_v",
+   "sense": "sense_v",
+   "rgb": "rgb_v",
+   "stabilizer": null
+  },
+  "key_b": {
+   "cap": "cap_b",
+   "legend": "legend_b",
+   "stem": "stem_b",
+   "housing": "housing_b",
+   "sense": "sense_b",
+   "rgb": "rgb_b",
+   "stabilizer": null
+  },
+  "key_n": {
+   "cap": "cap_n",
+   "legend": "legend_n",
+   "stem": "stem_n",
+   "housing": "housing_n",
+   "sense": "sense_n",
+   "rgb": "rgb_n",
+   "stabilizer": null
+  },
+  "key_m": {
+   "cap": "cap_m",
+   "legend": "legend_m",
+   "stem": "stem_m",
+   "housing": "housing_m",
+   "sense": "sense_m",
+   "rgb": "rgb_m",
+   "stabilizer": null
+  },
+  "key_comma": {
+   "cap": "cap_comma",
+   "legend": "legend_comma",
+   "stem": "stem_comma",
+   "housing": "housing_comma",
+   "sense": "sense_comma",
+   "rgb": "rgb_comma",
+   "stabilizer": null
+  },
+  "key_period": {
+   "cap": "cap_period",
+   "legend": "legend_period",
+   "stem": "stem_period",
+   "housing": "housing_period",
+   "sense": "sense_period",
+   "rgb": "rgb_period",
+   "stabilizer": null
+  },
+  "key_slash": {
+   "cap": "cap_slash",
+   "legend": "legend_slash",
+   "stem": "stem_slash",
+   "housing": "housing_slash",
+   "sense": "sense_slash",
+   "rgb": "rgb_slash",
+   "stabilizer": null
+  },
+  "key_shift_right": {
+   "cap": "cap_shift_right",
+   "legend": "legend_shift_right",
+   "stem": "stem_shift_right",
+   "housing": "housing_shift_right",
+   "sense": "sense_shift_right",
+   "rgb": "rgb_shift_right",
+   "stabilizer": "stab_shift_right"
+  },
+  "key_ctrl_left": {
+   "cap": "cap_ctrl_left",
+   "legend": "legend_ctrl_left",
+   "stem": "stem_ctrl_left",
+   "housing": "housing_ctrl_left",
+   "sense": "sense_ctrl_left",
+   "rgb": "rgb_ctrl_left",
+   "stabilizer": null
+  },
+  "key_win": {
+   "cap": "cap_win",
+   "legend": "legend_win",
+   "stem": "stem_win",
+   "housing": "housing_win",
+   "sense": "sense_win",
+   "rgb": "rgb_win",
+   "stabilizer": null
+  },
+  "key_alt_left": {
+   "cap": "cap_alt_left",
+   "legend": "legend_alt_left",
+   "stem": "stem_alt_left",
+   "housing": "housing_alt_left",
+   "sense": "sense_alt_left",
+   "rgb": "rgb_alt_left",
+   "stabilizer": null
+  },
+  "key_space": {
+   "cap": "cap_space",
+   "legend": "legend_space",
+   "stem": "stem_space",
+   "housing": "housing_space",
+   "sense": "sense_space",
+   "rgb": "rgb_space",
+   "stabilizer": "stab_space"
+  },
+  "key_alt_right": {
+   "cap": "cap_alt_right",
+   "legend": "legend_alt_right",
+   "stem": "stem_alt_right",
+   "housing": "housing_alt_right",
+   "sense": "sense_alt_right",
+   "rgb": "rgb_alt_right",
+   "stabilizer": null
+  },
+  "key_fn": {
+   "cap": "cap_fn",
+   "legend": "legend_fn",
+   "stem": "stem_fn",
+   "housing": "housing_fn",
+   "sense": "sense_fn",
+   "rgb": "rgb_fn",
+   "stabilizer": null
+  },
+  "key_menu": {
+   "cap": "cap_menu",
+   "legend": "legend_menu",
+   "stem": "stem_menu",
+   "housing": "housing_menu",
+   "sense": "sense_menu",
+   "rgb": "rgb_menu",
+   "stabilizer": null
+  },
+  "key_ctrl_right": {
+   "cap": "cap_ctrl_right",
+   "legend": "legend_ctrl_right",
+   "stem": "stem_ctrl_right",
+   "housing": "housing_ctrl_right",
+   "sense": "sense_ctrl_right",
+   "rgb": "rgb_ctrl_right",
+   "stabilizer": null
+  },
+  "key_ins": {
+   "cap": "cap_ins",
+   "legend": "legend_ins",
+   "stem": "stem_ins",
+   "housing": "housing_ins",
+   "sense": "sense_ins",
+   "rgb": "rgb_ins",
+   "stabilizer": null
+  },
+  "key_home": {
+   "cap": "cap_home",
+   "legend": "legend_home",
+   "stem": "stem_home",
+   "housing": "housing_home",
+   "sense": "sense_home",
+   "rgb": "rgb_home",
+   "stabilizer": null
+  },
+  "key_pgup": {
+   "cap": "cap_pgup",
+   "legend": "legend_pgup",
+   "stem": "stem_pgup",
+   "housing": "housing_pgup",
+   "sense": "sense_pgup",
+   "rgb": "rgb_pgup",
+   "stabilizer": null
+  },
+  "key_del": {
+   "cap": "cap_del",
+   "legend": "legend_del",
+   "stem": "stem_del",
+   "housing": "housing_del",
+   "sense": "sense_del",
+   "rgb": "rgb_del",
+   "stabilizer": null
+  },
+  "key_end": {
+   "cap": "cap_end",
+   "legend": "legend_end",
+   "stem": "stem_end",
+   "housing": "housing_end",
+   "sense": "sense_end",
+   "rgb": "rgb_end",
+   "stabilizer": null
+  },
+  "key_pgdn": {
+   "cap": "cap_pgdn",
+   "legend": "legend_pgdn",
+   "stem": "stem_pgdn",
+   "housing": "housing_pgdn",
+   "sense": "sense_pgdn",
+   "rgb": "rgb_pgdn",
+   "stabilizer": null
+  },
+  "key_up": {
+   "cap": "cap_up",
+   "legend": "legend_up",
+   "stem": "stem_up",
+   "housing": "housing_up",
+   "sense": "sense_up",
+   "rgb": "rgb_up",
+   "stabilizer": null
+  },
+  "key_left": {
+   "cap": "cap_left",
+   "legend": "legend_left",
+   "stem": "stem_left",
+   "housing": "housing_left",
+   "sense": "sense_left",
+   "rgb": "rgb_left",
+   "stabilizer": null
+  },
+  "key_down": {
+   "cap": "cap_down",
+   "legend": "legend_down",
+   "stem": "stem_down",
+   "housing": "housing_down",
+   "sense": "sense_down",
+   "rgb": "rgb_down",
+   "stabilizer": null
+  },
+  "key_right": {
+   "cap": "cap_right",
+   "legend": "legend_right",
+   "stem": "stem_right",
+   "housing": "housing_right",
+   "sense": "sense_right",
+   "rgb": "rgb_right",
+   "stabilizer": null
+  }
+ }
+}

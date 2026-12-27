@@ -1,0 +1,180 @@
+{
+ "schema": "comlab.floating/1.0.0",
+ "levels": {
+  "off": 0,
+  "subtle": 0.6,
+  "normal": 1,
+  "cinematic": 1.5
+ },
+ "default": "subtle",
+ "formula": "offset = level * state_weight * amp * sin(2*pi*freq*t + phase); phase = index * 2.399963",
+ "bounds_mm": 0.9,
+ "bounds_deg": 1.5,
+ "amplitude_scale": 7,
+ "rules": [
+  "selected component weight 0.1",
+  "base never floats",
+  "zero during every lesson, section view, macro cameras, cutaway and reduced motion",
+  "connectors stay with the end plate"
+ ],
+ "assembled_idle": {
+  "levels": [
+   "subtle",
+   "normal",
+   "cinematic"
+  ],
+  "lift_mm": 0.24,
+  "yaw_deg": 0.3,
+  "frequency_hz": 0.16,
+  "note": "moves the picture as a whole; the desk shadow follows"
+ },
+ "profiles": [
+  {
+   "component_id": "lock_ring",
+   "amplitude_mm": 0.35,
+   "rotation_deg": 0,
+   "frequency_hz": 0.2,
+   "phase": 0
+  },
+  {
+   "component_id": "mount_arm",
+   "amplitude_mm": 0.42,
+   "rotation_deg": 0.4,
+   "frequency_hz": 0.16,
+   "phase": 2.4
+  },
+  {
+   "component_id": "clamp_knob",
+   "amplitude_mm": 0.35,
+   "rotation_deg": 0.48,
+   "frequency_hz": 0.24,
+   "phase": 4.7999
+  },
+  {
+   "component_id": "pivot_washer",
+   "amplitude_mm": 0.35,
+   "rotation_deg": 0.4,
+   "frequency_hz": 0.27,
+   "phase": 0.9167
+  },
+  {
+   "component_id": "mount_pivot",
+   "amplitude_mm": 0.42,
+   "rotation_deg": 0.4,
+   "frequency_hz": 0.12,
+   "phase": 3.3167
+  },
+  {
+   "component_id": "mic_body",
+   "amplitude_mm": 0.35,
+   "rotation_deg": 0.32,
+   "frequency_hz": 0.14,
+   "phase": 5.7166
+  },
+  {
+   "component_id": "mute_control",
+   "amplitude_mm": 0.35,
+   "rotation_deg": 0.4,
+   "frequency_hz": 0.26,
+   "phase": 1.8334
+  },
+  {
+   "component_id": "chroma_ring",
+   "amplitude_mm": 0.35,
+   "rotation_deg": 0.56,
+   "frequency_hz": 0.18,
+   "phase": 4.2334
+  },
+  {
+   "component_id": "grille",
+   "amplitude_mm": 0.49,
+   "rotation_deg": 0.48,
+   "frequency_hz": 0.17,
+   "phase": 0.3501
+  },
+  {
+   "component_id": "pop_filter",
+   "amplitude_mm": 0.56,
+   "rotation_deg": 0.48,
+   "frequency_hz": 0.13,
+   "phase": 2.7501
+  },
+  {
+   "component_id": "rear_plate",
+   "amplitude_mm": 0.42,
+   "rotation_deg": 0.48,
+   "frequency_hz": 0.19,
+   "phase": 5.1501
+  },
+  {
+   "component_id": "gain_dial",
+   "amplitude_mm": 0.35,
+   "rotation_deg": 0.48,
+   "frequency_hz": 0.25,
+   "phase": 1.2669
+  },
+  {
+   "component_id": "usb_c",
+   "amplitude_mm": 0.28,
+   "rotation_deg": 0,
+   "frequency_hz": 0.21,
+   "phase": 3.6668
+  },
+  {
+   "component_id": "headphones_out",
+   "amplitude_mm": 0.28,
+   "rotation_deg": 0,
+   "frequency_hz": 0.23,
+   "phase": 6.0668
+  },
+  {
+   "component_id": "xlr_out",
+   "amplitude_mm": 0.28,
+   "rotation_deg": 0,
+   "frequency_hz": 0.17,
+   "phase": 2.1836
+  },
+  {
+   "component_id": "capsule_holder",
+   "amplitude_mm": 0.42,
+   "rotation_deg": 0.48,
+   "frequency_hz": 0.15,
+   "phase": 4.5835
+  },
+  {
+   "component_id": "shock_absorber",
+   "amplitude_mm": 0.42,
+   "rotation_deg": 0.56,
+   "frequency_hz": 0.2,
+   "phase": 0.7003
+  },
+  {
+   "component_id": "capsule_dynamic",
+   "amplitude_mm": 0.49,
+   "rotation_deg": 0.56,
+   "frequency_hz": 0.18,
+   "phase": 3.1003
+  },
+  {
+   "component_id": "edu_ring_led_board",
+   "amplitude_mm": 0.35,
+   "rotation_deg": 0.48,
+   "frequency_hz": 0.22,
+   "phase": 5.5002
+  },
+  {
+   "component_id": "edu_audio_electronics",
+   "amplitude_mm": 0.42,
+   "rotation_deg": 0.48,
+   "frequency_hz": 0.16,
+   "phase": 1.617
+  },
+  {
+   "component_id": "edu_io_board",
+   "amplitude_mm": 0.42,
+   "rotation_deg": 0.48,
+   "frequency_hz": 0.21,
+   "phase": 4.017
+  }
+ ]
+}

@@ -1,0 +1,544 @@
+{
+ "locale": "en",
+ "ui": {
+  "app": "Interactive Hardware Explorer",
+  "category": "Computer Output Devices",
+  "back": "Back to lesson",
+  "autorotate": "Auto Rotate",
+  "resetcam": "Reset Camera",
+  "fullscreen": "Fullscreen",
+  "components": "Components",
+  "details": "Details",
+  "search": "Search components",
+  "noresult": "No matching component",
+  "assemble": "Assemble",
+  "explode": "Explode",
+  "distance": "Separation",
+  "play": "Play",
+  "pause": "Pause",
+  "replay": "Replay",
+  "speed": "Speed",
+  "floating": "Floating",
+  "off": "Off",
+  "subtle": "Subtle",
+  "normal": "Normal",
+  "cinematic": "Cinematic",
+  "xray": "X-Ray",
+  "cutaway": "Cutaway",
+  "isolate": "Isolate",
+  "hide": "Hide",
+  "showall": "Show all",
+  "reset": "Reset all",
+  "tab_view": "View",
+  "tab_mech": "Stand and VESA",
+  "tab_display": "Cables and screen",
+  "tab_signal": "Signals",
+  "tilt": "Tilt",
+  "neutral": "Neutral",
+  "tilt_f": "Full forward",
+  "tilt_b": "Full back",
+  "stand": "Show stand",
+  "vesa": "Measure VESA",
+  "tilt_note": "This stand only tilts, from -5 to +20 degrees.",
+  "need_stand": "Show the stand to use tilt.",
+  "cable": "Plug",
+  "port": "Port",
+  "c_hdmi": "HDMI",
+  "c_dp": "DisplayPort",
+  "insert": "Insert",
+  "remove": "Remove",
+  "power_l": "Power",
+  "source": "Source",
+  "pattern": "Test pattern",
+  "p_bars": "Colour bars",
+  "p_grid": "Grid and circle",
+  "p_gray": "Greyscale",
+  "p_text": "Text",
+  "menu": "OSD menu",
+  "zoom": "Pixel zoom",
+  "zoom_out": "Leave pixels",
+  "ips": "LCD cross-section",
+  "spread": "Layer spacing",
+  "s_off": "Screen off",
+  "s_no_signal": "No signal",
+  "s_image": "Image shown",
+  "w_off": "Switch the monitor on to start.",
+  "w_none": "No video cable is connected.",
+  "w_wrong": "A cable is in {c}, but the monitor is set to {s}.",
+  "w_image": "The selected source matches the connected port.",
+  "mismatch": "A {c} plug does not fit the {p} port because the shapes differ. Choose the matching port.",
+  "busy": "This port already has a cable.",
+  "zoom_note": "A real pixel is about 0.283 mm wide with red, green and blue parts. The sub-pixel shape is a teaching model.",
+  "demo_set": "The monitor was switched on with HDMI 1 connected so that pixels are visible.",
+  "need_asm": "Assemble the monitor to use these controls.",
+  "unplugged": "The screen was switched off and cables removed before separating.",
+  "camera": "Camera",
+  "light": "Lighting",
+  "quality": "Quality",
+  "high": "High",
+  "balanced": "Balanced",
+  "low": "Low",
+  "mode": "View mode",
+  "cutpos": "Cut position",
+  "soon": "Not available yet",
+  "soon_note": "These simulations come in a later stage. The connection points are already in the model.",
+  "f_ips": "IPS light modulation and RGB mixing",
+  "f_power": "Power flow",
+  "f_signal": "Signal flow",
+  "f_refresh": "Refresh timing and Adaptive Sync",
+  "f_seq": "Full sequence",
+  "category_l": "Group",
+  "function_l": "Function",
+  "principle_l": "How it works",
+  "material_l": "Material",
+  "VERIFIED": "Verified",
+  "RECONSTRUCTED": "Reconstructed",
+  "EDUCATIONAL_APPROXIMATION": "Educational approximation",
+  "UNKNOWN": "Unknown",
+  "pick": "Choose a component from the list or tap the model.",
+  "intro_t": "How an IPS monitor makes a picture",
+  "intro": "An LCD makes no light of its own. Light from behind passes through tiny coloured dots in different amounts, and that forms the picture.",
+  "tryit": "Try this",
+  "try1": "Switch the monitor on and plug the cable into HDMI 2. Notice why there is no picture until the source matches.",
+  "try_b": "Open the cable exercise",
+  "loading": "Loading the model",
+  "error": "The model could not be loaded",
+  "retry": "Try again",
+  "macro_note": "The layer view is a teaching model and is not to scale.",
+  "close_macro": "Back to the monitor",
+  "intro_play": "Product reveal",
+  "skip": "Skip",
+  "items": "items",
+  "selected": "Selected",
+  "close": "Close",
+  "restored": "Returned to the assembled position",
+  "lesson_unlinked": "This is a preview and is not linked to a lesson yet.",
+  "viewport": "3D monitor model. Drag to rotate, scroll to zoom.",
+  "select_first": "Select a component first",
+  "focus": "Zoom to component",
+  "mm": "mm",
+  "deg": "deg",
+  "trademark": "Educational model. Not made or endorsed by MSI.",
+  "m_product": "Product",
+  "m_inspect": "Assembled inspection",
+  "m_cine": "Cinematic exploded",
+  "m_float": "Floating exploded",
+  "m_xray": "X-ray",
+  "m_clear": "Transparent housing",
+  "m_cut": "Cutaway",
+  "m_iso": "Isolation",
+  "m_macro": "Macro",
+  "m_mech": "Mechanical simulation",
+  "m_opt": "LCD optical inspection",
+  "m_sig": "Signal flow (not available yet)",
+  "cam_free": "Free view",
+  "cam_hero": "Hero",
+  "cam_three_quarter": "Three-quarter",
+  "cam_rear_three_quarter": "Rear three-quarter",
+  "cam_front": "Front",
+  "cam_rear": "Rear",
+  "cam_left": "Left",
+  "cam_right": "Right",
+  "cam_top": "Top",
+  "cam_bottom": "Bottom",
+  "cam_exploded": "Exploded",
+  "cam_pcb_macro": "Main PCB",
+  "cam_hinge_macro": "Tilt hinge",
+  "cam_osd_macro": "OSD control",
+  "cam_io_macro": "HDMI and DP",
+  "cam_ac_macro": "Power inlet",
+  "cam_vesa_macro": "VESA detail",
+  "l_clean_engineering": "Clean",
+  "l_premium_dark": "Dark studio",
+  "l_macro_electronics": "Macro electronics",
+  "l_neutral_inspection": "Neutral inspection",
+  "osd_t": "Teaching menu",
+  "osd_src": "Input source",
+  "osd_res": "Panel resolution"
+ },
+ "groups": {
+  "housing": "External Housing",
+  "mechanical": "Mechanical Structure",
+  "stand": "Stand, Hinge and VESA",
+  "osd": "OSD Controls and Indicator",
+  "main": "Main PCB",
+  "lcd": "LCD Optical System",
+  "power": "Power System",
+  "video": "Video Inputs and Headphone Output",
+  "fasteners": "Fasteners"
+ },
+ "components": {
+  "monitor_root": {
+   "name": "Complete monitor",
+   "description": "The whole MSI MAG 255F X24. The 557.29 x 220.10 x 418.55 mm envelope with stand is published by MSI.",
+   "principle": "",
+   "notice": "This size or feature is published by MSI."
+  },
+  "display_body": {
+   "name": "Display body",
+   "description": "Everything above the stand. It tilts as one unit around the hinge.",
+   "principle": "",
+   "notice": "This size or feature is published by MSI."
+  },
+  "bezel_front": {
+   "name": "Front frame",
+   "description": "Slim frame around the panel and the outer side walls.",
+   "principle": "",
+   "notice": "Rebuilt from MSI pictures. Small dimensions are estimates."
+  },
+  "chin_trim": {
+   "name": "Lower trim",
+   "description": "Lower strip that carries the MSI wordmark.",
+   "principle": "",
+   "notice": "Rebuilt from MSI pictures. Small dimensions are estimates."
+  },
+  "shell_rear": {
+   "name": "Rear cover",
+   "description": "Main rear cover with the vent channel and the recessed lower area.",
+   "principle": "Cooler air enters low, warmer air rises and leaves through the upper slots.",
+   "notice": "Rebuilt from MSI pictures. Small dimensions are estimates."
+  },
+  "shell_upper_plate": {
+   "name": "Upper rear panel",
+   "description": "Panel with a brushed-look finish at the upper rear corner.",
+   "principle": "",
+   "notice": "Rebuilt from MSI pictures. Small dimensions are estimates."
+  },
+  "shell_side_panel": {
+   "name": "Side rear panel",
+   "description": "Side panel that carries the security slot.",
+   "principle": "",
+   "notice": "Rebuilt from MSI pictures. Small dimensions are estimates."
+  },
+  "rating_label": {
+   "name": "Rating label area",
+   "description": "Label position from the photographs. The text is left blank on purpose.",
+   "principle": "",
+   "notice": "Rebuilt from MSI pictures. Small dimensions are estimates."
+  },
+  "rear_emblem": {
+   "name": "Rear emblem",
+   "description": "Simplified shield mark at the photographed position. It is not a copy of the original artwork.",
+   "principle": "",
+   "notice": "Rebuilt from MSI pictures. Small dimensions are estimates."
+  },
+  "kensington_slot": {
+   "name": "Security lock slot",
+   "description": "Slot for a security cable.",
+   "principle": "",
+   "notice": "Rebuilt from MSI pictures. Small dimensions are estimates."
+  },
+  "chassis_plate": {
+   "name": "Internal metal chassis",
+   "description": "Pressed sheet that stiffens the display and carries the boards.",
+   "principle": "Folds and raised areas let a thin sheet resist twisting. The metal also helps to contain interference.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "hinge_bracket": {
+   "name": "Hinge bracket",
+   "description": "Connects the display body to the hinge shaft.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "harness_video": {
+   "name": "Panel cable",
+   "description": "Carries image data from the main board to the panel electronics.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "harness_power": {
+   "name": "Board power harness",
+   "description": "Carries low-voltage supply to the main board.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "harness_backlight": {
+   "name": "Backlight harness",
+   "description": "Connects the backlight driver to the light source in the panel.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "harness_osd": {
+   "name": "Control harness",
+   "description": "Connects the menu key and the status light to the main board.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "base_main": {
+   "name": "Stand base",
+   "description": "V-shaped base. Its wide footprint keeps the monitor stable.",
+   "principle": "",
+   "notice": "Rebuilt from MSI pictures. Small dimensions are estimates."
+  },
+  "base_feet": {
+   "name": "Base pads",
+   "description": "Pads that grip the desk. Their exact layout is not visible in the references.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "stand_neck": {
+   "name": "Stand neck",
+   "description": "Fixed column between the base and the hinge. This stand has no height, swivel or portrait adjustment.",
+   "principle": "",
+   "notice": "Rebuilt from MSI pictures. Small dimensions are estimates."
+  },
+  "cable_clip": {
+   "name": "Cable holder",
+   "description": "Loop behind the neck that gathers the cables.",
+   "principle": "",
+   "notice": "Rebuilt from MSI pictures. Small dimensions are estimates."
+  },
+  "stand_latch": {
+   "name": "Stand release",
+   "description": "Release for the stand, above the neck.",
+   "principle": "",
+   "notice": "Rebuilt from MSI pictures. Small dimensions are estimates."
+  },
+  "tilt_hinge": {
+   "name": "Tilt hinge",
+   "description": "Friction hinge. The -5 to +20 degree range is published; the parts inside are a teaching model.",
+   "principle": "Friction at the shaft is high enough to hold the weight, so the display stays at the chosen angle.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "vesa_mount": {
+   "name": "VESA mount, 100 x 100 mm",
+   "description": "Four mounting points, 100 mm apart in both directions. The spacing is published; the inserts are a teaching model.",
+   "principle": "",
+   "notice": "This size or feature is published by MSI."
+  },
+  "osd_control": {
+   "name": "Menu joystick (Navi key)",
+   "description": "Red key that opens the on-screen menu, moves in four directions and switches the monitor on.",
+   "principle": "",
+   "notice": "Rebuilt from MSI pictures. Small dimensions are estimates."
+  },
+  "osd_board": {
+   "name": "Key board",
+   "description": "Small board behind the menu joystick.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "status_led": {
+   "name": "Status light",
+   "description": "White when an image is shown, orange without a signal, according to the manual.",
+   "principle": "",
+   "notice": "Rebuilt from MSI pictures. Small dimensions are estimates."
+  },
+  "main_board": {
+   "name": "Main (video) board",
+   "description": "Receives video, processes it and controls the panel.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "edu_scaler": {
+   "name": "Scaler (image processor)",
+   "description": "Selects the input, fits the image to 1920 x 1080 and draws the menu.",
+   "principle": "When the input does not match the panel, the chip calculates new pixel values that fit.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "edu_frame_memory": {
+   "name": "Frame memory",
+   "description": "Holds image data while it is processed.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "edu_logic_supply": {
+   "name": "Logic supply",
+   "description": "Turns the board supply into the lower voltages that chips need.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "lcd_module": {
+   "name": "LCD module",
+   "description": "Complete panel with backlight. It stays in one piece here; use the cross-section to see the layers.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "screen_active": {
+   "name": "Active display area",
+   "description": "24.5-inch class area, 543.744 x 302.616 mm, with 1920 x 1080 pixels.",
+   "principle": "One pixel is about 0.283 mm wide and contains red, green and blue parts. From a distance the eye blends them.",
+   "notice": "This size or feature is published by MSI."
+  },
+  "edu_timing": {
+   "name": "Panel timing board",
+   "description": "Tells each pixel row when to take new data.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "edu_panel_driver": {
+   "name": "Panel drivers",
+   "description": "Turn data into control voltages for the pixel columns.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "edu_reflector": {
+   "name": "Reflector sheet",
+   "description": "Sends stray light back towards the viewer.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "edu_backlight_source": {
+   "name": "Light guide and LEDs",
+   "description": "Spreads LED light over the whole area. The layout is a concept.",
+   "principle": "An LCD makes no light of its own. The picture is backlight that is let through in different amounts.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "edu_diffuser": {
+   "name": "Diffuser",
+   "description": "Smooths bright spots.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "edu_prism_film": {
+   "name": "Prism film",
+   "description": "Tiny ridges steer light towards the viewer.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "edu_polarizer_rear": {
+   "name": "Rear polariser",
+   "description": "Lets through light that vibrates in one direction.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "edu_tft_array": {
+   "name": "TFT glass",
+   "description": "Glass with one tiny switch for every sub-pixel.",
+   "principle": "In IPS both electrodes sit on the same glass, so the field runs parallel to the screen.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "edu_lc_cell": {
+   "name": "Liquid-crystal layer",
+   "description": "Molecules that turn the direction of polarised light.",
+   "principle": "In IPS the molecules rotate in the plane of the screen, so colours shift less when seen from the side.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "edu_pixel_rgb": {
+   "name": "RGB sub-pixels",
+   "description": "Red, green and blue filters. Three of them make one pixel.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "edu_polarizer_front": {
+   "name": "Front polariser",
+   "description": "Blocks or passes light depending on how the crystal turned it.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "edu_surface": {
+   "name": "Anti-glare surface",
+   "description": "Fine texture that scatters reflections.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "power_board": {
+   "name": "Power board",
+   "description": "Turns mains electricity into the low voltages used inside. Never open a real monitor: capacitors can stay charged.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "ac_inlet": {
+   "name": "Power inlet",
+   "description": "Socket for the power cord.",
+   "principle": "",
+   "notice": "Rebuilt from MSI pictures. Small dimensions are estimates."
+  },
+  "psu_fuse": {
+   "name": "Input fuse",
+   "description": "Opens the circuit if too much current flows.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "psu_input_filter": {
+   "name": "Input filter",
+   "description": "Reduces electrical noise in both directions.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "psu_rectifier": {
+   "name": "Rectifier",
+   "description": "Changes alternating current into one direction.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "psu_bulk_cap": {
+   "name": "Bulk capacitor",
+   "description": "Stores energy and smooths the rectified supply.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "psu_switch": {
+   "name": "Switching transistor and heatsink",
+   "description": "Switches the supply on and off very quickly.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "psu_transformer": {
+   "name": "Transformer",
+   "description": "Passes energy to the low-voltage side without a direct electrical connection.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "psu_output_caps": {
+   "name": "Output capacitors",
+   "description": "Smooth the low-voltage supply.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "edu_backlight": {
+   "name": "Backlight driver",
+   "description": "Controls how bright the backlight is.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "hdmi_1": {
+   "name": "HDMI 1",
+   "description": "First HDMI input. The port order and position come from MSI pictures.",
+   "principle": "",
+   "notice": "Rebuilt from MSI pictures. Small dimensions are estimates."
+  },
+  "hdmi_2": {
+   "name": "HDMI 2",
+   "description": "Second HDMI input.",
+   "principle": "",
+   "notice": "Rebuilt from MSI pictures. Small dimensions are estimates."
+  },
+  "dp_1": {
+   "name": "DisplayPort",
+   "description": "DisplayPort input. One corner is cut, so the plug fits only one way.",
+   "principle": "",
+   "notice": "Rebuilt from MSI pictures. Small dimensions are estimates."
+  },
+  "headphone_out": {
+   "name": "Headphone output",
+   "description": "Plays the sound that arrives with the video signal.",
+   "principle": "",
+   "notice": "Rebuilt from MSI pictures. Small dimensions are estimates."
+  },
+  "plug_hdmi": {
+   "name": "HDMI plug for the exercise",
+   "description": "Plug used in the connection exercise.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "plug_dp": {
+   "name": "DisplayPort plug for the exercise",
+   "description": "Plug used in the connection exercise.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "plug_ac": {
+   "name": "Power plug for the exercise",
+   "description": "Appears when the virtual monitor is switched on.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  },
+  "board_screws": {
+   "name": "Board screws",
+   "description": "Eight screws hold the two boards in this model.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real monitor."
+  }
+ }
+}

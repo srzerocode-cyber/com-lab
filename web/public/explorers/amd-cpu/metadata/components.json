@@ -1,0 +1,1538 @@
+{
+ "schema": "comlab.components/1.0.0",
+ "id_version": 1,
+ "groups": {
+  "package": [
+   "Package and lid",
+   "ตัวแพ็กเกจและฝาครอบ"
+  ],
+  "dies": [
+   "Dies inside",
+   "ชิปภายใน"
+  ],
+  "thermal": [
+   "Heat path",
+   "เส้นทางระบายความร้อน"
+  ],
+  "logic": [
+   "Logical view (cores and cache)",
+   "มุมมองเชิงหน้าที่ (คอร์และแคช)"
+  ],
+  "section": [
+   "Side section",
+   "ภาพตัดด้านข้าง"
+  ],
+  "context": [
+   "Parts around the CPU",
+   "อุปกรณ์รอบซีพียู"
+  ]
+ },
+ "count": 52,
+ "counts_by_kind": {
+  "physical": 14,
+  "logical": 22,
+  "section": 10,
+  "context": 6
+ },
+ "hardware_count": {
+  "compute_dies": 2,
+  "io_dies": 1,
+  "extra_sram_dies": 1,
+  "note": "AMD lists three dies; the stacked SRAM is below one of them. Logical, section and context items are never part of this count."
+ },
+ "components": [
+  {
+   "component_id": "cpu_root",
+   "parent_id": null,
+   "component_group": "package",
+   "kind": "physical",
+   "display_name_en": "Complete processor",
+   "display_name_th": "ซีพียูทั้งตัว",
+   "description_en": "AMD Ryzen 9 9950X3D for Socket AM5: 16 cores, 32 threads, 144 MB of L2 and L3 cache together.",
+   "description_th": "AMD Ryzen 9 9950X3D สำหรับซ็อกเก็ต AM5 มี 16 คอร์ 32 เธรด และแคช L2 กับ L3 รวม 144 MB",
+   "material_type": "Assembly",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "amd_product",
+    "geekerwan_sku"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "cpu_root"
+   ],
+   "animation_ids": [
+    "flip_package",
+    "seat_in_socket"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "ihs",
+   "parent_id": "package_frame",
+   "component_group": "package",
+   "kind": "physical",
+   "display_name_en": "Metal lid (IHS)",
+   "display_name_th": "ฝาครอบโลหะ (IHS)",
+   "description_en": "Spreads heat and protects the dies. The outline was traced from photographs; the thickness is an estimate from one photograph.",
+   "description_th": "กระจายความร้อนและป้องกันชิปข้างใน เส้นขอบลอกจากภาพถ่ายจริง ส่วนความหนาประมาณจากภาพถ่าย",
+   "material_type": "Nickel-plated copper (typical)",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "fritzchens_top",
+    "geekerwan_sku"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "ihs"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_ihs"
+   ]
+  },
+  {
+   "component_id": "ihs_adhesive",
+   "parent_id": "substrate",
+   "component_group": "package",
+   "kind": "physical",
+   "display_name_en": "Lid adhesive",
+   "display_name_th": "กาวยึดฝาครอบ",
+   "description_en": "Holds the lid feet on the substrate.",
+   "description_th": "ยึดขาของฝาครอบไว้กับแผ่นฐาน",
+   "material_type": "Adhesive",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "fritzchens_delid"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "ihs_adhesive"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "substrate",
+   "parent_id": "package_frame",
+   "component_group": "package",
+   "kind": "physical",
+   "display_name_en": "Package substrate",
+   "display_name_th": "แผ่นฐานแพ็กเกจ",
+   "description_en": "Connects the dies to the 1,718 contacts below. The 40 x 40 mm size is documented; the wiring inside is not shown.",
+   "description_th": "เชื่อมชิปกับจุดสัมผัส 1,718 จุดด้านล่าง ขนาด 40 x 40 มม. มีข้อมูลยืนยัน แต่ไม่ได้แสดงลายวงจรข้างใน",
+   "material_type": "Organic laminate",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "amd_product",
+    "fritzchens_top",
+    "fritzchens_delid"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "substrate"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "land_array",
+   "parent_id": "substrate",
+   "component_group": "package",
+   "kind": "physical",
+   "display_name_en": "1,718 contact pads (LGA)",
+   "display_name_th": "จุดสัมผัส 1,718 จุด (LGA)",
+   "description_en": "Flat pads. The spring contacts are in the socket, not on the processor. Every position was measured and matches the public contact map.",
+   "description_th": "เป็นแผ่นเรียบ ส่วนขาสปริงอยู่ในซ็อกเก็ต ไม่ได้อยู่บนซีพียู วัดตำแหน่งทุกจุดแล้วตรงกับแผนผังสาธารณะ",
+   "material_type": "Gold-plated pads",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "fritzchens_bottom",
+    "am5_pinmap"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "land_array"
+   ],
+   "animation_ids": [
+    "flip_package"
+   ],
+   "anchor_ids": [
+    "anchor_package_supply"
+   ]
+  },
+  {
+   "component_id": "pin1_mark",
+   "parent_id": "substrate",
+   "component_group": "package",
+   "kind": "physical",
+   "display_name_en": "Pin 1 corner mark",
+   "display_name_th": "เครื่องหมายมุมขา 1",
+   "description_en": "Gold triangle that must meet the matching mark on the socket.",
+   "description_th": "สามเหลี่ยมสีทองที่ต้องตรงกับเครื่องหมายบนซ็อกเก็ต",
+   "material_type": "Gold-plated copper",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "fritzchens_top",
+    "fritzchens_bottom",
+    "geekerwan_sku"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "pin1_mark"
+   ],
+   "animation_ids": [
+    "flip_package",
+    "seat_in_socket"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "passive_group",
+   "parent_id": "substrate",
+   "component_group": "package",
+   "kind": "physical",
+   "display_name_en": "Capacitors on the substrate",
+   "display_name_th": "ตัวเก็บประจุบนแผ่นฐาน",
+   "description_en": "152 parts: 40 can be seen past the lid, 112 are under it and follow a photograph of a related AM5 processor.",
+   "description_th": "มี 152 ชิ้น มองเห็นพ้นฝาครอบ 40 ชิ้น อีก 112 ชิ้นอยู่ใต้ฝาและอ้างอิงภาพซีพียู AM5 รุ่นใกล้เคียง",
+   "material_type": "Ceramic, metal",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "fritzchens_delid",
+    "geekerwan_sku"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "passive_group"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "encapsulant",
+   "parent_id": "substrate",
+   "component_group": "package",
+   "kind": "physical",
+   "display_name_en": "Protective coating",
+   "display_name_th": "สารเคลือบป้องกัน",
+   "description_en": "Clear resin over the capacitors.",
+   "description_th": "เรซินใสที่เคลือบตัวเก็บประจุ",
+   "material_type": "Clear resin",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "fritzchens_delid"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "encapsulant"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "ccd_cache",
+   "parent_id": "package_frame",
+   "component_group": "dies",
+   "kind": "physical",
+   "display_name_en": "CCD with 3D V-Cache",
+   "display_name_th": "CCD ที่มี 3D V-Cache",
+   "description_en": "Eight cores and 96 MB of L3 in total. AMD does not publish which side this die is on, so the side shown is only an example.",
+   "description_th": "มี 8 คอร์และ L3 รวม 96 MB AMD ไม่ได้ระบุว่าอยู่ฝั่งไหน ตำแหน่งซ้ายขวาที่แสดงจึงเป็นเพียงตัวอย่าง",
+   "material_type": "Silicon",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "amd_product",
+    "fritzchens_delid",
+    "wikipedia_9950x3d"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "ccd_cache"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_ccd_cache_power",
+    "anchor_fabric__ccd_cache",
+    "anchor_die_heat__ccd_cache"
+   ]
+  },
+  {
+   "component_id": "vcache_64",
+   "parent_id": "ccd_cache",
+   "component_group": "dies",
+   "kind": "physical",
+   "display_name_en": "64 MB stacked cache",
+   "display_name_th": "แคชซ้อน 64 MB",
+   "description_en": "Extra L3 memory below one compute die. Its position is documented; its thickness here is illustrative.",
+   "description_th": "หน่วยความจำ L3 ที่เพิ่มเข้ามาใต้ชิปคอร์หนึ่งตัว ตำแหน่งมีข้อมูลยืนยัน แต่ความหนาในโมเดลเป็นค่าสมมติ",
+   "material_type": "Silicon",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product",
+    "wikipedia_9950x3d"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "vcache_64"
+   ],
+   "animation_ids": [
+    "explode_full"
+   ],
+   "anchor_ids": [
+    "anchor_vcache"
+   ]
+  },
+  {
+   "component_id": "ccd_standard",
+   "parent_id": "package_frame",
+   "component_group": "dies",
+   "kind": "physical",
+   "display_name_en": "Standard CCD",
+   "display_name_th": "CCD แบบมาตรฐาน",
+   "description_en": "Eight cores and 32 MB of L3, without extra stacked cache.",
+   "description_th": "มี 8 คอร์และ L3 32 MB ไม่มีแคชซ้อนเพิ่ม",
+   "material_type": "Silicon",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "amd_product",
+    "fritzchens_delid"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "ccd_standard"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_ccd_standard_power",
+    "anchor_fabric__ccd_standard",
+    "anchor_die_heat__ccd_standard"
+   ]
+  },
+  {
+   "component_id": "iod",
+   "parent_id": "package_frame",
+   "component_group": "dies",
+   "kind": "physical",
+   "display_name_en": "I/O die",
+   "display_name_th": "ชิป I/O (IOD)",
+   "description_en": "Links the cores to memory, PCI Express and display output.",
+   "description_th": "เชื่อมคอร์กับหน่วยความจำ PCI Express และการแสดงผล",
+   "material_type": "Silicon",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "amd_product",
+    "fritzchens_delid"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "iod"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_iod_power",
+    "anchor_iod",
+    "anchor_die_heat__iod"
+   ]
+  },
+  {
+   "component_id": "die_underfill",
+   "parent_id": "substrate",
+   "component_group": "dies",
+   "kind": "physical",
+   "display_name_en": "Die surround",
+   "display_name_th": "วัสดุรอบชิป",
+   "description_en": "Dark material around the dies seen in photographs. It protects the joints below.",
+   "description_th": "วัสดุสีเข้มรอบชิปที่เห็นในภาพถ่าย ช่วยป้องกันรอยเชื่อมด้านล่าง",
+   "material_type": "Resin",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "fritzchens_delid"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "die_underfill"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "tim_internal",
+   "parent_id": "package_frame",
+   "component_group": "thermal",
+   "kind": "physical",
+   "display_name_en": "Internal thermal interface",
+   "display_name_th": "ตัวนำความร้อนภายใน",
+   "description_en": "Solder between the dies and the lid. It is different from the paste a user puts on top of the lid.",
+   "description_th": "โลหะบัดกรีระหว่างชิปกับฝาครอบ เป็นคนละชั้นกับซิลิโคนที่ผู้ใช้ทาบนฝา",
+   "material_type": "Solder",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "fritzchens_delid",
+    "fritzchens_delid_solder"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "tim_internal"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_tim_internal"
+   ]
+  },
+  {
+   "component_id": "edu_l3_cache",
+   "parent_id": "edu_core_map_cache",
+   "component_group": "logic",
+   "kind": "logical",
+   "display_name_en": "L3 of the V-Cache CCD: 96 MB",
+   "display_name_th": "L3 ของ CCD ที่มี V-Cache: 96 MB",
+   "description_en": "Shared by the eight cores of this CCD: 32 MB in the compute die and 64 MB below it.",
+   "description_th": "แปดคอร์ใน CCD นี้ใช้ร่วมกัน 32 MB อยู่ในชิปคอร์ และ 64 MB อยู่ใต้ชิป",
+   "material_type": "Logical region",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "edu_l3_cache"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_l3_local__ccd_cache"
+   ]
+  },
+  {
+   "component_id": "edu_l3_standard",
+   "parent_id": "edu_core_map_standard",
+   "component_group": "logic",
+   "kind": "logical",
+   "display_name_en": "L3 of the standard CCD: 32 MB",
+   "display_name_th": "L3 ของ CCD มาตรฐาน: 32 MB",
+   "description_en": "Shared by the eight cores of this CCD.",
+   "description_th": "แปดคอร์ใน CCD นี้ใช้ร่วมกัน",
+   "material_type": "Logical region",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "edu_l3_standard"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_l3_local__ccd_standard"
+   ]
+  },
+  {
+   "component_id": "edu_fabric",
+   "parent_id": "edu_iod_map",
+   "component_group": "logic",
+   "kind": "logical",
+   "display_name_en": "Link to the CCDs",
+   "display_name_th": "ส่วนเชื่อมกับ CCD",
+   "description_en": "Data passes here between the cores and the rest of the system.",
+   "description_th": "ข้อมูลระหว่างคอร์กับส่วนอื่นของระบบผ่านตรงนี้",
+   "material_type": "Logical region",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "edu_fabric"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_fabric__iod"
+   ]
+  },
+  {
+   "component_id": "edu_memory_controller",
+   "parent_id": "edu_iod_map",
+   "component_group": "logic",
+   "kind": "logical",
+   "display_name_en": "Memory controller",
+   "display_name_th": "ตัวควบคุมหน่วยความจำ",
+   "description_en": "Reads and writes DDR5 memory.",
+   "description_th": "อ่านและเขียนหน่วยความจำ DDR5",
+   "material_type": "Logical region",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "edu_memory_controller"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_memory_controller"
+   ]
+  },
+  {
+   "component_id": "edu_pcie_controller",
+   "parent_id": "edu_iod_map",
+   "component_group": "logic",
+   "kind": "logical",
+   "display_name_en": "PCI Express controller",
+   "display_name_th": "ตัวควบคุม PCI Express",
+   "description_en": "Connects graphics cards and SSDs over PCIe 5.0.",
+   "description_th": "เชื่อมการ์ดจอและ SSD ผ่าน PCIe 5.0",
+   "material_type": "Logical region",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "edu_pcie_controller"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_display_graphics",
+   "parent_id": "edu_iod_map",
+   "component_group": "logic",
+   "kind": "logical",
+   "display_name_en": "Radeon graphics and display",
+   "display_name_th": "กราฟิก Radeon และการแสดงผล",
+   "description_en": "Small built-in graphics unit for display output.",
+   "description_th": "หน่วยกราฟิกขนาดเล็กในตัวสำหรับส่งภาพออกจอ",
+   "material_type": "Logical region",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "edu_display_graphics"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_section_substrate",
+   "parent_id": "cache_section_root",
+   "component_group": "section",
+   "kind": "section",
+   "display_name_en": "Substrate",
+   "display_name_th": "แผ่นฐาน",
+   "description_en": "Bottom of the section.",
+   "description_th": "ชั้นล่างสุดของภาพตัด",
+   "material_type": "Section model",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "cache_section.glb",
+   "nodes": [
+    "edu_section_substrate"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_section_vcache",
+   "parent_id": "cache_section_root",
+   "component_group": "section",
+   "kind": "section",
+   "display_name_en": "64 MB extra cache",
+   "display_name_th": "แคชเพิ่ม 64 MB",
+   "description_en": "On the substrate side of the compute die.",
+   "description_th": "อยู่ด้านแผ่นฐาน ใต้ชิปคอร์",
+   "material_type": "Section model",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "cache_section.glb",
+   "nodes": [
+    "edu_section_vcache"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_section_bond",
+   "parent_id": "cache_section_root",
+   "component_group": "section",
+   "kind": "section",
+   "display_name_en": "Bonded joint",
+   "display_name_th": "รอยยึดระหว่างชิป",
+   "description_en": "The two dies are permanently bonded. The gap you can open here is only for teaching.",
+   "description_th": "ชิปสองชั้นยึดติดกันถาวร ช่องว่างที่เปิดได้ในโมเดลมีไว้เพื่อการเรียนรู้เท่านั้น",
+   "material_type": "Section model",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "cache_section.glb",
+   "nodes": [
+    "edu_section_bond"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_section_compute_cache",
+   "parent_id": "cache_section_root",
+   "component_group": "section",
+   "kind": "section",
+   "display_name_en": "Compute die above the cache",
+   "display_name_th": "ชิปคอร์ที่อยู่เหนือแคช",
+   "description_en": "Eight cores with 32 MB of L3, close to the lid.",
+   "description_th": "มี 8 คอร์และ L3 32 MB อยู่ใกล้ฝาครอบ",
+   "material_type": "Section model",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "cache_section.glb",
+   "nodes": [
+    "edu_section_compute_cache"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_section_compute_standard",
+   "parent_id": "cache_section_root",
+   "component_group": "section",
+   "kind": "section",
+   "display_name_en": "Standard compute die",
+   "display_name_th": "ชิปคอร์แบบมาตรฐาน",
+   "description_en": "The other CCD has no cache below it.",
+   "description_th": "CCD อีกตัวไม่มีแคชอยู่ด้านล่าง",
+   "material_type": "Section model",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "cache_section.glb",
+   "nodes": [
+    "edu_section_compute_standard"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_section_tim",
+   "parent_id": "cache_section_root",
+   "component_group": "section",
+   "kind": "section",
+   "display_name_en": "Internal thermal interface",
+   "display_name_th": "ตัวนำความร้อนภายใน",
+   "description_en": "Carries heat from the dies to the lid.",
+   "description_th": "พาความร้อนจากชิปไปยังฝาครอบ",
+   "material_type": "Section model",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "fritzchens_delid_solder"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "cache_section.glb",
+   "nodes": [
+    "edu_section_tim"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_section_ihs",
+   "parent_id": "cache_section_root",
+   "component_group": "section",
+   "kind": "section",
+   "display_name_en": "Metal lid",
+   "display_name_th": "ฝาครอบโลหะ",
+   "description_en": "Spreads the heat over a larger area.",
+   "description_th": "กระจายความร้อนออกเป็นบริเวณกว้างขึ้น",
+   "material_type": "Section model",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "cache_section.glb",
+   "nodes": [
+    "edu_section_ihs"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_section_tim_external",
+   "parent_id": "cache_section_root",
+   "component_group": "section",
+   "kind": "section",
+   "display_name_en": "External thermal paste",
+   "display_name_th": "ซิลิโคนระบายความร้อนภายนอก",
+   "description_en": "Applied by the user, on top of the lid.",
+   "description_th": "ผู้ใช้ทาเองบนฝาครอบ",
+   "material_type": "Section model",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "cache_section.glb",
+   "nodes": [
+    "edu_section_tim_external"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_section_cooler",
+   "parent_id": "cache_section_root",
+   "component_group": "section",
+   "kind": "section",
+   "display_name_en": "Cooler base",
+   "display_name_th": "ฐานฮีตซิงก์",
+   "description_en": "Takes the heat away from the lid.",
+   "description_th": "รับความร้อนต่อจากฝาครอบ",
+   "material_type": "Section model",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "cache_section.glb",
+   "nodes": [
+    "edu_section_cooler"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_section_heat",
+   "parent_id": "cache_section_root",
+   "component_group": "section",
+   "kind": "section",
+   "display_name_en": "Direction of heat",
+   "display_name_th": "ทิศทางความร้อน",
+   "description_en": "Arrows show direction only, not temperature or watts.",
+   "description_th": "ลูกศรบอกทิศทางเท่านั้น ไม่ได้บอกอุณหภูมิหรือจำนวนวัตต์",
+   "material_type": "Section model",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "cache_section.glb",
+   "nodes": [
+    "edu_section_heat"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_socket_am5",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Socket AM5",
+   "display_name_th": "ซ็อกเก็ต AM5",
+   "description_en": "Part of the mainboard. Its spring contacts touch the flat pads of the processor.",
+   "description_th": "เป็นส่วนของเมนบอร์ด ขาสปริงในซ็อกเก็ตจะแตะแผ่นสัมผัสของซีพียู",
+   "material_type": "Polymer, metal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "am5_socket_photo"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "context_am5.glb",
+   "nodes": [
+    "context_socket_am5"
+   ],
+   "animation_ids": [
+    "seat_in_socket"
+   ],
+   "anchor_ids": [
+    "anchor_socket_supply"
+   ]
+  },
+  {
+   "component_id": "context_socket_frame",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Socket frame",
+   "display_name_th": "กรอบกดซีพียู",
+   "description_en": "Simplified frame that holds the processor down.",
+   "description_th": "กรอบแบบย่อที่กดซีพียูไว้กับซ็อกเก็ต",
+   "material_type": "Steel",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "am5_socket_photo"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "context_am5.glb",
+   "nodes": [
+    "context_socket_frame"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_tim_external",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "External thermal paste",
+   "display_name_th": "ซิลิโคนระบายความร้อนภายนอก",
+   "description_en": "Fills the tiny gaps between the lid and the cooler.",
+   "description_th": "เติมช่องว่างเล็ก ๆ ระหว่างฝาครอบกับฮีตซิงก์",
+   "material_type": "Paste",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "context_am5.glb",
+   "nodes": [
+    "context_tim_external"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_tim_external"
+   ]
+  },
+  {
+   "component_id": "context_cooler",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Cooler",
+   "display_name_th": "ฮีตซิงก์",
+   "description_en": "Simplified cooler. It is not part of the processor.",
+   "description_th": "ฮีตซิงก์แบบย่อ ไม่ใช่ส่วนหนึ่งของซีพียู",
+   "material_type": "Copper, aluminium",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "context_am5.glb",
+   "nodes": [
+    "context_cooler"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_cooler"
+   ]
+  },
+  {
+   "component_id": "context_ddr5",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "DDR5 memory module",
+   "display_name_th": "แรม DDR5",
+   "description_en": "Main memory. It is much larger than the cache, but farther from the cores.",
+   "description_th": "หน่วยความจำหลัก จุมากกว่าแคชมาก แต่อยู่ไกลคอร์กว่า",
+   "material_type": "Circuit board",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "context_am5.glb",
+   "nodes": [
+    "context_ddr5"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_ddr5"
+   ]
+  },
+  {
+   "component_id": "context_pcie",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "PCI Express slot",
+   "display_name_th": "ช่อง PCI Express",
+   "description_en": "Slot for a graphics card or other expansion card.",
+   "description_th": "ช่องเสียบการ์ดจอหรือการ์ดเสริม",
+   "material_type": "Polymer, metal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "context_am5.glb",
+   "nodes": [
+    "context_pcie"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_pcie"
+   ]
+  },
+  {
+   "component_id": "edu_cache_core_0",
+   "parent_id": "edu_core_map_cache",
+   "component_group": "logic",
+   "kind": "logical",
+   "display_name_en": "Core 1, V-Cache CCD",
+   "display_name_th": "คอร์ 1 ของ CCD ที่มี V-Cache",
+   "description_en": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "description_th": "หนึ่งคอร์รันได้สองเธรด ตำแหน่งช่องเป็นผังเพื่อการเรียนรู้ ไม่ใช่ผังจริงของชิป",
+   "material_type": "Logical region",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "edu_cache_core_0"
+   ],
+   "smt_contexts": [
+    "edu_cache_core_0_t0",
+    "edu_cache_core_0_t1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_core__ccd_cache_core_0",
+    "anchor_l1__ccd_cache_core_0",
+    "anchor_l2__ccd_cache_core_0"
+   ]
+  },
+  {
+   "component_id": "edu_cache_core_1",
+   "parent_id": "edu_core_map_cache",
+   "component_group": "logic",
+   "kind": "logical",
+   "display_name_en": "Core 2, V-Cache CCD",
+   "display_name_th": "คอร์ 2 ของ CCD ที่มี V-Cache",
+   "description_en": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "description_th": "หนึ่งคอร์รันได้สองเธรด ตำแหน่งช่องเป็นผังเพื่อการเรียนรู้ ไม่ใช่ผังจริงของชิป",
+   "material_type": "Logical region",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "edu_cache_core_1"
+   ],
+   "smt_contexts": [
+    "edu_cache_core_1_t0",
+    "edu_cache_core_1_t1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_core__ccd_cache_core_1",
+    "anchor_l1__ccd_cache_core_1",
+    "anchor_l2__ccd_cache_core_1"
+   ]
+  },
+  {
+   "component_id": "edu_cache_core_2",
+   "parent_id": "edu_core_map_cache",
+   "component_group": "logic",
+   "kind": "logical",
+   "display_name_en": "Core 3, V-Cache CCD",
+   "display_name_th": "คอร์ 3 ของ CCD ที่มี V-Cache",
+   "description_en": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "description_th": "หนึ่งคอร์รันได้สองเธรด ตำแหน่งช่องเป็นผังเพื่อการเรียนรู้ ไม่ใช่ผังจริงของชิป",
+   "material_type": "Logical region",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "edu_cache_core_2"
+   ],
+   "smt_contexts": [
+    "edu_cache_core_2_t0",
+    "edu_cache_core_2_t1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_core__ccd_cache_core_2",
+    "anchor_l1__ccd_cache_core_2",
+    "anchor_l2__ccd_cache_core_2"
+   ]
+  },
+  {
+   "component_id": "edu_cache_core_3",
+   "parent_id": "edu_core_map_cache",
+   "component_group": "logic",
+   "kind": "logical",
+   "display_name_en": "Core 4, V-Cache CCD",
+   "display_name_th": "คอร์ 4 ของ CCD ที่มี V-Cache",
+   "description_en": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "description_th": "หนึ่งคอร์รันได้สองเธรด ตำแหน่งช่องเป็นผังเพื่อการเรียนรู้ ไม่ใช่ผังจริงของชิป",
+   "material_type": "Logical region",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "edu_cache_core_3"
+   ],
+   "smt_contexts": [
+    "edu_cache_core_3_t0",
+    "edu_cache_core_3_t1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_core__ccd_cache_core_3",
+    "anchor_l1__ccd_cache_core_3",
+    "anchor_l2__ccd_cache_core_3"
+   ]
+  },
+  {
+   "component_id": "edu_cache_core_4",
+   "parent_id": "edu_core_map_cache",
+   "component_group": "logic",
+   "kind": "logical",
+   "display_name_en": "Core 5, V-Cache CCD",
+   "display_name_th": "คอร์ 5 ของ CCD ที่มี V-Cache",
+   "description_en": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "description_th": "หนึ่งคอร์รันได้สองเธรด ตำแหน่งช่องเป็นผังเพื่อการเรียนรู้ ไม่ใช่ผังจริงของชิป",
+   "material_type": "Logical region",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "edu_cache_core_4"
+   ],
+   "smt_contexts": [
+    "edu_cache_core_4_t0",
+    "edu_cache_core_4_t1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_core__ccd_cache_core_4",
+    "anchor_l1__ccd_cache_core_4",
+    "anchor_l2__ccd_cache_core_4"
+   ]
+  },
+  {
+   "component_id": "edu_cache_core_5",
+   "parent_id": "edu_core_map_cache",
+   "component_group": "logic",
+   "kind": "logical",
+   "display_name_en": "Core 6, V-Cache CCD",
+   "display_name_th": "คอร์ 6 ของ CCD ที่มี V-Cache",
+   "description_en": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "description_th": "หนึ่งคอร์รันได้สองเธรด ตำแหน่งช่องเป็นผังเพื่อการเรียนรู้ ไม่ใช่ผังจริงของชิป",
+   "material_type": "Logical region",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "edu_cache_core_5"
+   ],
+   "smt_contexts": [
+    "edu_cache_core_5_t0",
+    "edu_cache_core_5_t1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_core__ccd_cache_core_5",
+    "anchor_l1__ccd_cache_core_5",
+    "anchor_l2__ccd_cache_core_5"
+   ]
+  },
+  {
+   "component_id": "edu_cache_core_6",
+   "parent_id": "edu_core_map_cache",
+   "component_group": "logic",
+   "kind": "logical",
+   "display_name_en": "Core 7, V-Cache CCD",
+   "display_name_th": "คอร์ 7 ของ CCD ที่มี V-Cache",
+   "description_en": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "description_th": "หนึ่งคอร์รันได้สองเธรด ตำแหน่งช่องเป็นผังเพื่อการเรียนรู้ ไม่ใช่ผังจริงของชิป",
+   "material_type": "Logical region",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "edu_cache_core_6"
+   ],
+   "smt_contexts": [
+    "edu_cache_core_6_t0",
+    "edu_cache_core_6_t1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_core__ccd_cache_core_6",
+    "anchor_l1__ccd_cache_core_6",
+    "anchor_l2__ccd_cache_core_6"
+   ]
+  },
+  {
+   "component_id": "edu_cache_core_7",
+   "parent_id": "edu_core_map_cache",
+   "component_group": "logic",
+   "kind": "logical",
+   "display_name_en": "Core 8, V-Cache CCD",
+   "display_name_th": "คอร์ 8 ของ CCD ที่มี V-Cache",
+   "description_en": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "description_th": "หนึ่งคอร์รันได้สองเธรด ตำแหน่งช่องเป็นผังเพื่อการเรียนรู้ ไม่ใช่ผังจริงของชิป",
+   "material_type": "Logical region",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "edu_cache_core_7"
+   ],
+   "smt_contexts": [
+    "edu_cache_core_7_t0",
+    "edu_cache_core_7_t1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_core__ccd_cache_core_7",
+    "anchor_l1__ccd_cache_core_7",
+    "anchor_l2__ccd_cache_core_7"
+   ]
+  },
+  {
+   "component_id": "edu_standard_core_0",
+   "parent_id": "edu_core_map_standard",
+   "component_group": "logic",
+   "kind": "logical",
+   "display_name_en": "Core 1, standard CCD",
+   "display_name_th": "คอร์ 1 ของ CCD มาตรฐาน",
+   "description_en": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "description_th": "หนึ่งคอร์รันได้สองเธรด ตำแหน่งช่องเป็นผังเพื่อการเรียนรู้ ไม่ใช่ผังจริงของชิป",
+   "material_type": "Logical region",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "edu_standard_core_0"
+   ],
+   "smt_contexts": [
+    "edu_standard_core_0_t0",
+    "edu_standard_core_0_t1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_core__ccd_standard_core_0",
+    "anchor_l1__ccd_standard_core_0",
+    "anchor_l2__ccd_standard_core_0"
+   ]
+  },
+  {
+   "component_id": "edu_standard_core_1",
+   "parent_id": "edu_core_map_standard",
+   "component_group": "logic",
+   "kind": "logical",
+   "display_name_en": "Core 2, standard CCD",
+   "display_name_th": "คอร์ 2 ของ CCD มาตรฐาน",
+   "description_en": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "description_th": "หนึ่งคอร์รันได้สองเธรด ตำแหน่งช่องเป็นผังเพื่อการเรียนรู้ ไม่ใช่ผังจริงของชิป",
+   "material_type": "Logical region",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "edu_standard_core_1"
+   ],
+   "smt_contexts": [
+    "edu_standard_core_1_t0",
+    "edu_standard_core_1_t1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_core__ccd_standard_core_1",
+    "anchor_l1__ccd_standard_core_1",
+    "anchor_l2__ccd_standard_core_1"
+   ]
+  },
+  {
+   "component_id": "edu_standard_core_2",
+   "parent_id": "edu_core_map_standard",
+   "component_group": "logic",
+   "kind": "logical",
+   "display_name_en": "Core 3, standard CCD",
+   "display_name_th": "คอร์ 3 ของ CCD มาตรฐาน",
+   "description_en": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "description_th": "หนึ่งคอร์รันได้สองเธรด ตำแหน่งช่องเป็นผังเพื่อการเรียนรู้ ไม่ใช่ผังจริงของชิป",
+   "material_type": "Logical region",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "edu_standard_core_2"
+   ],
+   "smt_contexts": [
+    "edu_standard_core_2_t0",
+    "edu_standard_core_2_t1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_core__ccd_standard_core_2",
+    "anchor_l1__ccd_standard_core_2",
+    "anchor_l2__ccd_standard_core_2"
+   ]
+  },
+  {
+   "component_id": "edu_standard_core_3",
+   "parent_id": "edu_core_map_standard",
+   "component_group": "logic",
+   "kind": "logical",
+   "display_name_en": "Core 4, standard CCD",
+   "display_name_th": "คอร์ 4 ของ CCD มาตรฐาน",
+   "description_en": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "description_th": "หนึ่งคอร์รันได้สองเธรด ตำแหน่งช่องเป็นผังเพื่อการเรียนรู้ ไม่ใช่ผังจริงของชิป",
+   "material_type": "Logical region",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "edu_standard_core_3"
+   ],
+   "smt_contexts": [
+    "edu_standard_core_3_t0",
+    "edu_standard_core_3_t1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_core__ccd_standard_core_3",
+    "anchor_l1__ccd_standard_core_3",
+    "anchor_l2__ccd_standard_core_3"
+   ]
+  },
+  {
+   "component_id": "edu_standard_core_4",
+   "parent_id": "edu_core_map_standard",
+   "component_group": "logic",
+   "kind": "logical",
+   "display_name_en": "Core 5, standard CCD",
+   "display_name_th": "คอร์ 5 ของ CCD มาตรฐาน",
+   "description_en": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "description_th": "หนึ่งคอร์รันได้สองเธรด ตำแหน่งช่องเป็นผังเพื่อการเรียนรู้ ไม่ใช่ผังจริงของชิป",
+   "material_type": "Logical region",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "edu_standard_core_4"
+   ],
+   "smt_contexts": [
+    "edu_standard_core_4_t0",
+    "edu_standard_core_4_t1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_core__ccd_standard_core_4",
+    "anchor_l1__ccd_standard_core_4",
+    "anchor_l2__ccd_standard_core_4"
+   ]
+  },
+  {
+   "component_id": "edu_standard_core_5",
+   "parent_id": "edu_core_map_standard",
+   "component_group": "logic",
+   "kind": "logical",
+   "display_name_en": "Core 6, standard CCD",
+   "display_name_th": "คอร์ 6 ของ CCD มาตรฐาน",
+   "description_en": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "description_th": "หนึ่งคอร์รันได้สองเธรด ตำแหน่งช่องเป็นผังเพื่อการเรียนรู้ ไม่ใช่ผังจริงของชิป",
+   "material_type": "Logical region",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "edu_standard_core_5"
+   ],
+   "smt_contexts": [
+    "edu_standard_core_5_t0",
+    "edu_standard_core_5_t1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_core__ccd_standard_core_5",
+    "anchor_l1__ccd_standard_core_5",
+    "anchor_l2__ccd_standard_core_5"
+   ]
+  },
+  {
+   "component_id": "edu_standard_core_6",
+   "parent_id": "edu_core_map_standard",
+   "component_group": "logic",
+   "kind": "logical",
+   "display_name_en": "Core 7, standard CCD",
+   "display_name_th": "คอร์ 7 ของ CCD มาตรฐาน",
+   "description_en": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "description_th": "หนึ่งคอร์รันได้สองเธรด ตำแหน่งช่องเป็นผังเพื่อการเรียนรู้ ไม่ใช่ผังจริงของชิป",
+   "material_type": "Logical region",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "edu_standard_core_6"
+   ],
+   "smt_contexts": [
+    "edu_standard_core_6_t0",
+    "edu_standard_core_6_t1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_core__ccd_standard_core_6",
+    "anchor_l1__ccd_standard_core_6",
+    "anchor_l2__ccd_standard_core_6"
+   ]
+  },
+  {
+   "component_id": "edu_standard_core_7",
+   "parent_id": "edu_core_map_standard",
+   "component_group": "logic",
+   "kind": "logical",
+   "display_name_en": "Core 8, standard CCD",
+   "display_name_th": "คอร์ 8 ของ CCD มาตรฐาน",
+   "description_en": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "description_th": "หนึ่งคอร์รันได้สองเธรด ตำแหน่งช่องเป็นผังเพื่อการเรียนรู้ ไม่ใช่ผังจริงของชิป",
+   "material_type": "Logical region",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "amd_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "cpu_web_*.glb",
+   "nodes": [
+    "edu_standard_core_7"
+   ],
+   "smt_contexts": [
+    "edu_standard_core_7_t0",
+    "edu_standard_core_7_t1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_core__ccd_standard_core_7",
+    "anchor_l1__ccd_standard_core_7",
+    "anchor_l2__ccd_standard_core_7"
+   ]
+  }
+ ]
+}

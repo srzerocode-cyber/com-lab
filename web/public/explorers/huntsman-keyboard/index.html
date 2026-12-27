@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="th" class="guide">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>สำรวจคีย์บอร์ด 3D | COM-LAB</title>
+    <link rel="icon" href="data:," />
+    <!-- หน้าจอของ COM-LAB แบบเดียวกับหน้าเมาส์: ข้อความแก้ที่ guide-text.js สีและขนาดแก้ที่ guide.css -->
+    <link rel="stylesheet" href="./base.css" />
+    <link rel="stylesheet" href="./guide.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./vendor/three/build/three.module.js",
+          "three/addons/": "./vendor/three/addons/"
+        }
+      }
+    </script>
+    <script type="module" src="./guide.js"></script>
+  </head>
+  <body>
+    <header class="g-top">
+      <div class="g-top__name">
+        <button type="button" class="g-btn" id="g-back">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" /></svg>กลับบทเรียน
+        </button>
+        <h1>คีย์บอร์ด Razer Huntsman V3 Pro</h1>
+      </div>
+      <nav class="g-steps" id="g-steps" aria-label="ขั้นตอน" hidden></nav>
+      <div class="g-top__tools">
+        <button type="button" class="g-btn" popovertarget="g-settings">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 7h9M17 7h3M4 17h3M11 17h9M15 4.8v4.4M9 14.8v4.4" /></svg
+          >ตั้งค่า
+        </button>
+        <button type="button" class="g-btn" id="g-full">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" /></svg
+          >เต็มจอ
+        </button>
+      </div>
+      <div class="g-settings" id="g-settings" popover aria-label="ตั้งค่า"></div>
+    </header>
+
+    <main class="g-main">
+      <section class="g-stage" aria-label="โมเดลคีย์บอร์ด">
+        <div class="g-canvas">
+          <div id="app">
+            <div class="explorer" data-dark="false">
+              <canvas id="k-view" tabindex="0" aria-label="โมเดลคีย์บอร์ด ใช้ปุ่มลูกศรหมุน ปุ่มบวกและลบซูม"></canvas>
+              <svg class="k-flow" id="k-flow" aria-hidden="true"></svg>
+              <div class="labels" id="k-labels" aria-hidden="true"></div>
+              <div class="cover" id="k-cover">
+                <div class="card">
+                  <p id="k-loading" role="status">กำลังเปิดโมเดล</p>
+                  <div class="bar"><i id="k-bar"></i></div>
+                  <button type="button" class="g-btn" id="k-retry" hidden>ลองอีกครั้ง</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="g-spots" id="g-spots"></div>
+          <p class="g-hint" id="g-hint" role="status" hidden></p>
+          <div class="g-view" id="g-view" hidden></div>
+        </div>
+        <div class="g-demo" id="g-demo" role="group" aria-label="แสดงการทำงาน" hidden></div>
+        <div class="g-split" id="g-split" hidden></div>
+        <p class="g-foot">
+          <span>ลากที่คีย์บอร์ดเพื่อหมุน เลื่อนล้อเพื่อซูม</span>
+          <small>แบบจำลองเพื่อการศึกษา จัดทำขึ้นเองอย่างไม่เป็นทางการ ไม่ใช่ผลิตภัณฑ์หรือเอกสารของ Razer</small>
+        </p>
+      </section>
+      <aside class="g-panel" id="g-panel" aria-label="คำอธิบาย"><p>กำลังเปิดโมเดล</p></aside>
+    </main>
+  </body>
+</html>

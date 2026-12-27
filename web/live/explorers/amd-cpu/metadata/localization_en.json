@@ -1,0 +1,489 @@
+{
+ "locale": "en",
+ "ui": {
+  "app": "Interactive Hardware Explorer",
+  "category": "Processors",
+  "back": "Back to lesson",
+  "autorotate": "Auto Rotate",
+  "resetcam": "Reset Camera",
+  "fullscreen": "Fullscreen",
+  "components": "Components",
+  "details": "Details",
+  "search": "Search components",
+  "noresult": "No matching component",
+  "assemble": "Assemble",
+  "explode": "Explode",
+  "distance": "Separation",
+  "play": "Play",
+  "pause": "Pause",
+  "replay": "Replay",
+  "speed": "Speed",
+  "floating": "Floating",
+  "off": "Off",
+  "subtle": "Subtle",
+  "normal": "Normal",
+  "cinematic": "Cinematic",
+  "xray": "X-Ray",
+  "cutaway": "Cutaway",
+  "isolate": "Isolate",
+  "hide": "Hide",
+  "showall": "Show all",
+  "reset": "Reset all",
+  "tab_view": "View",
+  "tab_pack": "Fit AM5",
+  "tab_chip": "Dies and cache",
+  "tab_signal": "Signals",
+  "flip": "Flip CPU",
+  "pin1": "Find Pin 1",
+  "align": "Align AM5",
+  "turn": "Turn 90 degrees",
+  "seat": "Lower",
+  "raise": "Raise",
+  "around": "Show parts around the CPU",
+  "cooler": "Show cooler",
+  "pk_idle": "Top side",
+  "pk_idle_w": "Flip it to see the contacts, or start the socket exercise.",
+  "pk_flip": "Underside",
+  "pk_flip_w": "The 1,718 contacts are flat pads. The springs are in the socket.",
+  "pk_wait": "The CPU is still raised",
+  "pk_wait_w": "Turn it until the gold triangle meets the marked corner of the socket, then press Lower.",
+  "pk_bad": "The corners do not match",
+  "pk_bad_w": "Look at the two rings on the model. The CPU stays up until both are at the same corner.",
+  "pk_good": "Seated the right way",
+  "pk_good_w": "Only one of four directions fits. With a real CPU, place it gently and never press or slide it.",
+  "reveal": "Reveal Chiplets",
+  "compare": "Compare CCDs",
+  "section": "3D V-Cache Section",
+  "cores": "Core View",
+  "threads": "Thread View",
+  "thermal": "Thermal Section",
+  "back_pack": "Return to Package",
+  "ch_phys": "Physical dies",
+  "ch_log": "Capacity and threads",
+  "ch_l3": "L3 in each CCD (MB)",
+  "ch_v": "V-Cache CCD",
+  "ch_s": "Standard CCD",
+  "ch_total": "L3 is 128 MB. With 16 MB of L2 the total is 144 MB.",
+  "ch_smt": "16 cores run 32 threads (2 each)",
+  "ch_dies": "2 CCDs + 1 I/O die = 3 dies",
+  "ch_sram": "plus 1 stacked cache die under one CCD",
+  "tag_base": "32 built in",
+  "tag_extra": "64 added",
+  "gap_note": "The gap is enlarged to show the order. In the real part the two dies are permanently bonded.",
+  "core_note": "The core and cache tiles are a logical view, not the real floorplan.",
+  "smt_note": "The two bars on each core are its two threads. They are not separate parts.",
+  "heat_note": "Heat moves from the dies up to the cooler. The arrows show direction, not temperature.",
+  "camera": "Camera",
+  "light": "Lighting",
+  "quality": "Quality",
+  "high": "High",
+  "balanced": "Balanced",
+  "low": "Low",
+  "mode": "View mode",
+  "cutpos": "Cut position",
+  "spread": "Layer spacing",
+  "soon": "Not available yet",
+  "soon_note": "These simulations come in a later stage. The connection points are already in the model.",
+  "f_hit": "Local Cache Hit / Memory Request",
+  "f_io": "DDR5 and PCIe Data Flow",
+  "f_power": "Power Distribution / Heat Transfer",
+  "f_seq": "Full Operating Sequence",
+  "category_l": "Group",
+  "function_l": "Function",
+  "principle_l": "How it works",
+  "material_l": "Material",
+  "VERIFIED": "Verified",
+  "RECONSTRUCTED": "Reconstructed",
+  "EDUCATIONAL_APPROXIMATION": "Educational approximation",
+  "UNKNOWN": "Unknown",
+  "pick": "Choose a component from the list or tap the model.",
+  "intro_t": "There is more than one die under the lid",
+  "intro": "This processor splits its work between three dies. Two hold the cores, one talks to memory and devices, and extra cache sits below one of the core dies.",
+  "tryit": "Check yourself",
+  "q1": "On which side of the die is the extra cache, compared with the metal lid?",
+  "q1a": "The lid side",
+  "q1b": "The side away from the lid",
+  "q1ok": "Correct. The cache is below the compute die, so the cores are close to the lid and cool better.",
+  "q1no": "Not quite. Open the 3D V-Cache section and follow the layers down from the lid.",
+  "q2": "If the data is found in L3, does it still have to be read from RAM?",
+  "q2a": "Yes",
+  "q2b": "No",
+  "q2ok": "Correct. A hit in L3 goes straight to the core without a trip to RAM.",
+  "q2no": "Not quite. Once the data is found in cache, the core can use it from there.",
+  "loading": "Loading the model",
+  "error": "The model could not be loaded",
+  "retry": "Try again",
+  "macro_note": "This section is enlarged and not to scale. The extra cache is below one compute die only.",
+  "close_macro": "Back to the processor",
+  "intro_play": "Product reveal",
+  "skip": "Skip",
+  "items": "items",
+  "selected": "Selected",
+  "close": "Close",
+  "restored": "Returned to the assembled position",
+  "lesson_unlinked": "This is a preview and is not linked to a lesson yet.",
+  "viewport": "3D processor model. Drag to rotate, scroll to zoom.",
+  "select_first": "Select a component first",
+  "focus": "Zoom to component",
+  "mm": "mm",
+  "notice": "Teaching model. The position and size of internal parts may differ from the real processor.",
+  "trademark": "Educational model. Not made or endorsed by AMD. Serial and code fields on the lid are neutral placeholders.",
+  "m_product": "Product",
+  "m_inspect": "Assembled inspection",
+  "m_cine": "Exploded",
+  "m_float": "Floating exploded",
+  "m_xray": "X-ray",
+  "m_clear": "Transparent IHS",
+  "m_cut": "Cutaway",
+  "m_iso": "Isolation",
+  "m_macro": "Macro",
+  "m_am5": "AM5 alignment",
+  "m_vcache": "3D V-Cache inspection",
+  "m_sig": "Signal flow (not available yet)",
+  "cam_free": "Free view",
+  "cam_hero": "Hero",
+  "cam_three_quarter": "Three-quarter",
+  "cam_front": "Front",
+  "cam_rear": "Rear",
+  "cam_left": "Left",
+  "cam_right": "Right",
+  "cam_top": "Top",
+  "cam_bottom": "Bottom",
+  "cam_exploded": "Exploded",
+  "cam_substrate_macro": "Substrate edge",
+  "cam_engraving_macro": "Lid engraving",
+  "cam_land_macro": "Contact pads",
+  "cam_pin1_macro": "Pin 1 corner",
+  "cam_ihs_notch_macro": "Lid cut-outs",
+  "cam_ccd_compare": "Both CCDs",
+  "cam_core_map": "Dies from above",
+  "cam_vcache_cutaway": "3D V-Cache layers",
+  "cam_iod_macro": "I/O die",
+  "l_clean_engineering": "Clean",
+  "l_premium_dark": "Dark studio",
+  "l_macro_electronics": "Macro electronics",
+  "l_neutral_inspection": "Neutral inspection"
+ },
+ "groups": {
+  "package": "Package and lid",
+  "dies": "Dies inside",
+  "thermal": "Heat path",
+  "logic": "Logical view (cores and cache)",
+  "section": "Side section",
+  "context": "Parts around the CPU"
+ },
+ "components": {
+  "cpu_root": {
+   "name": "Complete processor",
+   "description": "AMD Ryzen 9 9950X3D for Socket AM5: 16 cores, 32 threads, 144 MB of L2 and L3 cache together.",
+   "principle": "The base clock is 4.3 GHz and the maximum boost is 5.7 GHz. That maximum is not a sustained speed for all cores together.",
+   "notice": "Confirmed by published data or photographs of the real part."
+  },
+  "ihs": {
+   "name": "Metal lid (IHS)",
+   "description": "Spreads heat and protects the dies. The outline was traced from photographs; the thickness is an estimate from one photograph.",
+   "principle": "The arms rest on the substrate. The gaps between them leave room for capacitors.",
+   "notice": "Rebuilt from photographs and measurements, partly of a related AM5 processor."
+  },
+  "ihs_adhesive": {
+   "name": "Lid adhesive",
+   "description": "Holds the lid feet on the substrate.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements, partly of a related AM5 processor."
+  },
+  "substrate": {
+   "name": "Package substrate",
+   "description": "Connects the dies to the 1,718 contacts below. The 40 x 40 mm size is documented; the wiring inside is not shown.",
+   "principle": "Two round notches allow only one direction in the socket.",
+   "notice": "Rebuilt from photographs and measurements, partly of a related AM5 processor."
+  },
+  "land_array": {
+   "name": "1,718 contact pads (LGA)",
+   "description": "Flat pads. The spring contacts are in the socket, not on the processor. Every position was measured and matches the public contact map.",
+   "principle": "LGA stands for Land Grid Array. This model does not name the function of any single pad.",
+   "notice": "Confirmed by published data or photographs of the real part."
+  },
+  "pin1_mark": {
+   "name": "Pin 1 corner mark",
+   "description": "Gold triangle that must meet the matching mark on the socket.",
+   "principle": "",
+   "notice": "Confirmed by published data or photographs of the real part."
+  },
+  "passive_group": {
+   "name": "Capacitors on the substrate",
+   "description": "152 parts: 40 can be seen past the lid, 112 are under it and follow a photograph of a related AM5 processor.",
+   "principle": "They store energy close to the dies and steady the supply when the load changes quickly.",
+   "notice": "Rebuilt from photographs and measurements, partly of a related AM5 processor."
+  },
+  "encapsulant": {
+   "name": "Protective coating",
+   "description": "Clear resin over the capacitors.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements, partly of a related AM5 processor."
+  },
+  "ccd_cache": {
+   "name": "CCD with 3D V-Cache",
+   "description": "Eight cores and 96 MB of L3 in total. AMD does not publish which side this die is on, so the side shown is only an example.",
+   "principle": "The compute die is nearer the lid and the extra cache is below it, so core heat reaches the lid directly.",
+   "notice": "Rebuilt from photographs and measurements, partly of a related AM5 processor."
+  },
+  "vcache_64": {
+   "name": "64 MB stacked cache",
+   "description": "Extra L3 memory below one compute die. Its position is documented; its thickness here is illustrative.",
+   "principle": "It joins the 32 MB of L3 already there to make 96 MB. It is not an L4 cache.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "ccd_standard": {
+   "name": "Standard CCD",
+   "description": "Eight cores and 32 MB of L3, without extra stacked cache.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements, partly of a related AM5 processor."
+  },
+  "iod": {
+   "name": "I/O die",
+   "description": "Links the cores to memory, PCI Express and display output.",
+   "principle": "It is made on a 6 nm process, the CCDs on 4 nm.",
+   "notice": "Rebuilt from photographs and measurements, partly of a related AM5 processor."
+  },
+  "die_underfill": {
+   "name": "Die surround",
+   "description": "Dark material around the dies seen in photographs. It protects the joints below.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements, partly of a related AM5 processor."
+  },
+  "tim_internal": {
+   "name": "Internal thermal interface",
+   "description": "Solder between the dies and the lid. It is different from the paste a user puts on top of the lid.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements, partly of a related AM5 processor."
+  },
+  "edu_l3_cache": {
+   "name": "L3 of the V-Cache CCD: 96 MB",
+   "description": "Shared by the eight cores of this CCD: 32 MB in the compute die and 64 MB below it.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_l3_standard": {
+   "name": "L3 of the standard CCD: 32 MB",
+   "description": "Shared by the eight cores of this CCD.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_fabric": {
+   "name": "Link to the CCDs",
+   "description": "Data passes here between the cores and the rest of the system.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_memory_controller": {
+   "name": "Memory controller",
+   "description": "Reads and writes DDR5 memory.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_pcie_controller": {
+   "name": "PCI Express controller",
+   "description": "Connects graphics cards and SSDs over PCIe 5.0.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_display_graphics": {
+   "name": "Radeon graphics and display",
+   "description": "Small built-in graphics unit for display output.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_section_substrate": {
+   "name": "Substrate",
+   "description": "Bottom of the section.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_section_vcache": {
+   "name": "64 MB extra cache",
+   "description": "On the substrate side of the compute die.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_section_bond": {
+   "name": "Bonded joint",
+   "description": "The two dies are permanently bonded. The gap you can open here is only for teaching.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_section_compute_cache": {
+   "name": "Compute die above the cache",
+   "description": "Eight cores with 32 MB of L3, close to the lid.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_section_compute_standard": {
+   "name": "Standard compute die",
+   "description": "The other CCD has no cache below it.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_section_tim": {
+   "name": "Internal thermal interface",
+   "description": "Carries heat from the dies to the lid.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_section_ihs": {
+   "name": "Metal lid",
+   "description": "Spreads the heat over a larger area.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_section_tim_external": {
+   "name": "External thermal paste",
+   "description": "Applied by the user, on top of the lid.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_section_cooler": {
+   "name": "Cooler base",
+   "description": "Takes the heat away from the lid.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_section_heat": {
+   "name": "Direction of heat",
+   "description": "Arrows show direction only, not temperature or watts.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "context_socket_am5": {
+   "name": "Socket AM5",
+   "description": "Part of the mainboard. Its spring contacts touch the flat pads of the processor.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "context_socket_frame": {
+   "name": "Socket frame",
+   "description": "Simplified frame that holds the processor down.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "context_tim_external": {
+   "name": "External thermal paste",
+   "description": "Fills the tiny gaps between the lid and the cooler.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "context_cooler": {
+   "name": "Cooler",
+   "description": "Simplified cooler. It is not part of the processor.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "context_ddr5": {
+   "name": "DDR5 memory module",
+   "description": "Main memory. It is much larger than the cache, but farther from the cores.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "context_pcie": {
+   "name": "PCI Express slot",
+   "description": "Slot for a graphics card or other expansion card.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_cache_core_0": {
+   "name": "Core 1, V-Cache CCD",
+   "description": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "principle": "Each core has its own L1 and L2. The CCD shares its L3.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_cache_core_1": {
+   "name": "Core 2, V-Cache CCD",
+   "description": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "principle": "Each core has its own L1 and L2. The CCD shares its L3.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_cache_core_2": {
+   "name": "Core 3, V-Cache CCD",
+   "description": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "principle": "Each core has its own L1 and L2. The CCD shares its L3.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_cache_core_3": {
+   "name": "Core 4, V-Cache CCD",
+   "description": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "principle": "Each core has its own L1 and L2. The CCD shares its L3.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_cache_core_4": {
+   "name": "Core 5, V-Cache CCD",
+   "description": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "principle": "Each core has its own L1 and L2. The CCD shares its L3.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_cache_core_5": {
+   "name": "Core 6, V-Cache CCD",
+   "description": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "principle": "Each core has its own L1 and L2. The CCD shares its L3.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_cache_core_6": {
+   "name": "Core 7, V-Cache CCD",
+   "description": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "principle": "Each core has its own L1 and L2. The CCD shares its L3.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_cache_core_7": {
+   "name": "Core 8, V-Cache CCD",
+   "description": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "principle": "Each core has its own L1 and L2. The CCD shares its L3.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_standard_core_0": {
+   "name": "Core 1, standard CCD",
+   "description": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "principle": "Each core has its own L1 and L2. The CCD shares its L3.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_standard_core_1": {
+   "name": "Core 2, standard CCD",
+   "description": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "principle": "Each core has its own L1 and L2. The CCD shares its L3.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_standard_core_2": {
+   "name": "Core 3, standard CCD",
+   "description": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "principle": "Each core has its own L1 and L2. The CCD shares its L3.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_standard_core_3": {
+   "name": "Core 4, standard CCD",
+   "description": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "principle": "Each core has its own L1 and L2. The CCD shares its L3.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_standard_core_4": {
+   "name": "Core 5, standard CCD",
+   "description": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "principle": "Each core has its own L1 and L2. The CCD shares its L3.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_standard_core_5": {
+   "name": "Core 6, standard CCD",
+   "description": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "principle": "Each core has its own L1 and L2. The CCD shares its L3.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_standard_core_6": {
+   "name": "Core 7, standard CCD",
+   "description": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "principle": "Each core has its own L1 and L2. The CCD shares its L3.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  },
+  "edu_standard_core_7": {
+   "name": "Core 8, standard CCD",
+   "description": "One core runs two threads. The tile position is a teaching layout, not the real floorplan.",
+   "principle": "Each core has its own L1 and L2. The CCD shares its L3.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real processor."
+  }
+ }
+}

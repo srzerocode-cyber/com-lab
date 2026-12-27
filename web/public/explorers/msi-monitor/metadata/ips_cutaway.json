@@ -1,0 +1,130 @@
+{
+ "schema": "comlab.ips_cutaway/1.0.0",
+ "units": "mm (enlarged, not to scale)",
+ "reference_status": "EDUCATIONAL_APPROXIMATION",
+ "notice_th": "ภาพจำลองเพื่อการเรียนรู้ ตำแหน่งและขนาดชิ้นส่วนภายในอาจต่างจากจอจริง",
+ "panel_width_mm": 156,
+ "panel_height_mm": 60,
+ "layers": [
+  {
+   "component_id": "edu_reflector",
+   "order": 1,
+   "x_start": -78,
+   "rest_y": [
+    11.2,
+    12.2
+   ],
+   "spread_y": 42,
+   "name_en": "Reflector sheet",
+   "name_th": "แผ่นสะท้อนแสง"
+  },
+  {
+   "component_id": "edu_backlight_source",
+   "order": 2,
+   "x_start": -66,
+   "rest_y": [
+    8.2,
+    11.0
+   ],
+   "spread_y": 33,
+   "name_en": "Light guide and edge LEDs (concept)",
+   "name_th": "แผ่นนำแสงและแถว LED (แนวคิด)"
+  },
+  {
+   "component_id": "edu_diffuser",
+   "order": 3,
+   "x_start": -54,
+   "rest_y": [
+    7.2,
+    8.0
+   ],
+   "spread_y": 25,
+   "name_en": "Diffuser",
+   "name_th": "แผ่นกระจายแสง"
+  },
+  {
+   "component_id": "edu_prism_film",
+   "order": 4,
+   "x_start": -42,
+   "rest_y": [
+    5.7,
+    7.0
+   ],
+   "spread_y": 18,
+   "name_en": "Prism film",
+   "name_th": "แผ่นปริซึมรวมแสง"
+  },
+  {
+   "component_id": "edu_polarizer_rear",
+   "order": 5,
+   "x_start": -30,
+   "rest_y": [
+    5.0,
+    5.4
+   ],
+   "spread_y": 12,
+   "name_en": "Rear polariser",
+   "name_th": "โพลาไรเซอร์ด้านหลัง"
+  },
+  {
+   "component_id": "edu_tft_array",
+   "order": 6,
+   "x_start": -18,
+   "rest_y": [
+    3.4,
+    4.8
+   ],
+   "spread_y": 6,
+   "name_en": "TFT glass with in-plane electrodes",
+   "name_th": "กระจก TFT กับขั้วไฟฟ้าในระนาบเดียวกัน"
+  },
+  {
+   "component_id": "edu_lc_cell",
+   "order": 7,
+   "x_start": -6,
+   "rest_y": [
+    1.8,
+    3.3
+   ],
+   "spread_y": 0,
+   "name_en": "Liquid-crystal layer",
+   "name_th": "ชั้นผลึกเหลว"
+  },
+  {
+   "component_id": "edu_pixel_rgb",
+   "order": 8,
+   "x_start": 14,
+   "rest_y": [
+    0.3,
+    1.7
+   ],
+   "spread_y": -7,
+   "name_en": "Colour filter (RGB sub-pixels)",
+   "name_th": "ฟิลเตอร์สี RGB"
+  },
+  {
+   "component_id": "edu_polarizer_front",
+   "order": 9,
+   "x_start": 50,
+   "rest_y": [
+    -0.3,
+    0.15
+   ],
+   "spread_y": -13,
+   "name_en": "Front polariser",
+   "name_th": "โพลาไรเซอร์ด้านหน้า"
+  },
+  {
+   "component_id": "edu_surface",
+   "order": 10,
+   "x_start": 62,
+   "rest_y": [
+    -0.9,
+    -0.45
+   ],
+   "spread_y": -18,
+   "name_en": "Anti-glare surface",
+   "name_th": "ผิวหน้าลดแสงสะท้อน"
+  }
+ ]
+}

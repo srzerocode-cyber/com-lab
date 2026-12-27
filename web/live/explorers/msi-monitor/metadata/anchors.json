@@ -1,0 +1,349 @@
+{
+ "schema": "comlab.anchors/1.0.0",
+ "count": 19,
+ "notice": "Logical anchors for teaching. None corresponds to a verified electrical pin.",
+ "anchors": [
+  {
+   "anchor_id": "anchor_ac_in",
+   "component_id": "ac_inlet",
+   "parent_node": "ac_inlet__float",
+   "local_position": [
+    0.0,
+    0.0,
+    -8.0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Mains entry (functional)",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_psu",
+   "component_id": "power_board",
+   "parent_node": "power_board__float",
+   "local_position": [
+    -20.0,
+    21.0,
+    10.0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Internal supply block (functional)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_logic_supply",
+   "component_id": "edu_logic_supply",
+   "parent_node": "main_board__float",
+   "local_position": [
+    27.0,
+    2.4,
+    -2.0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Supply for logic (functional)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_backlight_supply",
+   "component_id": "edu_backlight",
+   "parent_node": "power_board__float",
+   "local_position": [
+    33.0,
+    9.0,
+    -24.0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Backlight supply block (functional)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_hdmi_1",
+   "component_id": "hdmi_1",
+   "parent_node": "hdmi_1__float",
+   "local_position": [
+    0.0,
+    -0.0,
+    -4.0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "HDMI 1 entry (functional)",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_hdmi_2",
+   "component_id": "hdmi_2",
+   "parent_node": "hdmi_2__float",
+   "local_position": [
+    -0.0,
+    -0.0,
+    -4.0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "HDMI 2 entry (functional)",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_dp_1",
+   "component_id": "dp_1",
+   "parent_node": "dp_1__float",
+   "local_position": [
+    -0.0,
+    -0.0,
+    -4.0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "DisplayPort entry (functional)",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_input_select",
+   "component_id": "edu_scaler",
+   "parent_node": "main_board__float",
+   "local_position": [
+    4.0,
+    2.4,
+    3.0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Input selection stage (functional)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_scaler",
+   "component_id": "edu_scaler",
+   "parent_node": "edu_scaler__float",
+   "local_position": [
+    0.0,
+    1.4,
+    0.0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Image processing stage (functional)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_timing",
+   "component_id": "edu_timing",
+   "parent_node": "edu_timing__float",
+   "local_position": [
+    20.0,
+    1.4,
+    0.0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Timing stage (functional)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_panel_driver",
+   "component_id": "edu_panel_driver",
+   "parent_node": "edu_panel_driver__float",
+   "local_position": [
+    0.0,
+    1.0,
+    -3.0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Panel drive stage (functional)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_backlight",
+   "component_id": "lcd_module",
+   "parent_node": "lcd_module__float",
+   "local_position": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Light source region (functional)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_lc_cell",
+   "component_id": "lcd_module",
+   "parent_node": "lcd_module__float",
+   "local_position": [
+    0.0,
+    -5.0,
+    0.0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Liquid-crystal region (functional)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_rgb_filter",
+   "component_id": "lcd_module",
+   "parent_node": "lcd_module__float",
+   "local_position": [
+    0.0,
+    -6.0,
+    0.0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Colour-filter region (functional)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_viewer",
+   "component_id": "screen_active",
+   "parent_node": "lcd_module__float",
+   "local_position": [
+    0.0,
+    -168.0,
+    0.0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Towards the viewer",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_video_out",
+   "component_id": "harness_video",
+   "parent_node": "main_board__float",
+   "local_position": [
+    42.0,
+    2.4,
+    26.0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Panel link leaves the main board (functional)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_osd",
+   "component_id": "osd_control",
+   "parent_node": "osd_control__pivot",
+   "local_position": [
+    0.0,
+    8.0,
+    -0.0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Navi key input (functional)",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_status_led",
+   "component_id": "status_led",
+   "parent_node": "status_led__float",
+   "local_position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Status light",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_audio_out",
+   "component_id": "headphone_out",
+   "parent_node": "headphone_out__float",
+   "local_position": [
+    -0.0,
+    -0.0,
+    -4.0
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Headphone output (functional)",
+   "reference_status": "RECONSTRUCTED"
+  }
+ ]
+}

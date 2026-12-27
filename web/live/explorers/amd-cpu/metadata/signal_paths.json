@@ -1,0 +1,320 @@
+{
+ "schema": "comlab.signal_paths/1.0.0",
+ "notice": "Functional teaching paths for a later stage. Not a netlist. No voltage, current, latency or protocol is implied. Evaluate anchors in world space every frame.",
+ "paths": [
+  {
+   "path_id": "socket_to_package",
+   "source_anchor": "anchor_socket_supply",
+   "destination_anchor": "anchor_package_supply",
+   "related_components": [
+    "context_socket_am5",
+    "land_array"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "power",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "fabric_to_mc",
+   "source_anchor": "anchor_fabric__iod",
+   "destination_anchor": "anchor_memory_controller",
+   "related_components": [
+    "edu_fabric",
+    "edu_memory_controller"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "data",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "mc_to_ddr5",
+   "source_anchor": "anchor_memory_controller",
+   "destination_anchor": "anchor_ddr5",
+   "related_components": [
+    "edu_memory_controller",
+    "context_ddr5"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "data",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "iod_to_pcie",
+   "source_anchor": "anchor_iod",
+   "destination_anchor": "anchor_pcie",
+   "related_components": [
+    "edu_pcie_controller",
+    "context_pcie"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "data",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "tim_to_ihs",
+   "source_anchor": "anchor_tim_internal",
+   "destination_anchor": "anchor_ihs",
+   "related_components": [
+    "tim_internal",
+    "ihs"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "heat",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "ihs_to_paste",
+   "source_anchor": "anchor_ihs",
+   "destination_anchor": "anchor_tim_external",
+   "related_components": [
+    "ihs",
+    "context_tim_external"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "heat",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "paste_to_cooler",
+   "source_anchor": "anchor_tim_external",
+   "destination_anchor": "anchor_cooler",
+   "related_components": [
+    "context_tim_external",
+    "context_cooler"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "heat",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "package_to_ccd_cache",
+   "source_anchor": "anchor_package_supply",
+   "destination_anchor": "anchor_ccd_cache_power",
+   "related_components": [
+    "land_array",
+    "ccd_cache"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "power",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "heat_ccd_cache",
+   "source_anchor": "anchor_die_heat__ccd_cache",
+   "destination_anchor": "anchor_tim_internal",
+   "related_components": [
+    "ccd_cache",
+    "tim_internal"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "heat",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "package_to_ccd_standard",
+   "source_anchor": "anchor_package_supply",
+   "destination_anchor": "anchor_ccd_standard_power",
+   "related_components": [
+    "land_array",
+    "ccd_standard"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "power",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "heat_ccd_standard",
+   "source_anchor": "anchor_die_heat__ccd_standard",
+   "destination_anchor": "anchor_tim_internal",
+   "related_components": [
+    "ccd_standard",
+    "tim_internal"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "heat",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "package_to_iod",
+   "source_anchor": "anchor_package_supply",
+   "destination_anchor": "anchor_iod_power",
+   "related_components": [
+    "land_array",
+    "iod"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "power",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "heat_iod",
+   "source_anchor": "anchor_die_heat__iod",
+   "destination_anchor": "anchor_tim_internal",
+   "related_components": [
+    "iod",
+    "tim_internal"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "heat",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "core_to_l1_cache",
+   "source_anchor": "anchor_core__ccd_cache_core_0",
+   "destination_anchor": "anchor_l1__ccd_cache_core_0",
+   "related_components": [
+    "edu_cache_core_0"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "data",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "l1_to_l2_cache",
+   "source_anchor": "anchor_l1__ccd_cache_core_0",
+   "destination_anchor": "anchor_l2__ccd_cache_core_0",
+   "related_components": [
+    "edu_cache_core_0"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "data",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "l2_to_l3_cache",
+   "source_anchor": "anchor_l2__ccd_cache_core_0",
+   "destination_anchor": "anchor_l3_local__ccd_cache",
+   "related_components": [
+    "edu_l3_cache"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "data",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "l3_to_fabric_cache",
+   "source_anchor": "anchor_l3_local__ccd_cache",
+   "destination_anchor": "anchor_fabric__ccd_cache",
+   "related_components": [
+    "edu_l3_cache"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "data",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "ccd_to_iod_cache",
+   "source_anchor": "anchor_fabric__ccd_cache",
+   "destination_anchor": "anchor_fabric__iod",
+   "related_components": [
+    "ccd_cache",
+    "edu_fabric"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "data",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "core_to_l1_standard",
+   "source_anchor": "anchor_core__ccd_standard_core_0",
+   "destination_anchor": "anchor_l1__ccd_standard_core_0",
+   "related_components": [
+    "edu_standard_core_0"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "data",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "l1_to_l2_standard",
+   "source_anchor": "anchor_l1__ccd_standard_core_0",
+   "destination_anchor": "anchor_l2__ccd_standard_core_0",
+   "related_components": [
+    "edu_standard_core_0"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "data",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "l2_to_l3_standard",
+   "source_anchor": "anchor_l2__ccd_standard_core_0",
+   "destination_anchor": "anchor_l3_local__ccd_standard",
+   "related_components": [
+    "edu_l3_standard"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "data",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "l3_to_fabric_standard",
+   "source_anchor": "anchor_l3_local__ccd_standard",
+   "destination_anchor": "anchor_fabric__ccd_standard",
+   "related_components": [
+    "edu_l3_standard"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "data",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "ccd_to_iod_standard",
+   "source_anchor": "anchor_fabric__ccd_standard",
+   "destination_anchor": "anchor_fabric__iod",
+   "related_components": [
+    "ccd_standard",
+    "edu_fabric"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "data",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  }
+ ]
+}

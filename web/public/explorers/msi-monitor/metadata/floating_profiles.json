@@ -1,0 +1,384 @@
+{
+ "schema": "comlab.floating/1.0.0",
+ "levels": {
+  "off": 0,
+  "subtle": 1,
+  "normal": 1.6,
+  "cinematic": 2.4
+ },
+ "default": "subtle",
+ "formula": "offset = level * state_weight * amp * sin(2*pi*freq*t + phase); phase = index * 2.399963",
+ "bounds_mm": 3,
+ "rules": [
+  "selected component weight 0.1",
+  "zero during tilt, plug movement, stand movement, pixel zoom and reduced motion",
+  "parts soldered to a board never float apart from it"
+ ],
+ "assembled_idle": {
+  "levels": [
+   "normal",
+   "cinematic"
+  ],
+  "yaw_deg": 0.35,
+  "period_s": 10
+ },
+ "profiles": [
+  {
+   "component_id": "display_body",
+   "amplitude_mm": 0.48999999999999994,
+   "rotation_deg": 0,
+   "frequency_hz": 0.14,
+   "phase": 0
+  },
+  {
+   "component_id": "shell_rear",
+   "amplitude_mm": 0.77,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.16,
+   "phase": 2.4
+  },
+  {
+   "component_id": "shell_upper_plate",
+   "amplitude_mm": 0.84,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.19,
+   "phase": 4.7999
+  },
+  {
+   "component_id": "shell_side_panel",
+   "amplitude_mm": 0.84,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.21,
+   "phase": 0.9167
+  },
+  {
+   "component_id": "rating_label",
+   "amplitude_mm": 0.77,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.16,
+   "phase": 3.3167
+  },
+  {
+   "component_id": "rear_emblem",
+   "amplitude_mm": 0.77,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.16,
+   "phase": 5.7166
+  },
+  {
+   "component_id": "kensington_slot",
+   "amplitude_mm": 0.77,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.18,
+   "phase": 1.8334
+  },
+  {
+   "component_id": "osd_control",
+   "amplitude_mm": 0.84,
+   "rotation_deg": 0.2,
+   "frequency_hz": 0.24,
+   "phase": 4.2334
+  },
+  {
+   "component_id": "status_led",
+   "amplitude_mm": 0.7,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.22,
+   "phase": 0.3501
+  },
+  {
+   "component_id": "bezel_front",
+   "amplitude_mm": 0.63,
+   "rotation_deg": 0.08,
+   "frequency_hz": 0.16,
+   "phase": 2.7501
+  },
+  {
+   "component_id": "chin_trim",
+   "amplitude_mm": 0.7,
+   "rotation_deg": 0.08,
+   "frequency_hz": 0.19,
+   "phase": 5.1501
+  },
+  {
+   "component_id": "lcd_module",
+   "amplitude_mm": 0.5599999999999999,
+   "rotation_deg": 0.06,
+   "frequency_hz": 0.15,
+   "phase": 1.2669
+  },
+  {
+   "component_id": "screen_active",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.15,
+   "phase": 3.6668
+  },
+  {
+   "component_id": "base_main",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 6.0668
+  },
+  {
+   "component_id": "base_feet",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 2.1836
+  },
+  {
+   "component_id": "stand_neck",
+   "amplitude_mm": 0.48999999999999994,
+   "rotation_deg": 0.05,
+   "frequency_hz": 0.15,
+   "phase": 4.5835
+  },
+  {
+   "component_id": "cable_clip",
+   "amplitude_mm": 0.84,
+   "rotation_deg": 0.2,
+   "frequency_hz": 0.23,
+   "phase": 0.7003
+  },
+  {
+   "component_id": "stand_latch",
+   "amplitude_mm": 0.77,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.2,
+   "phase": 3.1003
+  },
+  {
+   "component_id": "chassis_plate",
+   "amplitude_mm": 0.63,
+   "rotation_deg": 0.07,
+   "frequency_hz": 0.15,
+   "phase": 5.5002
+  },
+  {
+   "component_id": "vesa_mount",
+   "amplitude_mm": 0.63,
+   "rotation_deg": 0.07,
+   "frequency_hz": 0.16,
+   "phase": 1.617
+  },
+  {
+   "component_id": "main_board",
+   "amplitude_mm": 0.7,
+   "rotation_deg": 0.08,
+   "frequency_hz": 0.18,
+   "phase": 4.017
+  },
+  {
+   "component_id": "edu_scaler",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 0.1337
+  },
+  {
+   "component_id": "edu_frame_memory",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 2.5337
+  },
+  {
+   "component_id": "edu_logic_supply",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 4.9337
+  },
+  {
+   "component_id": "hdmi_1",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 1.0504
+  },
+  {
+   "component_id": "hdmi_2",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 3.4504
+  },
+  {
+   "component_id": "dp_1",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 5.8504
+  },
+  {
+   "component_id": "headphone_out",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 1.9671
+  },
+  {
+   "component_id": "power_board",
+   "amplitude_mm": 0.7,
+   "rotation_deg": 0.08,
+   "frequency_hz": 0.17,
+   "phase": 4.3671
+  },
+  {
+   "component_id": "psu_transformer",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 0.4839
+  },
+  {
+   "component_id": "psu_bulk_cap",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 2.8839
+  },
+  {
+   "component_id": "psu_input_filter",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 5.2838
+  },
+  {
+   "component_id": "psu_switch",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 1.4006
+  },
+  {
+   "component_id": "psu_fuse",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 3.8006
+  },
+  {
+   "component_id": "psu_rectifier",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 6.2005
+  },
+  {
+   "component_id": "psu_output_caps",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 2.3173
+  },
+  {
+   "component_id": "edu_backlight",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 4.7173
+  },
+  {
+   "component_id": "board_screws",
+   "amplitude_mm": 0.7,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.24,
+   "phase": 0.834
+  },
+  {
+   "component_id": "ac_inlet",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 3.234
+  },
+  {
+   "component_id": "edu_timing",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 5.634
+  },
+  {
+   "component_id": "edu_panel_driver",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 1.7507
+  },
+  {
+   "component_id": "osd_board",
+   "amplitude_mm": 0.7,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.21,
+   "phase": 4.1507
+  },
+  {
+   "component_id": "hinge_bracket",
+   "amplitude_mm": 0.63,
+   "rotation_deg": 0.08,
+   "frequency_hz": 0.16,
+   "phase": 0.2675
+  },
+  {
+   "component_id": "tilt_hinge",
+   "amplitude_mm": 0.48999999999999994,
+   "rotation_deg": 0.06,
+   "frequency_hz": 0.16,
+   "phase": 2.6674
+  },
+  {
+   "component_id": "harness_video",
+   "amplitude_mm": 0.77,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.2,
+   "phase": 5.0674
+  },
+  {
+   "component_id": "harness_power",
+   "amplitude_mm": 0.77,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.2,
+   "phase": 1.1842
+  },
+  {
+   "component_id": "harness_backlight",
+   "amplitude_mm": 0.77,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.2,
+   "phase": 3.5841
+  },
+  {
+   "component_id": "harness_osd",
+   "amplitude_mm": 0.77,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.2,
+   "phase": 5.9841
+  },
+  {
+   "component_id": "plug_hdmi",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 2.1009
+  },
+  {
+   "component_id": "plug_dp",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 4.5009
+  },
+  {
+   "component_id": "plug_ac",
+   "amplitude_mm": 0,
+   "rotation_deg": 0,
+   "frequency_hz": 0.1,
+   "phase": 0.6176
+  }
+ ]
+}
