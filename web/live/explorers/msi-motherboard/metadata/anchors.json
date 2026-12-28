@@ -1,0 +1,169 @@
+{
+ "schema": "comlab.anchors/1.0.0",
+ "count": 27,
+ "notice": "Logical anchors for teaching. None corresponds to a verified pin, voltage or signal.",
+ "anchors": [
+  {
+   "anchor_id": "anchor_atx_pwr1",
+   "component_id": "atx_pwr1",
+   "function": "24-pin ATX supply entry",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_cpu_pwr1",
+   "component_id": "cpu_pwr1",
+   "function": "4-pin 12 V supply entry for the CPU regulator",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_vrm",
+   "component_id": "vrm_inductors",
+   "function": "CPU regulator output side",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_cpu_supply",
+   "component_id": "socket_am4",
+   "function": "Regulated supply arrives at the socket (concept)",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_fans",
+   "component_id": "cpu_fan1",
+   "function": "Fan supply and speed control",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_cpu",
+   "component_id": "socket_am4",
+   "function": "Processor",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_memory_controller",
+   "component_id": "socket_am4",
+   "function": "Memory controller inside the CPU (concept)",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_dimma1",
+   "component_id": "dimma1",
+   "function": "DDR4 slot, connected to the CPU",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_dimmb1",
+   "component_id": "dimmb1",
+   "function": "DDR4 slot, connected to the CPU",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_pci_e1",
+   "component_id": "pci_e1",
+   "function": "PCI Express slot",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_pci_e2",
+   "component_id": "pci_e2",
+   "function": "PCI Express slot",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_m2_1",
+   "component_id": "m2_1",
+   "function": "M.2 socket, connected to the CPU",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_a520",
+   "component_id": "chipset_a520",
+   "function": "A520 chipset",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_sata1",
+   "component_id": "sata1",
+   "function": "SATA data port, chipset",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_sata2",
+   "component_id": "sata2",
+   "function": "SATA data port, chipset",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_sata3",
+   "component_id": "sata3",
+   "function": "SATA data port, chipset",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_sata4",
+   "component_id": "sata4",
+   "function": "SATA data port, chipset",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_rear_usb3",
+   "component_id": "rear_usb3_1",
+   "function": "Rear USB 3.2 Gen 1, CPU",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_rear_usb2",
+   "component_id": "rear_usb2_1",
+   "function": "Rear USB 2.0, chipset",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_jusb3",
+   "component_id": "jusb3",
+   "function": "Front USB 3.2 Gen 1 header, chipset",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_lan",
+   "component_id": "rear_lan",
+   "function": "Network port",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_audio",
+   "component_id": "rear_audio_line_out",
+   "function": "Analogue audio",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_hdmi",
+   "component_id": "rear_hdmi",
+   "function": "HDMI output from CPU graphics",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_dvi",
+   "component_id": "rear_dvi",
+   "function": "DVI-D output from CPU graphics",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_jfp1",
+   "component_id": "jfp1",
+   "function": "Case switches and indicator leads",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_firmware",
+   "component_id": "firmware_flash",
+   "function": "Firmware memory, position assumed",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "anchor_display_target",
+   "component_id": "rear_hdmi",
+   "function": "External display",
+   "status": "logical teaching anchor, not a pin"
+  }
+ ]
+}

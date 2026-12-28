@@ -1,6 +1,6 @@
 // การ์ดเปิดหน้าสำรวจอุปกรณ์ 3D แบบเต็มจอ ตัวหน้าอยู่ที่ public/explorers
 import { useEffect, useRef, useState } from 'react';
-import { Cpu, Keyboard, Mic, Monitor, Mouse } from 'lucide-react';
+import { CircuitBoard, Cpu, Headphones, Keyboard, MemoryStick, Mic, Monitor, Mouse } from 'lucide-react';
 import Button from '@/components/ui/Button';
 
 const devices = {
@@ -43,6 +43,30 @@ const devices = {
     action: 'เปิดดูไมโครโฟน 3D',
     title: 'สำรวจไมโครโฟน 3D',
     page: './explorers/seiren-mic/index.html',
+  },
+  headset: {
+    icon: Headphones,
+    name: 'ชุดหูฟัง HyperX Cloud Flight 2',
+    detail: 'แยกหูฟังดูข้างใน ลองต่อไร้สาย และดูว่าสัญญาณกลายเป็นเสียงยังไง',
+    action: 'เปิดดูชุดหูฟัง 3D',
+    title: 'สำรวจชุดหูฟัง 3D',
+    page: './explorers/cloud-flight-headset/index.html',
+  },
+  board: {
+    icon: CircuitBoard,
+    name: 'เมนบอร์ด MSI A520M-A PRO',
+    detail: 'ดูซ็อกเก็ตและสล็อตทีละจุด ลองประกอบ และดูว่าชิ้นส่วนเชื่อมกันยังไง',
+    action: 'เปิดดูเมนบอร์ด 3D',
+    title: 'สำรวจเมนบอร์ด 3D',
+    page: './explorers/msi-motherboard/index.html',
+  },
+  ram: {
+    icon: MemoryStick,
+    name: 'แรม G.SKILL Trident Z5 RGB DDR5',
+    detail: 'แยกแรมดูข้างใน ลองใส่ลงสล็อต และดูว่าแรมทำงานยังไง',
+    action: 'เปิดดูแรม 3D',
+    title: 'สำรวจแรม 3D',
+    page: './explorers/gskill-ram/index.html',
   },
 };
 

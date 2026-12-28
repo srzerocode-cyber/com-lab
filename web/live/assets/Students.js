@@ -1,1 +1,1 @@
-import{t}from"./AccountManager.js";import{zr as e}from"./shared.js";var n=e();function r(){return n.jsx(t,{type:`student`,title:`นักเรียน`,noun:`นักเรียน`})}export{r as default};
+import{t}from"./AccountManager.js";import{Br as e}from"./shared.js";var n=e();function r(){return n.jsx(t,{type:`student`,title:`นักเรียน`,noun:`นักเรียน`})}export{r as default};

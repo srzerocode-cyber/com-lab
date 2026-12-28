@@ -1,0 +1,1902 @@
+{
+ "schema": "comlab.board_layout/1.0.0",
+ "units": "mm",
+ "origin": "lower-left laminate corner on the component surface",
+ "axes": "+X towards the DIMM slots, +Y towards the CPU power edge, +Z towards the viewer; glTF: x=X, y=Z, z=-Y in metres",
+ "board": {
+  "width": 200,
+  "height": 236,
+  "thickness": 1.6,
+  "corner_radius": 5,
+  "thickness_status": "RECONSTRUCTED: 1.6 mm is the usual laminate thickness, not measured on this board",
+  "revision": "MS-7C96 VER:1.0 (17C96-1.0) as printed on the photographed board"
+ },
+ "method": {
+  "image": "MSI product gallery, top view 1024 x 820",
+  "rectification": "homography from straight-line fits to the four PCB edges",
+  "parallax": "height correction with camera distance 520 mm",
+  "stated_uncertainty_mm": {
+   "low_parts": 0.5,
+   "tall_parts": 1.2
+  }
+ },
+ "checks": {
+  "cooler_bracket_pitch_mm": {
+   "pitch_x": 53.37,
+   "pitch_y": 89.89
+  },
+  "cooler_bracket_nominal_mm": [
+   54,
+   90
+  ],
+  "cpu_centre_to_nearest_dimm": {
+   "manual_mm": 50.89,
+   "photo_mm": 51.59,
+   "note": "the manual figure is used for DIMMA1; the photograph is the cross-check"
+  },
+  "m2_standoff_spacing_mm": [
+   17.87,
+   19.93
+  ],
+  "m2_standoff_nominal_mm": [
+   18,
+   20
+  ]
+ },
+ "cpu_centre": [
+  111.71,
+  160.76
+ ],
+ "bracket_screws": [
+  [
+   84.71,
+   205.76
+  ],
+  [
+   138.71,
+   205.76
+  ],
+  [
+   84.71,
+   115.76
+  ],
+  [
+   138.71,
+   115.76
+  ]
+ ],
+ "mounting_holes": [
+  {
+   "id": "mh_1",
+   "x": 33.02,
+   "y": 229.65,
+   "d": 3.9,
+   "ring": 10.2,
+   "measured": [
+    33.25,
+    229.76
+   ],
+   "error_mm": 0.25
+  },
+  {
+   "id": "mh_2",
+   "x": 165.1,
+   "y": 229.65,
+   "d": 3.9,
+   "ring": 10.2,
+   "measured": [
+    165.26,
+    229.62
+   ],
+   "error_mm": 0.16
+  },
+  {
+   "id": "mh_3",
+   "x": 10.16,
+   "y": 72.17,
+   "d": 3.9,
+   "ring": 10.2,
+   "measured": [
+    10.14,
+    72.14
+   ],
+   "error_mm": 0.04
+  },
+  {
+   "id": "mh_4",
+   "x": 165.1,
+   "y": 72.17,
+   "d": 3.9,
+   "ring": 10.2,
+   "measured": [
+    165.38,
+    72.66
+   ],
+   "error_mm": 0.56
+  },
+  {
+   "id": "mh_5",
+   "x": 10.16,
+   "y": 26.45,
+   "d": 3.9,
+   "ring": 10.2,
+   "measured": [
+    10.25,
+    26.47
+   ],
+   "error_mm": 0.09
+  },
+  {
+   "id": "mh_6",
+   "x": 165.1,
+   "y": 6.13,
+   "d": 3.9,
+   "ring": 10.2,
+   "measured": [
+    165.38,
+    6.17
+   ],
+   "error_mm": 0.28
+  }
+ ],
+ "mounting_hole_note": "The brief lists eight holes. The photographed board has six chassis screw holes. Six are modelled.",
+ "fiducials": [
+  [
+   10.13,
+   209.39
+  ],
+  [
+   15.18,
+   18.48
+  ],
+  [
+   176.46,
+   7
+  ]
+ ],
+ "text_zones": [
+  [
+   0,
+   30,
+   232,
+   236
+  ],
+  [
+   40,
+   60,
+   231,
+   236
+  ],
+  [
+   140,
+   158,
+   231,
+   236
+  ],
+  [
+   0,
+   200,
+   0,
+   3.2
+  ],
+  [
+   195.5,
+   200,
+   0,
+   236
+  ],
+  [
+   147,
+   163.4,
+   90,
+   215
+  ],
+  [
+   62,
+   83,
+   142,
+   147
+  ],
+  [
+   44,
+   60,
+   133,
+   138
+  ],
+  [
+   36,
+   42,
+   107,
+   122
+  ],
+  [
+   26,
+   30,
+   83,
+   98
+  ],
+  [
+   33,
+   45,
+   74,
+   79
+  ],
+  [
+   33,
+   45,
+   54,
+   60
+  ],
+  [
+   36,
+   100,
+   46,
+   49.5
+  ],
+  [
+   74,
+   100,
+   62,
+   78
+  ],
+  [
+   92,
+   104,
+   36,
+   42
+  ],
+  [
+   86,
+   98,
+   13,
+   18
+  ],
+  [
+   176,
+   182,
+   14,
+   20
+  ],
+  [
+   36,
+   72,
+   17.2,
+   21
+  ],
+  [
+   111,
+   120,
+   103.5,
+   107
+  ],
+  [
+   112,
+   125,
+   74,
+   77
+  ],
+  [
+   98,
+   125,
+   184,
+   188.5
+  ],
+  [
+   33,
+   38,
+   150,
+   190
+  ],
+  [
+   158,
+   166,
+   216,
+   226
+  ],
+  [
+   20.5,
+   24,
+   195,
+   204
+  ],
+  [
+   25,
+   29,
+   166,
+   177
+  ],
+  [
+   26.5,
+   30,
+   141,
+   150
+  ],
+  [
+   26.5,
+   30,
+   123,
+   132
+  ],
+  [
+   31.5,
+   35.5,
+   100,
+   111
+  ],
+  [
+   22,
+   26,
+   80,
+   91
+  ],
+  [
+   38,
+   49,
+   116.5,
+   121
+  ],
+  [
+   89,
+   95.5,
+   35.5,
+   39.5
+  ],
+  [
+   86.5,
+   95.5,
+   19.5,
+   23.5
+  ],
+  [
+   33.5,
+   41.5,
+   9,
+   13
+  ],
+  [
+   44.5,
+   50.5,
+   9,
+   13
+  ],
+  [
+   92.5,
+   99,
+   182.5,
+   188
+  ],
+  [
+   125.5,
+   134,
+   94,
+   104
+  ],
+  [
+   186,
+   196,
+   16,
+   21
+  ],
+  [
+   162.5,
+   181,
+   76,
+   226
+  ]
+ ],
+ "parts": [
+  {
+   "id": "cap_01",
+   "type": "cap",
+   "x": 58.99,
+   "y": 227.63,
+   "d": 8,
+   "h": 10,
+   "group": "vrm"
+  },
+  {
+   "id": "cap_02",
+   "type": "cap",
+   "x": 33.75,
+   "y": 182.68,
+   "d": 8,
+   "h": 10,
+   "group": "vrm"
+  },
+  {
+   "id": "cap_03",
+   "type": "cap",
+   "x": 33.91,
+   "y": 166.81,
+   "d": 8,
+   "h": 10,
+   "group": "vrm"
+  },
+  {
+   "id": "cap_04",
+   "type": "cap",
+   "x": 33.67,
+   "y": 150.67,
+   "d": 8,
+   "h": 10,
+   "group": "vrm"
+  },
+  {
+   "id": "cap_05",
+   "type": "cap",
+   "x": 44.54,
+   "y": 63.9,
+   "d": 8,
+   "h": 10,
+   "group": "board"
+  },
+  {
+   "id": "cap_06",
+   "type": "cap",
+   "x": 63.89,
+   "y": 181.24,
+   "d": 6.3,
+   "h": 9,
+   "group": "vrm"
+  },
+  {
+   "id": "cap_07",
+   "type": "cap",
+   "x": 63.92,
+   "y": 174.3,
+   "d": 6.3,
+   "h": 9,
+   "group": "vrm"
+  },
+  {
+   "id": "cap_08",
+   "type": "cap",
+   "x": 63.95,
+   "y": 167.25,
+   "d": 6.3,
+   "h": 9,
+   "group": "vrm"
+  },
+  {
+   "id": "cap_09",
+   "type": "cap",
+   "x": 63.98,
+   "y": 160.25,
+   "d": 6.3,
+   "h": 9,
+   "group": "vrm"
+  },
+  {
+   "id": "cap_10",
+   "type": "cap",
+   "x": 64,
+   "y": 153.04,
+   "d": 6.3,
+   "h": 9,
+   "group": "vrm"
+  },
+  {
+   "id": "cap_11",
+   "type": "cap",
+   "x": 64.03,
+   "y": 146.09,
+   "d": 6.3,
+   "h": 9,
+   "group": "vrm"
+  },
+  {
+   "id": "cap_12",
+   "type": "cap",
+   "x": 102.55,
+   "y": 227.92,
+   "d": 6.3,
+   "h": 9,
+   "group": "vrm"
+  },
+  {
+   "id": "cap_13",
+   "type": "cap",
+   "x": 98.83,
+   "y": 220.52,
+   "d": 6.3,
+   "h": 9,
+   "group": "vrm"
+  },
+  {
+   "id": "cap_14",
+   "type": "cap",
+   "x": 106.06,
+   "y": 220.56,
+   "d": 6.3,
+   "h": 9,
+   "group": "vrm"
+  },
+  {
+   "id": "cap_15",
+   "type": "cap",
+   "x": 21.95,
+   "y": 152.81,
+   "d": 6.3,
+   "h": 9,
+   "group": "board"
+  },
+  {
+   "id": "cap_16",
+   "type": "cap",
+   "x": 22.34,
+   "y": 135.72,
+   "d": 6.3,
+   "h": 9,
+   "group": "board"
+  },
+  {
+   "id": "cap_17",
+   "type": "cap",
+   "x": 184.6,
+   "y": 198.08,
+   "d": 6.3,
+   "h": 9,
+   "group": "board"
+  },
+  {
+   "id": "cap_18",
+   "type": "cap",
+   "x": 184.83,
+   "y": 167.85,
+   "d": 6.3,
+   "h": 9,
+   "group": "board"
+  },
+  {
+   "id": "cap_19",
+   "type": "cap",
+   "x": 184.91,
+   "y": 158.76,
+   "d": 6.3,
+   "h": 9,
+   "group": "board"
+  },
+  {
+   "id": "cap_20",
+   "type": "cap",
+   "x": 182.91,
+   "y": 132.24,
+   "d": 6.3,
+   "h": 9,
+   "group": "board"
+  },
+  {
+   "id": "cap_21",
+   "type": "cap",
+   "x": 182.98,
+   "y": 123.82,
+   "d": 6.3,
+   "h": 9,
+   "group": "board"
+  },
+  {
+   "id": "cap_22",
+   "type": "cap",
+   "x": 52.85,
+   "y": 63.84,
+   "d": 6.3,
+   "h": 9,
+   "group": "board"
+  },
+  {
+   "id": "cap_23",
+   "type": "cap",
+   "x": 60,
+   "y": 63.58,
+   "d": 6.3,
+   "h": 9,
+   "group": "board"
+  },
+  {
+   "id": "cap_24",
+   "type": "cap",
+   "x": 101.03,
+   "y": 16.25,
+   "d": 6.3,
+   "h": 9,
+   "group": "board"
+  },
+  {
+   "id": "cap_25",
+   "type": "cap",
+   "x": 7.97,
+   "y": 49.66,
+   "d": 6.3,
+   "h": 8,
+   "group": "audio"
+  },
+  {
+   "id": "cap_26",
+   "type": "cap",
+   "x": 15.13,
+   "y": 49.7,
+   "d": 6.3,
+   "h": 8,
+   "group": "audio"
+  },
+  {
+   "id": "cap_27",
+   "type": "cap",
+   "x": 22.06,
+   "y": 49.73,
+   "d": 6.3,
+   "h": 8,
+   "group": "audio"
+  },
+  {
+   "id": "cap_28",
+   "type": "cap",
+   "x": 7.98,
+   "y": 42.77,
+   "d": 6.3,
+   "h": 8,
+   "group": "audio"
+  },
+  {
+   "id": "ind_1",
+   "type": "inductor",
+   "x": 53.66,
+   "y": 191.29,
+   "w": 11,
+   "d": 8.6,
+   "h": 7,
+   "mark": "LR33",
+   "group": "vrm"
+  },
+  {
+   "id": "ind_2",
+   "type": "inductor",
+   "x": 53.73,
+   "y": 174,
+   "w": 11,
+   "d": 8.6,
+   "h": 7,
+   "mark": "LR33",
+   "group": "vrm"
+  },
+  {
+   "id": "ind_3",
+   "type": "inductor",
+   "x": 53.79,
+   "y": 157.33,
+   "w": 11,
+   "d": 8.6,
+   "h": 7,
+   "mark": "LR33",
+   "group": "vrm"
+  },
+  {
+   "id": "ind_4",
+   "type": "inductor",
+   "x": 53.67,
+   "y": 140.03,
+   "w": 11,
+   "d": 8.6,
+   "h": 7,
+   "mark": "LR33",
+   "group": "vrm"
+  },
+  {
+   "id": "ind_5",
+   "type": "inductor",
+   "x": 90.98,
+   "y": 224.23,
+   "w": 8.6,
+   "d": 11,
+   "h": 7,
+   "mark": "LR20",
+   "group": "vrm"
+  },
+  {
+   "id": "ind_6",
+   "type": "inductor",
+   "x": 113.78,
+   "y": 224.36,
+   "w": 8.6,
+   "d": 11,
+   "h": 7,
+   "mark": "LR20",
+   "group": "vrm"
+  },
+  {
+   "id": "ind_7",
+   "type": "inductor",
+   "x": 187.23,
+   "y": 176.52,
+   "w": 6.6,
+   "d": 6.6,
+   "h": 3,
+   "mark": "2R2",
+   "group": "board"
+  },
+  {
+   "id": "ind_8",
+   "type": "inductor",
+   "x": 147.4,
+   "y": 85.78,
+   "w": 5.4,
+   "d": 5.4,
+   "h": 3,
+   "mark": "2R2",
+   "group": "board"
+  },
+  {
+   "id": "ind_9",
+   "type": "inductor",
+   "x": 134.68,
+   "y": 80.01,
+   "w": 5.4,
+   "d": 5.4,
+   "h": 3,
+   "mark": "1R5",
+   "group": "board"
+  },
+  {
+   "id": "ind_10",
+   "type": "inductor",
+   "x": 151.18,
+   "y": 48.09,
+   "w": 5.4,
+   "d": 5.4,
+   "h": 3,
+   "mark": "3R3",
+   "group": "board"
+  },
+  {
+   "id": "fet_01",
+   "type": "fet",
+   "x": 43.7,
+   "y": 196.5,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 180,
+   "group": "vrm"
+  },
+  {
+   "id": "fet_02",
+   "type": "fet",
+   "x": 43.73,
+   "y": 188.87,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 0,
+   "group": "vrm"
+  },
+  {
+   "id": "fet_03",
+   "type": "fet",
+   "x": 36.37,
+   "y": 193.06,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 90,
+   "group": "vrm"
+  },
+  {
+   "id": "fet_04",
+   "type": "fet",
+   "x": 43.76,
+   "y": 179.48,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 180,
+   "group": "vrm"
+  },
+  {
+   "id": "fet_05",
+   "type": "fet",
+   "x": 43.79,
+   "y": 171.55,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 0,
+   "group": "vrm"
+  },
+  {
+   "id": "fet_06",
+   "type": "fet",
+   "x": 36.42,
+   "y": 175.51,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 90,
+   "group": "vrm"
+  },
+  {
+   "id": "fet_07",
+   "type": "fet",
+   "x": 43.82,
+   "y": 162.27,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 180,
+   "group": "vrm"
+  },
+  {
+   "id": "fet_08",
+   "type": "fet",
+   "x": 43.84,
+   "y": 154.51,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 0,
+   "group": "vrm"
+  },
+  {
+   "id": "fet_09",
+   "type": "fet",
+   "x": 36.48,
+   "y": 158.88,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 90,
+   "group": "vrm"
+  },
+  {
+   "id": "fet_10",
+   "type": "fet",
+   "x": 43.87,
+   "y": 145.83,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 180,
+   "group": "vrm"
+  },
+  {
+   "id": "fet_11",
+   "type": "fet",
+   "x": 43.9,
+   "y": 137.59,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 0,
+   "group": "vrm"
+  },
+  {
+   "id": "fet_12",
+   "type": "fet",
+   "x": 36.53,
+   "y": 141.97,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 90,
+   "group": "vrm"
+  },
+  {
+   "id": "fet_13",
+   "type": "fet",
+   "x": 77.46,
+   "y": 230.38,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 0,
+   "group": "vrm"
+  },
+  {
+   "id": "fet_14",
+   "type": "fet",
+   "x": 83.51,
+   "y": 230.41,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 0,
+   "group": "vrm"
+  },
+  {
+   "id": "fet_15",
+   "type": "fet",
+   "x": 77.5,
+   "y": 222.59,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 0,
+   "group": "vrm"
+  },
+  {
+   "id": "fet_16",
+   "type": "fet",
+   "x": 83.54,
+   "y": 222.62,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 0,
+   "group": "vrm"
+  },
+  {
+   "id": "fet_17",
+   "type": "fet",
+   "x": 121.2,
+   "y": 230.44,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 0,
+   "group": "vrm"
+  },
+  {
+   "id": "fet_18",
+   "type": "fet",
+   "x": 127.54,
+   "y": 230.48,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 0,
+   "group": "vrm"
+  },
+  {
+   "id": "fet_19",
+   "type": "fet",
+   "x": 121.24,
+   "y": 222.72,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 0,
+   "group": "vrm"
+  },
+  {
+   "id": "fet_20",
+   "type": "fet",
+   "x": 127.59,
+   "y": 222.75,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 0,
+   "group": "vrm"
+  },
+  {
+   "id": "fet_21",
+   "type": "fet",
+   "x": 185.31,
+   "y": 216.8,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 90,
+   "group": "board"
+  },
+  {
+   "id": "fet_22",
+   "type": "fet",
+   "x": 189.62,
+   "y": 192.43,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 0,
+   "group": "board"
+  },
+  {
+   "id": "fet_23",
+   "type": "fet",
+   "x": 188.39,
+   "y": 184.21,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 90,
+   "group": "board"
+  },
+  {
+   "id": "fet_24",
+   "type": "fet",
+   "x": 190.78,
+   "y": 47.26,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 90,
+   "group": "board"
+  },
+  {
+   "id": "fet_25",
+   "type": "fet",
+   "x": 189.48,
+   "y": 32.14,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 90,
+   "group": "board"
+  },
+  {
+   "id": "fet_26",
+   "type": "fet",
+   "x": 94.46,
+   "y": 8.4,
+   "w": 5,
+   "d": 6,
+   "h": 1,
+   "rot": 0,
+   "group": "board"
+  },
+  {
+   "id": "vrm_controller",
+   "type": "ic",
+   "x": 70.73,
+   "y": 211.78,
+   "kind": "qfn",
+   "w": 7,
+   "d": 7,
+   "h": 0.85,
+   "n": 13,
+   "group": "vrm"
+  },
+  {
+   "id": "super_io",
+   "type": "ic",
+   "x": 55.89,
+   "y": 24.63,
+   "kind": "qfp",
+   "w": 14,
+   "d": 14,
+   "h": 1.5,
+   "n": 32,
+   "lead": 1,
+   "group": "io",
+   "mark": [
+    "nuvoton",
+    "NCT6687-R"
+   ]
+  },
+  {
+   "id": "audio_codec",
+   "type": "ic",
+   "x": 18.51,
+   "y": 35.9,
+   "kind": "qfp",
+   "w": 7,
+   "d": 7,
+   "h": 1.45,
+   "n": 12,
+   "lead": 1,
+   "group": "audio",
+   "mark": [
+    "Realtek",
+    "ALC892 / ALC897"
+   ]
+  },
+  {
+   "id": "lan_controller",
+   "type": "ic",
+   "x": 27.3,
+   "y": 64.23,
+   "kind": "qfn",
+   "w": 5,
+   "d": 5,
+   "h": 0.85,
+   "n": 8,
+   "group": "lan",
+   "mark": [
+    "Realtek",
+    "RTL8111H"
+   ]
+  },
+  {
+   "id": "com_transceiver",
+   "type": "ic",
+   "x": 26.6,
+   "y": 18.72,
+   "kind": "sop",
+   "w": 5.3,
+   "d": 7.2,
+   "h": 1.7,
+   "n": 10,
+   "axis": "x",
+   "group": "io"
+  },
+  {
+   "id": "firmware_flash",
+   "type": "ic",
+   "x": 98.33,
+   "y": 85.16,
+   "kind": "sop",
+   "w": 7.5,
+   "d": 6.2,
+   "h": 1.9,
+   "n": 6,
+   "axis": "x",
+   "group": "firmware"
+  },
+  {
+   "id": "ic_so_1",
+   "type": "ic",
+   "x": 77.02,
+   "y": 23.85,
+   "kind": "sop",
+   "w": 3.9,
+   "d": 4.9,
+   "h": 1.5,
+   "n": 4,
+   "axis": "y",
+   "group": "board"
+  },
+  {
+   "id": "ic_so_2",
+   "type": "ic",
+   "x": 54.31,
+   "y": 83.92,
+   "kind": "sop",
+   "w": 3.9,
+   "d": 4.9,
+   "h": 1.5,
+   "n": 4,
+   "axis": "x",
+   "group": "board"
+  },
+  {
+   "id": "ic_so_3",
+   "type": "ic",
+   "x": 182.74,
+   "y": 37.46,
+   "kind": "sop",
+   "w": 3.9,
+   "d": 4.9,
+   "h": 1.5,
+   "n": 4,
+   "axis": "y",
+   "group": "board"
+  },
+  {
+   "id": "ic_so_4",
+   "type": "ic",
+   "x": 184.35,
+   "y": 20.84,
+   "kind": "sop",
+   "w": 3.9,
+   "d": 4.2,
+   "h": 1.5,
+   "n": 4,
+   "axis": "y",
+   "group": "board"
+  },
+  {
+   "id": "ic_sm_1",
+   "type": "ic",
+   "x": 71.72,
+   "y": 227.92,
+   "kind": "dfn",
+   "w": 3,
+   "d": 3,
+   "h": 0.85,
+   "n": 3,
+   "group": "board"
+  },
+  {
+   "id": "ic_sm_2",
+   "type": "ic",
+   "x": 134.95,
+   "y": 229.74,
+   "kind": "dfn",
+   "w": 3,
+   "d": 3,
+   "h": 0.85,
+   "n": 3,
+   "group": "board"
+  },
+  {
+   "id": "ic_sm_3",
+   "type": "ic",
+   "x": 191.35,
+   "y": 203.93,
+   "kind": "dfn",
+   "w": 3,
+   "d": 3,
+   "h": 0.85,
+   "n": 3,
+   "group": "board"
+  },
+  {
+   "id": "ic_sm_4",
+   "type": "ic",
+   "x": 52.48,
+   "y": 133.14,
+   "kind": "dfn",
+   "w": 3,
+   "d": 3,
+   "h": 0.85,
+   "n": 3,
+   "group": "board"
+  },
+  {
+   "id": "ic_sm_5",
+   "type": "ic",
+   "x": 64.88,
+   "y": 99.65,
+   "kind": "dfn",
+   "w": 3,
+   "d": 3,
+   "h": 0.85,
+   "n": 3,
+   "group": "board"
+  },
+  {
+   "id": "ic_sm_6",
+   "type": "ic",
+   "x": 75.29,
+   "y": 83.73,
+   "kind": "dfn",
+   "w": 3,
+   "d": 3,
+   "h": 0.85,
+   "n": 3,
+   "group": "board"
+  },
+  {
+   "id": "ic_sm_7",
+   "type": "ic",
+   "x": 147.12,
+   "y": 79.08,
+   "kind": "dfn",
+   "w": 3,
+   "d": 3,
+   "h": 0.85,
+   "n": 3,
+   "group": "board"
+  },
+  {
+   "id": "ic_sm_8",
+   "type": "ic",
+   "x": 134.95,
+   "y": 87.6,
+   "kind": "dfn",
+   "w": 3,
+   "d": 3,
+   "h": 0.85,
+   "n": 3,
+   "group": "board"
+  },
+  {
+   "id": "ic_sm_9",
+   "type": "ic",
+   "x": 134.93,
+   "y": 72.5,
+   "kind": "dfn",
+   "w": 3,
+   "d": 3,
+   "h": 0.85,
+   "n": 3,
+   "group": "board"
+  },
+  {
+   "id": "ic_sm_10",
+   "type": "ic",
+   "x": 117.28,
+   "y": 76.85,
+   "kind": "dfn",
+   "w": 3,
+   "d": 3,
+   "h": 0.85,
+   "n": 3,
+   "group": "board"
+  },
+  {
+   "id": "ic_sm_11",
+   "type": "ic",
+   "x": 18.14,
+   "y": 63.89,
+   "kind": "dfn",
+   "w": 3,
+   "d": 3,
+   "h": 0.85,
+   "n": 3,
+   "group": "board"
+  },
+  {
+   "id": "ic_sm_12",
+   "type": "ic",
+   "x": 42.81,
+   "y": 41.78,
+   "kind": "dfn",
+   "w": 3,
+   "d": 3,
+   "h": 0.85,
+   "n": 3,
+   "group": "board"
+  },
+  {
+   "id": "ic_sm_13",
+   "type": "ic",
+   "x": 76.37,
+   "y": 38.69,
+   "kind": "dfn",
+   "w": 3,
+   "d": 3,
+   "h": 0.85,
+   "n": 3,
+   "group": "board"
+  },
+  {
+   "id": "ic_sm_14",
+   "type": "ic",
+   "x": 42.13,
+   "y": 13.57,
+   "kind": "dfn",
+   "w": 3,
+   "d": 3,
+   "h": 0.85,
+   "n": 3,
+   "group": "board"
+  },
+  {
+   "id": "ic_sm_15",
+   "type": "ic",
+   "x": 120.98,
+   "y": 30.79,
+   "kind": "dfn",
+   "w": 3,
+   "d": 3,
+   "h": 0.85,
+   "n": 3,
+   "group": "board"
+  },
+  {
+   "id": "ic_sm_16",
+   "type": "ic",
+   "x": 156.47,
+   "y": 52.58,
+   "kind": "dfn",
+   "w": 3,
+   "d": 3,
+   "h": 0.85,
+   "n": 3,
+   "group": "board"
+  },
+  {
+   "id": "ic_sm_17",
+   "type": "ic",
+   "x": 172.9,
+   "y": 71.52,
+   "kind": "dfn",
+   "w": 3,
+   "d": 3,
+   "h": 0.85,
+   "n": 3,
+   "group": "board"
+  },
+  {
+   "id": "ic_sm_18",
+   "type": "ic",
+   "x": 173.28,
+   "y": 19.89,
+   "kind": "dfn",
+   "w": 3,
+   "d": 3,
+   "h": 0.85,
+   "n": 3,
+   "group": "board"
+  },
+  {
+   "id": "ic_sm_19",
+   "type": "ic",
+   "x": 178.02,
+   "y": 19.32,
+   "kind": "dfn",
+   "w": 3,
+   "d": 3,
+   "h": 0.85,
+   "n": 3,
+   "group": "board"
+  },
+  {
+   "id": "ic_sm_20",
+   "type": "ic",
+   "x": 7.02,
+   "y": 13.38,
+   "kind": "dfn",
+   "w": 3,
+   "d": 3,
+   "h": 0.85,
+   "n": 3,
+   "group": "board"
+  },
+  {
+   "id": "ic_sm_21",
+   "type": "ic",
+   "x": 68.45,
+   "y": 20.54,
+   "kind": "dfn",
+   "w": 3,
+   "d": 3,
+   "h": 0.85,
+   "n": 3,
+   "group": "board"
+  },
+  {
+   "id": "ic_sm_22",
+   "type": "ic",
+   "x": 82.96,
+   "y": 21.2,
+   "kind": "dfn",
+   "w": 3,
+   "d": 3,
+   "h": 0.85,
+   "n": 3,
+   "group": "board"
+  },
+  {
+   "id": "lan_crystal",
+   "type": "crystal",
+   "x": 30.11,
+   "y": 75.49,
+   "w": 4.6,
+   "d": 11,
+   "h": 3.5,
+   "group": "lan"
+  },
+  {
+   "id": "cpu_osc",
+   "type": "osc",
+   "x": 84.45,
+   "y": 147.58,
+   "w": 2.6,
+   "d": 3.4,
+   "h": 0.9,
+   "group": "board"
+  },
+  {
+   "id": "dimma1",
+   "type": "dimm",
+   "x": 166.4,
+   "y": 152.34,
+   "w": 7.6,
+   "d": 144.24,
+   "h": 8,
+   "refdes": "DIMMA1",
+   "group": "memory",
+   "key_y": -6.22
+  },
+  {
+   "id": "dimmb1",
+   "type": "dimm",
+   "x": 175.6,
+   "y": 152.34,
+   "w": 7.6,
+   "d": 144.24,
+   "h": 8,
+   "refdes": "DIMMB1",
+   "group": "memory",
+   "key_y": -6.22
+  },
+  {
+   "id": "pci_e1",
+   "type": "pcie",
+   "x": 55.61,
+   "y": 73.46,
+   "lanes": 1,
+   "w": 25,
+   "d": 7.5,
+   "h": 11.25,
+   "refdes": "PCI_E1",
+   "group": "expansion"
+  },
+  {
+   "id": "pci_e2",
+   "type": "pcie",
+   "x": 87.44,
+   "y": 53.61,
+   "lanes": 16,
+   "w": 89,
+   "d": 7.5,
+   "h": 11.25,
+   "refdes": "PCI_E2",
+   "group": "expansion"
+  },
+  {
+   "id": "m2_1",
+   "type": "m2",
+   "x": 118.07,
+   "y": 91.58,
+   "w": 8.7,
+   "d": 21.9,
+   "h": 4.2,
+   "refdes": "M2_1",
+   "group": "storage"
+  },
+  {
+   "id": "m2_standoff_42",
+   "type": "standoff",
+   "x": 76.84,
+   "y": 91.58,
+   "d": 6.6,
+   "h": 2.5,
+   "group": "storage"
+  },
+  {
+   "id": "m2_standoff_60",
+   "type": "standoff",
+   "x": 58.97,
+   "y": 91.58,
+   "d": 6.6,
+   "h": 2.5,
+   "group": "storage"
+  },
+  {
+   "id": "m2_standoff_80",
+   "type": "standoff",
+   "x": 39.04,
+   "y": 91.58,
+   "d": 6.6,
+   "h": 2.5,
+   "group": "storage"
+  },
+  {
+   "id": "sata1",
+   "type": "sata",
+   "x": 132.06,
+   "y": 7,
+   "w": 16.6,
+   "d": 6.6,
+   "h": 8.7,
+   "rot": 0,
+   "refdes": "SATA1",
+   "group": "storage"
+  },
+  {
+   "id": "sata2",
+   "type": "sata",
+   "x": 149,
+   "y": 7.09,
+   "w": 16.6,
+   "d": 6.6,
+   "h": 8.7,
+   "rot": 0,
+   "refdes": "SATA2",
+   "group": "storage"
+  },
+  {
+   "id": "sata3",
+   "type": "sata",
+   "x": 193.74,
+   "y": 69.64,
+   "w": 16.6,
+   "d": 6.6,
+   "h": 8.7,
+   "rot": 90,
+   "refdes": "SATA3",
+   "group": "storage"
+  },
+  {
+   "id": "sata4",
+   "type": "sata",
+   "x": 193.6,
+   "y": 86.81,
+   "w": 16.6,
+   "d": 6.6,
+   "h": 8.7,
+   "rot": 90,
+   "refdes": "SATA4",
+   "group": "storage"
+  },
+  {
+   "id": "atx_pwr1",
+   "type": "atx",
+   "x": 191.16,
+   "y": 127.17,
+   "cols": 12,
+   "rows": 2,
+   "rot": 90,
+   "h": 12.8,
+   "refdes": "ATX_PWR1",
+   "group": "power"
+  },
+  {
+   "id": "cpu_pwr1",
+   "type": "atx",
+   "x": 47.89,
+   "y": 223.49,
+   "cols": 2,
+   "rows": 2,
+   "rot": 0,
+   "h": 12.8,
+   "refdes": "CPU_PWR1",
+   "group": "power"
+  },
+  {
+   "id": "cpu_fan1",
+   "type": "fan",
+   "x": 150.65,
+   "y": 227.59,
+   "n": 4,
+   "rot": 0,
+   "refdes": "CPU_FAN1",
+   "group": "fans"
+  },
+  {
+   "id": "sys_fan1",
+   "type": "fan",
+   "x": 43.37,
+   "y": 110.13,
+   "n": 4,
+   "rot": 90,
+   "refdes": "SYS_FAN1",
+   "group": "fans"
+  },
+  {
+   "id": "jaud1",
+   "type": "header",
+   "x": 18.67,
+   "y": 5.91,
+   "cols": 5,
+   "rows": 2,
+   "pitch": 2.54,
+   "refdes": "JAUD1",
+   "group": "headers",
+   "key": 8
+  },
+  {
+   "id": "jcom1",
+   "type": "header",
+   "x": 38.61,
+   "y": 5.89,
+   "cols": 5,
+   "rows": 2,
+   "pitch": 2.54,
+   "refdes": "JCOM1",
+   "group": "headers",
+   "key": 10
+  },
+  {
+   "id": "jci1",
+   "type": "header",
+   "x": 52.67,
+   "y": 9.73,
+   "cols": 2,
+   "rows": 1,
+   "pitch": 2.54,
+   "refdes": "JCI1",
+   "group": "headers"
+  },
+  {
+   "id": "jdp1",
+   "type": "header",
+   "x": 52.87,
+   "y": 5.02,
+   "cols": 2,
+   "rows": 2,
+   "pitch": 2.54,
+   "refdes": "JDP1",
+   "group": "headers"
+  },
+  {
+   "id": "jusb1",
+   "type": "header",
+   "x": 66.18,
+   "y": 6.15,
+   "cols": 5,
+   "rows": 2,
+   "pitch": 2.54,
+   "refdes": "JUSB1",
+   "group": "headers",
+   "key": 9
+  },
+  {
+   "id": "jusb2",
+   "type": "header",
+   "x": 82.9,
+   "y": 6.24,
+   "cols": 5,
+   "rows": 2,
+   "pitch": 2.54,
+   "refdes": "JUSB2",
+   "group": "headers",
+   "key": 9
+  },
+  {
+   "id": "jfp1",
+   "type": "header",
+   "x": 185.01,
+   "y": 6.58,
+   "cols": 5,
+   "rows": 2,
+   "pitch": 2.54,
+   "refdes": "JFP1",
+   "group": "headers",
+   "key": 10
+  },
+  {
+   "id": "jfp2",
+   "type": "header",
+   "x": 183.61,
+   "y": 13.11,
+   "cols": 4,
+   "rows": 1,
+   "pitch": 2.54,
+   "refdes": "JFP2",
+   "group": "headers"
+  },
+  {
+   "id": "jbat1",
+   "type": "header",
+   "x": 90.43,
+   "y": 25.82,
+   "cols": 2,
+   "rows": 1,
+   "pitch": 2.54,
+   "refdes": "JBAT1",
+   "group": "headers"
+  },
+  {
+   "id": "jtpm1",
+   "type": "header",
+   "x": 100.55,
+   "y": 76.57,
+   "cols": 6,
+   "rows": 2,
+   "pitch": 2,
+   "refdes": "JTPM1",
+   "group": "headers",
+   "key": 10
+  },
+  {
+   "id": "jusb3",
+   "type": "usb3hdr",
+   "x": 109.43,
+   "y": 6.26,
+   "w": 22.4,
+   "d": 7.2,
+   "h": 8.6,
+   "key": 20,
+   "refdes": "JUSB3",
+   "group": "headers"
+  },
+  {
+   "id": "battery_cmos",
+   "type": "battery",
+   "x": 105.94,
+   "y": 32.26,
+   "d": 20,
+   "h": 3.2,
+   "refdes": "BAT1",
+   "group": "cmos"
+  },
+  {
+   "id": "heatsink_a520",
+   "type": "heatsink",
+   "x": 146.78,
+   "y": 30.2,
+   "w": 41.84,
+   "d": 30.08,
+   "h": 12,
+   "group": "chipset",
+   "pins": [
+    [
+     163.61,
+     39.93
+    ],
+    [
+     130.88,
+     18.63
+    ]
+   ]
+  },
+  {
+   "id": "rear_hdmi",
+   "type": "rear",
+   "x": -1.8,
+   "y": 222.99,
+   "w": 15,
+   "depth": 12,
+   "h": 5.8,
+   "group": "rear",
+   "sub": "hdmi"
+  },
+  {
+   "id": "rear_dvi",
+   "type": "rear",
+   "x": -1.8,
+   "y": 191.35,
+   "w": 28.5,
+   "depth": 13,
+   "h": 10.2,
+   "group": "rear",
+   "sub": "dvi"
+  },
+  {
+   "id": "rear_ps2",
+   "type": "rear",
+   "x": -1.8,
+   "y": 162.11,
+   "w": 14,
+   "depth": 20,
+   "h": 28.6,
+   "group": "rear",
+   "sub": "ps2"
+  },
+  {
+   "id": "rear_usb3_a",
+   "type": "rear",
+   "x": -1.8,
+   "y": 142.98,
+   "w": 13.2,
+   "depth": 17.8,
+   "h": 15.6,
+   "group": "rear",
+   "sub": "usb3"
+  },
+  {
+   "id": "rear_usb3_b",
+   "type": "rear",
+   "x": -1.8,
+   "y": 124.38,
+   "w": 13.2,
+   "depth": 17.8,
+   "h": 15.6,
+   "group": "rear",
+   "sub": "usb3"
+  },
+  {
+   "id": "rear_lan_usb",
+   "type": "rear",
+   "x": -1.8,
+   "y": 105.42,
+   "w": 17.4,
+   "depth": 25.5,
+   "h": 30,
+   "group": "rear",
+   "sub": "lan"
+  },
+  {
+   "id": "rear_audio",
+   "type": "rear",
+   "x": -1.8,
+   "y": 87.18,
+   "w": 12.4,
+   "depth": 22,
+   "h": 34.5,
+   "group": "rear",
+   "sub": "audio"
+  },
+  {
+   "id": "ez_led_cpu",
+   "type": "led",
+   "x": 194.89,
+   "y": 167.18,
+   "group": "debug"
+  },
+  {
+   "id": "ez_led_dram",
+   "type": "led",
+   "x": 194.91,
+   "y": 164.53,
+   "group": "debug"
+  },
+  {
+   "id": "ez_led_vga",
+   "type": "led",
+   "x": 194.94,
+   "y": 161.7,
+   "group": "debug"
+  },
+  {
+   "id": "ez_led_boot",
+   "type": "led",
+   "x": 194.96,
+   "y": 158.94,
+   "group": "debug"
+  }
+ ]
+}

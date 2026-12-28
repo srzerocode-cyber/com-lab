@@ -1,0 +1,3560 @@
+{
+ "schema": "comlab.components/1.0.0",
+ "asset_id": "board_msi_a520m_a_pro",
+ "groups": {
+  "cpu": [
+   "AM4 Socket and Cooler",
+   "ซ็อกเก็ต AM4 และชุดระบายความร้อน"
+  ],
+  "mem": [
+   "DDR4 Memory",
+   "หน่วยความจำ DDR4"
+  ],
+  "pcie": [
+   "PCIe Expansion",
+   "สล็อตขยาย PCIe"
+  ],
+  "sto": [
+   "M.2 and SATA Storage",
+   "ไดรฟ์ M.2 และ SATA"
+  ],
+  "vrm": [
+   "A520 Chipset and VRM",
+   "ชิปเซ็ต A520 และวงจรจ่ายไฟ"
+  ],
+  "pwr": [
+   "Power, Fans and Front Panel",
+   "ไฟ พัดลม และแผงหน้าเคส"
+  ],
+  "io": [
+   "Rear I/O, LAN and Audio",
+   "พอร์ตด้านหลัง เครือข่าย และเสียง"
+  ],
+  "pcb": [
+   "PCB and Mounting",
+   "แผ่นวงจรและชิ้นส่วนทั่วไป"
+  ],
+  "edu": [
+   "Board Layer Sample",
+   "ตัวอย่างชั้นแผ่นวงจร"
+  ],
+  "context": [
+   "Lesson Parts",
+   "ชิ้นส่วนในบทเรียน"
+  ]
+ },
+ "components": [
+  {
+   "component_id": "board_root",
+   "parent_id": null,
+   "component_group": "pcb",
+   "kind": "assembly",
+   "display_name_en": "Complete motherboard",
+   "display_name_th": "เมนบอร์ดทั้งแผ่น",
+   "description_en": "MSI A520M-A PRO, a Micro-ATX board for AM4 processors with two DDR4 slots.",
+   "description_th": "MSI A520M-A PRO เมนบอร์ดขนาด Micro-ATX สำหรับซีพียูซ็อกเก็ต AM4 มีสล็อต DDR4 สองช่อง",
+   "material_type": "Assembly",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_specification",
+    "msi_gallery",
+    "msi_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "board_root"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "pcb_main",
+   "parent_id": "board_root",
+   "component_group": "pcb",
+   "kind": "physical",
+   "display_name_en": "Printed circuit board",
+   "display_name_th": "แผ่นวงจรพิมพ์",
+   "description_en": "Laminate 200 x 236 mm. Printed names follow the photograph; the thickness of 1.6 mm is a common value, not a measurement.",
+   "description_th": "แผ่นวงจรขนาด 200 x 236 มม. ชื่อที่พิมพ์ตรงตามภาพถ่าย ส่วนความหนา 1.6 มม. เป็นค่าทั่วไป ไม่ใช่ค่าที่วัด",
+   "material_type": "Glass-fibre laminate, copper, solder mask",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery",
+    "msi_specification",
+    "msi_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "pcb_main"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "smd_passives",
+   "parent_id": "board_root",
+   "component_group": "pcb",
+   "kind": "physical",
+   "display_name_en": "Small resistors and capacitors",
+   "display_name_th": "ตัวต้านทานและตัวเก็บประจุขนาดเล็ก",
+   "description_en": "Small surface parts placed at positions read from the photograph.",
+   "description_th": "ชิ้นส่วนขนาดเล็กบนผิวแผ่น วางตามตำแหน่งที่อ่านจากภาพถ่าย",
+   "material_type": "Ceramic, tin",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "smd_passives"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "board_capacitors",
+   "parent_id": "board_root",
+   "component_group": "pcb",
+   "kind": "physical",
+   "display_name_en": "Board capacitors",
+   "display_name_th": "ตัวเก็บประจุบนบอร์ด",
+   "description_en": "Capacitors away from the processor supply.",
+   "description_th": "ตัวเก็บประจุที่อยู่นอกวงจรจ่ายไฟซีพียู",
+   "material_type": "Aluminium",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "board_capacitors"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "board_inductors",
+   "parent_id": "board_root",
+   "component_group": "pcb",
+   "kind": "physical",
+   "display_name_en": "Board inductors",
+   "display_name_th": "ตัวเหนี่ยวนำบนบอร์ด",
+   "description_en": "Inductors that serve circuits other than the processor.",
+   "description_th": "ตัวเหนี่ยวนำของวงจรอื่นนอกจากซีพียู",
+   "material_type": "Ferrite",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "board_inductors"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "board_mosfets",
+   "parent_id": "board_root",
+   "component_group": "pcb",
+   "kind": "physical",
+   "display_name_en": "Other power transistors",
+   "display_name_th": "ทรานซิสเตอร์กำลังอื่น ๆ",
+   "description_en": "Small power transistors spread over the board.",
+   "description_th": "ทรานซิสเตอร์กำลังขนาดเล็กที่กระจายอยู่บนบอร์ด",
+   "material_type": "Epoxy, tin",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "board_mosfets"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "board_ics",
+   "parent_id": "board_root",
+   "component_group": "pcb",
+   "kind": "physical",
+   "display_name_en": "Other chips",
+   "display_name_th": "ชิปอื่น ๆ",
+   "description_en": "Chips whose markings cannot be read in the photograph.",
+   "description_th": "ชิปที่อ่านตัวอักษรจากภาพถ่ายไม่ได้",
+   "material_type": "Epoxy, tin",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "board_ics"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "battery_cmos",
+   "parent_id": "board_root",
+   "component_group": "pcb",
+   "kind": "physical",
+   "refdes": "BAT1",
+   "display_name_en": "CMOS battery",
+   "display_name_th": "ถ่าน CMOS",
+   "description_en": "Coin cell that keeps the clock and settings while the computer is off.",
+   "description_th": "ถ่านกระดุมที่เก็บเวลาและค่าตั้งไว้ขณะปิดเครื่อง",
+   "material_type": "Steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery",
+    "msi_manual"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "battery_cmos"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "battery_holder",
+   "parent_id": "board_root",
+   "component_group": "pcb",
+   "kind": "physical",
+   "display_name_en": "Battery holder",
+   "display_name_th": "ช่องใส่ถ่าน",
+   "description_en": "Holds the coin cell and carries its contacts.",
+   "description_th": "ยึดถ่านกระดุมและเป็นขั้วสัมผัส",
+   "material_type": "Plastic, steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "battery_holder"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "jbat1",
+   "parent_id": "board_root",
+   "component_group": "pcb",
+   "kind": "physical",
+   "refdes": "JBAT1",
+   "display_name_en": "Clear settings header JBAT1",
+   "display_name_th": "ขั้วล้างค่า JBAT1",
+   "description_en": "Two pins used to clear the stored settings. Unplug the computer first.",
+   "description_th": "ขาสองขาสำหรับล้างค่าที่ตั้งไว้ ต้องถอดปลั๊กเครื่องก่อนใช้",
+   "material_type": "Plastic, plated pins",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "jbat1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "jtpm1",
+   "parent_id": "board_root",
+   "component_group": "pcb",
+   "kind": "physical",
+   "refdes": "JTPM1",
+   "display_name_en": "Security module header JTPM1",
+   "display_name_th": "ขั้วโมดูลความปลอดภัย JTPM1",
+   "description_en": "Header for an optional security module. One pin is missing as a key.",
+   "description_th": "ขั้วสำหรับโมดูลความปลอดภัยที่ซื้อเพิ่ม ขาที่หายไปหนึ่งขาช่วยกันเสียบผิด",
+   "material_type": "Plastic, plated pins",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "key_geometry": "pin 10 absent",
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "jtpm1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "jcom1",
+   "parent_id": "board_root",
+   "component_group": "pcb",
+   "kind": "physical",
+   "refdes": "JCOM1",
+   "display_name_en": "Serial port header JCOM1",
+   "display_name_th": "ขั้วพอร์ตอนุกรม JCOM1",
+   "description_en": "Header for an optional serial port.",
+   "description_th": "ขั้วสำหรับต่อพอร์ตอนุกรมเพิ่ม",
+   "material_type": "Plastic, plated pins",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "key_geometry": "pin 10 absent",
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "jcom1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "jci1",
+   "parent_id": "board_root",
+   "component_group": "pcb",
+   "kind": "physical",
+   "refdes": "JCI1",
+   "display_name_en": "Case intrusion header JCI1",
+   "display_name_th": "ขั้วแจ้งเตือนเปิดเคส JCI1",
+   "description_en": "Header for a switch that notices when the case is opened.",
+   "description_th": "ขั้วสำหรับสวิตช์ที่ตรวจว่ามีการเปิดเคส",
+   "material_type": "Plastic, plated pins",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "jci1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "jdp1",
+   "parent_id": "board_root",
+   "component_group": "pcb",
+   "kind": "physical",
+   "refdes": "JDP1",
+   "display_name_en": "Header JDP1",
+   "display_name_th": "ขั้ว JDP1",
+   "description_en": "Visible in the photograph but not described in the manual.",
+   "description_th": "เห็นในภาพถ่าย แต่คู่มือไม่ได้อธิบาย",
+   "material_type": "Plastic, plated pins",
+   "reference_status": "UNKNOWN",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "jdp1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "com_transceiver",
+   "parent_id": "board_root",
+   "component_group": "pcb",
+   "kind": "physical",
+   "display_name_en": "Serial port chip",
+   "display_name_th": "ชิปพอร์ตอนุกรม",
+   "description_en": "Chip beside JCOM1. Its role is inferred from the position.",
+   "description_th": "ชิปข้างขั้ว JCOM1 หน้าที่อนุมานจากตำแหน่ง",
+   "material_type": "Epoxy, tin",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "com_transceiver"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "super_io",
+   "parent_id": "board_root",
+   "component_group": "pcb",
+   "kind": "physical",
+   "display_name_en": "Hardware monitor NCT6687-R",
+   "display_name_th": "ชิปตรวจวัดระบบ NCT6687-R",
+   "description_en": "Chip named in the manual. It looks after monitoring and slow ports.",
+   "description_th": "ชิปที่ระบุชื่อในคู่มือ ดูแลการตรวจวัดและพอร์ตความเร็วต่ำ",
+   "material_type": "Epoxy, tin",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "super_io"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "firmware_flash",
+   "parent_id": "board_root",
+   "component_group": "pcb",
+   "kind": "physical",
+   "display_name_en": "Firmware chip",
+   "display_name_th": "ชิปเฟิร์มแวร์",
+   "description_en": "Stores the start-up program. The manual gives 256 Mb; the exact chip on the board is an assumption.",
+   "description_th": "เก็บโปรแกรมเริ่มต้นเครื่อง คู่มือระบุความจุ 256 Mb ส่วนตัวชิปบนบอร์ดเป็นตำแหน่งสมมติ",
+   "material_type": "Epoxy, tin",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "firmware_flash"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_firmware"
+   ]
+  },
+  {
+   "component_id": "ez_debug_led",
+   "parent_id": "board_root",
+   "component_group": "pcb",
+   "kind": "physical",
+   "display_name_en": "EZ Debug LEDs",
+   "display_name_th": "ไฟ EZ Debug",
+   "description_en": "Four lights named CPU, DRAM, VGA and BOOT. They show which check has a problem.",
+   "description_th": "ไฟสี่ดวง ชื่อ CPU, DRAM, VGA และ BOOT บอกว่าการตรวจขั้นใดมีปัญหา",
+   "material_type": "LED",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "ez_debug_led"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "socket_am4",
+   "parent_id": "board_root",
+   "component_group": "cpu",
+   "kind": "physical",
+   "display_name_en": "AM4 socket",
+   "display_name_th": "ซ็อกเก็ต AM4",
+   "description_en": "Socket with holes for the pins under an AM4 processor.",
+   "description_th": "ซ็อกเก็ตที่มีรูรับขาของซีพียู AM4",
+   "material_type": "Plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery",
+    "msi_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "cpu",
+   "accepted_part_types": [
+    "context_cpu"
+   ],
+   "key_geometry": "corner triangle, upper left",
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "latch_id": [
+    "socket_lever"
+   ],
+   "prerequisites": [
+    "socket_lever raised",
+    "cooler removed"
+   ],
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "socket_am4"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_cpu_supply",
+    "anchor_cpu",
+    "anchor_memory_controller"
+   ]
+  },
+  {
+   "component_id": "socket_slider",
+   "parent_id": "board_root",
+   "component_group": "cpu",
+   "kind": "physical",
+   "display_name_en": "Socket cover plate",
+   "display_name_th": "แผ่นเลื่อนของซ็อกเก็ต",
+   "description_en": "Top plate that slides when the lever moves and grips the pins. The travel shown is a visual cue.",
+   "description_th": "แผ่นบนที่เลื่อนตามก้านล็อกเพื่อบีบจับขา ระยะเลื่อนในภาพทำให้เห็นง่ายขึ้น",
+   "material_type": "Plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "cpu",
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "socket_slider"
+   ],
+   "animation_ids": [
+    "socket_open",
+    "lock_cpu"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "socket_lever",
+   "parent_id": "board_root",
+   "component_group": "cpu",
+   "kind": "physical",
+   "display_name_en": "Socket lever",
+   "display_name_th": "ก้านล็อกซ็อกเก็ต",
+   "description_en": "Up releases the pins, down grips them.",
+   "description_th": "ยกขึ้นเพื่อคลายขา กดลงเพื่อจับขา",
+   "material_type": "Steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "cpu",
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "socket_lever"
+   ],
+   "animation_ids": [
+    "socket_open",
+    "lock_cpu"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "retention_top",
+   "parent_id": "board_root",
+   "component_group": "cpu",
+   "kind": "physical",
+   "display_name_en": "Upper cooler bracket",
+   "display_name_th": "ขายึดชุดระบายความร้อนด้านบน",
+   "description_en": "Bracket the cooler clip hooks onto.",
+   "description_th": "ขาที่คลิปของชุดระบายความร้อนเกี่ยว",
+   "material_type": "Plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "cpu",
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "retention_top"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "retention_bottom",
+   "parent_id": "board_root",
+   "component_group": "cpu",
+   "kind": "physical",
+   "display_name_en": "Lower cooler bracket",
+   "display_name_th": "ขายึดชุดระบายความร้อนด้านล่าง",
+   "description_en": "Second bracket for the cooler clip.",
+   "description_th": "ขายึดอีกข้างสำหรับคลิปชุดระบายความร้อน",
+   "material_type": "Plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "cpu",
+   "accepted_part_types": [
+    "context_cooler"
+   ],
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "prerequisites": [
+    "processor seated",
+    "socket_lever lowered"
+   ],
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "retention_bottom"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "retention_screws_top",
+   "parent_id": "board_root",
+   "component_group": "cpu",
+   "kind": "physical",
+   "display_name_en": "Upper bracket screws",
+   "display_name_th": "สกรูขายึดด้านบน",
+   "description_en": "Two screws that pass through the board into the backplate.",
+   "description_th": "สกรูสองตัวที่ผ่านแผ่นวงจรไปยังแผ่นรองด้านหลัง",
+   "material_type": "Steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "retention_screws_top"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "retention_screws_bottom",
+   "parent_id": "board_root",
+   "component_group": "cpu",
+   "kind": "physical",
+   "display_name_en": "Lower bracket screws",
+   "display_name_th": "สกรูขายึดด้านล่าง",
+   "description_en": "Two screws for the lower bracket.",
+   "description_th": "สกรูสองตัวของขายึดด้านล่าง",
+   "material_type": "Steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "retention_screws_bottom"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "socket_backplate",
+   "parent_id": "board_root",
+   "component_group": "cpu",
+   "kind": "physical",
+   "display_name_en": "Socket backplate",
+   "display_name_th": "แผ่นรองหลังซ็อกเก็ต",
+   "description_en": "Plate under the board that spreads the cooler load. No photograph of the underside was found, so the shape is generic.",
+   "description_th": "แผ่นใต้บอร์ดที่ช่วยกระจายน้ำหนักชุดระบายความร้อน ไม่พบภาพถ่ายด้านล่างของบอร์ด จึงใช้รูปทรงทั่วไป",
+   "material_type": "Steel",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "socket_backplate"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "dimma1",
+   "parent_id": "board_root",
+   "component_group": "mem",
+   "kind": "physical",
+   "refdes": "DIMMA1",
+   "display_name_en": "Memory slot DIMMA1",
+   "display_name_th": "สล็อตหน่วยความจำ DIMMA1",
+   "description_en": "DDR4 slot for channel A.",
+   "description_th": "สล็อต DDR4 ของแชนเนล A",
+   "material_type": "Plastic, plated contacts",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "ram",
+   "accepted_part_types": [
+    "context_ram_a",
+    "context_ram_b"
+   ],
+   "key_geometry": "one rib, off centre by 6.22 mm (read from the photograph)",
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "latch_id": [
+    "dimma1_latch_top",
+    "dimma1_latch_bottom"
+   ],
+   "prerequisites": [
+    "both latches open"
+   ],
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "dimma1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_dimma1"
+   ]
+  },
+  {
+   "component_id": "dimma1_latch_top",
+   "parent_id": "board_root",
+   "component_group": "mem",
+   "kind": "physical",
+   "display_name_en": "DIMMA1 upper latch",
+   "display_name_th": "สลักบนของ DIMMA1",
+   "description_en": "Locks the end of the module.",
+   "description_th": "ล็อกปลายแถวหน่วยความจำ",
+   "material_type": "Plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "ram",
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "dimma1_latch_top"
+   ],
+   "animation_ids": [
+    "dimm_latches_open",
+    "seat_dimm"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "dimma1_latch_bottom",
+   "parent_id": "board_root",
+   "component_group": "mem",
+   "kind": "physical",
+   "display_name_en": "DIMMA1 lower latch",
+   "display_name_th": "สลักล่างของ DIMMA1",
+   "description_en": "Locks the other end of the module.",
+   "description_th": "ล็อกปลายอีกด้านของแถวหน่วยความจำ",
+   "material_type": "Plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "ram",
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "dimma1_latch_bottom"
+   ],
+   "animation_ids": [
+    "dimm_latches_open",
+    "seat_dimm"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "dimmb1",
+   "parent_id": "board_root",
+   "component_group": "mem",
+   "kind": "physical",
+   "refdes": "DIMMB1",
+   "display_name_en": "Memory slot DIMMB1",
+   "display_name_th": "สล็อตหน่วยความจำ DIMMB1",
+   "description_en": "DDR4 slot for channel B. Both slots together take up to 64 GB.",
+   "description_th": "สล็อต DDR4 ของแชนเนล B สองช่องรวมกันรองรับสูงสุด 64 GB",
+   "material_type": "Plastic, plated contacts",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "ram",
+   "accepted_part_types": [
+    "context_ram_a",
+    "context_ram_b"
+   ],
+   "key_geometry": "one rib, off centre by 6.22 mm (read from the photograph)",
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "latch_id": [
+    "dimmb1_latch_top",
+    "dimmb1_latch_bottom"
+   ],
+   "prerequisites": [
+    "both latches open"
+   ],
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "dimmb1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_dimmb1"
+   ]
+  },
+  {
+   "component_id": "dimmb1_latch_top",
+   "parent_id": "board_root",
+   "component_group": "mem",
+   "kind": "physical",
+   "display_name_en": "DIMMB1 upper latch",
+   "display_name_th": "สลักบนของ DIMMB1",
+   "description_en": "Locks the end of the module.",
+   "description_th": "ล็อกปลายแถวหน่วยความจำ",
+   "material_type": "Plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "ram",
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "dimmb1_latch_top"
+   ],
+   "animation_ids": [
+    "dimm_latches_open",
+    "seat_dimm"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "dimmb1_latch_bottom",
+   "parent_id": "board_root",
+   "component_group": "mem",
+   "kind": "physical",
+   "display_name_en": "DIMMB1 lower latch",
+   "display_name_th": "สลักล่างของ DIMMB1",
+   "description_en": "Locks the other end of the module.",
+   "description_th": "ล็อกปลายอีกด้านของแถวหน่วยความจำ",
+   "material_type": "Plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "ram",
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "dimmb1_latch_bottom"
+   ],
+   "animation_ids": [
+    "dimm_latches_open",
+    "seat_dimm"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "pci_e1",
+   "parent_id": "board_root",
+   "component_group": "pcie",
+   "kind": "physical",
+   "refdes": "PCI_E1",
+   "display_name_en": "PCIe 3.0 x1 slot",
+   "display_name_th": "สล็อตขยาย PCIe 3.0 x1",
+   "description_en": "Short slot PCI_E1 for small cards, connected through the A520 chipset.",
+   "description_th": "สล็อตสั้น PCI_E1 สำหรับการ์ดขนาดเล็ก ต่อผ่านชิปเซ็ต A520",
+   "material_type": "Plastic, plated contacts",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_specification",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "card",
+   "key_geometry": "x1 length with one rib",
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "pci_e1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_pci_e1"
+   ]
+  },
+  {
+   "component_id": "pci_e2",
+   "parent_id": "board_root",
+   "component_group": "pcie",
+   "kind": "physical",
+   "refdes": "PCI_E2",
+   "display_name_en": "PCIe 3.0 x16 slot",
+   "display_name_th": "สล็อตขยาย PCIe 3.0 x16",
+   "description_en": "The long lower slot connects to the processor and takes a graphics card. The number of lanes in use depends on the processor.",
+   "description_th": "สล็อตยาวด้านล่างเชื่อมต่อกับซีพียู ใช้ติดตั้งการ์ดจอได้ จำนวนเลนที่ใช้งานจริงขึ้นอยู่กับซีพียูที่ติดตั้ง",
+   "learning_note_th": "ลองเลือกการ์ดจอขั้วต่อ x16 แล้วเปรียบเทียบความยาวของขั้วต่อกับสล็อต PCI_E1 และ PCI_E2",
+   "learning_note_en": "Pick up the x16 card and compare its edge connector with PCI_E1 and PCI_E2.",
+   "material_type": "Plastic, plated contacts",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_specification",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "card",
+   "accepted_part_types": [
+    "context_gpu"
+   ],
+   "key_geometry": "x16 length with one rib",
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "latch_id": [
+    "pci_e2_latch"
+   ],
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "pci_e2"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_pci_e2"
+   ]
+  },
+  {
+   "component_id": "pci_e2_latch",
+   "parent_id": "board_root",
+   "component_group": "pcie",
+   "kind": "physical",
+   "display_name_en": "PCI_E2 retention latch",
+   "display_name_th": "สลักล็อกการ์ดของ PCI_E2",
+   "description_en": "Hooks the card. Open it before pulling a card out.",
+   "description_th": "เกี่ยวตัวการ์ดไว้ ต้องเปิดก่อนถอดการ์ด",
+   "material_type": "Plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "card",
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "pci_e2_latch"
+   ],
+   "animation_ids": [
+    "pcie_latch_open",
+    "seat_pcie"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "m2_1",
+   "parent_id": "board_root",
+   "component_group": "sto",
+   "kind": "physical",
+   "refdes": "M2_1",
+   "display_name_en": "M.2 slot M2_1",
+   "display_name_th": "สล็อต M.2 M2_1",
+   "description_en": "Key M slot for 2242, 2260 and 2280 drives. It connects to the processor.",
+   "description_th": "สล็อต Key M สำหรับไดรฟ์ขนาด 2242, 2260 และ 2280 เชื่อมต่อกับซีพียู",
+   "material_type": "Plastic, plated contacts",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_specification",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "storage",
+   "accepted_part_types": [
+    "context_ssd"
+   ],
+   "key_geometry": "Key M",
+   "insertion_axis": [
+    1,
+    0,
+    0
+   ],
+   "latch_id": [
+    "m2_screw"
+   ],
+   "prerequisites": [
+    "m2_screw removed"
+   ],
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "m2_1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_m2_1"
+   ]
+  },
+  {
+   "component_id": "m2_standoff_42",
+   "parent_id": "board_root",
+   "component_group": "sto",
+   "kind": "physical",
+   "display_name_en": "2242 standoff",
+   "display_name_th": "เสารอง 2242",
+   "description_en": "Support for a 42 mm drive.",
+   "description_th": "จุดรองไดรฟ์ยาว 42 มม.",
+   "material_type": "Brass",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery",
+    "msi_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "m2_standoff_42"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "m2_standoff_60",
+   "parent_id": "board_root",
+   "component_group": "sto",
+   "kind": "physical",
+   "display_name_en": "2260 standoff",
+   "display_name_th": "เสารอง 2260",
+   "description_en": "Support for a 60 mm drive.",
+   "description_th": "จุดรองไดรฟ์ยาว 60 มม.",
+   "material_type": "Brass",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery",
+    "msi_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "m2_standoff_60"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "m2_standoff_80",
+   "parent_id": "board_root",
+   "component_group": "sto",
+   "kind": "physical",
+   "display_name_en": "2280 standoff",
+   "display_name_th": "เสารอง 2280",
+   "description_en": "Support for an 80 mm drive.",
+   "description_th": "จุดรองไดรฟ์ยาว 80 มม.",
+   "material_type": "Brass",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery",
+    "msi_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "storage",
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "m2_standoff_80"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "m2_screw",
+   "parent_id": "board_root",
+   "component_group": "sto",
+   "kind": "physical",
+   "display_name_en": "M.2 screw",
+   "display_name_th": "สกรู M.2",
+   "description_en": "Holds the free end of the drive on the standoff.",
+   "description_th": "ยึดปลายไดรฟ์ไว้กับเสารอง",
+   "material_type": "Steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery",
+    "msi_manual"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "storage",
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "m2_screw"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "m2_screw_out",
+    "fit_m2"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "sata1",
+   "parent_id": "board_root",
+   "component_group": "sto",
+   "kind": "physical",
+   "refdes": "SATA1",
+   "display_name_en": "SATA connector SATA1",
+   "display_name_th": "ขั้ว SATA1",
+   "description_en": "6 Gb/s data connector, handled by the A520 chipset.",
+   "description_th": "ขั้วข้อมูล 6 Gb/s ดูแลโดยชิปเซ็ต A520",
+   "material_type": "Plastic, plated contacts",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "storage",
+   "accepted_part_types": [
+    "context_plug_sata_data"
+   ],
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "sata1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_sata1"
+   ]
+  },
+  {
+   "component_id": "sata2",
+   "parent_id": "board_root",
+   "component_group": "sto",
+   "kind": "physical",
+   "refdes": "SATA2",
+   "display_name_en": "SATA connector SATA2",
+   "display_name_th": "ขั้ว SATA2",
+   "description_en": "6 Gb/s data connector, handled by the A520 chipset.",
+   "description_th": "ขั้วข้อมูล 6 Gb/s ดูแลโดยชิปเซ็ต A520",
+   "material_type": "Plastic, plated contacts",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "storage",
+   "accepted_part_types": [
+    "context_plug_sata_data"
+   ],
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "sata2"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_sata2"
+   ]
+  },
+  {
+   "component_id": "sata3",
+   "parent_id": "board_root",
+   "component_group": "sto",
+   "kind": "physical",
+   "refdes": "SATA3",
+   "display_name_en": "SATA connector SATA3",
+   "display_name_th": "ขั้ว SATA3",
+   "description_en": "6 Gb/s data connector on the right edge.",
+   "description_th": "ขั้วข้อมูล 6 Gb/s ที่ขอบด้านขวา",
+   "material_type": "Plastic, plated contacts",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "storage",
+   "accepted_part_types": [
+    "context_plug_sata_data"
+   ],
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "sata3"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_sata3"
+   ]
+  },
+  {
+   "component_id": "sata4",
+   "parent_id": "board_root",
+   "component_group": "sto",
+   "kind": "physical",
+   "refdes": "SATA4",
+   "display_name_en": "SATA connector SATA4",
+   "display_name_th": "ขั้ว SATA4",
+   "description_en": "6 Gb/s data connector on the right edge.",
+   "description_th": "ขั้วข้อมูล 6 Gb/s ที่ขอบด้านขวา",
+   "material_type": "Plastic, plated contacts",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "storage",
+   "accepted_part_types": [
+    "context_plug_sata_data"
+   ],
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "sata4"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_sata4"
+   ]
+  },
+  {
+   "component_id": "chipset_a520",
+   "parent_id": "board_root",
+   "component_group": "vrm",
+   "kind": "physical",
+   "display_name_en": "A520 chipset",
+   "display_name_th": "ชิปเซ็ต A520",
+   "description_en": "Chip under the heatsink that handles SATA, the PCI_E1 slot and some USB ports. Its outline is generic.",
+   "description_th": "ชิปใต้แผ่นระบายความร้อน ดูแล SATA สล็อต PCI_E1 และพอร์ต USB บางส่วน รูปทรงตัวชิปเป็นแบบทั่วไป",
+   "material_type": "Silicon, laminate",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_specification",
+    "msi_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "chipset_a520"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_a520"
+   ]
+  },
+  {
+   "component_id": "heatsink_a520",
+   "parent_id": "board_root",
+   "component_group": "vrm",
+   "kind": "physical",
+   "display_name_en": "Chipset heatsink",
+   "display_name_th": "แผ่นระบายความร้อนชิปเซ็ต",
+   "description_en": "Finned block that carries heat away from the A520.",
+   "description_th": "แท่งครีบที่พาความร้อนออกจากชิป A520",
+   "material_type": "Aluminium",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "heatsink_a520"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "heatsink_pins",
+   "parent_id": "board_root",
+   "component_group": "vrm",
+   "kind": "physical",
+   "display_name_en": "Heatsink pins",
+   "display_name_th": "หมุดยึดแผ่นระบายความร้อน",
+   "description_en": "Two spring pins that press the heatsink onto the chip.",
+   "description_th": "หมุดสปริงสองตัวที่กดแผ่นระบายความร้อนให้แนบชิป",
+   "material_type": "Plastic, spring",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "heatsink_pins"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "vrm_inductors",
+   "parent_id": "board_root",
+   "component_group": "vrm",
+   "kind": "physical",
+   "display_name_en": "Processor supply inductors",
+   "display_name_th": "ตัวเหนี่ยวนำวงจรจ่ายไฟซีพียู",
+   "description_en": "Grey blocks beside the socket.",
+   "description_th": "ก้อนสีเทาข้างซ็อกเก็ต",
+   "material_type": "Ferrite",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "vrm_inductors"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_vrm"
+   ]
+  },
+  {
+   "component_id": "vrm_mosfets",
+   "parent_id": "board_root",
+   "component_group": "vrm",
+   "kind": "physical",
+   "display_name_en": "Processor supply transistors",
+   "display_name_th": "ทรานซิสเตอร์วงจรจ่ายไฟซีพียู",
+   "description_en": "Switch the supply on and off very quickly.",
+   "description_th": "เปิดและปิดไฟอย่างรวดเร็วเพื่อปรับแรงดัน",
+   "material_type": "Epoxy, tin",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "vrm_mosfets"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "vrm_capacitors",
+   "parent_id": "board_root",
+   "component_group": "vrm",
+   "kind": "physical",
+   "display_name_en": "Processor supply capacitors",
+   "display_name_th": "ตัวเก็บประจุวงจรจ่ายไฟซีพียู",
+   "description_en": "Smooth the voltage before it reaches the processor.",
+   "description_th": "ทำให้แรงดันเรียบก่อนถึงซีพียู",
+   "material_type": "Aluminium",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "vrm_capacitors"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "vrm_controller",
+   "parent_id": "board_root",
+   "component_group": "vrm",
+   "kind": "physical",
+   "display_name_en": "Supply controller",
+   "display_name_th": "ชิปควบคุมวงจรจ่ายไฟ",
+   "description_en": "Chip near the supply circuit. Its role is inferred and its marking cannot be read.",
+   "description_th": "ชิปใกล้วงจรจ่ายไฟ หน้าที่อนุมานจากตำแหน่ง และอ่านตัวอักษรบนชิปไม่ได้",
+   "material_type": "Epoxy, tin",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "vrm_controller"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "atx_pwr1",
+   "parent_id": "board_root",
+   "component_group": "pwr",
+   "kind": "physical",
+   "refdes": "ATX_PWR1",
+   "display_name_en": "24-pin power ATX_PWR1",
+   "display_name_th": "ขั้วไฟ 24 พิน ATX_PWR1",
+   "description_en": "Main power from the power supply to the board.",
+   "description_th": "ไฟหลักจากพาวเวอร์ซัพพลายเข้าเมนบอร์ด",
+   "material_type": "Plastic, plated pins",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "wiring",
+   "accepted_part_types": [
+    "context_plug_atx24"
+   ],
+   "key_geometry": "24 cells, latch side",
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "atx_pwr1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_atx_pwr1"
+   ]
+  },
+  {
+   "component_id": "cpu_pwr1",
+   "parent_id": "board_root",
+   "component_group": "pwr",
+   "kind": "physical",
+   "refdes": "CPU_PWR1",
+   "display_name_en": "4-pin power CPU_PWR1",
+   "display_name_th": "ขั้วไฟ 4 พิน CPU_PWR1",
+   "description_en": "Feeds the processor supply circuit.",
+   "description_th": "จ่ายไฟให้วงจรจ่ายไฟของซีพียู",
+   "material_type": "Plastic, plated pins",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "wiring",
+   "accepted_part_types": [
+    "context_plug_cpu4"
+   ],
+   "key_geometry": "4 cells, latch side",
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "cpu_pwr1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_cpu_pwr1"
+   ]
+  },
+  {
+   "component_id": "cpu_fan1",
+   "parent_id": "board_root",
+   "component_group": "pwr",
+   "kind": "physical",
+   "refdes": "CPU_FAN1",
+   "display_name_en": "CPU fan header CPU_FAN1",
+   "display_name_th": "ขั้วพัดลมซีพียู CPU_FAN1",
+   "description_en": "Four-pin header for the cooler fan.",
+   "description_th": "ขั้ว 4 พินสำหรับพัดลมชุดระบายความร้อน",
+   "material_type": "Plastic, plated pins",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "cpu",
+   "accepted_part_types": [
+    "context_plug_cpufan"
+   ],
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "prerequisites": [
+    "cooler fitted"
+   ],
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "cpu_fan1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_fans"
+   ]
+  },
+  {
+   "component_id": "sys_fan1",
+   "parent_id": "board_root",
+   "component_group": "pwr",
+   "kind": "physical",
+   "refdes": "SYS_FAN1",
+   "display_name_en": "Case fan header SYS_FAN1",
+   "display_name_th": "ขั้วพัดลมเคส SYS_FAN1",
+   "description_en": "Four-pin header for one case fan.",
+   "description_th": "ขั้ว 4 พินสำหรับพัดลมเคสหนึ่งตัว",
+   "material_type": "Plastic, plated pins",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "cpu",
+   "accepted_part_types": [
+    "context_plug_sysfan"
+   ],
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "sys_fan1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "jfp1",
+   "parent_id": "board_root",
+   "component_group": "pwr",
+   "kind": "physical",
+   "refdes": "JFP1",
+   "display_name_en": "Front panel header JFP1",
+   "display_name_th": "ขั้วปุ่มหน้าเคส JFP1",
+   "description_en": "Power switch, reset switch and case lights. Pin 10 is missing.",
+   "description_th": "ต่อปุ่มเปิดเครื่อง ปุ่มรีเซ็ต และไฟหน้าเคส ขาที่ 10 ไม่มี",
+   "material_type": "Plastic, plated pins",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "wiring",
+   "accepted_part_types": [
+    "context_plug_jfp1"
+   ],
+   "key_geometry": "pin 10 absent",
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "jfp1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_jfp1"
+   ]
+  },
+  {
+   "component_id": "jfp2",
+   "parent_id": "board_root",
+   "component_group": "pwr",
+   "kind": "physical",
+   "refdes": "JFP2",
+   "display_name_en": "Buzzer header JFP2",
+   "display_name_th": "ขั้วลำโพงเตือน JFP2",
+   "description_en": "Header for a small buzzer or speaker.",
+   "description_th": "ขั้วสำหรับลำโพงเตือนขนาดเล็ก",
+   "material_type": "Plastic, plated pins",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "jfp2"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "jusb1",
+   "parent_id": "board_root",
+   "component_group": "pwr",
+   "kind": "physical",
+   "refdes": "JUSB1",
+   "display_name_en": "USB 2.0 header JUSB1",
+   "display_name_th": "ขั้ว USB 2.0 JUSB1",
+   "description_en": "Adds USB 2.0 ports at the front of the case.",
+   "description_th": "เพิ่มพอร์ต USB 2.0 ที่หน้าเคส",
+   "material_type": "Plastic, plated pins",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "key_geometry": "pin 9 absent",
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "jusb1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "jusb2",
+   "parent_id": "board_root",
+   "component_group": "pwr",
+   "kind": "physical",
+   "refdes": "JUSB2",
+   "display_name_en": "USB 2.0 header JUSB2",
+   "display_name_th": "ขั้ว USB 2.0 JUSB2",
+   "description_en": "Second USB 2.0 header.",
+   "description_th": "ขั้ว USB 2.0 ชุดที่สอง",
+   "material_type": "Plastic, plated pins",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "key_geometry": "pin 9 absent",
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "jusb2"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "jusb3",
+   "parent_id": "board_root",
+   "component_group": "pwr",
+   "kind": "physical",
+   "refdes": "JUSB3",
+   "display_name_en": "USB 3.2 header JUSB3",
+   "display_name_th": "ขั้ว USB 3.2 JUSB3",
+   "description_en": "Adds two USB 3.2 Gen 1 ports at the front, through the A520 chipset.",
+   "description_th": "เพิ่มพอร์ต USB 3.2 Gen 1 สองช่องที่หน้าเคส ผ่านชิปเซ็ต A520",
+   "material_type": "Plastic, plated pins",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "wiring",
+   "accepted_part_types": [
+    "context_plug_usb3"
+   ],
+   "key_geometry": "pin 20 absent",
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "jusb3"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_jusb3"
+   ]
+  },
+  {
+   "component_id": "rear_hdmi",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "HDMI port",
+   "display_name_th": "พอร์ต HDMI",
+   "description_en": "Video output on the rear panel.",
+   "description_th": "ช่องส่งภาพด้านหลัง",
+   "material_type": "Steel, plastic",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_specification",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "display",
+   "accepted_part_types": [
+    "context_plug_hdmi"
+   ],
+   "insertion_axis": [
+    1,
+    0,
+    0
+   ],
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "rear_hdmi"
+   ],
+   "animation_ids": [
+    "inspect_io"
+   ],
+   "anchor_ids": [
+    "anchor_hdmi",
+    "anchor_display_target"
+   ]
+  },
+  {
+   "component_id": "rear_dvi",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "DVI-D port",
+   "display_name_th": "พอร์ต DVI-D",
+   "description_en": "Digital video output, also from the processor graphics.",
+   "description_th": "ช่องส่งภาพดิจิทัล ใช้กราฟิกในตัวซีพียูเช่นกัน",
+   "material_type": "Steel, plastic",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_specification",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "display",
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "rear_dvi"
+   ],
+   "animation_ids": [
+    "inspect_io"
+   ],
+   "anchor_ids": [
+    "anchor_dvi"
+   ]
+  },
+  {
+   "component_id": "rear_ps2_shell",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "PS/2 shield",
+   "display_name_th": "โครงพอร์ต PS/2",
+   "description_en": "Metal shield around the two round ports.",
+   "description_th": "โครงโลหะรอบพอร์ตกลมสองช่อง",
+   "material_type": "Steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "rear_ps2_shell"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "rear_ps2_mouse",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "PS/2 mouse port",
+   "display_name_th": "พอร์ตเมาส์ PS/2",
+   "description_en": "Green round port for an older mouse.",
+   "description_th": "พอร์ตกลมสีเขียวสำหรับเมาส์รุ่นเก่า",
+   "material_type": "Plastic",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "rear_ps2_mouse"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "rear_ps2_keyboard",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "PS/2 keyboard port",
+   "display_name_th": "พอร์ตคีย์บอร์ด PS/2",
+   "description_en": "Purple round port for an older keyboard.",
+   "description_th": "พอร์ตกลมสีม่วงสำหรับคีย์บอร์ดรุ่นเก่า",
+   "material_type": "Plastic",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "rear_ps2_keyboard"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "rear_usb3_shell_a",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "USB shield, upper pair",
+   "display_name_th": "โครงพอร์ต USB ชุดบน",
+   "description_en": "Shield around two USB 3.2 ports.",
+   "description_th": "โครงโลหะรอบพอร์ต USB 3.2 สองช่อง",
+   "material_type": "Steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "rear_usb3_shell_a"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "rear_usb3_1",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "Rear USB 3.2 port 1",
+   "display_name_th": "พอร์ต USB 3.2 หลังช่อง 1",
+   "description_en": "USB 3.2 Gen 1 Type-A port from the processor.",
+   "description_th": "พอร์ต USB 3.2 Gen 1 แบบ Type-A ต่อจากซีพียู",
+   "material_type": "Plastic, plated contacts",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_specification",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "rear_usb3_1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_rear_usb3"
+   ]
+  },
+  {
+   "component_id": "rear_usb3_2",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "Rear USB 3.2 port 2",
+   "display_name_th": "พอร์ต USB 3.2 หลังช่อง 2",
+   "description_en": "USB 3.2 Gen 1 Type-A port from the processor.",
+   "description_th": "พอร์ต USB 3.2 Gen 1 แบบ Type-A ต่อจากซีพียู",
+   "material_type": "Plastic, plated contacts",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_specification",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "rear_usb3_2"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "rear_usb3_shell_b",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "USB shield, lower pair",
+   "display_name_th": "โครงพอร์ต USB ชุดล่าง",
+   "description_en": "Shield around two more USB 3.2 ports.",
+   "description_th": "โครงโลหะรอบพอร์ต USB 3.2 อีกสองช่อง",
+   "material_type": "Steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "rear_usb3_shell_b"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "rear_usb3_3",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "Rear USB 3.2 port 3",
+   "display_name_th": "พอร์ต USB 3.2 หลังช่อง 3",
+   "description_en": "USB 3.2 Gen 1 Type-A port from the processor.",
+   "description_th": "พอร์ต USB 3.2 Gen 1 แบบ Type-A ต่อจากซีพียู",
+   "material_type": "Plastic, plated contacts",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_specification",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "rear_usb3_3"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "rear_usb3_4",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "Rear USB 3.2 port 4",
+   "display_name_th": "พอร์ต USB 3.2 หลังช่อง 4",
+   "description_en": "USB 3.2 Gen 1 Type-A port from the processor.",
+   "description_th": "พอร์ต USB 3.2 Gen 1 แบบ Type-A ต่อจากซีพียู",
+   "material_type": "Plastic, plated contacts",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_specification",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "rear_usb3_4"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "rear_lan_shell",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "Network and USB shield",
+   "display_name_th": "โครงพอร์ตเครือข่ายและ USB",
+   "description_en": "Shield shared by the network port and two USB 2.0 ports.",
+   "description_th": "โครงโลหะที่ใช้ร่วมกันของพอร์ตเครือข่ายและ USB 2.0 สองช่อง",
+   "material_type": "Steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "rear_lan_shell"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "rear_lan",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "Network port",
+   "display_name_th": "พอร์ตเครือข่าย LAN",
+   "description_en": "Gigabit network port.",
+   "description_th": "พอร์ตเครือข่ายความเร็วกิกะบิต",
+   "material_type": "Plastic, plated contacts",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_specification",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "rear_lan"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_lan"
+   ]
+  },
+  {
+   "component_id": "rear_usb2_1",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "Rear USB 2.0 port 1",
+   "display_name_th": "พอร์ต USB 2.0 หลังช่อง 1",
+   "description_en": "USB 2.0 port from the A520 chipset.",
+   "description_th": "พอร์ต USB 2.0 ต่อจากชิปเซ็ต A520",
+   "material_type": "Plastic, plated contacts",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_specification",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "rear_usb2_1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_rear_usb2"
+   ]
+  },
+  {
+   "component_id": "rear_usb2_2",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "Rear USB 2.0 port 2",
+   "display_name_th": "พอร์ต USB 2.0 หลังช่อง 2",
+   "description_en": "USB 2.0 port from the A520 chipset.",
+   "description_th": "พอร์ต USB 2.0 ต่อจากชิปเซ็ต A520",
+   "material_type": "Plastic, plated contacts",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_specification",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "rear_usb2_2"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "rear_audio_shell",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "Audio jack block",
+   "display_name_th": "ชุดช่องเสียง",
+   "description_en": "Block that holds the three audio jacks.",
+   "description_th": "ตัวเรือนที่ยึดช่องเสียงสามช่อง",
+   "material_type": "Plastic, steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "rear_audio_shell"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "rear_audio_line_in",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "Line-in jack",
+   "display_name_th": "ช่องเสียงเข้า Line-in",
+   "description_en": "Blue jack for sound from another device.",
+   "description_th": "ช่องสีฟ้ารับเสียงจากอุปกรณ์อื่น",
+   "material_type": "Plastic",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "rear_audio_line_in"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "rear_audio_line_out",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "Line-out jack",
+   "display_name_th": "ช่องเสียงออก Line-out",
+   "description_en": "Green jack for speakers or headphones.",
+   "description_th": "ช่องสีเขียวสำหรับลำโพงหรือหูฟัง",
+   "material_type": "Plastic",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "rear_audio_line_out"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_audio"
+   ]
+  },
+  {
+   "component_id": "rear_audio_mic",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "Microphone jack",
+   "display_name_th": "ช่องไมโครโฟน",
+   "description_en": "Pink jack for a microphone.",
+   "description_th": "ช่องสีชมพูสำหรับไมโครโฟน",
+   "material_type": "Plastic",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "rear_audio_mic"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "lan_controller",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "Network chip RTL8111H",
+   "display_name_th": "ชิปเครือข่าย RTL8111H",
+   "description_en": "Realtek chip behind the network port.",
+   "description_th": "ชิป Realtek ที่ทำงานกับพอร์ตเครือข่าย",
+   "material_type": "Epoxy, tin",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_specification",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "lan_controller"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "lan_crystal",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "Crystal",
+   "display_name_th": "คริสตัลกำเนิดสัญญาณนาฬิกา",
+   "description_en": "Small metal can that gives a steady clock.",
+   "description_th": "กระป๋องโลหะเล็ก ๆ ที่ให้จังหวะสัญญาณคงที่",
+   "material_type": "Steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "lan_crystal"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "audio_codec",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "Audio chip",
+   "display_name_th": "ชิปเสียง",
+   "description_en": "Realtek ALC892 or ALC897. The maker lists both and the photograph does not settle which one is fitted.",
+   "description_th": "Realtek ALC892 หรือ ALC897 ผู้ผลิตระบุไว้ทั้งสองรุ่น และภาพถ่ายไม่ยืนยันว่าเป็นรุ่นใด",
+   "material_type": "Epoxy, tin",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_specification",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "audio_codec"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "audio_capacitors",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "Audio capacitors",
+   "display_name_th": "ตัวเก็บประจุวงจรเสียง",
+   "description_en": "Gold capacitors in the audio area.",
+   "description_th": "ตัวเก็บประจุสีทองในบริเวณวงจรเสียง",
+   "material_type": "Aluminium",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "audio_capacitors"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "jaud1",
+   "parent_id": "board_root",
+   "component_group": "io",
+   "kind": "physical",
+   "refdes": "JAUD1",
+   "display_name_en": "Front audio header JAUD1",
+   "display_name_th": "ขั้วเสียงหน้าเคส JAUD1",
+   "description_en": "Connects the front headphone and microphone jacks. Pin 8 is missing.",
+   "description_th": "ต่อช่องหูฟังและไมค์หน้าเคส ขาที่ 8 ไม่มี",
+   "material_type": "Plastic, plated pins",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "msi_manual",
+    "msi_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "wiring",
+   "accepted_part_types": [
+    "context_plug_audio"
+   ],
+   "key_geometry": "pin 8 absent",
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "asset": "board_web_*.glb",
+   "nodes": [
+    "jaud1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_silkscreen",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Printed names",
+   "display_name_th": "ตัวพิมพ์บนแผ่น",
+   "description_en": "Ink that names connectors and parts.",
+   "description_th": "หมึกพิมพ์บอกชื่อขั้วต่อและชิ้นส่วน",
+   "material_type": "Ink",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_silkscreen"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_mask_top",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Top solder mask",
+   "display_name_th": "สารเคลือบด้านบน",
+   "description_en": "Covers copper and leaves only the solder points open.",
+   "description_th": "เคลือบปิดทองแดง เปิดไว้เฉพาะจุดบัดกรี",
+   "material_type": "Polymer",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_mask_top"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_copper_1",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Outer copper, top",
+   "display_name_th": "ทองแดงชั้นนอกด้านบน",
+   "description_en": "Traces that link parts on the surface.",
+   "description_th": "ลายทองแดงที่เชื่อมชิ้นส่วนบนผิว",
+   "material_type": "Copper",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_copper_1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_prepreg_1",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Upper insulation",
+   "display_name_th": "ฉนวนชั้นบน",
+   "description_en": "Separates two copper layers.",
+   "description_th": "กั้นระหว่างทองแดงสองชั้น",
+   "material_type": "Glass fibre, resin",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_prepreg_1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_copper_2",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Inner copper, upper",
+   "display_name_th": "ทองแดงชั้นในด้านบน",
+   "description_en": "A wide sheet, often used for power or ground.",
+   "description_th": "แผ่นทองแดงกว้าง มักใช้เป็นไฟหรือกราวด์",
+   "material_type": "Copper",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_copper_2"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_core",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Core",
+   "display_name_th": "แกนกลาง",
+   "description_en": "Stiff middle layer.",
+   "description_th": "ชั้นกลางที่ให้ความแข็งแรง",
+   "material_type": "Glass fibre, resin",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_core"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_copper_3",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Inner copper, lower",
+   "display_name_th": "ทองแดงชั้นในด้านล่าง",
+   "description_en": "Second wide sheet.",
+   "description_th": "แผ่นทองแดงกว้างอีกชั้น",
+   "material_type": "Copper",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_copper_3"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_prepreg_2",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Lower insulation",
+   "display_name_th": "ฉนวนชั้นล่าง",
+   "description_en": "Separates the lower copper layers.",
+   "description_th": "กั้นระหว่างทองแดงชั้นล่าง",
+   "material_type": "Glass fibre, resin",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_prepreg_2"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_copper_4",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Outer copper, bottom",
+   "display_name_th": "ทองแดงชั้นนอกด้านล่าง",
+   "description_en": "Traces on the underside.",
+   "description_th": "ลายทองแดงด้านใต้แผ่น",
+   "material_type": "Copper",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_copper_4"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_mask_bottom",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Bottom solder mask",
+   "display_name_th": "สารเคลือบด้านล่าง",
+   "description_en": "Protects the lower traces.",
+   "description_th": "ป้องกันลายทองแดงด้านล่าง",
+   "material_type": "Polymer",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_mask_bottom"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_vias",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Plated holes",
+   "display_name_th": "รูเชื่อมชั้น",
+   "description_en": "Copper-lined holes that link layers.",
+   "description_th": "รูชุบทองแดงที่เชื่อมลายต่างชั้นเข้าด้วยกัน",
+   "material_type": "Copper",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_vias"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_cpu",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "AM4 processor",
+   "display_name_th": "ซีพียู AM4",
+   "description_en": "Generic AM4 processor. The gold corner marks the correct direction.",
+   "description_th": "ซีพียู AM4 แบบทั่วไป มุมสีทองบอกทิศที่ถูกต้อง",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "cpu",
+   "asset": "context.glb",
+   "nodes": [
+    "context_cpu"
+   ],
+   "animation_ids": [
+    "seat_cpu"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_cpu_am5",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "AM5 processor",
+   "display_name_th": "ซีพียู AM5",
+   "description_en": "Different family with flat contacts and no pins. It does not fit this board.",
+   "description_th": "ซีพียูคนละตระกูล ใช้จุดสัมผัสแบน ไม่มีขา จึงใส่บอร์ดนี้ไม่ได้",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "cpu",
+   "asset": "context.glb",
+   "nodes": [
+    "context_cpu_am5"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_cooler",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "CPU cooler",
+   "display_name_th": "ชุดระบายความร้อน",
+   "description_en": "Generic clip-on cooler with one fan.",
+   "description_th": "ชุดระบายความร้อนแบบคลิปทั่วไป มีพัดลมหนึ่งตัว",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "cpu",
+   "asset": "context.glb",
+   "nodes": [
+    "context_cooler"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_plug_cpufan",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "CPU fan plug",
+   "display_name_th": "ปลั๊กพัดลมซีพียู",
+   "description_en": "Four-pin plug from the cooler fan.",
+   "description_th": "ปลั๊ก 4 พินจากพัดลมชุดระบายความร้อน",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "cpu",
+   "asset": "context.glb",
+   "nodes": [
+    "context_plug_cpufan"
+   ],
+   "animation_ids": [
+    "connect_lead"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_ram_a",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "DDR4 module 1",
+   "display_name_th": "แรม DDR4 แถวที่ 1",
+   "description_en": "Generic DDR4 module.",
+   "description_th": "แรม DDR4 แบบทั่วไป",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "ram",
+   "asset": "context.glb",
+   "nodes": [
+    "context_ram_a"
+   ],
+   "animation_ids": [
+    "seat_dimm"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_ram_b",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "DDR4 module 2",
+   "display_name_th": "แรม DDR4 แถวที่ 2",
+   "description_en": "Second generic DDR4 module.",
+   "description_th": "แรม DDR4 แบบทั่วไปแถวที่สอง",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "ram",
+   "asset": "context.glb",
+   "nodes": [
+    "context_ram_b"
+   ],
+   "animation_ids": [
+    "seat_dimm"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_ram_ddr5",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "DDR5 module",
+   "display_name_th": "แรม DDR5",
+   "description_en": "The notch sits elsewhere, so it does not fit a DDR4 slot.",
+   "description_th": "รอยบากอยู่คนละตำแหน่ง จึงใส่สล็อต DDR4 ไม่ได้",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "ram",
+   "asset": "context.glb",
+   "nodes": [
+    "context_ram_ddr5"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_ssd",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "M.2 2280 drive",
+   "display_name_th": "ไดรฟ์ M.2 2280",
+   "description_en": "Generic 80 mm Key M drive.",
+   "description_th": "ไดรฟ์ Key M ยาว 80 มม. แบบทั่วไป",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "storage",
+   "asset": "context.glb",
+   "nodes": [
+    "context_ssd"
+   ],
+   "animation_ids": [
+    "fit_m2"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_gpu",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "x16 graphics card",
+   "display_name_th": "การ์ดจอแบบ x16",
+   "description_en": "Generic low-power card with its own video output.",
+   "description_th": "การ์ดจอประหยัดไฟแบบทั่วไป มีช่องส่งภาพของตัวเอง",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "card",
+   "accepted_part_types": [
+    "context_plug_hdmi"
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_gpu"
+   ],
+   "animation_ids": [
+    "seat_pcie"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_plug_atx24",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "24-pin power plug",
+   "display_name_th": "ปลั๊กไฟ 24 พิน",
+   "description_en": "Main board plug from the power supply.",
+   "description_th": "ปลั๊กไฟหลักจากพาวเวอร์ซัพพลาย",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "wiring",
+   "asset": "context.glb",
+   "nodes": [
+    "context_plug_atx24"
+   ],
+   "animation_ids": [
+    "connect_lead"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_plug_cpu4",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "4-pin CPU plug",
+   "display_name_th": "ปลั๊กไฟซีพียู 4 พิน",
+   "description_en": "Processor plug from the power supply.",
+   "description_th": "ปลั๊กไฟซีพียูจากพาวเวอร์ซัพพลาย",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "wiring",
+   "asset": "context.glb",
+   "nodes": [
+    "context_plug_cpu4"
+   ],
+   "animation_ids": [
+    "connect_lead"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_plug_pcie8",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "PCIe graphics plug",
+   "display_name_th": "ปลั๊กไฟการ์ดจอ PCIe",
+   "description_en": "Plug meant for a graphics card, not for the board.",
+   "description_th": "ปลั๊กสำหรับการ์ดจอ ไม่ใช่สำหรับเมนบอร์ด",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "wiring",
+   "asset": "context.glb",
+   "nodes": [
+    "context_plug_pcie8"
+   ],
+   "animation_ids": [
+    "connect_lead"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_plug_sysfan",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Case fan plug",
+   "display_name_th": "ปลั๊กพัดลมเคส",
+   "description_en": "Four-pin plug from the case fan.",
+   "description_th": "ปลั๊ก 4 พินจากพัดลมเคส",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "wiring",
+   "asset": "context.glb",
+   "nodes": [
+    "context_plug_sysfan"
+   ],
+   "animation_ids": [
+    "connect_lead"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_plug_usb3",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Front USB 3.2 plug",
+   "display_name_th": "ปลั๊ก USB 3.2 หน้าเคส",
+   "description_en": "20-position plug from the front panel.",
+   "description_th": "ปลั๊กแบบ 20 ตำแหน่งจากหน้าเคส",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "wiring",
+   "asset": "context.glb",
+   "nodes": [
+    "context_plug_usb3"
+   ],
+   "animation_ids": [
+    "connect_lead"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_plug_audio",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Front audio plug",
+   "display_name_th": "ปลั๊กเสียงหน้าเคส",
+   "description_en": "Plug from the front audio jacks.",
+   "description_th": "ปลั๊กจากช่องเสียงหน้าเคส",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "wiring",
+   "asset": "context.glb",
+   "nodes": [
+    "context_plug_audio"
+   ],
+   "animation_ids": [
+    "connect_lead"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_plug_jfp1",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Front button leads",
+   "display_name_th": "สายปุ่มหน้าเคส",
+   "description_en": "Leads for the power button, reset and lights.",
+   "description_th": "สายจากปุ่มเปิดเครื่อง ปุ่มรีเซ็ต และไฟหน้าเคส",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "wiring",
+   "asset": "context.glb",
+   "nodes": [
+    "context_plug_jfp1"
+   ],
+   "animation_ids": [
+    "connect_lead"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_plug_sata_data",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "SATA lead, board end",
+   "display_name_th": "สาย SATA ฝั่งบอร์ด",
+   "description_en": "Data lead for the drive.",
+   "description_th": "สายข้อมูลของไดรฟ์",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "storage",
+   "asset": "context.glb",
+   "nodes": [
+    "context_plug_sata_data"
+   ],
+   "animation_ids": [
+    "connect_lead"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_plug_sata_drive",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "SATA lead, drive end",
+   "display_name_th": "สาย SATA ฝั่งไดรฟ์",
+   "description_en": "The other end of the data lead.",
+   "description_th": "ปลายอีกด้านของสายข้อมูล",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "storage",
+   "asset": "context.glb",
+   "nodes": [
+    "context_plug_sata_drive"
+   ],
+   "animation_ids": [
+    "connect_lead"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_plug_sata_power",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "SATA power plug",
+   "display_name_th": "ปลั๊กไฟ SATA",
+   "description_en": "Drive power from the power supply.",
+   "description_th": "ไฟของไดรฟ์จากพาวเวอร์ซัพพลาย",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "storage",
+   "asset": "context.glb",
+   "nodes": [
+    "context_plug_sata_power"
+   ],
+   "animation_ids": [
+    "connect_lead"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_sata_drive",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "SATA drive",
+   "display_name_th": "ไดรฟ์ SATA",
+   "description_en": "Generic 2.5 inch drive with separate data and power sockets.",
+   "description_th": "ไดรฟ์ 2.5 นิ้วแบบทั่วไป แยกช่องข้อมูลกับช่องไฟ",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "storage",
+   "accepted_part_types": [
+    "context_plug_sata_drive",
+    "context_plug_sata_power"
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_sata_drive"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_plug_hdmi",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "HDMI plug",
+   "display_name_th": "ปลั๊ก HDMI",
+   "description_en": "Lead from the display.",
+   "description_th": "สายจากจอภาพ",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "display",
+   "asset": "context.glb",
+   "nodes": [
+    "context_plug_hdmi"
+   ],
+   "animation_ids": [
+    "connect_lead",
+    "inspect_io"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_psu",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Power supply",
+   "display_name_th": "พาวเวอร์ซัพพลาย",
+   "description_en": "Feeds the board, the processor circuit and the drives.",
+   "description_th": "จ่ายไฟให้เมนบอร์ด วงจรซีพียู และไดรฟ์",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "wiring",
+   "asset": "context.glb",
+   "nodes": [
+    "context_psu"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_display",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Display",
+   "display_name_th": "จอภาพ",
+   "description_en": "Generic display for the connection lesson.",
+   "description_th": "จอภาพทั่วไปสำหรับบทเรียนต่อจอ",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "display",
+   "asset": "context.glb",
+   "nodes": [
+    "context_display"
+   ],
+   "animation_ids": [
+    "inspect_io"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_display_on",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Display showing a picture",
+   "display_name_th": "จอที่มีภาพ",
+   "description_en": "Shown when the example route is valid.",
+   "description_th": "แสดงเมื่อเส้นทางภาพในตัวอย่างใช้ได้",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "display",
+   "asset": "context.glb",
+   "nodes": [
+    "context_display_on"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_display_off",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Display without a signal",
+   "display_name_th": "จอที่ไม่มีสัญญาณ",
+   "description_en": "Shown when the route is missing or not valid.",
+   "description_th": "แสดงเมื่อยังไม่มีเส้นทางภาพที่ใช้ได้",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "display",
+   "asset": "context.glb",
+   "nodes": [
+    "context_display_off"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_case_tray",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Case tray",
+   "display_name_th": "ถาดเมนบอร์ดในเคส",
+   "description_en": "Plate the board is screwed to.",
+   "description_th": "แผ่นที่ใช้ยึดเมนบอร์ด",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "review",
+   "asset": "context.glb",
+   "nodes": [
+    "context_case_tray"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_standoffs",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Case standoffs",
+   "display_name_th": "เสารองเมนบอร์ด",
+   "description_en": "Keep the solder points away from the metal tray.",
+   "description_th": "กันไม่ให้จุดบัดกรีใต้บอร์ดแตะถาดโลหะ",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "review",
+   "asset": "context.glb",
+   "nodes": [
+    "context_standoffs"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_case_panel",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Case front panel",
+   "display_name_th": "แผงหน้าเคส",
+   "description_en": "Power button, USB ports and audio jack.",
+   "description_th": "ปุ่มเปิดเครื่อง พอร์ต USB และช่องเสียง",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "wiring",
+   "asset": "context.glb",
+   "nodes": [
+    "context_case_panel"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_case_fan",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Case fan",
+   "display_name_th": "พัดลมเคส",
+   "description_en": "Moves air through the case.",
+   "description_th": "ช่วยให้อากาศไหลผ่านเคส",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "wiring",
+   "asset": "context.glb",
+   "nodes": [
+    "context_case_fan"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  }
+ ]
+}

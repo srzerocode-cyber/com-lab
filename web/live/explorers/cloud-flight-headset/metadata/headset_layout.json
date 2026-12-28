@@ -1,0 +1,323 @@
+{
+ "schema": "comlab.headset_layout/1.0.0",
+ "units": "mm",
+ "axes": {
+  "world": "+Z up, -Y towards the wearer's face direction (front). In a right-handed scene this puts the wearer's LEFT at +X and the wearer's RIGHT at -X. The brief asked for +X = wearer's right together with -Y forward and +Z up; those three cannot all hold in a right-handed system, so up and forward were kept.",
+  "origin": "midway between the two cup centres on the cushion seam plane",
+  "cup_left": "x = rearwards, y = up along the cup, z = outwards",
+  "cup_right": "x = forwards, y = up along the cup, z = outwards (mirror of the left cup)",
+  "swivel": "cup frame moved to the post axis; rotation about its y axis"
+ },
+ "notes": [
+  "Scale: cup long axis taken as 105 mm. The same photo gives a 45 mm grille in front of the published 50 mm driver, which supports the value. Overall scale uncertainty about 5 %.",
+  "Package dimensions were not used.",
+  "Pose shown is the relaxed product-photo pose: cushions touch at the bottom."
+ ],
+ "mirrored": [
+  "cups",
+  "cushions",
+  "baffles",
+  "drivers",
+  "plates",
+  "panels",
+  "sliders",
+  "swivels"
+ ],
+ "not_mirrored": [
+  "controls",
+  "ports",
+  "boom socket",
+  "built-in mic",
+  "HX artwork",
+  "L/R marks"
+ ],
+ "dimensions": {
+  "cup_length": {
+   "value": 105,
+   "unit": "mm",
+   "source": "official front view of the Black model (hyperx.com, b5vc4aa angle 3), 5.2 px/mm; cross-checked with reviewer photo of the bare baffle (streamtechreviews.com, white unit, same geometry)",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 5
+  },
+  "cup_width": {
+   "value": 84,
+   "unit": "mm",
+   "source": "official side view (hyperx.com, b5vc4aa angle 2) corrected for the 28 degree cup slope; reviewer photo of the bare baffle (streamtechreviews.com, white unit, same geometry)",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 5
+  },
+  "cup_tilt": {
+   "value": 25,
+   "unit": "deg",
+   "source": "long axis leans rearwards at the top; official side view (hyperx.com, b5vc4aa angle 2) corrected for the 28 degree cup slope",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 5
+  },
+  "cup_slope": {
+   "value": 28,
+   "unit": "deg",
+   "source": "official front view of the Black model (hyperx.com, b5vc4aa angle 3), 5.2 px/mm",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 2
+  },
+  "cup_centre_x": {
+   "value": 36.7,
+   "unit": "mm",
+   "source": "official front view of the Black model (hyperx.com, b5vc4aa angle 3), 5.2 px/mm",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 2
+  },
+  "shell_depth": {
+   "value": 28,
+   "unit": "mm",
+   "source": "official front view of the Black model (hyperx.com, b5vc4aa angle 3), 5.2 px/mm",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 1.5
+  },
+  "cushion_depth": {
+   "value": 17.3,
+   "unit": "mm",
+   "source": "official front view of the Black model (hyperx.com, b5vc4aa angle 3), 5.2 px/mm",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 1.5
+  },
+  "plate_length": {
+   "value": 76,
+   "unit": "mm",
+   "source": "official side view (hyperx.com, b5vc4aa angle 2) corrected for the 28 degree cup slope; official front view of the Black model (hyperx.com, b5vc4aa angle 3), 5.2 px/mm",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 4
+  },
+  "plate_width": {
+   "value": 59,
+   "unit": "mm",
+   "source": "official side view (hyperx.com, b5vc4aa angle 2) corrected for the 28 degree cup slope",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 4
+  },
+  "plate_face_height": {
+   "value": 30.4,
+   "unit": "mm",
+   "source": "official front view of the Black model (hyperx.com, b5vc4aa angle 3), 5.2 px/mm",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 1.5
+  },
+  "opening_length": {
+   "value": 62,
+   "unit": "mm",
+   "source": "PC Gamer stand photo",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 5
+  },
+  "opening_width": {
+   "value": 41,
+   "unit": "mm",
+   "source": "PC Gamer stand photo",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 5
+  },
+  "grille_diameter": {
+   "value": 45,
+   "unit": "mm",
+   "source": "reviewer photo of the bare baffle (streamtechreviews.com, white unit, same geometry)",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 2
+  },
+  "driver_diameter": {
+   "value": 50,
+   "unit": "mm",
+   "source": "hyperx.com specification",
+   "confidence": "VERIFIED",
+   "tolerance": 0
+  },
+  "driver_angle": {
+   "value": 10,
+   "unit": "deg",
+   "source": "the maker says the drivers are angled but publishes no angle; this value is a drawing choice",
+   "confidence": "UNKNOWN",
+   "tolerance": null
+  },
+  "band_width_crown": {
+   "value": 38,
+   "unit": "mm",
+   "source": "official side view (hyperx.com, b5vc4aa angle 2) corrected for the 28 degree cup slope; PC Gamer top photo",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 3
+  },
+  "band_width_end": {
+   "value": 30.5,
+   "unit": "mm",
+   "source": "official side view (hyperx.com, b5vc4aa angle 2) corrected for the 28 degree cup slope",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 2
+  },
+  "pad_half_length": {
+   "value": 72,
+   "unit": "mm",
+   "source": "official front view of the Black model (hyperx.com, b5vc4aa angle 3), 5.2 px/mm",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 3
+  },
+  "pad_depth": {
+   "value": 20.6,
+   "unit": "mm",
+   "source": "official front view of the Black model (hyperx.com, b5vc4aa angle 3), 5.2 px/mm",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 1
+  },
+  "slider_travel": {
+   "value": 22,
+   "unit": "mm",
+   "source": "reviewer photo with the slider pulled out (streamtechreviews.com)",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 4
+  },
+  "window_gap": {
+   "value": 9,
+   "unit": "mm",
+   "source": "official front view of the Black model (hyperx.com, b5vc4aa angle 3), 5.2 px/mm; official side view (hyperx.com, b5vc4aa angle 2) corrected for the 28 degree cup slope",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 1.5
+  },
+  "window_slope": {
+   "value": 0.3,
+   "unit": "ratio",
+   "source": "official side view (hyperx.com, b5vc4aa angle 2) corrected for the 28 degree cup slope",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 0.05
+  },
+  "post_diameter": {
+   "value": 13.4,
+   "unit": "mm",
+   "source": "official front view of the Black model (hyperx.com, b5vc4aa angle 3), 5.2 px/mm",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 1
+  },
+  "swivel_range": {
+   "value": 90,
+   "unit": "deg",
+   "source": "hyperx.com: earcups rotate 90 degrees; direction (plates turn to the front) from the reviewer photo on a table",
+   "confidence": "VERIFIED",
+   "tolerance": null
+  },
+  "boom_capsule": {
+   "value": 10,
+   "unit": "mm",
+   "source": "hyperx.com specification: 10 mm electret condenser element",
+   "confidence": "VERIFIED",
+   "tolerance": 0
+  },
+  "boom_reach": {
+   "value": 108,
+   "unit": "mm",
+   "source": "SoundGuys photo of the CloudX version from the side",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 8
+  },
+  "dongle_length": {
+   "value": 43,
+   "unit": "mm",
+   "source": "official accessory view, scaled by the USB-C and USB-A plug widths",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 3
+  },
+  "dongle_width": {
+   "value": 18.5,
+   "unit": "mm",
+   "source": "official accessory view",
+   "confidence": "RECONSTRUCTED",
+   "tolerance": 1.5
+  },
+  "cable_length": {
+   "value": 600,
+   "unit": "mm",
+   "source": "length not published; drawn as a short coil",
+   "confidence": "UNKNOWN",
+   "tolerance": null
+  }
+ },
+ "controls": {
+  "note": "angle around the cup from the swivel post, positive towards the back of the head",
+  "left": {
+   "mic_control": {
+    "theta_deg": 125,
+    "source": "reviewer photo of the bare baffle (streamtechreviews.com, white unit, same geometry)",
+    "confidence": "RECONSTRUCTED",
+    "tolerance_deg": 5
+   },
+   "power_button": {
+    "theta_deg": 150,
+    "source": "reviewer photo of the bare baffle (streamtechreviews.com, white unit, same geometry)",
+    "confidence": "RECONSTRUCTED",
+    "tolerance_deg": 5
+   },
+   "status_led": {
+    "theta_deg": 140.5,
+    "source": "reviewer photo of the bare baffle (streamtechreviews.com, white unit, same geometry)",
+    "confidence": "RECONSTRUCTED",
+    "tolerance_deg": 5
+   },
+   "usb_charge": {
+    "theta_deg": 193,
+    "source": "reviewer photo of the bare baffle (streamtechreviews.com, white unit, same geometry)",
+    "confidence": "RECONSTRUCTED",
+    "tolerance_deg": 5
+   },
+   "boom_socket": {
+    "theta_deg": 228,
+    "source": "reviewer photo of the bare baffle (streamtechreviews.com, white unit, same geometry)",
+    "confidence": "RECONSTRUCTED",
+    "tolerance_deg": 5
+   },
+   "internal_mic": {
+    "theta_deg": 236.5,
+    "source": "reviewer photo of the bare baffle (streamtechreviews.com, white unit, same geometry)",
+    "confidence": "RECONSTRUCTED",
+    "tolerance_deg": 5
+   }
+  },
+  "right": {
+   "multifunction_button": {
+    "theta_deg": 123.5,
+    "source": "reviewer photo of the bare baffle (streamtechreviews.com, white unit, same geometry)",
+    "confidence": "RECONSTRUCTED",
+    "tolerance_deg": 5
+   },
+   "volume_control": {
+    "theta_deg": 145,
+    "source": "reviewer photo of the bare baffle (streamtechreviews.com, white unit, same geometry)",
+    "confidence": "RECONSTRUCTED",
+    "tolerance_deg": 5
+   },
+   "mode_switch": {
+    "theta_deg": 191,
+    "source": "reviewer photo of the bare baffle (streamtechreviews.com, white unit, same geometry)",
+    "confidence": "RECONSTRUCTED",
+    "tolerance_deg": 5
+   }
+  },
+  "plate_notch": {
+   "theta_deg": 151,
+   "source": "reviewer photo of the bare baffle (streamtechreviews.com, white unit, same geometry)",
+   "confidence": "RECONSTRUCTED",
+   "tolerance_deg": 5
+  }
+ },
+ "slider_tangent": {
+  "l": [
+   0.172936,
+   0.0,
+   -0.984933
+  ],
+  "r": [
+   -0.172936,
+   0.0,
+   -0.984933
+  ]
+ },
+ "band_give": {
+  "max_deg": 5.0,
+  "exponent": 0.8,
+  "note": "the head band gives a little while a cup turns, otherwise the touching cushions would cross; angle(d)=max*sin(pi*d/90)^exponent, a drawing choice"
+ }
+}

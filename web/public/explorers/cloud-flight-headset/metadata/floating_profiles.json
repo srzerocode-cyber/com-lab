@@ -1,0 +1,201 @@
+{
+ "schema": "comlab.floating/1.0.0",
+ "levels": {
+  "off": 0,
+  "subtle": 0.6,
+  "normal": 1,
+  "cinematic": 1.5
+ },
+ "default": "subtle",
+ "formula": "offset = level * state_weight * amp * sin(2*pi*freq*t + phase); phase = index * 2.399963",
+ "bounds_mm": 0.9,
+ "bounds_deg": 1.5,
+ "amplitude_scale": 7,
+ "rules": [
+  "selected component weight 0.1",
+  "zero during every lesson, section view, macro cameras, cutaway and reduced motion",
+  "switches, ports and lights stay with their shell",
+  "parts of one cup share the motion of the cup above them in the tree"
+ ],
+ "assembled_idle": {
+  "levels": [
+   "subtle",
+   "normal",
+   "cinematic"
+  ],
+  "lift_mm": 0.24,
+  "yaw_deg": 0.3,
+  "frequency_hz": 0.16,
+  "note": "moves the picture as a whole; the desk shadow follows"
+ },
+ "profiles": [
+  {
+   "component_id": "headband",
+   "amplitude_mm": 0.28,
+   "rotation_deg": 0.24,
+   "frequency_hz": 0.13,
+   "phase": 0
+  },
+  {
+   "component_id": "slider_l",
+   "amplitude_mm": 0.42,
+   "rotation_deg": 0.4,
+   "frequency_hz": 0.17,
+   "phase": 2.4
+  },
+  {
+   "component_id": "swivel_l",
+   "amplitude_mm": 0.35,
+   "rotation_deg": 0.48,
+   "frequency_hz": 0.15,
+   "phase": 4.7999
+  },
+  {
+   "component_id": "cup_l",
+   "amplitude_mm": 0.35,
+   "rotation_deg": 0.4,
+   "frequency_hz": 0.15,
+   "phase": 0.9167
+  },
+  {
+   "component_id": "slider_r",
+   "amplitude_mm": 0.42,
+   "rotation_deg": 0.4,
+   "frequency_hz": 0.17,
+   "phase": 3.3167
+  },
+  {
+   "component_id": "swivel_r",
+   "amplitude_mm": 0.35,
+   "rotation_deg": 0.48,
+   "frequency_hz": 0.15,
+   "phase": 5.7166
+  },
+  {
+   "component_id": "cup_r",
+   "amplitude_mm": 0.35,
+   "rotation_deg": 0.4,
+   "frequency_hz": 0.15,
+   "phase": 1.8334
+  },
+  {
+   "component_id": "rgb_panel_l",
+   "amplitude_mm": 0.35,
+   "rotation_deg": 0.48,
+   "frequency_hz": 0.21,
+   "phase": 4.2334
+  },
+  {
+   "component_id": "plate_l",
+   "amplitude_mm": 0.49,
+   "rotation_deg": 0.56,
+   "frequency_hz": 0.18,
+   "phase": 0.3501
+  },
+  {
+   "component_id": "rgb_panel_r",
+   "amplitude_mm": 0.35,
+   "rotation_deg": 0.48,
+   "frequency_hz": 0.21,
+   "phase": 2.7501
+  },
+  {
+   "component_id": "plate_r",
+   "amplitude_mm": 0.49,
+   "rotation_deg": 0.56,
+   "frequency_hz": 0.18,
+   "phase": 5.1501
+  },
+  {
+   "component_id": "cushion_l",
+   "amplitude_mm": 0.49,
+   "rotation_deg": 0.48,
+   "frequency_hz": 0.16,
+   "phase": 1.2669
+  },
+  {
+   "component_id": "cushion_r",
+   "amplitude_mm": 0.49,
+   "rotation_deg": 0.48,
+   "frequency_hz": 0.16,
+   "phase": 3.6668
+  },
+  {
+   "component_id": "boom_mic",
+   "amplitude_mm": 0.49,
+   "rotation_deg": 0.48,
+   "frequency_hz": 0.19,
+   "phase": 6.0668
+  },
+  {
+   "component_id": "wireless_dongle",
+   "amplitude_mm": 0.35,
+   "rotation_deg": 0.48,
+   "frequency_hz": 0.2,
+   "phase": 2.1836
+  },
+  {
+   "component_id": "usb_adapter",
+   "amplitude_mm": 0.35,
+   "rotation_deg": 0.48,
+   "frequency_hz": 0.23,
+   "phase": 4.5835
+  },
+  {
+   "component_id": "charge_cable",
+   "amplitude_mm": 0.35,
+   "rotation_deg": 0.4,
+   "frequency_hz": 0.17,
+   "phase": 0.7003
+  },
+  {
+   "component_id": "baffle_l",
+   "amplitude_mm": 0.42,
+   "rotation_deg": 0.44,
+   "frequency_hz": 0.17,
+   "phase": 3.1003
+  },
+  {
+   "component_id": "baffle_r",
+   "amplitude_mm": 0.42,
+   "rotation_deg": 0.44,
+   "frequency_hz": 0.17,
+   "phase": 5.5002
+  },
+  {
+   "component_id": "driver_l",
+   "amplitude_mm": 0.42,
+   "rotation_deg": 0.48,
+   "frequency_hz": 0.18,
+   "phase": 1.617
+  },
+  {
+   "component_id": "driver_r",
+   "amplitude_mm": 0.42,
+   "rotation_deg": 0.48,
+   "frequency_hz": 0.18,
+   "phase": 4.017
+  },
+  {
+   "component_id": "edu_electronics",
+   "amplitude_mm": 0.42,
+   "rotation_deg": 0.32,
+   "frequency_hz": 0.14,
+   "phase": 0.1337
+  },
+  {
+   "component_id": "edu_battery",
+   "amplitude_mm": 0.42,
+   "rotation_deg": 0.32,
+   "frequency_hz": 0.14,
+   "phase": 2.5337
+  },
+  {
+   "component_id": "edu_dongle_board",
+   "amplitude_mm": 0.42,
+   "rotation_deg": 0.32,
+   "frequency_hz": 0.14,
+   "phase": 4.9337
+  }
+ ]
+}

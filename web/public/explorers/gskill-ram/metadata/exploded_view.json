@@ -1,0 +1,1454 @@
+{
+ "schema": "comlab.exploded_view/1.0.0",
+ "units": "mm, Blender Z-up",
+ "note": "offset(t)=explode_vector*ease((t-w0)/(w1-w0)) in the frame of the component's own assembly node; ease=quintic smoothstep. A display of the parts, not a procedure for opening a real module.",
+ "stages": {
+  "0": "assembled kit",
+  "0.25": "the modules have moved apart (or have left the slots in the installed view)",
+  "0.5": "light bar lifting; the covers open a little first because their ledges reach over the bar",
+  "0.75": "heat spreaders apart along the thickness axis",
+  "1": "thermal pads and circuit board visible, soldered parts stay on the board"
+ },
+ "components": [
+  {
+   "component_id": "dimm_01",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    -9,
+    -13,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    -36,
+    0
+   ],
+   "explode_window": [
+    0,
+    0.34
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.25,
+    "freq": 0.19,
+    "phase": 0.0
+   }
+  },
+  {
+   "component_id": "dimm_01_pcb",
+   "parent": "dimm_01__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_01_contacts_front",
+   "parent": "dimm_01_pcb__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_01_contacts_back",
+   "parent": "dimm_01_pcb__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_01_key_notch",
+   "parent": "dimm_01_pcb__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_01_dram_group",
+   "parent": "dimm_01_pcb__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_01_pmic",
+   "parent": "dimm_01_pcb__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_01_power_inductors",
+   "parent": "dimm_01_pcb__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_01_spd_hub",
+   "parent": "dimm_01_pcb__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_01_rgb_source",
+   "parent": "dimm_01_pcb__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_01_rgb_controller",
+   "parent": "dimm_01_pcb__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_01_passives",
+   "parent": "dimm_01_pcb__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_01_diffuser",
+   "parent": "dimm_01__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    24
+   ],
+   "explode_window": [
+    0.36,
+    0.56
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.1,
+    "rot": 0.3,
+    "freq": 0.17,
+    "phase": 2.1
+   }
+  },
+  {
+   "component_id": "dimm_01_tim_front",
+   "parent": "dimm_01__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    -9,
+    0
+   ],
+   "explode_window": [
+    0.68,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.06,
+    "rot": 0.15,
+    "freq": 0.21,
+    "phase": 0.6
+   }
+  },
+  {
+   "component_id": "dimm_01_tim_back",
+   "parent": "dimm_01__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "explode_vector": [
+    0,
+    -9,
+    0
+   ],
+   "explode_window": [
+    0.68,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.06,
+    "rot": 0.15,
+    "freq": 0.21,
+    "phase": 3.4
+   }
+  },
+  {
+   "component_id": "dimm_01_spreader_front",
+   "parent": "dimm_01__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    -22,
+    0
+   ],
+   "explode_window": [
+    0.2,
+    0.84
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.09,
+    "rot": 0.25,
+    "freq": 0.18,
+    "phase": 1.2
+   }
+  },
+  {
+   "component_id": "dimm_01_spreader_back",
+   "parent": "dimm_01__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "explode_vector": [
+    0,
+    -22,
+    0
+   ],
+   "explode_window": [
+    0.2,
+    0.84
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.09,
+    "rot": 0.25,
+    "freq": 0.18,
+    "phase": 4.1
+   }
+  },
+  {
+   "component_id": "dimm_01_accent_front",
+   "parent": "dimm_01_spreader_front__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    -7,
+    0
+   ],
+   "explode_window": [
+    0.6,
+    0.94
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_01_accent_back",
+   "parent": "dimm_01_spreader_back__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    -7,
+    0
+   ],
+   "explode_window": [
+    0.6,
+    0.94
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_01_label",
+   "parent": "dimm_01_accent_front__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_02",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    9,
+    13,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    36,
+    0
+   ],
+   "explode_window": [
+    0,
+    0.34
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.25,
+    "freq": 0.19,
+    "phase": 1.3
+   }
+  },
+  {
+   "component_id": "dimm_02_pcb",
+   "parent": "dimm_02__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_02_contacts_front",
+   "parent": "dimm_02_pcb__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_02_contacts_back",
+   "parent": "dimm_02_pcb__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_02_key_notch",
+   "parent": "dimm_02_pcb__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_02_dram_group",
+   "parent": "dimm_02_pcb__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_02_pmic",
+   "parent": "dimm_02_pcb__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_02_power_inductors",
+   "parent": "dimm_02_pcb__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_02_spd_hub",
+   "parent": "dimm_02_pcb__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_02_rgb_source",
+   "parent": "dimm_02_pcb__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_02_rgb_controller",
+   "parent": "dimm_02_pcb__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_02_passives",
+   "parent": "dimm_02_pcb__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_02_diffuser",
+   "parent": "dimm_02__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    24
+   ],
+   "explode_window": [
+    0.36,
+    0.56
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.1,
+    "rot": 0.3,
+    "freq": 0.17,
+    "phase": 3.1
+   }
+  },
+  {
+   "component_id": "dimm_02_tim_front",
+   "parent": "dimm_02__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    -9,
+    0
+   ],
+   "explode_window": [
+    0.68,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.06,
+    "rot": 0.15,
+    "freq": 0.21,
+    "phase": 1.6
+   }
+  },
+  {
+   "component_id": "dimm_02_tim_back",
+   "parent": "dimm_02__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "explode_vector": [
+    0,
+    -9,
+    0
+   ],
+   "explode_window": [
+    0.68,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.06,
+    "rot": 0.15,
+    "freq": 0.21,
+    "phase": 4.4
+   }
+  },
+  {
+   "component_id": "dimm_02_spreader_front",
+   "parent": "dimm_02__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    -22,
+    0
+   ],
+   "explode_window": [
+    0.2,
+    0.84
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.09,
+    "rot": 0.25,
+    "freq": 0.18,
+    "phase": 2.2
+   }
+  },
+  {
+   "component_id": "dimm_02_spreader_back",
+   "parent": "dimm_02__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "explode_vector": [
+    0,
+    -22,
+    0
+   ],
+   "explode_window": [
+    0.2,
+    0.84
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.09,
+    "rot": 0.25,
+    "freq": 0.18,
+    "phase": 5.1
+   }
+  },
+  {
+   "component_id": "dimm_02_accent_front",
+   "parent": "dimm_02_spreader_front__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    -7,
+    0
+   ],
+   "explode_window": [
+    0.6,
+    0.94
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_02_accent_back",
+   "parent": "dimm_02_spreader_back__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    -7,
+    0
+   ],
+   "explode_window": [
+    0.6,
+    0.94
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dimm_02_label",
+   "parent": "dimm_02_accent_front__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  }
+ ]
+}

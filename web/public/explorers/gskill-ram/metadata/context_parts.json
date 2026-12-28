@@ -1,0 +1,244 @@
+{
+ "schema": "comlab.context_parts/1.0.0",
+ "notice": "Generic teaching parts. Slot numbers and channel letters belong to this example only; follow the manual of the real board.",
+ "parts": [
+  {
+   "component_id": "context_board",
+   "position": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "component_id": "context_slot_1",
+   "position": [
+    0,
+    13.8,
+    0
+   ],
+   "channel": "A",
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "key_x": 1.425
+  },
+  {
+   "component_id": "context_slot_1_latch_left",
+   "position": [
+    -70.2,
+    0,
+    1.6
+   ]
+  },
+  {
+   "component_id": "context_slot_1_latch_right",
+   "position": [
+    70.2,
+    0,
+    1.6
+   ]
+  },
+  {
+   "component_id": "context_slot_2",
+   "position": [
+    0,
+    4.6,
+    0
+   ],
+   "channel": "A",
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "key_x": 1.425
+  },
+  {
+   "component_id": "context_slot_2_latch_left",
+   "position": [
+    -70.2,
+    0,
+    1.6
+   ]
+  },
+  {
+   "component_id": "context_slot_2_latch_right",
+   "position": [
+    70.2,
+    0,
+    1.6
+   ]
+  },
+  {
+   "component_id": "context_slot_3",
+   "position": [
+    0,
+    -4.6,
+    0
+   ],
+   "channel": "B",
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "key_x": 1.425
+  },
+  {
+   "component_id": "context_slot_3_latch_left",
+   "position": [
+    -70.2,
+    0,
+    1.6
+   ]
+  },
+  {
+   "component_id": "context_slot_3_latch_right",
+   "position": [
+    70.2,
+    0,
+    1.6
+   ]
+  },
+  {
+   "component_id": "context_slot_4",
+   "position": [
+    0,
+    -13.8,
+    0
+   ],
+   "channel": "B",
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "key_x": 1.425
+  },
+  {
+   "component_id": "context_slot_4_latch_left",
+   "position": [
+    -70.2,
+    0,
+    1.6
+   ]
+  },
+  {
+   "component_id": "context_slot_4_latch_right",
+   "position": [
+    70.2,
+    0,
+    1.6
+   ]
+  },
+  {
+   "component_id": "context_cpu",
+   "position": [
+    0,
+    50,
+    0
+   ]
+  },
+  {
+   "component_id": "context_channel_a",
+   "position": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "component_id": "context_channel_b",
+   "position": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "component_id": "context_compare_board",
+   "position": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "component_id": "context_compare_ddr5",
+   "position": [
+    0,
+    13,
+    0
+   ],
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "key_x": 1.425
+  },
+  {
+   "component_id": "context_compare_ddr5_latch_left",
+   "position": [
+    -70.2,
+    0,
+    1.6
+   ]
+  },
+  {
+   "component_id": "context_compare_ddr5_latch_right",
+   "position": [
+    70.2,
+    0,
+    1.6
+   ]
+  },
+  {
+   "component_id": "context_compare_ddr4",
+   "position": [
+    0,
+    -13,
+    0
+   ],
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "key_x": 5.575
+  },
+  {
+   "component_id": "context_compare_ddr4_latch_left",
+   "position": [
+    -70.2,
+    0,
+    1.6
+   ]
+  },
+  {
+   "component_id": "context_compare_ddr4_latch_right",
+   "position": [
+    70.2,
+    0,
+    1.6
+   ]
+  },
+  {
+   "component_id": "context_ddr4_module",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "key_x": 5.575
+  }
+ ]
+}

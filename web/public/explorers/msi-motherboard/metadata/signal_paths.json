@@ -1,0 +1,369 @@
+{
+ "schema": "comlab.signal_paths/1.0.0",
+ "notice": "Functional teaching paths for a later stage. Not a netlist. No voltage, current, resistance or routing is implied.",
+ "facts_th": [
+  "ไฟของไดรฟ์ SATA มาจากพาวเวอร์ซัพพลาย",
+  "ถ่าน CMOS ไม่ได้จ่ายไฟให้ซีพียู",
+  "JFP1 ใช้สั่งงาน ไม่ใช่ทางจ่ายไฟหลัก"
+ ],
+ "line_styles": {
+  "power": "solid thick",
+  "cpu_direct": "solid",
+  "chipset": "long dash",
+  "control": "dotted"
+ },
+ "paths": [
+  {
+   "path_id": "main_power",
+   "category": "power",
+   "source_anchor": "anchor_atx_pwr1",
+   "destination_anchor": "anchor_a520",
+   "label_th": "ไฟหลักเข้าเมนบอร์ด",
+   "control_points": [
+    [
+     0,
+     0,
+     18
+    ]
+   ],
+   "enabled": false,
+   "evidence": "manual block description"
+  },
+  {
+   "path_id": "cpu_power_in",
+   "category": "power",
+   "source_anchor": "anchor_cpu_pwr1",
+   "destination_anchor": "anchor_vrm",
+   "label_th": "ไฟเข้าวงจรจ่ายไฟซีพียู",
+   "control_points": [
+    [
+     0,
+     0,
+     18
+    ]
+   ],
+   "enabled": false,
+   "evidence": "manual block description"
+  },
+  {
+   "path_id": "cpu_power_out",
+   "category": "power",
+   "source_anchor": "anchor_vrm",
+   "destination_anchor": "anchor_cpu_supply",
+   "label_th": "ไฟที่ปรับแล้วเข้าซีพียู",
+   "control_points": [
+    [
+     0,
+     0,
+     18
+    ]
+   ],
+   "enabled": false,
+   "evidence": "manual block description"
+  },
+  {
+   "path_id": "memory_a",
+   "category": "cpu_direct",
+   "source_anchor": "anchor_memory_controller",
+   "destination_anchor": "anchor_dimma1",
+   "label_th": "ซีพียูกับแรมแชนเนล A",
+   "control_points": [
+    [
+     0,
+     0,
+     18
+    ]
+   ],
+   "enabled": false,
+   "evidence": "manual block description"
+  },
+  {
+   "path_id": "memory_b",
+   "category": "cpu_direct",
+   "source_anchor": "anchor_memory_controller",
+   "destination_anchor": "anchor_dimmb1",
+   "label_th": "ซีพียูกับแรมแชนเนล B",
+   "control_points": [
+    [
+     0,
+     0,
+     18
+    ]
+   ],
+   "enabled": false,
+   "evidence": "manual block description"
+  },
+  {
+   "path_id": "graphics_slot",
+   "category": "cpu_direct",
+   "source_anchor": "anchor_cpu",
+   "destination_anchor": "anchor_pci_e2",
+   "label_th": "ซีพียูกับสล็อต PCI_E2",
+   "control_points": [
+    [
+     0,
+     0,
+     18
+    ]
+   ],
+   "enabled": false,
+   "evidence": "manual block description"
+  },
+  {
+   "path_id": "m2_drive",
+   "category": "cpu_direct",
+   "source_anchor": "anchor_cpu",
+   "destination_anchor": "anchor_m2_1",
+   "label_th": "ซีพียูกับไดรฟ์ M.2",
+   "control_points": [
+    [
+     0,
+     0,
+     18
+    ]
+   ],
+   "enabled": false,
+   "evidence": "manual block description"
+  },
+  {
+   "path_id": "rear_usb3",
+   "category": "cpu_direct",
+   "source_anchor": "anchor_cpu",
+   "destination_anchor": "anchor_rear_usb3",
+   "label_th": "ซีพียูกับพอร์ต USB 3.2 ด้านหลัง",
+   "control_points": [
+    [
+     0,
+     0,
+     18
+    ]
+   ],
+   "enabled": false,
+   "evidence": "manual block description"
+  },
+  {
+   "path_id": "video_hdmi",
+   "category": "cpu_direct",
+   "source_anchor": "anchor_cpu",
+   "destination_anchor": "anchor_hdmi",
+   "label_th": "ภาพจากกราฟิกในตัวซีพียูไป HDMI",
+   "control_points": [
+    [
+     0,
+     0,
+     18
+    ]
+   ],
+   "enabled": false,
+   "evidence": "manual block description"
+  },
+  {
+   "path_id": "video_dvi",
+   "category": "cpu_direct",
+   "source_anchor": "anchor_cpu",
+   "destination_anchor": "anchor_dvi",
+   "label_th": "ภาพจากกราฟิกในตัวซีพียูไป DVI-D",
+   "control_points": [
+    [
+     0,
+     0,
+     18
+    ]
+   ],
+   "enabled": false,
+   "evidence": "manual block description"
+  },
+  {
+   "path_id": "chipset_link",
+   "category": "chipset",
+   "source_anchor": "anchor_cpu",
+   "destination_anchor": "anchor_a520",
+   "label_th": "ซีพียูกับชิปเซ็ต A520",
+   "control_points": [
+    [
+     0,
+     0,
+     18
+    ]
+   ],
+   "enabled": false,
+   "evidence": "manual block description"
+  },
+  {
+   "path_id": "slot_x1",
+   "category": "chipset",
+   "source_anchor": "anchor_a520",
+   "destination_anchor": "anchor_pci_e1",
+   "label_th": "ชิปเซ็ตกับสล็อต PCI_E1",
+   "control_points": [
+    [
+     0,
+     0,
+     18
+    ]
+   ],
+   "enabled": false,
+   "evidence": "manual block description"
+  },
+  {
+   "path_id": "sata_1",
+   "category": "chipset",
+   "source_anchor": "anchor_a520",
+   "destination_anchor": "anchor_sata1",
+   "label_th": "ชิปเซ็ตกับ SATA1",
+   "control_points": [
+    [
+     0,
+     0,
+     18
+    ]
+   ],
+   "enabled": false,
+   "evidence": "manual block description"
+  },
+  {
+   "path_id": "sata_2",
+   "category": "chipset",
+   "source_anchor": "anchor_a520",
+   "destination_anchor": "anchor_sata2",
+   "label_th": "ชิปเซ็ตกับ SATA2",
+   "control_points": [
+    [
+     0,
+     0,
+     18
+    ]
+   ],
+   "enabled": false,
+   "evidence": "manual block description"
+  },
+  {
+   "path_id": "sata_3",
+   "category": "chipset",
+   "source_anchor": "anchor_a520",
+   "destination_anchor": "anchor_sata3",
+   "label_th": "ชิปเซ็ตกับ SATA3",
+   "control_points": [
+    [
+     0,
+     0,
+     18
+    ]
+   ],
+   "enabled": false,
+   "evidence": "manual block description"
+  },
+  {
+   "path_id": "sata_4",
+   "category": "chipset",
+   "source_anchor": "anchor_a520",
+   "destination_anchor": "anchor_sata4",
+   "label_th": "ชิปเซ็ตกับ SATA4",
+   "control_points": [
+    [
+     0,
+     0,
+     18
+    ]
+   ],
+   "enabled": false,
+   "evidence": "manual block description"
+  },
+  {
+   "path_id": "front_usb3",
+   "category": "chipset",
+   "source_anchor": "anchor_a520",
+   "destination_anchor": "anchor_jusb3",
+   "label_th": "ชิปเซ็ตกับ USB 3.2 หน้าเคส",
+   "control_points": [
+    [
+     0,
+     0,
+     18
+    ]
+   ],
+   "enabled": false,
+   "evidence": "manual block description"
+  },
+  {
+   "path_id": "rear_usb2",
+   "category": "chipset",
+   "source_anchor": "anchor_a520",
+   "destination_anchor": "anchor_rear_usb2",
+   "label_th": "ชิปเซ็ตกับ USB 2.0",
+   "control_points": [
+    [
+     0,
+     0,
+     18
+    ]
+   ],
+   "enabled": false,
+   "evidence": "manual block description"
+  },
+  {
+   "path_id": "network",
+   "category": "chipset",
+   "source_anchor": "anchor_a520",
+   "destination_anchor": "anchor_lan",
+   "label_th": "ชิปเซ็ตกับพอร์ตเครือข่าย",
+   "control_points": [
+    [
+     0,
+     0,
+     18
+    ]
+   ],
+   "enabled": false,
+   "evidence": "manual block description"
+  },
+  {
+   "path_id": "sound",
+   "category": "chipset",
+   "source_anchor": "anchor_a520",
+   "destination_anchor": "anchor_audio",
+   "label_th": "ชิปเซ็ตกับวงจรเสียง",
+   "control_points": [
+    [
+     0,
+     0,
+     18
+    ]
+   ],
+   "enabled": false,
+   "evidence": "manual block description"
+  },
+  {
+   "path_id": "power_button",
+   "category": "control",
+   "source_anchor": "anchor_jfp1",
+   "destination_anchor": "anchor_a520",
+   "label_th": "คำสั่งจากปุ่มเปิดเครื่อง",
+   "control_points": [
+    [
+     0,
+     0,
+     18
+    ]
+   ],
+   "enabled": false,
+   "evidence": "JFP1 is a control input; the receiving circuit is simplified"
+  },
+  {
+   "path_id": "firmware",
+   "category": "control",
+   "source_anchor": "anchor_firmware",
+   "destination_anchor": "anchor_cpu",
+   "label_th": "เฟิร์มแวร์เริ่มต้นเครื่อง",
+   "control_points": [
+    [
+     0,
+     0,
+     18
+    ]
+   ],
+   "enabled": false,
+   "evidence": "simplified"
+  }
+ ]
+}

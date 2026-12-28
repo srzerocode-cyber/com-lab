@@ -1,0 +1,151 @@
+{
+ "schema": "comlab.anchors/1.0.0",
+ "count": 24,
+ "notice": "Logical anchors for teaching. None corresponds to a verified pin, voltage or signal.",
+ "anchors": [
+  {
+   "anchor_id": "dimm_01_anchor_contacts",
+   "component_id": "dimm_01_contacts_front",
+   "function": "module edge contacts, all lanes",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_01_anchor_subchannel_a",
+   "component_id": "dimm_01_dram_group",
+   "function": "example half of the module data path",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_01_anchor_subchannel_b",
+   "component_id": "dimm_01_dram_group",
+   "function": "example half of the module data path",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_01_anchor_dram",
+   "component_id": "dimm_01_dram_group",
+   "function": "memory chips",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_01_anchor_spd_hub",
+   "component_id": "dimm_01_spd_hub",
+   "function": "module information",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_01_anchor_pmic",
+   "component_id": "dimm_01_pmic",
+   "function": "on-module power conversion",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_01_anchor_dram_supply",
+   "component_id": "dimm_01_dram_group",
+   "function": "converted supply towards the memory chips",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_01_anchor_rgb_supply",
+   "component_id": "dimm_01_rgb_source",
+   "function": "lighting supply, function only",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_01_anchor_dram_heat",
+   "component_id": "dimm_01_dram_group",
+   "function": "heat source",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_01_anchor_interface",
+   "component_id": "dimm_01_tim_front",
+   "function": "thermal pad",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_01_anchor_spreader",
+   "component_id": "dimm_01_spreader_front",
+   "function": "heat spreader outside face",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_01_anchor_notch",
+   "component_id": "dimm_01_key_notch",
+   "function": "key notch",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_02_anchor_contacts",
+   "component_id": "dimm_02_contacts_front",
+   "function": "module edge contacts, all lanes",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_02_anchor_subchannel_a",
+   "component_id": "dimm_02_dram_group",
+   "function": "example half of the module data path",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_02_anchor_subchannel_b",
+   "component_id": "dimm_02_dram_group",
+   "function": "example half of the module data path",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_02_anchor_dram",
+   "component_id": "dimm_02_dram_group",
+   "function": "memory chips",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_02_anchor_spd_hub",
+   "component_id": "dimm_02_spd_hub",
+   "function": "module information",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_02_anchor_pmic",
+   "component_id": "dimm_02_pmic",
+   "function": "on-module power conversion",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_02_anchor_dram_supply",
+   "component_id": "dimm_02_dram_group",
+   "function": "converted supply towards the memory chips",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_02_anchor_rgb_supply",
+   "component_id": "dimm_02_rgb_source",
+   "function": "lighting supply, function only",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_02_anchor_dram_heat",
+   "component_id": "dimm_02_dram_group",
+   "function": "heat source",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_02_anchor_interface",
+   "component_id": "dimm_02_tim_front",
+   "function": "thermal pad",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_02_anchor_spreader",
+   "component_id": "dimm_02_spreader_front",
+   "function": "heat spreader outside face",
+   "status": "logical teaching anchor, not a pin"
+  },
+  {
+   "anchor_id": "dimm_02_anchor_notch",
+   "component_id": "dimm_02_key_notch",
+   "function": "key notch",
+   "status": "logical teaching anchor, not a pin"
+  }
+ ]
+}

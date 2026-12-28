@@ -1,0 +1,395 @@
+{
+ "schema": "comlab.signal_paths/1.0.0",
+ "notice": "Functional teaching paths for a later stage. Not a netlist. No voltage, current or protocol is implied. Which cup holds which circuit is unknown. Evaluate anchors in world space every frame.",
+ "line_styles": {
+  "playback": {
+   "categories": [
+    "data",
+    "radio",
+    "digital",
+    "analog",
+    "acoustic"
+   ],
+   "dash": "solid",
+   "icon": "speaker",
+   "caption_th": "เสียงที่เล่น"
+  },
+  "voice": {
+   "categories": [
+    "voice",
+    "monitor",
+    "control"
+   ],
+   "dash": "dashed",
+   "icon": "microphone",
+   "caption_th": "เสียงพูดที่ส่งกลับ"
+  },
+  "power": {
+   "categories": [
+    "power"
+   ],
+   "dash": "dotted",
+   "icon": "battery",
+   "caption_th": "พลังงาน"
+  }
+ },
+ "paths": [
+  {
+   "path_id": "host_to_receiver",
+   "route": "dongle",
+   "source_anchor": "anchor_host_usb",
+   "destination_anchor": "anchor_dongle",
+   "related_components": [
+    "wireless_dongle"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "data",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "receiver_to_headset",
+   "route": "dongle",
+   "source_anchor": "anchor_dongle",
+   "destination_anchor": "anchor_headset_radio",
+   "related_components": [
+    "wireless_dongle",
+    "edu_radio"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "radio",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "bluetooth_to_headset",
+   "route": "bluetooth",
+   "source_anchor": "anchor_bt_host",
+   "destination_anchor": "anchor_headset_radio",
+   "related_components": [
+    "edu_radio"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "radio",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "radio_to_decode",
+   "route": "both",
+   "source_anchor": "anchor_headset_radio",
+   "destination_anchor": "anchor_decode",
+   "related_components": [
+    "edu_radio",
+    "edu_codec"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "digital",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "decode_to_amp_l",
+   "route": "both",
+   "source_anchor": "anchor_decode",
+   "destination_anchor": "anchor_amp_l",
+   "related_components": [
+    "edu_codec",
+    "edu_amp_l"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "analog",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "decode_to_amp_r",
+   "route": "both",
+   "source_anchor": "anchor_decode",
+   "destination_anchor": "anchor_amp_r",
+   "related_components": [
+    "edu_codec",
+    "edu_amp_r"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "analog",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "amp_to_driver_l",
+   "route": "both",
+   "source_anchor": "anchor_amp_l",
+   "destination_anchor": "anchor_driver_l",
+   "related_components": [
+    "edu_amp_l",
+    "driver_l"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "analog",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "amp_to_driver_r",
+   "route": "both",
+   "source_anchor": "anchor_amp_r",
+   "destination_anchor": "anchor_driver_r",
+   "related_components": [
+    "edu_amp_r",
+    "driver_r"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "analog",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "driver_to_ear_l",
+   "route": "both",
+   "source_anchor": "anchor_driver_l",
+   "destination_anchor": "anchor_ear_l",
+   "related_components": [
+    "driver_l",
+    "cushion_l"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "acoustic",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "driver_to_ear_r",
+   "route": "both",
+   "source_anchor": "anchor_driver_r",
+   "destination_anchor": "anchor_ear_r",
+   "related_components": [
+    "driver_r",
+    "cushion_r"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "acoustic",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "boom_to_capture",
+   "route": "both",
+   "source_anchor": "anchor_boom_mic",
+   "destination_anchor": "anchor_capture",
+   "related_components": [
+    "boom_mic",
+    "edu_capture"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "voice",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "boom_through_socket",
+   "route": "both",
+   "source_anchor": "anchor_boom_mic",
+   "destination_anchor": "anchor_boom_socket",
+   "related_components": [
+    "boom_mic",
+    "boom_socket"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "voice",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "builtin_to_capture",
+   "route": "both",
+   "source_anchor": "anchor_internal_mic",
+   "destination_anchor": "anchor_capture",
+   "related_components": [
+    "internal_mic",
+    "edu_capture"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "voice",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "mute_gate",
+   "route": "both",
+   "source_anchor": "anchor_mute",
+   "destination_anchor": "anchor_capture",
+   "related_components": [
+    "mic_control",
+    "edu_capture"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "control",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "capture_to_return",
+   "route": "both",
+   "source_anchor": "anchor_capture",
+   "destination_anchor": "anchor_voice_return",
+   "related_components": [
+    "edu_capture",
+    "edu_radio"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "voice",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "voice_to_receiver",
+   "route": "dongle",
+   "source_anchor": "anchor_voice_return",
+   "destination_anchor": "anchor_dongle",
+   "related_components": [
+    "edu_radio",
+    "wireless_dongle"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "radio",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "voice_to_phone",
+   "route": "bluetooth",
+   "source_anchor": "anchor_voice_return",
+   "destination_anchor": "anchor_bt_host",
+   "related_components": [
+    "edu_radio"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "radio",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "monitor_control",
+   "route": "both",
+   "source_anchor": "anchor_monitor",
+   "destination_anchor": "anchor_decode",
+   "related_components": [
+    "mic_control",
+    "edu_codec"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "control",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "monitor_mix",
+   "route": "both",
+   "source_anchor": "anchor_capture",
+   "destination_anchor": "anchor_decode",
+   "related_components": [
+    "edu_capture",
+    "edu_codec"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "monitor",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "charge_in",
+   "route": "charging",
+   "source_anchor": "anchor_usb_charge",
+   "destination_anchor": "anchor_charge_controller",
+   "related_components": [
+    "usb_charge",
+    "edu_charge_ctrl"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "power",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "charge_to_battery",
+   "route": "charging",
+   "source_anchor": "anchor_charge_controller",
+   "destination_anchor": "anchor_battery",
+   "related_components": [
+    "edu_charge_ctrl",
+    "edu_battery"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "power",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "battery_out",
+   "route": "both",
+   "source_anchor": "anchor_battery",
+   "destination_anchor": "anchor_distribution",
+   "related_components": [
+    "edu_battery",
+    "edu_distribution"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "power",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "power_to_rgb_l",
+   "route": "both",
+   "source_anchor": "anchor_distribution",
+   "destination_anchor": "anchor_rgb_l",
+   "related_components": [
+    "edu_distribution",
+    "rgb_panel_l"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "power",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "power_to_rgb_r",
+   "route": "both",
+   "source_anchor": "anchor_distribution",
+   "destination_anchor": "anchor_rgb_r",
+   "related_components": [
+    "edu_distribution",
+    "rgb_panel_r"
+   ],
+   "control_points": [],
+   "control_point_frame": "local to source component, mm",
+   "simulation_category": "power",
+   "available": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  }
+ ]
+}

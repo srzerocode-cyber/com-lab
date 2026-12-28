@@ -1,0 +1,94 @@
+{
+ "schema": "comlab.floating/1.0.0",
+ "levels": {
+  "off": 0,
+  "subtle": 0.6,
+  "normal": 1,
+  "cinematic": 1.5
+ },
+ "default": "subtle",
+ "formula": "offset = level * state_weight * amp * sin(2*pi*freq*t + phase); phase = index * 2.399963",
+ "bounds_mm": 0.12,
+ "bounds_deg": 0.5,
+ "rules": [
+  "selected component weight 0.1",
+  "zero during every lesson, keying view, section view, macro camera, cutaway and reduced motion",
+  "the board and every soldered part have no profile, so they stay locked together"
+ ],
+ "assembled_idle": {
+  "levels": [
+   "subtle",
+   "normal",
+   "cinematic"
+  ],
+  "lift_mm": 0.24,
+  "yaw_deg": 0.3,
+  "frequency_hz": 0.16,
+  "note": "moves the picture as a whole about the middle of the board"
+ },
+ "profiles": [
+  {
+   "component_id": "retention_top",
+   "amplitude_mm": 0.075,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.16,
+   "phase": 0
+  },
+  {
+   "component_id": "retention_screws_top",
+   "amplitude_mm": 0.075,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.178,
+   "phase": 2.4
+  },
+  {
+   "component_id": "retention_bottom",
+   "amplitude_mm": 0.075,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.196,
+   "phase": 4.7999
+  },
+  {
+   "component_id": "retention_screws_bottom",
+   "amplitude_mm": 0.075,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.214,
+   "phase": 0.9167
+  },
+  {
+   "component_id": "socket_backplate",
+   "amplitude_mm": 0.075,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.232,
+   "phase": 3.3167
+  },
+  {
+   "component_id": "m2_screw",
+   "amplitude_mm": 0.075,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.25,
+   "phase": 5.7166
+  },
+  {
+   "component_id": "heatsink_a520",
+   "amplitude_mm": 0.075,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.268,
+   "phase": 1.8334
+  },
+  {
+   "component_id": "heatsink_pins",
+   "amplitude_mm": 0.075,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.286,
+   "phase": 4.2334
+  },
+  {
+   "component_id": "battery_cmos",
+   "amplitude_mm": 0.075,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.304,
+   "phase": 0.3501
+  }
+ ]
+}

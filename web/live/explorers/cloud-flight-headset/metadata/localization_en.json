@@ -1,0 +1,623 @@
+{
+ "locale": "en",
+ "ui": {
+  "app": "Interactive Hardware Explorer",
+  "back": "Back to lesson",
+  "autorotate": "Auto Rotate",
+  "resetcam": "Reset Camera",
+  "fullscreen": "Fullscreen",
+  "components": "Components",
+  "details": "Details",
+  "search": "Search components",
+  "noresult": "No matching component",
+  "assemble": "Assemble",
+  "explode": "Explode",
+  "distance": "Separation",
+  "play": "Play",
+  "pause": "Pause",
+  "replay": "Replay",
+  "speed": "Speed",
+  "floating": "Floating",
+  "off": "Off",
+  "subtle": "Subtle",
+  "normal": "Normal",
+  "cinematic": "Cinematic",
+  "xray": "X-Ray",
+  "cutaway": "Cutaway",
+  "isolate": "Isolate",
+  "hide": "Hide",
+  "showall": "Show all",
+  "reset": "Reset all",
+  "tab_view": "View",
+  "tab_signal": "Signals",
+  "camera": "Camera",
+  "light": "Lighting",
+  "quality": "Quality",
+  "high": "High",
+  "balanced": "Balanced",
+  "low": "Low",
+  "mode": "View mode",
+  "cutpos": "Cut position",
+  "soon": "Not available yet",
+  "soon_note": "These simulations come in a later stage. The connection points are already in the model.",
+  "category_l": "Group",
+  "function_l": "Function",
+  "principle_l": "How it works",
+  "material_l": "Material",
+  "UNKNOWN": "Unknown",
+  "pick": "Choose a component from the list or tap the model.",
+  "tryit": "Check yourself",
+  "loading": "Loading the model",
+  "error": "The model could not be loaded",
+  "retry": "Try again",
+  "intro_play": "Product reveal",
+  "skip": "Skip",
+  "items": "items",
+  "selected": "Selected",
+  "close": "Close",
+  "restored": "Returned to the assembled position",
+  "lesson_unlinked": "This is a preview and is not linked to a lesson yet.",
+  "select_first": "Select a component first",
+  "focus": "Zoom to component",
+  "mm": "mm",
+  "m_product": "Product",
+  "m_inspect": "Assembled inspection",
+  "m_cine": "Exploded",
+  "m_float": "Floating exploded",
+  "m_xray": "X-ray",
+  "m_cut": "Cutaway",
+  "m_iso": "Isolation",
+  "m_macro": "Macro",
+  "m_sig": "Signal flow (not available yet)",
+  "cam_free": "Free view",
+  "cam_hero": "Hero",
+  "cam_three_quarter": "Three-quarter",
+  "cam_front": "Front",
+  "cam_rear": "Rear",
+  "cam_left": "Left",
+  "cam_right": "Right",
+  "cam_top": "Top",
+  "cam_bottom": "Bottom",
+  "cam_exploded": "Exploded",
+  "l_clean_engineering": "Clean",
+  "l_premium_dark": "Dark studio",
+  "l_macro_electronics": "Macro electronics",
+  "l_neutral_inspection": "Neutral inspection",
+  "category": "Wireless Gaming Headsets",
+  "tab_fit": "Fit",
+  "tab_audio": "Sound and mic",
+  "tab_io": "Wireless",
+  "tab_cap": "Driver",
+  "begin": "Try one lesson at a time",
+  "pick_lesson": "Choose a lesson on the left to begin.",
+  "none": "none",
+  "fit": "Adjust fit",
+  "plate": "Plate swap",
+  "slide_l": "Left slider",
+  "slide_r": "Right slider",
+  "turn_l": "Turn left cup",
+  "turn_r": "Turn right cup",
+  "link": "Both sides together",
+  "do_rot": "Turn flat 90°",
+  "fit_reset": "Back to start",
+  "boom_off": "Take boom off",
+  "boom_on": "Put boom on",
+  "boom_stop": "The left cup stops at 60 degrees because the boom would hit the other cup. Take the boom off to go on.",
+  "s_home": "Starting position",
+  "s_home_w": "Slide the band until the cups sit over the ears, then try turning the cups.",
+  "s_longer": "Both sides are longer",
+  "s_longer_w": "Part of the steel strip stays inside the band, so it does not come out.",
+  "s_uneven": "The two sides differ",
+  "s_uneven_w": "That is fine if one ear sits higher than the other.",
+  "s_turn": "The cups are turning",
+  "s_turn_w": "The outer plates swing to the front. They turn one way only, up to 90 degrees.",
+  "s_flat": "The cups are turned 90 degrees",
+  "s_flat_w": "The headset can lie flat or rest on the shoulders. In this model the boom comes off first.",
+  "s_stop": "Stopped at 60 degrees",
+  "s_stop_w": "The boom would hit the other cup. Take it off first, then go on.",
+  "n_fit": "Left and right are the wearer's sides. The 22 mm travel was read from photographs.",
+  "plate_l_off": "Left plate off",
+  "plate_r_off": "Right plate off",
+  "plate_both": "Both off",
+  "rgb_t": "RGB lights",
+  "s_plate_on": "Plates on, held by magnets",
+  "s_plate_on_w": "Light shines through the mark. Take a plate off to see the panel.",
+  "s_plate_off": "Plate off, the whole light panel shows",
+  "s_plate_off_w": "Only the plate moves. The driver and cushion stay, so sound still works.",
+  "s_plate_dark": "Plate off, lights off",
+  "s_plate_dark_w": "The lights can be off while the headset is on.",
+  "s_rgb_off": "RGB lights are off",
+  "s_rgb_off_w": "The headset status light is separate and stays on.",
+  "n_plate": "Purple is one example profile. The real number of magnets is not known.",
+  "lr": "Left, right, stereo",
+  "mic_l": "Compare microphones",
+  "ch_l": "Left",
+  "ch_r": "Right",
+  "ch_both": "Stereo",
+  "ch_off": "Stop",
+  "volume": "Volume",
+  "s_ch_l": "Left channel",
+  "s_ch_l_w": "Only the driver at the wearer's left ear is active.",
+  "s_ch_r": "Right channel",
+  "s_ch_r_w": "Only the driver at the wearer's right ear is active.",
+  "s_ch_both": "Stereo",
+  "s_ch_both_w": "Both channels play. The difference between them helps you tell where a sound comes from.",
+  "s_ch_off": "Stopped",
+  "s_ch_off_w": "Choose left, right or stereo.",
+  "n_lr": "This page is silent. Seen from the front, the wearer's left ear is on the right of the picture.",
+  "src_boom": "Boom",
+  "src_int": "Built-in",
+  "do_mute": "Mute mic",
+  "do_unmute": "Unmute mic",
+  "monitor": "Hear my own mic",
+  "pattern": "Show pickup",
+  "b_left": "Left ear",
+  "b_right": "Right ear",
+  "b_out": "Voice sent out",
+  "b_mon": "Own mic in ears",
+  "s_boom": "Using the boom",
+  "s_boom_w": "It hears the direction it faces, so less of the room gets in.",
+  "s_int": "Using the built-in microphone",
+  "s_int_w": "It hears all around and sits farther from the mouth, so more of the room gets in.",
+  "s_int_only": "Boom off, built-in microphone in use",
+  "s_int_only_w": "The boom's light leaves with it, but you can still talk.",
+  "s_muted": "Microphone muted",
+  "s_muted_w": "No voice is sent, but both ears still hear the sound.",
+  "n_mic": "The pickup shapes are simple drawings. The boom light colours are examples.",
+  "wireless": "Connect wirelessly",
+  "battery": "Compare battery",
+  "recv": "With receiver",
+  "norecv": "Without receiver",
+  "w_c": "Into USB-C",
+  "w_a": "Straight into USB-A",
+  "w_ad": "Adapter, then USB-A",
+  "w_bt": "Bluetooth",
+  "w_cancel": "Cancel pairing",
+  "w_omen": "Supported OMEN",
+  "w_other": "Other laptop",
+  "unplug": "Disconnect",
+  "c_idle": "Not connected",
+  "c_idle_w": "Choose one way to connect. Only one is used at a time.",
+  "c_moving": "Plugging in the receiver",
+  "c_moving_w": "Check whether the plug and port have the same shape.",
+  "c_bad": "A USB-C plug does not fit USB-A",
+  "c_bad_w": "The receiver stopped before touching. Use the adapter, and never force a real plug.",
+  "c_dongle": "Connected by 2.4 GHz",
+  "c_dongle_w": "The receiver is in the computer's USB-C port. The charging cable is not part of the sound path.",
+  "c_adapter": "Connected by 2.4 GHz with the adapter",
+  "c_adapter_w": "The adapter changes the plug shape. The radio link stays the same.",
+  "c_pairing": "Pairing over Bluetooth",
+  "c_pairing_w": "Normally you choose the headset on the phone. You can cancel now.",
+  "c_cancelled": "Pairing cancelled",
+  "c_cancelled_w": "No sound is shared yet. You can try again.",
+  "c_bluetooth": "Connected by Bluetooth",
+  "c_bluetooth_w": "No receiver is needed. The switch on the right cup moves to Bluetooth.",
+  "c_instant": "Connected by Instant Pair",
+  "c_instant_w": "Only some OMEN laptops named by the maker can do this, without a receiver.",
+  "c_noinstant": "This laptop has no Instant Pair",
+  "c_noinstant_w": "Use the 2.4 GHz receiver or Bluetooth.",
+  "n_wireless": "The dashed line is a drawing of the radio link. The real circuit position is not known.",
+  "perday": "Use per day",
+  "hoursday": "hours",
+  "askq": "How many more days with lights off?",
+  "dayunit": "days",
+  "hr": "h",
+  "reveal": "Show answer",
+  "b_off": "Lights off",
+  "b_on": "Lights on",
+  "r_dongle": "2.4 GHz",
+  "r_bluetooth": "Bluetooth",
+  "charge_t": "Plug in charger",
+  "e_hours": "Enter hours above 0 and up to 24",
+  "e_hours_w": "You cannot divide by zero, and a day has 24 hours.",
+  "e_ask": "Guess before you look",
+  "e_ask_w": "With the 2.4 GHz receiver the maker states up to 100 hours with lights off and 20 hours with lights on.",
+  "e_ans": "Lights off gives {d} more days",
+  "e_ans_w": "{a} days with lights off minus {b} days with lights on. Maximum hours divided by hours per day.",
+  "e_charge": "Charging",
+  "e_charge_w": "This cable carries power to the battery. It does not make a sound link. You still need the receiver or Bluetooth.",
+  "n_battery": "Maker's figures for continuous playback at 50% volume. Real use and battery age can give less.",
+  "open_cap": "Open the driver model",
+  "close_macro": "Back to the headset",
+  "cycle": "Scrub one cycle",
+  "cap_play": "Play slowly",
+  "cap_pause": "Pause",
+  "ch_x": "Diaphragm position",
+  "ch_e": "Signal current",
+  "k_mid": "No current: the diaphragm is in the middle.",
+  "k_out": "Current one way: the coil pushes the diaphragm out.",
+  "k_in": "Current reversed: the coil pulls the diaphragm in.",
+  "macro_note": "Generic driver. The movement is enlarged and slowed down. The magnet stays still.",
+  "inset": "Driver model (enlarged)",
+  "cap_intro": "Scrub to see which way the diaphragm moves when the current reverses.",
+  "f_voice": "Stereo Playback and Voice Return",
+  "f_motion": "Speaker Motion / Pickup Patterns",
+  "f_radio": "Wireless Signal Flow / Power Distribution",
+  "f_seq": "Full Operating Sequence",
+  "intro_t": "Two ears, two microphones",
+  "intro": "Sound arrives by radio and plays from the left and right drivers. Your voice enters the boom or the built-in microphone and is sent back.",
+  "q1": "If you mute the microphone while hearing a game, which signal should stop?",
+  "q1a": "Game sound in both ears",
+  "q1b": "The outgoing voice",
+  "q1ok": "Correct. The game keeps playing because it is a separate path.",
+  "q1no": "Not quite. Open the microphone lesson, mute, and watch the left and right ear bars.",
+  "q2": "The computer only has USB-A. How should you connect the receiver?",
+  "q2a": "Fit the adapter, then plug in",
+  "q2b": "Use the charging cable",
+  "q2ok": "Correct. The adapter makes the USB-C plug fit USB-A.",
+  "q2no": "Not quite. The charging cable powers the headset. It does not replace the receiver.",
+  "viewport": "3D headset model. Drag to rotate, scroll to zoom.",
+  "notice": "Teaching model. The position and size of internal parts may differ from the real headset.",
+  "trademark": "Educational model. Not made or endorsed by HyperX or HP. This page is silent, does not use your microphone and pairs no real device.",
+  "m_clear": "Transparent body",
+  "m_fitw": "Fit and wireless exercise",
+  "m_driver": "Angled driver inspection",
+  "cam_pcb": "Electronics overview",
+  "cam_coil": "Moving-coil cutaway",
+  "cam_baffle": "Driver and baffle",
+  "cam_vol_mute": "Volume and mute",
+  "cam_plate_on": "Plate on",
+  "cam_plate_off": "Plate off",
+  "cam_slider_swivel": "Slider and swivel",
+  "cam_dongle_adapter": "Receiver and adapter",
+  "cam_boom_vs": "Boom and built-in mic",
+  "VERIFIED": "Verified",
+  "RECONSTRUCTED": "Reconstructed",
+  "EDUCATIONAL_APPROXIMATION": "Educational approximation"
+ },
+ "groups": {
+  "band": "Headband, Sliders and Hinges",
+  "cups": "Left and Right Earcups",
+  "pads": "Cushions, Baffles and Drivers",
+  "rgb": "Magnetic Plates and RGB",
+  "mics": "Boom and Built-in Microphones",
+  "ctrl": "Controls, Radio and Battery",
+  "acc": "Receiver, Adapter and Cable",
+  "edu": "Educational Cutaways",
+  "context": "Lesson devices"
+ },
+ "components": {
+  "headset_root": {
+   "name": "Complete headset",
+   "description": "HyperX Cloud Flight 2 in black: closed-back wireless headset with 50 mm drivers, two microphones and lights behind removable plates.",
+   "principle": "Left and right always mean the wearer's side, so they look swapped when you view the headset from the front.",
+   "notice": "Confirmed by the manufacturer."
+  },
+  "headband": {
+   "name": "Headband",
+   "description": "Plastic arch with a soft pad inside and the HYPERX mark on top.",
+   "principle": "The pad spreads the weight. The spring of the arch keeps the cups against the head.",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "slider_l": {
+   "name": "Left slider",
+   "description": "Steel strip that slides out of the band in steps. The travel of 22 mm was read from photographs.",
+   "principle": "Set each side so the cup sits over the ear. The two sides do not have to be equal.",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "slider_r": {
+   "name": "Right slider",
+   "description": "Same mechanism as the left side.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "swivel_l": {
+   "name": "Left swivel post",
+   "description": "The cup turns up to 90 degrees on this post, so the headset can lie flat.",
+   "principle": "It turns one way only: the outer plate swings to the front.",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "swivel_r": {
+   "name": "Right swivel post",
+   "description": "Mirror of the left post.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "cup_l": {
+   "name": "Left earcup shell",
+   "description": "Closed back shell. It carries mute, power, the status light, the charging port and the boom socket.",
+   "principle": "The closed back reduces sound leaking in and out.",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "cup_r": {
+   "name": "Right earcup shell",
+   "description": "Closed back shell with the multifunction button, volume wheel and wireless switch.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "cushion_l": {
+   "name": "Left ear cushion",
+   "description": "Soft ring around the ear with a thin fabric over the driver.",
+   "principle": "A good seal keeps the low sounds in and outside noise out.",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "cushion_r": {
+   "name": "Right ear cushion",
+   "description": "Mirror of the left cushion.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "baffle_l": {
+   "name": "Left baffle",
+   "description": "Plate with a honeycomb grille that holds the driver at an angle. Rebuilt from one reviewer photograph.",
+   "principle": "The maker says the drivers are angled but gives no value. This model uses 10 degrees as an assumption.",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "baffle_r": {
+   "name": "Right baffle",
+   "description": "Mirror of the left baffle.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "driver_l": {
+   "name": "Left 50 mm driver",
+   "description": "Small loudspeaker for the left channel. The 50 mm size is published; the shape behind the grille is generic.",
+   "principle": "The signal current in the coil moves a diaphragm, which pushes the air.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "driver_r": {
+   "name": "Right 50 mm driver",
+   "description": "Small loudspeaker for the right channel.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "plate_l": {
+   "name": "Left magnetic plate",
+   "description": "Outer cover with a see-through HX mark. It is held by magnets and lifts straight off.",
+   "principle": "Sound keeps working without the plate, because the driver sits in another layer.",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "plate_r": {
+   "name": "Right magnetic plate",
+   "description": "Same cover for the right side.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "rgb_panel_l": {
+   "name": "Left light panel",
+   "description": "Illuminated panel behind the plate. The purple gradient follows an official picture and is one example profile.",
+   "principle": "The lights use battery power, so switching them off extends the playing time a lot.",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "rgb_panel_r": {
+   "name": "Right light panel",
+   "description": "Same panel for the right side.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "boom_mic": {
+   "name": "Detachable boom microphone",
+   "description": "10 mm condenser capsule on a flexible stem. It mainly picks up sound from the direction it faces.",
+   "principle": "Take the boom off and compare the pickup. Then mute the microphone and check whether sound still plays in both ears.",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "boom_led": {
+   "name": "Boom status light",
+   "description": "HyperX lists a status LED on the boom. Its place and colours in this model are examples.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "boom_socket": {
+   "name": "Boom socket",
+   "description": "Recessed socket in the left cup. The oval shape stops the boom from turning.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "internal_mic": {
+   "name": "Built-in microphone",
+   "description": "Small microphone behind a pinhole beside the boom socket. It hears from all directions.",
+   "principle": "You can talk without the boom, but it picks up more of the room.",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "mic_control": {
+   "name": "Mute button",
+   "description": "Press to mute. A reviewer reports that holding it switches microphone monitoring.",
+   "principle": "Mute stops only the outgoing voice. What you hear keeps playing.",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "power_button": {
+   "name": "Power button",
+   "description": "Turns the headset on and off.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "status_led": {
+   "name": "Headset status light",
+   "description": "Small light between the mute and power buttons. It is separate from the RGB panels.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "multifunction_button": {
+   "name": "Multifunction button",
+   "description": "Media button on the right cup.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "volume_control": {
+   "name": "Volume wheel",
+   "description": "Ribbed wheel on the rear edge of the right cup.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "mode_switch": {
+   "name": "Wireless mode switch",
+   "description": "Slides between 2.4 GHz and Bluetooth. Only one is used at a time.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "usb_charge": {
+   "name": "USB-C charging port",
+   "description": "For charging. The sound still travels by radio.",
+   "principle": "A USB-C port does not mean wired listening. This page does not show wired playback.",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "wireless_dongle": {
+   "name": "2.4 GHz USB-C receiver",
+   "description": "Plugs into the computer and talks to the headset by radio.",
+   "principle": "The receiver and the charging cable are different things, even though both use USB-C.",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "usb_adapter": {
+   "name": "USB-C to USB-A adapter",
+   "description": "Lets the receiver fit a USB-A port.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "charge_cable": {
+   "name": "USB-C charging cable",
+   "description": "Charging lead from the box. Its length is not published, so the loop here is an example.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "edu_electronics": {
+   "name": "Electronics overview",
+   "description": "Teaching board that groups the work done inside the headset. No picture of the real circuit was found, so it stands apart from the headset.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "edu_radio": {
+   "name": "Wireless radio",
+   "description": "Receives playback and sends the voice back.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "edu_codec": {
+   "name": "Decode and digital-to-analog",
+   "description": "Turns the received data into two sound signals, left and right.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "edu_amp_l": {
+   "name": "Left amplifier channel",
+   "description": "Gives the left signal enough power to move the driver.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "edu_amp_r": {
+   "name": "Right amplifier channel",
+   "description": "Gives the right signal enough power to move the driver.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "edu_capture": {
+   "name": "Microphone capture",
+   "description": "Turns the microphone signal into data. Mute acts on this path.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "edu_charge_ctrl": {
+   "name": "Charge control",
+   "description": "Manages power from the charging port into the battery.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "edu_distribution": {
+   "name": "Power distribution",
+   "description": "Shares battery power between radio, sound and lights.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "edu_lighting": {
+   "name": "Light control",
+   "description": "Controls the two RGB panels.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "edu_battery": {
+   "name": "Battery (concept)",
+   "description": "Stores energy for use without a cable. Its real size, shape and side are not known.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "edu_dongle_board": {
+   "name": "Receiver electronics",
+   "description": "Separate radio inside the receiver. The layout is assumed.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "edu_pickup_boom": {
+   "name": "Boom pickup direction",
+   "description": "HyperX states one direction. The shape is a simple drawing, not a measured pattern.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "edu_pickup_builtin": {
+   "name": "Built-in pickup direction",
+   "description": "Omnidirectional: about the same from every side in an ideal drawing.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "edu_driver_axis_l": {
+   "name": "Left driver axis",
+   "description": "Direction of the sound from the angled driver. The angle is assumed.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "edu_driver_axis_r": {
+   "name": "Right driver axis",
+   "description": "Direction of the sound from the angled driver. The angle is assumed.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "edu_diaphragm": {
+   "name": "Diaphragm",
+   "description": "Thin sheet that pushes and pulls the air.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "edu_coil": {
+   "name": "Voice coil",
+   "description": "Coil fixed to the diaphragm. Current from the amplifier makes it move in the magnetic gap.",
+   "principle": "When the current reverses, the force reverses, so the diaphragm follows the signal.",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "edu_magnet": {
+   "name": "Fixed magnet",
+   "description": "Stays still and supplies the magnetic field.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "edu_pole_piece": {
+   "name": "Iron pole pieces",
+   "description": "Guide the field to the narrow ring gap around the coil.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "edu_surround": {
+   "name": "Flexible surround",
+   "description": "Lets the diaphragm move while its outer edge stays fixed.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "edu_support": {
+   "name": "Driver frame",
+   "description": "Holds the outer edge and the magnet system.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "edu_leads": {
+   "name": "Signal wires",
+   "description": "Bring the amplified signal to the coil.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "context_computer": {
+   "name": "Computer",
+   "description": "Generic laptop with one USB-C and one USB-A port. Not part of the headset.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "context_phone": {
+   "name": "Phone",
+   "description": "Generic phone for the Bluetooth example.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  },
+  "context_voice": {
+   "name": "Virtual voice",
+   "description": "Marks where the mouth would be. No sound is recorded.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of internal parts may differ from the real headset."
+  }
+ }
+}

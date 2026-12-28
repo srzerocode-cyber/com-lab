@@ -1,0 +1,1168 @@
+{
+ "locale": "en",
+ "ui": {
+  "app": "Interactive Hardware Explorer",
+  "back": "Back to lesson",
+  "autorotate": "Auto Rotate",
+  "resetcam": "Reset Camera",
+  "fullscreen": "Fullscreen",
+  "components": "Components",
+  "details": "Details",
+  "search": "Search components",
+  "noresult": "No matching component",
+  "assemble": "Assemble",
+  "explode": "Explode",
+  "distance": "Separation",
+  "play": "Play",
+  "pause": "Pause",
+  "replay": "Replay",
+  "speed": "Speed",
+  "floating": "Floating",
+  "off": "Off",
+  "subtle": "Subtle",
+  "normal": "Normal",
+  "cinematic": "Cinematic",
+  "xray": "X-Ray",
+  "cutaway": "Cutaway",
+  "isolate": "Isolate",
+  "hide": "Hide",
+  "showall": "Show all",
+  "reset": "Reset all",
+  "tab_view": "View",
+  "tab_signal": "Signals",
+  "camera": "Camera",
+  "light": "Lighting",
+  "quality": "Quality",
+  "high": "High",
+  "balanced": "Balanced",
+  "low": "Low",
+  "mode": "View mode",
+  "cutpos": "Cut position",
+  "soon": "Not available yet",
+  "soon_note": "These simulations come in a later stage. The connection points are already in the model.",
+  "category_l": "Group",
+  "function_l": "Function",
+  "principle_l": "How it works",
+  "material_l": "Material",
+  "UNKNOWN": "Unknown",
+  "pick": "Choose a component from the list or tap the model.",
+  "tryit": "Check yourself",
+  "loading": "Loading the model",
+  "error": "The model could not be loaded",
+  "retry": "Try again",
+  "intro_play": "Product reveal",
+  "skip": "Skip",
+  "items": "items",
+  "selected": "Selected",
+  "close": "Close",
+  "restored": "Returned to the assembled position",
+  "lesson_unlinked": "This is a preview and is not linked to a lesson yet.",
+  "select_first": "Select a component first",
+  "focus": "Zoom to component",
+  "mm": "mm",
+  "m_product": "Product",
+  "m_inspect": "Assembled inspection",
+  "m_cine": "Exploded",
+  "m_float": "Floating exploded",
+  "m_xray": "X-ray",
+  "m_cut": "Cutaway",
+  "m_iso": "Isolation",
+  "m_macro": "Macro",
+  "m_sig": "Signal flow (not available yet)",
+  "cam_free": "Free view",
+  "cam_hero": "Hero",
+  "cam_three_quarter": "Three-quarter",
+  "cam_front": "Lower edge",
+  "cam_rear": "Upper edge",
+  "cam_left": "Rear I/O side",
+  "cam_right": "Right",
+  "cam_top": "Top",
+  "cam_bottom": "Bottom",
+  "cam_exploded": "Exploded",
+  "l_clean_engineering": "Clean",
+  "l_premium_dark": "Dark studio",
+  "l_macro_electronics": "Macro electronics",
+  "l_neutral_inspection": "Neutral inspection",
+  "category": "Micro-ATX Motherboard (AM4 / DDR4)",
+  "tab_build": "Build",
+  "tab_key": "Keying",
+  "tab_layers": "Board layers",
+  "bare": "Bare board",
+  "populated": "With example parts",
+  "names": "Connector names",
+  "begin": "Try one lesson at a time",
+  "pick_lesson": "Choose a lesson on the left to begin.",
+  "l_cpu": "AM4 processor",
+  "l_ram": "DDR4 memory",
+  "l_storage": "Storage",
+  "l_card": "Graphics card",
+  "l_wiring": "Wiring",
+  "l_display": "Display",
+  "l_review": "Review",
+  "start_cpu": "Pick a part, turn it the right way, then choose a place on the board.",
+  "start_ram": "Compare the notch on the module with the slot first.",
+  "start_storage": "An M.2 drive goes in the slot. A SATA drive needs separate data and power leads.",
+  "start_card": "This board has two PCIe slot sizes. Compare them with the card.",
+  "start_wiring": "Several plugs look alike. Check the shape and the printed name.",
+  "start_display": "Choose a processor type, then connect the display.",
+  "start_review": "Find what is missing.",
+  "pick_part": "Pick up",
+  "seat_at": "Seat at",
+  "rotate": "Rotate",
+  "release": "Put down",
+  "remove": "Remove {p}",
+  "lever_open": "Raise lever",
+  "lever_close": "Lower lever",
+  "latch_open": "Open latches",
+  "latch_close": "Close latches",
+  "screw_out": "Take M.2 screw out",
+  "screw_in": "Put screw back",
+  "screw_fast": "Press down and fasten",
+  "check": "Check",
+  "undo": "Undo",
+  "restart": "Restart",
+  "case": "Case",
+  "profile": "Processor",
+  "prof_graphics": "With graphics",
+  "prof_no_graphics": "Without graphics",
+  "prof_unknown": "Model not known",
+  "case_missing_power": "Power and fan",
+  "case_loose_parts": "Loose parts",
+  "case_wrong_display": "No picture",
+  "steps": "Steps",
+  "done": "done",
+  "missing": "Still missing",
+  "nothing_missing": "Nothing is missing",
+  "do_fix": "Fix",
+  "b_no_turn": "This part has only one direction",
+  "st_lever": "Raise the socket lever",
+  "st_cpu": "Place the processor with matching corners",
+  "st_close": "Lower the lever",
+  "st_cooler": "Fit the cooler",
+  "st_cpufan": "Plug the fan into CPU_FAN1",
+  "st_latches": "Open the slot latches",
+  "st_ram1": "Fit the first module",
+  "st_ram2": "Fit the second module",
+  "st_unscrew": "Take out the M.2 screw",
+  "st_ssd": "Insert the M.2 drive at an angle",
+  "st_fasten": "Press down and fasten",
+  "st_data": "Connect the data lead to the board",
+  "st_drive": "Connect the data lead to the drive",
+  "st_power": "Power the drive from the power supply",
+  "st_gpu": "Fit the card in the long slot",
+  "st_atx": "Connect the 24-pin power",
+  "st_cpu4": "Connect the 4-pin CPU power",
+  "st_sysfan": "Connect the case fan",
+  "st_usb3": "Connect the front USB",
+  "st_audio": "Connect the front audio",
+  "st_jfp1": "Connect the power button",
+  "st_profile": "Check whether the processor has graphics",
+  "st_hdmi": "Plug the display into a working output",
+  "r_held": "{p} picked up",
+  "r_held_w": "Turn it the right way, then choose a place on the board.",
+  "r_released": "{p} put down",
+  "r_released_w": "Parts already fitted stay in place.",
+  "r_rotated": "{p} turned",
+  "r_rotated_w": "Compare the mark or notch with the board again.",
+  "r_seated": "{p} fitted",
+  "r_seated_w": "It fits. Go on to the next step.",
+  "r_seated_cpu": "The processor is in the socket",
+  "r_seated_cpu_w": "Lower the lever to grip the pins.",
+  "r_seated_ram": "{p} fitted",
+  "r_seated_ram_w": "Both latches have closed.",
+  "r_seated_m2": "The drive is in but still raised",
+  "r_seated_m2_w": "Press the free end down and fasten it at the 2280 standoff.",
+  "r_seated_card": "The card is in the slot",
+  "r_seated_card_w": "The latch at the end of the slot holds the card.",
+  "r_removed": "{p} removed",
+  "r_removed_w": "Everything else stays in place.",
+  "r_lever_up": "The lever is up",
+  "r_lever_up_w": "The processor can now be placed or removed.",
+  "r_lever_down": "The lever is down",
+  "r_lever_down_w": "There is no processor in the socket yet.",
+  "r_cpu_locked": "The processor is locked",
+  "r_cpu_locked_w": "The cooler can go on now.",
+  "r_latch_open": "Latch open",
+  "r_latch_open_w": "Open both ends before fitting or removing a module.",
+  "r_latch_closed": "Latch closed",
+  "r_latch_closed_w": "The latch is in the locked position.",
+  "r_screw_out": "The screw is out",
+  "r_screw_out_w": "Now insert the drive at an angle.",
+  "r_screw_back": "The screw is back",
+  "r_screw_back_w": "Take it out before fitting a drive.",
+  "r_ssd_fastened": "The drive is fastened",
+  "r_ssd_fastened_w": "The drive lies flat and cannot move.",
+  "r_profile_graphics": "Processor with graphics",
+  "r_profile_graphics_w": "The board video outputs can be used.",
+  "r_profile_no_graphics": "Processor without graphics",
+  "r_profile_no_graphics_w": "The display must connect to the graphics card.",
+  "r_profile_unknown": "Processor model not known",
+  "r_profile_unknown_w": "It cannot be decided yet. Check the model name on the box or receipt.",
+  "r_undone": "Undone",
+  "r_undone_w": "One step back.",
+  "r_nothing_undo": "Nothing to undo",
+  "r_nothing_undo_w": "This is the start of the lesson.",
+  "r_restarted": "Lesson restarted",
+  "r_restarted_w": "Every part is back at the start.",
+  "r_missed": "Not over a place yet",
+  "r_missed_w": "Drop it on a green outline or press the name of a place.",
+  "r_pick_first": "Pick up a part first",
+  "r_pick_first_w": "Choose a part from the list or tap it.",
+  "r_already": "Already fitted",
+  "r_already_w": "Remove it first if you want to move it.",
+  "r_occupied": "This place is taken",
+  "r_occupied_w": "Remove the other part first or choose another place.",
+  "r_not_installed": "Not fitted",
+  "r_not_installed_w": "There is nothing to remove.",
+  "r_cpu_corner": "The corner does not match",
+  "r_cpu_corner_w": "Turn the gold corner to the triangle at the upper left of the socket.",
+  "r_lever_closed": "The lever is still down",
+  "r_lever_closed_w": "Raise it first, or the pins may bend.",
+  "r_lever_open": "The lever is still up",
+  "r_lever_open_w": "Lower it to lock the processor before fitting the cooler.",
+  "r_cooler_block": "The cooler is in the way",
+  "r_cooler_block_w": "Remove the cooler first.",
+  "r_wrong_cpu": "An AM5 processor does not fit AM4",
+  "r_wrong_cpu_w": "It has flat contacts and no pins. Choose the AM4 processor.",
+  "r_no_cpu": "No processor yet",
+  "r_no_cpu_w": "Fit and lock the processor before the cooler.",
+  "r_no_cooler": "No cooler yet",
+  "r_no_cooler_w": "Fit the cooler first, then plug in its fan.",
+  "r_fan_first": "The fan is still connected",
+  "r_fan_first_w": "Unplug CPU_FAN1 before lifting the cooler.",
+  "r_cpu_fan_header": "This lead belongs at CPU_FAN1",
+  "r_cpu_fan_header_w": "The headers look alike, but the CPU fan uses its own header.",
+  "r_sys_fan_header": "This lead belongs at SYS_FAN1",
+  "r_sys_fan_header_w": "CPU_FAN1 is kept for the processor fan.",
+  "r_ram_notch": "The notch does not line up",
+  "r_ram_notch_w": "Turn the module round and compare the notch again.",
+  "r_latches_closed": "The slot latches are closed",
+  "r_latches_closed_w": "Open both latches first.",
+  "r_wrong_ddr": "DDR5 does not fit a DDR4 slot",
+  "r_wrong_ddr_w": "The notch is in another place. Do not force it. Choose DDR4.",
+  "r_screw_in": "The M.2 screw is still in",
+  "r_screw_in_w": "Take the screw out before fitting or removing the drive.",
+  "r_m2_only": "This drive uses slot M2_1",
+  "r_m2_only_w": "Look for the short flat slot below the processor socket.",
+  "r_power_from_psu": "A power plug does not go to the board SATA connector",
+  "r_power_from_psu_w": "The board connector carries data. Power goes straight to the drive.",
+  "r_drive_side": "Wrong socket on the drive",
+  "r_drive_side_w": "The wide socket takes power, the narrow one takes data.",
+  "r_other_end": "Use the other end of the lead",
+  "r_other_end_w": "One end goes to the board, the other to the drive.",
+  "r_short_slot": "PCI_E1 is too short",
+  "r_short_slot_w": "An x16 card needs the long slot, PCI_E2.",
+  "r_wrong_power": "The pin count does not match",
+  "r_wrong_power_w": "24 pins go to ATX_PWR1 and 4 pins go to CPU_PWR1.",
+  "r_pcie_power": "This plug is for a graphics card",
+  "r_pcie_power_w": "Never use it at CPU_PWR1. Look for the 4-pin plug marked CPU.",
+  "r_wrong_header": "This header is for another lead",
+  "r_wrong_header_w": "Compare the printed name with the name of the lead.",
+  "r_wrong_port": "This is not an HDMI port",
+  "r_wrong_port_w": "Choose HDMI on the board or on the graphics card.",
+  "r_no_card": "No graphics card yet",
+  "r_no_card_w": "Fit the card first to get this output.",
+  "r_hdmi_first": "The display lead is still in the card",
+  "r_hdmi_first_w": "Unplug the display before removing the card.",
+  "r_no_match": "This part does not fit here",
+  "r_no_match_w": "Check the shape of the connector and the printed name.",
+  "t_socket_am4": "AM4 socket",
+  "t_retention": "Cooler brackets",
+  "t_dimma1": "DIMMA1",
+  "t_dimmb1": "DIMMB1",
+  "t_m2_1": "M2_1",
+  "t_pci_e1": "PCI_E1 (x1)",
+  "t_pci_e2": "PCI_E2 (x16)",
+  "t_sata1": "SATA1",
+  "t_sata2": "SATA2",
+  "t_sata3": "SATA3",
+  "t_sata4": "SATA4",
+  "t_atx_pwr1": "ATX_PWR1",
+  "t_cpu_pwr1": "CPU_PWR1",
+  "t_cpu_fan1": "CPU_FAN1",
+  "t_sys_fan1": "SYS_FAN1",
+  "t_jusb3": "JUSB3",
+  "t_jaud1": "JAUD1",
+  "t_jfp1": "JFP1",
+  "t_rear_hdmi": "HDMI on the board",
+  "t_rear_dvi": "DVI-D on the board",
+  "t_drive_data": "Drive data socket",
+  "t_drive_power": "Drive power socket",
+  "t_gpu_out": "HDMI on the card",
+  "done_cpu": "The processor is ready",
+  "done_cpu_w": "It is locked, cooled, and the fan is on the right header.",
+  "done_ram": "Both memory channels are filled",
+  "done_ram_w": "One module in each of DIMMA1 and DIMMB1 gives dual channel.",
+  "done_storage": "Both kinds of drive are connected",
+  "done_storage_w": "M.2 uses one slot. SATA uses separate data and power leads.",
+  "done_card": "The graphics card is fitted",
+  "done_card_w": "A long slot does not always run 16 lanes. That depends on the processor.",
+  "done_wiring": "All leads are connected",
+  "done_wiring_w": "The PCIe graphics plug is not used on this board.",
+  "done_display": "The display route works",
+  "done_display_w": "The display is on an output that has graphics.",
+  "ready": "No missing items found",
+  "ready_w": "It passes this lesson's checklist. A real computer still has to be tested.",
+  "not_ready": "Not ready to switch on",
+  "not_ready_w": "Press Show to find each place, then fix one at a time.",
+  "d_not_connected": "The display is not connected",
+  "d_not_connected_w": "Pick up the HDMI plug and choose an output.",
+  "d_board_ok": "The board output can show a picture",
+  "d_board_ok_w": "This processor type has built-in graphics.",
+  "d_board_no_graphics": "No picture from this output",
+  "d_board_no_graphics_w": "The processor has no graphics. Move the lead to the graphics card.",
+  "d_profile_unknown": "It cannot be decided yet",
+  "d_profile_unknown_w": "First find out whether the processor has graphics.",
+  "d_card_ok": "The card output can show a picture",
+  "d_card_ok_w": "This works with or without processor graphics.",
+  "d_no_cpu": "No processor",
+  "d_no_cpu_w": "Fit a processor first.",
+  "need_no_cpu": "Fit the processor",
+  "need_lever_open": "Lower the socket lever",
+  "need_no_cooler": "Fit the cooler",
+  "need_no_cpufan": "Plug the fan into CPU_FAN1",
+  "need_no_ram": "Fit at least one memory module",
+  "need_latch_dimma1": "Close the DIMMA1 latch",
+  "need_latch_dimmb1": "Close the DIMMB1 latch",
+  "need_ssd_loose": "Fasten the M.2 drive",
+  "need_sata_no_power": "Power the SATA drive",
+  "need_sata_no_data": "Connect the SATA data lead",
+  "need_no_storage": "No drive yet",
+  "need_no_atx": "Connect the 24-pin power",
+  "need_no_cpu4": "Connect the 4-pin CPU power",
+  "need_no_display": "Connect the display",
+  "need_board_no_graphics": "Move the display to the graphics card",
+  "need_profile_unknown": "Check whether the processor has graphics",
+  "need_single_channel": "One module only, not dual channel",
+  "need_no_sysfan": "Case fan not connected",
+  "need_no_jfp1": "Connect the power button at JFP1",
+  "n_cpu": "The processor and cooler are generic shapes, not real models.",
+  "n_ram": "The DDR5 notch is placed to make the difference easy to see.",
+  "n_storage": "The red lead carries data. The black lead from the power supply carries power.",
+  "n_card": "This example card is powered by the slot. Larger cards need an extra plug.",
+  "n_wiring": "Always check the JFP1 pin positions in the manual.",
+  "n_display": "This lesson covers the display route only. It does not simulate start-up.",
+  "n_review": "The list checks the assembly. It does not promise that the computer starts.",
+  "k_am4": "AM4 corner",
+  "k_dimm": "Memory notch",
+  "k_m2": "M.2 key",
+  "k_pcie": "PCI_E1 and PCI_E2",
+  "k_power": "24-pin and 4-pin",
+  "key_begin": "Choose a pair to compare",
+  "key_begin_w": "Notches and marks prevent wrong fitting.",
+  "key_am4": "Look at the marked corner",
+  "key_am4_w": "The gold corner must meet the triangle on the socket, or the pins will not enter.",
+  "key_dimm": "The notch is off centre",
+  "key_dimm_w": "So it fits one way only. DDR4 and DDR5 use different positions.",
+  "key_m2": "Key M notch",
+  "key_m2_w": "The drive enters from the side. The length 2242, 2260 or 2280 decides which standoff is used.",
+  "key_pcie": "The slots differ in length",
+  "key_pcie_w": "PCI_E1 is short, for x1 cards. PCI_E2 is long enough for x16. Length does not tell you how many lanes are active.",
+  "key_power": "Two power connectors",
+  "key_power_w": "24 pins feed the board, 4 pins feed the processor circuit. Both are needed.",
+  "open_layers": "Open the layer sample",
+  "spread": "Spread",
+  "lay_t": "A board is built in layers",
+  "lay_begin": "Copper alternates with insulation, linked by plated holes.",
+  "lay_w": "This is a generic four-layer sample. The real A520M-A PRO layer count is not known.",
+  "close_macro": "Back to the board",
+  "macro_note": "Enlarged sample laminate. It is not the real artwork of this board.",
+  "inset": "Layer sample (enlarged)",
+  "try_l": "Try this",
+  "try_open": "Open lesson: {l}",
+  "m_clear": "Transparent covers",
+  "m_build": "Build exercise",
+  "m_key": "Connector keying",
+  "cam_pcb_macro": "PCB close-up",
+  "cam_socket_macro": "Socket and lever",
+  "cam_power_macro": "Power and fan headers",
+  "cam_dimm_macro": "Memory slots and latches",
+  "cam_pcie_macro": "PCI_E1 and PCI_E2",
+  "cam_storage_macro": "M.2 and SATA",
+  "cam_rear_macro": "Rear ports",
+  "cam_fp_macro": "JFP1 header",
+  "cam_heatsink_macro": "A520 chipset",
+  "cam_vrm_macro": "Processor supply",
+  "f_power": "Power Distribution / CPU and RAM",
+  "f_paths": "PCIe, M.2 and SATA Paths",
+  "f_rear": "Rear I/O and Chipset Flow",
+  "f_seq": "Startup Sequence",
+  "intro_t": "One board that links every part",
+  "intro": "The processor, memory, graphics card and drives connect to the motherboard. All power comes from the power supply. Open the Build tab to fit them one by one.",
+  "q1": "HDMI is plugged into the motherboard but there is no picture. Which processor feature should you check first?",
+  "q1a": "Whether it has built-in graphics",
+  "q1b": "How many cores it has",
+  "q1ok": "Correct. The board outputs use the processor's graphics.",
+  "q1no": "Not quite. Core count does not affect the outputs. Try the display lesson.",
+  "q2": "What does the SATA lead to the board do, and where does the drive get power?",
+  "q2a": "It carries data and power from the board",
+  "q2b": "It carries data; power comes from the power supply",
+  "q2ok": "Correct. That is why a SATA drive needs two leads.",
+  "q2no": "Not quite. The board connector does not power the drive. Try the storage lesson.",
+  "viewport": "3D motherboard model. Drag to rotate, scroll to zoom.",
+  "notice": "Teaching model. The position and size of parts may differ from the real motherboard.",
+  "trademark": "Educational model, not made or endorsed by MSI. Before a real build, unplug the computer and read the board manual.",
+  "look": "Show",
+  "VERIFIED": "Verified",
+  "RECONSTRUCTED": "Reconstructed",
+  "EDUCATIONAL_APPROXIMATION": "Educational approximation"
+ },
+ "groups": {
+  "cpu": "AM4 Socket and Cooler",
+  "mem": "DDR4 Memory",
+  "pcie": "PCIe Expansion",
+  "sto": "M.2 and SATA Storage",
+  "vrm": "A520 Chipset and VRM",
+  "pwr": "Power, Fans and Front Panel",
+  "io": "Rear I/O, LAN and Audio",
+  "pcb": "PCB and Mounting",
+  "edu": "Board Layer Sample",
+  "context": "Lesson Parts"
+ },
+ "components": {
+  "board_root": {
+   "name": "Complete motherboard",
+   "description": "MSI A520M-A PRO, a Micro-ATX board for AM4 processors with two DDR4 slots.",
+   "principle": "The board links every part. Power and data travel through copper inside the laminate.",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "pcb_main": {
+   "name": "Printed circuit board",
+   "description": "Laminate 200 x 236 mm. Printed names follow the photograph; the thickness of 1.6 mm is a common value, not a measurement.",
+   "principle": "Visible artwork follows the photograph. The real layer count and inner traces are not known.",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "smd_passives": {
+   "name": "Small resistors and capacitors",
+   "description": "Small surface parts placed at positions read from the photograph.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "board_capacitors": {
+   "name": "Board capacitors",
+   "description": "Capacitors away from the processor supply.",
+   "principle": "Capacitors steady the supply when demand changes quickly.",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "board_inductors": {
+   "name": "Board inductors",
+   "description": "Inductors that serve circuits other than the processor.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "board_mosfets": {
+   "name": "Other power transistors",
+   "description": "Small power transistors spread over the board.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "board_ics": {
+   "name": "Other chips",
+   "description": "Chips whose markings cannot be read in the photograph.",
+   "principle": "What these chips do is not known, so it is not stated.",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "battery_cmos": {
+   "name": "CMOS battery",
+   "description": "Coin cell that keeps the clock and settings while the computer is off.",
+   "principle": "It does not power the processor. The processor is fed by the power supply through the voltage circuit.",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "battery_holder": {
+   "name": "Battery holder",
+   "description": "Holds the coin cell and carries its contacts.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "jbat1": {
+   "name": "Clear settings header JBAT1",
+   "description": "Two pins used to clear the stored settings. Unplug the computer first.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "jtpm1": {
+   "name": "Security module header JTPM1",
+   "description": "Header for an optional security module. One pin is missing as a key.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "jcom1": {
+   "name": "Serial port header JCOM1",
+   "description": "Header for an optional serial port.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "jci1": {
+   "name": "Case intrusion header JCI1",
+   "description": "Header for a switch that notices when the case is opened.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "jdp1": {
+   "name": "Header JDP1",
+   "description": "Visible in the photograph but not described in the manual.",
+   "principle": "Its purpose is not known, so nothing should be connected to it.",
+   "notice": "Visible in the photograph, but no document explains it."
+  },
+  "com_transceiver": {
+   "name": "Serial port chip",
+   "description": "Chip beside JCOM1. Its role is inferred from the position.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "super_io": {
+   "name": "Hardware monitor NCT6687-R",
+   "description": "Chip named in the manual. It looks after monitoring and slow ports.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "firmware_flash": {
+   "name": "Firmware chip",
+   "description": "Stores the start-up program. The manual gives 256 Mb; the exact chip on the board is an assumption.",
+   "principle": "The firmware must support the processor, so an older board may need an update for a newer one.",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "ez_debug_led": {
+   "name": "EZ Debug LEDs",
+   "description": "Four lights named CPU, DRAM, VGA and BOOT. They show which check has a problem.",
+   "principle": "The lights stay off here because no real operation is simulated.",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "socket_am4": {
+   "name": "AM4 socket",
+   "description": "Socket with holes for the pins under an AM4 processor.",
+   "principle": "The pins are on the processor, not in the socket, so it drops straight in without force.",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "socket_slider": {
+   "name": "Socket cover plate",
+   "description": "Top plate that slides when the lever moves and grips the pins. The travel shown is a visual cue.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "socket_lever": {
+   "name": "Socket lever",
+   "description": "Up releases the pins, down grips them.",
+   "principle": "Always raise the lever before placing or removing a processor.",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "retention_top": {
+   "name": "Upper cooler bracket",
+   "description": "Bracket the cooler clip hooks onto.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "retention_bottom": {
+   "name": "Lower cooler bracket",
+   "description": "Second bracket for the cooler clip.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "retention_screws_top": {
+   "name": "Upper bracket screws",
+   "description": "Two screws that pass through the board into the backplate.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "retention_screws_bottom": {
+   "name": "Lower bracket screws",
+   "description": "Two screws for the lower bracket.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "socket_backplate": {
+   "name": "Socket backplate",
+   "description": "Plate under the board that spreads the cooler load. No photograph of the underside was found, so the shape is generic.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "dimma1": {
+   "name": "Memory slot DIMMA1",
+   "description": "DDR4 slot for channel A.",
+   "principle": "Memory connects directly to the processor. One module on each channel gives dual channel.",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "dimma1_latch_top": {
+   "name": "DIMMA1 upper latch",
+   "description": "Locks the end of the module.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "dimma1_latch_bottom": {
+   "name": "DIMMA1 lower latch",
+   "description": "Locks the other end of the module.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "dimmb1": {
+   "name": "Memory slot DIMMB1",
+   "description": "DDR4 slot for channel B. Both slots together take up to 64 GB.",
+   "principle": "Filling both DIMMA1 and DIMMB1 enables dual channel.",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "dimmb1_latch_top": {
+   "name": "DIMMB1 upper latch",
+   "description": "Locks the end of the module.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "dimmb1_latch_bottom": {
+   "name": "DIMMB1 lower latch",
+   "description": "Locks the other end of the module.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "pci_e1": {
+   "name": "PCIe 3.0 x1 slot",
+   "description": "Short slot PCI_E1 for small cards, connected through the A520 chipset.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "pci_e2": {
+   "name": "PCIe 3.0 x16 slot",
+   "description": "The long lower slot connects to the processor and takes a graphics card. The number of lanes in use depends on the processor.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "pci_e2_latch": {
+   "name": "PCI_E2 retention latch",
+   "description": "Hooks the card. Open it before pulling a card out.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "m2_1": {
+   "name": "M.2 slot M2_1",
+   "description": "Key M slot for 2242, 2260 and 2280 drives. It connects to the processor.",
+   "principle": "An M.2 drive takes power and data from one slot. PCIe or SATA support depends on the processor.",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "m2_standoff_42": {
+   "name": "2242 standoff",
+   "description": "Support for a 42 mm drive.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "m2_standoff_60": {
+   "name": "2260 standoff",
+   "description": "Support for a 60 mm drive.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "m2_standoff_80": {
+   "name": "2280 standoff",
+   "description": "Support for an 80 mm drive.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "m2_screw": {
+   "name": "M.2 screw",
+   "description": "Holds the free end of the drive on the standoff.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "sata1": {
+   "name": "SATA connector SATA1",
+   "description": "6 Gb/s data connector, handled by the A520 chipset.",
+   "principle": "It carries data only. The drive is powered by the power supply.",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "sata2": {
+   "name": "SATA connector SATA2",
+   "description": "6 Gb/s data connector, handled by the A520 chipset.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "sata3": {
+   "name": "SATA connector SATA3",
+   "description": "6 Gb/s data connector on the right edge.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "sata4": {
+   "name": "SATA connector SATA4",
+   "description": "6 Gb/s data connector on the right edge.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "chipset_a520": {
+   "name": "A520 chipset",
+   "description": "Chip under the heatsink that handles SATA, the PCI_E1 slot and some USB ports. Its outline is generic.",
+   "principle": "The chipset links devices that do not connect straight to the processor.",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "heatsink_a520": {
+   "name": "Chipset heatsink",
+   "description": "Finned block that carries heat away from the A520.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "heatsink_pins": {
+   "name": "Heatsink pins",
+   "description": "Two spring pins that press the heatsink onto the chip.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "vrm_inductors": {
+   "name": "Processor supply inductors",
+   "description": "Grey blocks beside the socket.",
+   "principle": "This circuit converts power from CPU_PWR1 for the processor. The number of phases is not stated because it is not confirmed.",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "vrm_mosfets": {
+   "name": "Processor supply transistors",
+   "description": "Switch the supply on and off very quickly.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "vrm_capacitors": {
+   "name": "Processor supply capacitors",
+   "description": "Smooth the voltage before it reaches the processor.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "vrm_controller": {
+   "name": "Supply controller",
+   "description": "Chip near the supply circuit. Its role is inferred and its marking cannot be read.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "atx_pwr1": {
+   "name": "24-pin power ATX_PWR1",
+   "description": "Main power from the power supply to the board.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "cpu_pwr1": {
+   "name": "4-pin power CPU_PWR1",
+   "description": "Feeds the processor supply circuit.",
+   "principle": "Never use a PCIe graphics plug here. Its shape and wiring are different.",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "cpu_fan1": {
+   "name": "CPU fan header CPU_FAN1",
+   "description": "Four-pin header for the cooler fan.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "sys_fan1": {
+   "name": "Case fan header SYS_FAN1",
+   "description": "Four-pin header for one case fan.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "jfp1": {
+   "name": "Front panel header JFP1",
+   "description": "Power switch, reset switch and case lights. Pin 10 is missing.",
+   "principle": "This is for control, not main power. Always check the pin positions in the manual.",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "jfp2": {
+   "name": "Buzzer header JFP2",
+   "description": "Header for a small buzzer or speaker.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "jusb1": {
+   "name": "USB 2.0 header JUSB1",
+   "description": "Adds USB 2.0 ports at the front of the case.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "jusb2": {
+   "name": "USB 2.0 header JUSB2",
+   "description": "Second USB 2.0 header.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "jusb3": {
+   "name": "USB 3.2 header JUSB3",
+   "description": "Adds two USB 3.2 Gen 1 ports at the front, through the A520 chipset.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "rear_hdmi": {
+   "name": "HDMI port",
+   "description": "Video output on the rear panel.",
+   "principle": "It works only when the processor has built-in graphics.",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "rear_dvi": {
+   "name": "DVI-D port",
+   "description": "Digital video output, also from the processor graphics.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "rear_ps2_shell": {
+   "name": "PS/2 shield",
+   "description": "Metal shield around the two round ports.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "rear_ps2_mouse": {
+   "name": "PS/2 mouse port",
+   "description": "Green round port for an older mouse.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "rear_ps2_keyboard": {
+   "name": "PS/2 keyboard port",
+   "description": "Purple round port for an older keyboard.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "rear_usb3_shell_a": {
+   "name": "USB shield, upper pair",
+   "description": "Shield around two USB 3.2 ports.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "rear_usb3_1": {
+   "name": "Rear USB 3.2 port 1",
+   "description": "USB 3.2 Gen 1 Type-A port from the processor.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "rear_usb3_2": {
+   "name": "Rear USB 3.2 port 2",
+   "description": "USB 3.2 Gen 1 Type-A port from the processor.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "rear_usb3_shell_b": {
+   "name": "USB shield, lower pair",
+   "description": "Shield around two more USB 3.2 ports.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "rear_usb3_3": {
+   "name": "Rear USB 3.2 port 3",
+   "description": "USB 3.2 Gen 1 Type-A port from the processor.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "rear_usb3_4": {
+   "name": "Rear USB 3.2 port 4",
+   "description": "USB 3.2 Gen 1 Type-A port from the processor.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "rear_lan_shell": {
+   "name": "Network and USB shield",
+   "description": "Shield shared by the network port and two USB 2.0 ports.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "rear_lan": {
+   "name": "Network port",
+   "description": "Gigabit network port.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "rear_usb2_1": {
+   "name": "Rear USB 2.0 port 1",
+   "description": "USB 2.0 port from the A520 chipset.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "rear_usb2_2": {
+   "name": "Rear USB 2.0 port 2",
+   "description": "USB 2.0 port from the A520 chipset.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "rear_audio_shell": {
+   "name": "Audio jack block",
+   "description": "Block that holds the three audio jacks.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "rear_audio_line_in": {
+   "name": "Line-in jack",
+   "description": "Blue jack for sound from another device.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "rear_audio_line_out": {
+   "name": "Line-out jack",
+   "description": "Green jack for speakers or headphones.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "rear_audio_mic": {
+   "name": "Microphone jack",
+   "description": "Pink jack for a microphone.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "lan_controller": {
+   "name": "Network chip RTL8111H",
+   "description": "Realtek chip behind the network port.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "lan_crystal": {
+   "name": "Crystal",
+   "description": "Small metal can that gives a steady clock.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "audio_codec": {
+   "name": "Audio chip",
+   "description": "Realtek ALC892 or ALC897. The maker lists both and the photograph does not settle which one is fitted.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "audio_capacitors": {
+   "name": "Audio capacitors",
+   "description": "Gold capacitors in the audio area.",
+   "principle": "",
+   "notice": "Rebuilt from photographs and measurements in them. It may differ slightly from the real part."
+  },
+  "jaud1": {
+   "name": "Front audio header JAUD1",
+   "description": "Connects the front headphone and microphone jacks. Pin 8 is missing.",
+   "principle": "",
+   "notice": "Name and function are confirmed by MSI documents. The shape was measured from photographs."
+  },
+  "edu_silkscreen": {
+   "name": "Printed names",
+   "description": "Ink that names connectors and parts.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "edu_mask_top": {
+   "name": "Top solder mask",
+   "description": "Covers copper and leaves only the solder points open.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "edu_copper_1": {
+   "name": "Outer copper, top",
+   "description": "Traces that link parts on the surface.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "edu_prepreg_1": {
+   "name": "Upper insulation",
+   "description": "Separates two copper layers.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "edu_copper_2": {
+   "name": "Inner copper, upper",
+   "description": "A wide sheet, often used for power or ground.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "edu_core": {
+   "name": "Core",
+   "description": "Stiff middle layer.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "edu_copper_3": {
+   "name": "Inner copper, lower",
+   "description": "Second wide sheet.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "edu_prepreg_2": {
+   "name": "Lower insulation",
+   "description": "Separates the lower copper layers.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "edu_copper_4": {
+   "name": "Outer copper, bottom",
+   "description": "Traces on the underside.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "edu_mask_bottom": {
+   "name": "Bottom solder mask",
+   "description": "Protects the lower traces.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "edu_vias": {
+   "name": "Plated holes",
+   "description": "Copper-lined holes that link layers.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_cpu": {
+   "name": "AM4 processor",
+   "description": "Generic AM4 processor. The gold corner marks the correct direction.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_cpu_am5": {
+   "name": "AM5 processor",
+   "description": "Different family with flat contacts and no pins. It does not fit this board.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_cooler": {
+   "name": "CPU cooler",
+   "description": "Generic clip-on cooler with one fan.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_plug_cpufan": {
+   "name": "CPU fan plug",
+   "description": "Four-pin plug from the cooler fan.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_ram_a": {
+   "name": "DDR4 module 1",
+   "description": "Generic DDR4 module.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_ram_b": {
+   "name": "DDR4 module 2",
+   "description": "Second generic DDR4 module.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_ram_ddr5": {
+   "name": "DDR5 module",
+   "description": "The notch sits elsewhere, so it does not fit a DDR4 slot.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_ssd": {
+   "name": "M.2 2280 drive",
+   "description": "Generic 80 mm Key M drive.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_gpu": {
+   "name": "x16 graphics card",
+   "description": "Generic low-power card with its own video output.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_plug_atx24": {
+   "name": "24-pin power plug",
+   "description": "Main board plug from the power supply.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_plug_cpu4": {
+   "name": "4-pin CPU plug",
+   "description": "Processor plug from the power supply.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_plug_pcie8": {
+   "name": "PCIe graphics plug",
+   "description": "Plug meant for a graphics card, not for the board.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_plug_sysfan": {
+   "name": "Case fan plug",
+   "description": "Four-pin plug from the case fan.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_plug_usb3": {
+   "name": "Front USB 3.2 plug",
+   "description": "20-position plug from the front panel.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_plug_audio": {
+   "name": "Front audio plug",
+   "description": "Plug from the front audio jacks.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_plug_jfp1": {
+   "name": "Front button leads",
+   "description": "Leads for the power button, reset and lights.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_plug_sata_data": {
+   "name": "SATA lead, board end",
+   "description": "Data lead for the drive.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_plug_sata_drive": {
+   "name": "SATA lead, drive end",
+   "description": "The other end of the data lead.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_plug_sata_power": {
+   "name": "SATA power plug",
+   "description": "Drive power from the power supply.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_sata_drive": {
+   "name": "SATA drive",
+   "description": "Generic 2.5 inch drive with separate data and power sockets.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_plug_hdmi": {
+   "name": "HDMI plug",
+   "description": "Lead from the display.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_psu": {
+   "name": "Power supply",
+   "description": "Feeds the board, the processor circuit and the drives.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_display": {
+   "name": "Display",
+   "description": "Generic display for the connection lesson.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_display_on": {
+   "name": "Display showing a picture",
+   "description": "Shown when the example route is valid.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_display_off": {
+   "name": "Display without a signal",
+   "description": "Shown when the route is missing or not valid.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_case_tray": {
+   "name": "Case tray",
+   "description": "Plate the board is screwed to.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_standoffs": {
+   "name": "Case standoffs",
+   "description": "Keep the solder points away from the metal tray.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_case_panel": {
+   "name": "Case front panel",
+   "description": "Power button, USB ports and audio jack.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  },
+  "context_case_fan": {
+   "name": "Case fan",
+   "description": "Moves air through the case.",
+   "principle": "",
+   "notice": "Teaching model. The position and size of parts may differ from the real motherboard."
+  }
+ }
+}

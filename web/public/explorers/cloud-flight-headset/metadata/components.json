@@ -1,0 +1,1576 @@
+{
+ "schema": "comlab.components/1.0.0",
+ "id_version": 1,
+ "groups": {
+  "band": [
+   "Headband, Sliders and Hinges",
+   "ก้านคาด ตัวเลื่อน และจุดหมุน"
+  ],
+  "cups": [
+   "Left and Right Earcups",
+   "ครอบหูซ้ายและขวา"
+  ],
+  "pads": [
+   "Cushions, Baffles and Drivers",
+   "เบาะ แผ่นยึด และไดรเวอร์"
+  ],
+  "rgb": [
+   "Magnetic Plates and RGB",
+   "แผ่นฝาแม่เหล็กและไฟ RGB"
+  ],
+  "mics": [
+   "Boom and Built-in Microphones",
+   "ไมค์ก้านและไมค์ในตัว"
+  ],
+  "ctrl": [
+   "Controls, Radio and Battery",
+   "ปุ่มควบคุมและการชาร์จ"
+  ],
+  "acc": [
+   "Receiver, Adapter and Cable",
+   "ตัวรับ ตัวแปลง และสาย"
+  ],
+  "edu": [
+   "Educational Cutaways",
+   "แบบจำลองเพื่อการเรียนรู้"
+  ],
+  "context": [
+   "Lesson devices",
+   "อุปกรณ์ประกอบบทเรียน"
+  ]
+ },
+ "count": 57,
+ "counts_by_kind": {
+  "assembly": 1,
+  "physical": 31,
+  "edu_board": 11,
+  "overlay": 4,
+  "section": 7,
+  "context": 3
+ },
+ "physical_count_note": "Boards, overlays, the enlarged driver section and lesson devices are never part of the physical count.",
+ "components": [
+  {
+   "component_id": "headset_root",
+   "parent_id": null,
+   "component_group": "band",
+   "kind": "assembly",
+   "display_name_en": "Complete headset",
+   "display_name_th": "ชุดหูฟังทั้งตัว",
+   "description_en": "HyperX Cloud Flight 2 in black: closed-back wireless headset with 50 mm drivers, two microphones and lights behind removable plates.",
+   "description_th": "HyperX Cloud Flight 2 สีดำ เป็นหูฟังไร้สายแบบครอบหูปิดหลัง มีไดรเวอร์ 50 มม. ไมค์สองตัว และไฟใต้แผ่นฝาที่ถอดได้",
+   "material_type": "Assembly",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "hyperx_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "headset_root"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_bt_host"
+   ]
+  },
+  {
+   "component_id": "headband",
+   "parent_id": "presentation_root",
+   "component_group": "band",
+   "kind": "physical",
+   "display_name_en": "Headband",
+   "display_name_th": "ก้านคาดศีรษะ",
+   "description_en": "Plastic arch with a soft pad inside and the HYPERX mark on top.",
+   "description_th": "โครงพลาสติกโค้ง มีเบาะนุ่มด้านใน และมีตัวอักษร HYPERX ด้านบน",
+   "material_type": "Plastic frame, foam, leatherette",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "pcgamer_review",
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "headband"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "slider_l",
+   "parent_id": "presentation_root",
+   "component_group": "band",
+   "kind": "physical",
+   "display_name_en": "Left slider",
+   "display_name_th": "ตัวเลื่อนปรับขนาดซ้าย",
+   "description_en": "Steel strip that slides out of the band in steps. The travel of 22 mm was read from photographs.",
+   "description_th": "แถบเหล็กที่เลื่อนออกจากก้านเป็นจังหวะ ระยะเลื่อน 22 มม. วัดจากภาพถ่าย",
+   "material_type": "Steel strip, plastic yoke",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "pcgamer_review",
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "slider_l"
+   ],
+   "animation_ids": [
+    "fit_adjust",
+    "swivel_90"
+   ],
+   "anchor_ids": [
+    "anchor_slider_l"
+   ]
+  },
+  {
+   "component_id": "slider_r",
+   "parent_id": "presentation_root",
+   "component_group": "band",
+   "kind": "physical",
+   "display_name_en": "Right slider",
+   "display_name_th": "ตัวเลื่อนปรับขนาดขวา",
+   "description_en": "Same mechanism as the left side.",
+   "description_th": "กลไกเดียวกับด้านซ้าย",
+   "material_type": "Steel strip, plastic yoke",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "pcgamer_review",
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "slider_r"
+   ],
+   "animation_ids": [
+    "fit_adjust",
+    "swivel_90"
+   ],
+   "anchor_ids": [
+    "anchor_slider_r"
+   ]
+  },
+  {
+   "component_id": "swivel_l",
+   "parent_id": "slider_l",
+   "component_group": "band",
+   "kind": "physical",
+   "display_name_en": "Left swivel post",
+   "display_name_th": "จุดหมุนครอบหูซ้าย",
+   "description_en": "The cup turns up to 90 degrees on this post, so the headset can lie flat.",
+   "description_th": "ครอบหูหมุนรอบจุดนี้ได้ถึง 90 องศา จึงวางหูฟังราบได้",
+   "material_type": "Plastic post",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "swivel_l"
+   ],
+   "animation_ids": [
+    "swivel_90"
+   ],
+   "anchor_ids": [
+    "anchor_swivel_l"
+   ]
+  },
+  {
+   "component_id": "swivel_r",
+   "parent_id": "slider_r",
+   "component_group": "band",
+   "kind": "physical",
+   "display_name_en": "Right swivel post",
+   "display_name_th": "จุดหมุนครอบหูขวา",
+   "description_en": "Mirror of the left post.",
+   "description_th": "กลไกสมมาตรกับด้านซ้าย",
+   "material_type": "Plastic post",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "swivel_r"
+   ],
+   "animation_ids": [
+    "swivel_90"
+   ],
+   "anchor_ids": [
+    "anchor_swivel_r"
+   ]
+  },
+  {
+   "component_id": "cup_l",
+   "parent_id": "swivel_l",
+   "component_group": "cups",
+   "kind": "physical",
+   "display_name_en": "Left earcup shell",
+   "display_name_th": "ตัวครอบหูซ้าย",
+   "description_en": "Closed back shell. It carries mute, power, the status light, the charging port and the boom socket.",
+   "description_th": "ตัวครอบแบบปิดหลัง มีปุ่มปิดไมค์ ปุ่มเปิดเครื่อง ไฟสถานะ ช่องชาร์จ และช่องไมค์ก้าน",
+   "material_type": "Moulded plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "pcgamer_review",
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "cup_l"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "cup_r",
+   "parent_id": "swivel_r",
+   "component_group": "cups",
+   "kind": "physical",
+   "display_name_en": "Right earcup shell",
+   "display_name_th": "ตัวครอบหูขวา",
+   "description_en": "Closed back shell with the multifunction button, volume wheel and wireless switch.",
+   "description_th": "ตัวครอบแบบปิดหลัง มีปุ่มมัลติฟังก์ชัน ลูกล้อเสียง และสวิตช์เลือกการเชื่อมต่อ",
+   "material_type": "Moulded plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "pcgamer_review",
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "cup_r"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "cushion_l",
+   "parent_id": "cup_l",
+   "component_group": "pads",
+   "kind": "physical",
+   "display_name_en": "Left ear cushion",
+   "display_name_th": "เบาะครอบหูซ้าย",
+   "description_en": "Soft ring around the ear with a thin fabric over the driver.",
+   "description_th": "เบาะนุ่มรอบใบหู มีผ้าบางคลุมหน้าไดรเวอร์",
+   "material_type": "Memory foam, leatherette, fabric",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "cushion_l"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_ear_l"
+   ]
+  },
+  {
+   "component_id": "cushion_r",
+   "parent_id": "cup_r",
+   "component_group": "pads",
+   "kind": "physical",
+   "display_name_en": "Right ear cushion",
+   "display_name_th": "เบาะครอบหูขวา",
+   "description_en": "Mirror of the left cushion.",
+   "description_th": "เบาะแบบเดียวกันสำหรับด้านขวา",
+   "material_type": "Memory foam, leatherette, fabric",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "cushion_r"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_ear_r"
+   ]
+  },
+  {
+   "component_id": "baffle_l",
+   "parent_id": "cup_l",
+   "component_group": "pads",
+   "kind": "physical",
+   "display_name_en": "Left baffle",
+   "display_name_th": "แผ่นยึดไดรเวอร์ซ้าย",
+   "description_en": "Plate with a honeycomb grille that holds the driver at an angle. Rebuilt from one reviewer photograph.",
+   "description_th": "แผ่นที่มีช่องรังผึ้งและยึดไดรเวอร์ให้เอียง สร้างจากภาพถ่ายของผู้รีวิวหนึ่งภาพ",
+   "material_type": "Moulded plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "baffle_l"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "baffle_r",
+   "parent_id": "cup_r",
+   "component_group": "pads",
+   "kind": "physical",
+   "display_name_en": "Right baffle",
+   "display_name_th": "แผ่นยึดไดรเวอร์ขวา",
+   "description_en": "Mirror of the left baffle.",
+   "description_th": "แผ่นแบบเดียวกันสำหรับด้านขวา",
+   "material_type": "Moulded plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "baffle_r"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "driver_l",
+   "parent_id": "cup_l",
+   "component_group": "pads",
+   "kind": "physical",
+   "display_name_en": "Left 50 mm driver",
+   "display_name_th": "ไดรเวอร์ซ้าย 50 มม.",
+   "description_en": "Small loudspeaker for the left channel. The 50 mm size is published; the shape behind the grille is generic.",
+   "description_th": "ลำโพงขนาดเล็กของช่องเสียงซ้าย ขนาด 50 มม. มีข้อมูลยืนยัน ส่วนรูปทรงด้านหลังเป็นแบบทั่วไป",
+   "material_type": "Metal, membrane",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "hyperx_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "driver_l"
+   ],
+   "animation_ids": [
+    "driver_lr"
+   ],
+   "anchor_ids": [
+    "anchor_driver_l"
+   ]
+  },
+  {
+   "component_id": "driver_r",
+   "parent_id": "cup_r",
+   "component_group": "pads",
+   "kind": "physical",
+   "display_name_en": "Right 50 mm driver",
+   "display_name_th": "ไดรเวอร์ขวา 50 มม.",
+   "description_en": "Small loudspeaker for the right channel.",
+   "description_th": "ลำโพงขนาดเล็กของช่องเสียงขวา",
+   "material_type": "Metal, membrane",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "hyperx_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "driver_r"
+   ],
+   "animation_ids": [
+    "driver_lr"
+   ],
+   "anchor_ids": [
+    "anchor_driver_r"
+   ]
+  },
+  {
+   "component_id": "plate_l",
+   "parent_id": "cup_l",
+   "component_group": "rgb",
+   "kind": "physical",
+   "display_name_en": "Left magnetic plate",
+   "display_name_th": "แผ่นฝาแม่เหล็กซ้าย",
+   "description_en": "Outer cover with a see-through HX mark. It is held by magnets and lifts straight off.",
+   "description_th": "ฝาด้านนอกมีโลโก้ HX โปร่งแสง ยึดด้วยแม่เหล็กและดึงออกตรง ๆ ได้",
+   "material_type": "Plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "pcgamer_review",
+    "soundguys_cloudx"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "plate_l"
+   ],
+   "animation_ids": [
+    "plate_swap"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "plate_r",
+   "parent_id": "cup_r",
+   "component_group": "rgb",
+   "kind": "physical",
+   "display_name_en": "Right magnetic plate",
+   "display_name_th": "แผ่นฝาแม่เหล็กขวา",
+   "description_en": "Same cover for the right side.",
+   "description_th": "ฝาแบบเดียวกันสำหรับด้านขวา",
+   "material_type": "Plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "pcgamer_review",
+    "soundguys_cloudx"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "plate_r"
+   ],
+   "animation_ids": [
+    "plate_swap"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "rgb_panel_l",
+   "parent_id": "cup_l",
+   "component_group": "rgb",
+   "kind": "physical",
+   "display_name_en": "Left light panel",
+   "display_name_th": "แผงไฟ RGB ซ้าย",
+   "description_en": "Illuminated panel behind the plate. The purple gradient follows an official picture and is one example profile.",
+   "description_th": "แผงไฟใต้แผ่นฝา สีม่วงไล่เฉดอ้างอิงภาพทางการ เป็นตัวอย่างหนึ่งโปรไฟล์",
+   "material_type": "Light diffuser",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "pcgamer_review"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "rgb_panel_l"
+   ],
+   "animation_ids": [
+    "plate_swap",
+    "battery_compare"
+   ],
+   "anchor_ids": [
+    "anchor_rgb_l"
+   ]
+  },
+  {
+   "component_id": "rgb_panel_r",
+   "parent_id": "cup_r",
+   "component_group": "rgb",
+   "kind": "physical",
+   "display_name_en": "Right light panel",
+   "display_name_th": "แผงไฟ RGB ขวา",
+   "description_en": "Same panel for the right side.",
+   "description_th": "แผงแบบเดียวกันสำหรับด้านขวา",
+   "material_type": "Light diffuser",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "pcgamer_review"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "rgb_panel_r"
+   ],
+   "animation_ids": [
+    "plate_swap",
+    "battery_compare"
+   ],
+   "anchor_ids": [
+    "anchor_rgb_r"
+   ]
+  },
+  {
+   "component_id": "boom_mic",
+   "parent_id": "boom_socket",
+   "component_group": "mics",
+   "kind": "physical",
+   "display_name_en": "Detachable boom microphone",
+   "display_name_th": "ไมค์ก้านแบบถอดได้",
+   "description_en": "10 mm condenser capsule on a flexible stem. It mainly picks up sound from the direction it faces.",
+   "description_th": "ไมค์ก้านเน้นรับเสียงจากทิศทางที่หันเข้าหาผู้พูด ส่วนไมค์ในตัวรับเสียงรอบทิศทาง",
+   "material_type": "Plastic, flexible stem",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "boom_mic"
+   ],
+   "animation_ids": [
+    "boom_attach",
+    "mic_mute"
+   ],
+   "anchor_ids": [
+    "anchor_boom_mic"
+   ]
+  },
+  {
+   "component_id": "boom_led",
+   "parent_id": "boom_mic",
+   "component_group": "mics",
+   "kind": "physical",
+   "display_name_en": "Boom status light",
+   "display_name_th": "ไฟสถานะบนไมค์ก้าน",
+   "description_en": "HyperX lists a status LED on the boom. Its place and colours in this model are examples.",
+   "description_th": "HyperX ระบุว่าไมค์ก้านมีไฟสถานะ ตำแหน่งและสีในโมเดลนี้เป็นตัวอย่าง",
+   "material_type": "Light guide",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "hyperx_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "boom_led"
+   ],
+   "animation_ids": [
+    "boom_attach"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "boom_socket",
+   "parent_id": "cup_l",
+   "component_group": "mics",
+   "kind": "physical",
+   "display_name_en": "Boom socket",
+   "display_name_th": "ช่องเสียบไมค์ก้าน",
+   "description_en": "Recessed socket in the left cup. The oval shape stops the boom from turning.",
+   "description_th": "ช่องเว้าที่ครอบหูซ้าย รูปวงรีช่วยไม่ให้ไมค์ก้านหมุน",
+   "material_type": "Plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "boom_socket"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_boom_socket"
+   ]
+  },
+  {
+   "component_id": "internal_mic",
+   "parent_id": "boom_socket",
+   "component_group": "mics",
+   "kind": "physical",
+   "display_name_en": "Built-in microphone",
+   "display_name_th": "ไมค์ในตัว",
+   "description_en": "Small microphone behind a pinhole beside the boom socket. It hears from all directions.",
+   "description_th": "ไมค์ขนาดเล็กหลังรูข้างช่องไมค์ก้าน รับเสียงรอบทิศทาง",
+   "material_type": "MEMS microphone",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "internal_mic"
+   ],
+   "animation_ids": [
+    "mic_mute"
+   ],
+   "anchor_ids": [
+    "anchor_internal_mic"
+   ]
+  },
+  {
+   "component_id": "mic_control",
+   "parent_id": "cup_l",
+   "component_group": "ctrl",
+   "kind": "physical",
+   "display_name_en": "Mute button",
+   "display_name_th": "ปุ่มปิดไมค์",
+   "description_en": "Press to mute. A reviewer reports that holding it switches microphone monitoring.",
+   "description_th": "กดเพื่อปิดไมค์ ผู้รีวิวรายงานว่ากดค้างเพื่อเปิดหรือปิดการฟังเสียงไมค์ตัวเอง",
+   "material_type": "Plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "mic_control"
+   ],
+   "animation_ids": [
+    "mic_mute"
+   ],
+   "anchor_ids": [
+    "anchor_mute",
+    "anchor_monitor"
+   ]
+  },
+  {
+   "component_id": "power_button",
+   "parent_id": "cup_l",
+   "component_group": "ctrl",
+   "kind": "physical",
+   "display_name_en": "Power button",
+   "display_name_th": "ปุ่มเปิดเครื่อง",
+   "description_en": "Turns the headset on and off.",
+   "description_th": "เปิดและปิดหูฟัง",
+   "material_type": "Plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "power_button"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "status_led",
+   "parent_id": "cup_l",
+   "component_group": "ctrl",
+   "kind": "physical",
+   "display_name_en": "Headset status light",
+   "display_name_th": "ไฟสถานะของหูฟัง",
+   "description_en": "Small light between the mute and power buttons. It is separate from the RGB panels.",
+   "description_th": "ไฟดวงเล็กระหว่างปุ่มปิดไมค์กับปุ่มเปิดเครื่อง แยกจากแผงไฟ RGB",
+   "material_type": "Light guide",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "status_led"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "multifunction_button",
+   "parent_id": "cup_r",
+   "component_group": "ctrl",
+   "kind": "physical",
+   "display_name_en": "Multifunction button",
+   "display_name_th": "ปุ่มมัลติฟังก์ชัน",
+   "description_en": "Media button on the right cup.",
+   "description_th": "ปุ่มควบคุมสื่อที่ครอบหูขวา",
+   "material_type": "Plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "multifunction_button"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "volume_control",
+   "parent_id": "cup_r",
+   "component_group": "ctrl",
+   "kind": "physical",
+   "display_name_en": "Volume wheel",
+   "display_name_th": "ลูกล้อปรับเสียง",
+   "description_en": "Ribbed wheel on the rear edge of the right cup.",
+   "description_th": "ลูกล้อผิวเป็นร่องที่ขอบหลังของครอบหูขวา",
+   "material_type": "Rubber-like wheel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "volume_control"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "mode_switch",
+   "parent_id": "cup_r",
+   "component_group": "ctrl",
+   "kind": "physical",
+   "display_name_en": "Wireless mode switch",
+   "display_name_th": "สวิตช์เลือกการเชื่อมต่อ",
+   "description_en": "Slides between 2.4 GHz and Bluetooth. Only one is used at a time.",
+   "description_th": "เลื่อนเลือก 2.4 GHz หรือบลูทูธ ใช้ได้ทีละแบบ",
+   "material_type": "Plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "mode_switch"
+   ],
+   "animation_ids": [
+    "select_wireless"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "usb_charge",
+   "parent_id": "cup_l",
+   "component_group": "ctrl",
+   "kind": "physical",
+   "display_name_en": "USB-C charging port",
+   "display_name_th": "ช่องชาร์จ USB-C",
+   "description_en": "For charging. The sound still travels by radio.",
+   "description_th": "ใช้ชาร์จแบตเตอรี่ เสียงยังส่งผ่านคลื่นวิทยุ",
+   "material_type": "Metal, polymer",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "usb_charge"
+   ],
+   "animation_ids": [
+    "battery_compare"
+   ],
+   "anchor_ids": [
+    "anchor_usb_charge"
+   ]
+  },
+  {
+   "component_id": "wireless_dongle",
+   "parent_id": "presentation_root",
+   "component_group": "acc",
+   "kind": "physical",
+   "display_name_en": "2.4 GHz USB-C receiver",
+   "display_name_th": "ตัวรับสัญญาณ 2.4 GHz แบบ USB-C",
+   "description_en": "Plugs into the computer and talks to the headset by radio.",
+   "description_th": "เสียบที่คอมพิวเตอร์แล้วส่งเสียงกับหูฟังผ่านคลื่น 2.4 GHz",
+   "material_type": "Plastic, USB-C plug",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "wireless_dongle"
+   ],
+   "animation_ids": [
+    "select_wireless"
+   ],
+   "anchor_ids": [
+    "anchor_host_usb",
+    "anchor_dongle"
+   ]
+  },
+  {
+   "component_id": "usb_adapter",
+   "parent_id": "presentation_root",
+   "component_group": "acc",
+   "kind": "physical",
+   "display_name_en": "USB-C to USB-A adapter",
+   "display_name_th": "ตัวแปลง USB-C เป็น USB-A",
+   "description_en": "Lets the receiver fit a USB-A port.",
+   "description_th": "ช่วยให้ตัวรับเสียบช่อง USB-A ได้",
+   "material_type": "Plastic, metal",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product",
+    "streamtech_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "usb_adapter"
+   ],
+   "animation_ids": [
+    "select_wireless"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "charge_cable",
+   "parent_id": "presentation_root",
+   "component_group": "acc",
+   "kind": "physical",
+   "display_name_en": "USB-C charging cable",
+   "display_name_th": "สายชาร์จ USB-C",
+   "description_en": "Charging lead from the box. Its length is not published, so the loop here is an example.",
+   "description_th": "สายชาร์จที่มาในกล่อง ไม่มีข้อมูลความยาว ขดสายในโมเดลจึงเป็นตัวอย่าง",
+   "material_type": "Polymer, metal",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "hyperx_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "charge_cable"
+   ],
+   "animation_ids": [
+    "battery_compare"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_electronics",
+   "parent_id": "presentation_root",
+   "component_group": "edu",
+   "kind": "edu_board",
+   "display_name_en": "Electronics overview",
+   "display_name_th": "ผังวงจรภายใน",
+   "description_en": "Teaching board that groups the work done inside the headset. No picture of the real circuit was found, so it stands apart from the headset.",
+   "description_th": "แผงจำลองที่จัดกลุ่มหน้าที่ของวงจร ยังไม่พบภาพวงจรจริง จึงวางแยกจากตัวหูฟัง",
+   "material_type": "Circuit board",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "edu_electronics"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_radio",
+   "parent_id": "edu_electronics",
+   "component_group": "edu",
+   "kind": "edu_board",
+   "display_name_en": "Wireless radio",
+   "display_name_th": "ภาครับส่งไร้สาย",
+   "description_en": "Receives playback and sends the voice back.",
+   "description_th": "รับเสียงที่เล่นและส่งเสียงพูดกลับ",
+   "material_type": "Module",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "edu_radio"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_headset_radio",
+    "anchor_voice_return"
+   ]
+  },
+  {
+   "component_id": "edu_codec",
+   "parent_id": "edu_electronics",
+   "component_group": "edu",
+   "kind": "edu_board",
+   "display_name_en": "Decode and digital-to-analog",
+   "display_name_th": "ภาคถอดรหัสและแปลงเป็นแอนะล็อก",
+   "description_en": "Turns the received data into two sound signals, left and right.",
+   "description_th": "เปลี่ยนข้อมูลที่รับมาให้เป็นสัญญาณเสียงซ้ายและขวา",
+   "material_type": "Chip",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "edu_codec"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_decode"
+   ]
+  },
+  {
+   "component_id": "edu_amp_l",
+   "parent_id": "edu_electronics",
+   "component_group": "edu",
+   "kind": "edu_board",
+   "display_name_en": "Left amplifier channel",
+   "display_name_th": "ภาคขยายช่องซ้าย",
+   "description_en": "Gives the left signal enough power to move the driver.",
+   "description_th": "เพิ่มกำลังให้สัญญาณซ้ายพอที่จะขยับไดรเวอร์",
+   "material_type": "Chip",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "edu_amp_l"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_amp_l"
+   ]
+  },
+  {
+   "component_id": "edu_amp_r",
+   "parent_id": "edu_electronics",
+   "component_group": "edu",
+   "kind": "edu_board",
+   "display_name_en": "Right amplifier channel",
+   "display_name_th": "ภาคขยายช่องขวา",
+   "description_en": "Gives the right signal enough power to move the driver.",
+   "description_th": "เพิ่มกำลังให้สัญญาณขวาพอที่จะขยับไดรเวอร์",
+   "material_type": "Chip",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "edu_amp_r"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_amp_r"
+   ]
+  },
+  {
+   "component_id": "edu_capture",
+   "parent_id": "edu_electronics",
+   "component_group": "edu",
+   "kind": "edu_board",
+   "display_name_en": "Microphone capture",
+   "display_name_th": "ภาครับเสียงไมค์",
+   "description_en": "Turns the microphone signal into data. Mute acts on this path.",
+   "description_th": "เปลี่ยนสัญญาณไมค์เป็นข้อมูล การปิดไมค์มีผลกับเส้นทางนี้",
+   "material_type": "Chip",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "edu_capture"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_capture"
+   ]
+  },
+  {
+   "component_id": "edu_charge_ctrl",
+   "parent_id": "edu_electronics",
+   "component_group": "edu",
+   "kind": "edu_board",
+   "display_name_en": "Charge control",
+   "display_name_th": "ภาคควบคุมการชาร์จ",
+   "description_en": "Manages power from the charging port into the battery.",
+   "description_th": "ควบคุมพลังงานจากช่องชาร์จเข้าสู่แบตเตอรี่",
+   "material_type": "Chip",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "edu_charge_ctrl"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_charge_controller"
+   ]
+  },
+  {
+   "component_id": "edu_distribution",
+   "parent_id": "edu_electronics",
+   "component_group": "edu",
+   "kind": "edu_board",
+   "display_name_en": "Power distribution",
+   "display_name_th": "ภาคจ่ายไฟ",
+   "description_en": "Shares battery power between radio, sound and lights.",
+   "description_th": "แบ่งพลังงานจากแบตเตอรี่ให้ภาควิทยุ เสียง และไฟ",
+   "material_type": "Parts",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "edu_distribution"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_distribution"
+   ]
+  },
+  {
+   "component_id": "edu_lighting",
+   "parent_id": "edu_electronics",
+   "component_group": "edu",
+   "kind": "edu_board",
+   "display_name_en": "Light control",
+   "display_name_th": "ภาคควบคุมไฟ",
+   "description_en": "Controls the two RGB panels.",
+   "description_th": "ควบคุมแผงไฟ RGB ทั้งสองข้าง",
+   "material_type": "Chip",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "edu_lighting"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_battery",
+   "parent_id": "presentation_root",
+   "component_group": "edu",
+   "kind": "edu_board",
+   "display_name_en": "Battery (concept)",
+   "display_name_th": "แบตเตอรี่ (ภาพจำลอง)",
+   "description_en": "Stores energy for use without a cable. Its real size, shape and side are not known.",
+   "description_th": "เก็บพลังงานไว้ใช้ขณะไร้สาย ไม่ทราบขนาด รูปทรง และตำแหน่งจริง",
+   "material_type": "Battery",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "edu_battery"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_battery"
+   ]
+  },
+  {
+   "component_id": "edu_dongle_board",
+   "parent_id": "wireless_dongle",
+   "component_group": "edu",
+   "kind": "edu_board",
+   "display_name_en": "Receiver electronics",
+   "display_name_th": "วงจรในตัวรับสัญญาณ",
+   "description_en": "Separate radio inside the receiver. The layout is assumed.",
+   "description_th": "วงจรวิทยุอีกชุดในตัวรับ การจัดวางเป็นค่าสมมติ",
+   "material_type": "Circuit board",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "edu_dongle_board"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_pickup_boom",
+   "parent_id": "boom_mic",
+   "component_group": "edu",
+   "kind": "overlay",
+   "display_name_en": "Boom pickup direction",
+   "display_name_th": "ทิศรับเสียงของไมค์ก้าน",
+   "description_en": "HyperX states one direction. The shape is a simple drawing, not a measured pattern.",
+   "description_th": "HyperX ระบุว่ารับเสียงทิศทางเดียว รูปทรงนี้เป็นภาพอย่างง่าย ไม่ใช่ผลวัด",
+   "material_type": "Teaching overlay",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "hyperx_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "edu_pickup_boom"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_pickup_builtin",
+   "parent_id": "internal_mic",
+   "component_group": "edu",
+   "kind": "overlay",
+   "display_name_en": "Built-in pickup direction",
+   "display_name_th": "ทิศรับเสียงของไมค์ในตัว",
+   "description_en": "Omnidirectional: about the same from every side in an ideal drawing.",
+   "description_th": "รับเสียงรอบทิศทาง ภาพอุดมคติจึงเป็นทรงกลม",
+   "material_type": "Teaching overlay",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "hyperx_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "edu_pickup_builtin"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_driver_axis_l",
+   "parent_id": "driver_l",
+   "component_group": "edu",
+   "kind": "overlay",
+   "display_name_en": "Left driver axis",
+   "display_name_th": "แกนไดรเวอร์ซ้าย",
+   "description_en": "Direction of the sound from the angled driver. The angle is assumed.",
+   "description_th": "ทิศของเสียงจากไดรเวอร์ที่วางเอียง องศาเป็นค่าสมมติ",
+   "material_type": "Teaching overlay",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "hyperx_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "edu_driver_axis_l"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_driver_axis_r",
+   "parent_id": "driver_r",
+   "component_group": "edu",
+   "kind": "overlay",
+   "display_name_en": "Right driver axis",
+   "display_name_th": "แกนไดรเวอร์ขวา",
+   "description_en": "Direction of the sound from the angled driver. The angle is assumed.",
+   "description_th": "ทิศของเสียงจากไดรเวอร์ที่วางเอียง องศาเป็นค่าสมมติ",
+   "material_type": "Teaching overlay",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "hyperx_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "headset_web_*.glb",
+   "nodes": [
+    "edu_driver_axis_r"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_diaphragm",
+   "parent_id": "transducer_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Diaphragm",
+   "display_name_th": "ไดอะแฟรม",
+   "description_en": "Thin sheet that pushes and pulls the air.",
+   "description_th": "แผ่นบางที่ดันและดึงอากาศ",
+   "material_type": "Thin membrane",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "transducer.glb",
+   "nodes": [
+    "edu_diaphragm"
+   ],
+   "animation_ids": [
+    "inspect_driver"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_coil",
+   "parent_id": "transducer_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Voice coil",
+   "display_name_th": "ขดลวดเสียง",
+   "description_en": "Coil fixed to the diaphragm. Current from the amplifier makes it move in the magnetic gap.",
+   "description_th": "ขดลวดที่ติดกับไดอะแฟรม กระแสจากภาคขยายทำให้ขดลวดขยับในช่องแม่เหล็ก",
+   "material_type": "Copper wire",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "transducer.glb",
+   "nodes": [
+    "edu_coil"
+   ],
+   "animation_ids": [
+    "inspect_driver"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_magnet",
+   "parent_id": "transducer_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Fixed magnet",
+   "display_name_th": "แม่เหล็กถาวร",
+   "description_en": "Stays still and supplies the magnetic field.",
+   "description_th": "อยู่กับที่และสร้างสนามแม่เหล็ก",
+   "material_type": "Permanent magnet",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "transducer.glb",
+   "nodes": [
+    "edu_magnet"
+   ],
+   "animation_ids": [
+    "inspect_driver"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_pole_piece",
+   "parent_id": "transducer_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Iron pole pieces",
+   "display_name_th": "แกนเหล็กนำสนามแม่เหล็ก",
+   "description_en": "Guide the field to the narrow ring gap around the coil.",
+   "description_th": "นำสนามแม่เหล็กไปยังช่องแคบรอบขดลวด",
+   "material_type": "Iron",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "transducer.glb",
+   "nodes": [
+    "edu_pole_piece"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_surround",
+   "parent_id": "transducer_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Flexible surround",
+   "display_name_th": "ขอบยืดหยุ่น",
+   "description_en": "Lets the diaphragm move while its outer edge stays fixed.",
+   "description_th": "ให้ไดอะแฟรมขยับได้ขณะที่ขอบนอกอยู่กับที่",
+   "material_type": "Flexible membrane",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "transducer.glb",
+   "nodes": [
+    "edu_surround"
+   ],
+   "animation_ids": [
+    "inspect_driver"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_support",
+   "parent_id": "transducer_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Driver frame",
+   "display_name_th": "โครงไดรเวอร์",
+   "description_en": "Holds the outer edge and the magnet system.",
+   "description_th": "ยึดขอบนอกและชุดแม่เหล็ก",
+   "material_type": "Frame",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "transducer.glb",
+   "nodes": [
+    "edu_support"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_leads",
+   "parent_id": "transducer_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Signal wires",
+   "display_name_th": "สายสัญญาณ",
+   "description_en": "Bring the amplified signal to the coil.",
+   "description_th": "นำสัญญาณที่ขยายแล้วไปยังขดลวด",
+   "material_type": "Wire",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "transducer.glb",
+   "nodes": [
+    "edu_leads"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_computer",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Computer",
+   "display_name_th": "คอมพิวเตอร์",
+   "description_en": "Generic laptop with one USB-C and one USB-A port. Not part of the headset.",
+   "description_th": "แล็ปท็อปทั่วไปที่มีช่อง USB-C และ USB-A อย่างละช่อง ไม่ใช่ส่วนของหูฟัง",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "context.glb",
+   "nodes": [
+    "context_computer"
+   ],
+   "animation_ids": [
+    "select_wireless"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_phone",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Phone",
+   "display_name_th": "โทรศัพท์",
+   "description_en": "Generic phone for the Bluetooth example.",
+   "description_th": "โทรศัพท์ทั่วไปสำหรับตัวอย่างการต่อบลูทูธ",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "context.glb",
+   "nodes": [
+    "context_phone"
+   ],
+   "animation_ids": [
+    "select_wireless"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_voice",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Virtual voice",
+   "display_name_th": "แหล่งเสียงจำลอง",
+   "description_en": "Marks where the mouth would be. No sound is recorded.",
+   "description_th": "จุดแทนตำแหน่งปากผู้พูด หน้านี้ไม่ได้บันทึกเสียง",
+   "material_type": "Marker",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "asset": "context.glb",
+   "nodes": [
+    "context_voice"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  }
+ ]
+}

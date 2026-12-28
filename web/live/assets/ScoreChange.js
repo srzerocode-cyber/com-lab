@@ -1,1 +1,1 @@
-import{Qt as e,zr as t}from"./shared.js";var n=t();function r({value:t}){if(t==null)return`-`;let r=Number(t);return n.jsxs(`span`,{className:r>0?`gain`:r<0?`loss`:``,children:[r>0&&`+`,e(r)]})}export{r as t};
+import{Br as e,Qt as t}from"./shared.js";var n=e();function r({value:e}){if(e==null)return`-`;let r=Number(e);return n.jsxs(`span`,{className:r>0?`gain`:r<0?`loss`:``,children:[r>0&&`+`,t(r)]})}export{r as t};

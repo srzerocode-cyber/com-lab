@@ -56,6 +56,9 @@ function toBlocks(text) {
   return blocks.filter((block) => block.type !== 'gap');
 }
 
+// การ์ดที่วางต่อจากตำแหน่งโมเดลซึ่งยังไม่ได้ใส่ เพราะเนื้อหาก่อนหน้าพูดถึงอุปกรณ์นั้นด้วย
+const extraCards = { เลนส์และเซนเซอร์กล้อง: 'mic', ชุดลำโพง: 'headset' };
+
 export default function ReadingText({ text, showPlaceholders = false }) {
   return (
     <div className="reading">
@@ -114,9 +117,14 @@ function Block({ block, showPlaceholders }) {
   if (type === 'model' && text.trim() === 'หน่วยประมวลผลกลาง') {
     return <ExplorerCard device="cpu" />;
   }
+  if (type === 'model' && text.trim() === 'แผงวงจรหลัก สล็อตและพอร์ต') {
+    return <ExplorerCard device="board" />;
+  }
+  if (type === 'model' && text.trim() === 'แผง RAM และรอยบาก') {
+    return <ExplorerCard device="ram" />;
+  }
   if (type === 'model') {
-    // ไมโครโฟนอยู่ท้ายหัวข้อเดียวกับกล้อง เพราะย่อหน้าก่อนหน้าพูดถึงทั้งสองอย่าง
-    const mic = text.trim() === 'เลนส์และเซนเซอร์กล้อง' && <ExplorerCard device="mic" />;
+    const device = extraCards[text.trim()];
     return (
       <>
         {/* ตำแหน่งที่ทีมพัฒนายังไม่ได้ใส่โมเดล เห็นเฉพาะครู */}
@@ -125,7 +133,7 @@ function Block({ block, showPlaceholders }) {
             <Box size={18} aria-hidden /> <strong>{text}</strong> <small>พื้นที่สำหรับโมเดล 3D</small>
           </p>
         )}
-        {mic}
+        {device && <ExplorerCard device={device} />}
       </>
     );
   }
