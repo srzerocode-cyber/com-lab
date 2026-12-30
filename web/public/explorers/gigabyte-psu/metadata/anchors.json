@@ -1,0 +1,304 @@
+{
+ "schema": "comlab.anchors/1.0.0",
+ "count": 27,
+ "notice": "Logical anchors for teaching. None corresponds to a verified pin, voltage or signal.",
+ "anchors": [
+  {
+   "anchor_id": "anchor_ac_input",
+   "component_id": "rear_inlet",
+   "position_mm": [
+    51,
+    -5,
+    1.5
+   ],
+   "note": "mains side entry, idea only",
+   "asset": "psu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_input_filter",
+   "component_id": "edu_input_filter",
+   "position_mm": [
+    8,
+    -3,
+    8
+   ],
+   "note": "input protection and filter",
+   "asset": "psu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_rectification",
+   "component_id": "edu_rectifier",
+   "position_mm": [
+    0,
+    -4,
+    16
+   ],
+   "note": "AC becomes pulsing DC",
+   "asset": "psu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_pfc",
+   "component_id": "edu_pfc",
+   "position_mm": [
+    0,
+    0,
+    11
+   ],
+   "note": "active power factor correction",
+   "asset": "psu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_dc_bus",
+   "component_id": "edu_storage",
+   "position_mm": [
+    0,
+    0,
+    48
+   ],
+   "note": "high voltage DC storage",
+   "asset": "psu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_switching",
+   "component_id": "edu_switching",
+   "position_mm": [
+    0,
+    -4,
+    20
+   ],
+   "note": "high frequency switching",
+   "asset": "psu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_isolation",
+   "component_id": "edu_transformer",
+   "position_mm": [
+    0,
+    0,
+    31
+   ],
+   "note": "energy crosses the barrier through a magnetic field; no conductor crosses it",
+   "asset": "psu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_secondary",
+   "component_id": "edu_rectifier_lv",
+   "position_mm": [
+    0,
+    -3,
+    20
+   ],
+   "note": "secondary rectification",
+   "asset": "psu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_filter",
+   "component_id": "edu_output_filter",
+   "position_mm": [
+    5,
+    -4,
+    21
+   ],
+   "note": "output smoothing",
+   "asset": "psu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_12v",
+   "component_id": "edu_output_filter",
+   "position_mm": [
+    6,
+    28,
+    44
+   ],
+   "note": "main output, function only",
+   "asset": "psu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_5v",
+   "component_id": "edu_regulation",
+   "position_mm": [
+    -6,
+    6,
+    24
+   ],
+   "note": "5 V function, place not verified",
+   "asset": "psu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_3v3",
+   "component_id": "edu_regulation",
+   "position_mm": [
+    6,
+    -6,
+    24
+   ],
+   "note": "3.3 V function, place not verified",
+   "asset": "psu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_standby",
+   "component_id": "edu_standby",
+   "position_mm": [
+    0,
+    0,
+    18
+   ],
+   "note": "standby supply",
+   "asset": "psu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_harness_root",
+   "component_id": "cable_exit",
+   "position_mm": [
+    49,
+    140,
+    -1
+   ],
+   "note": "where the fixed leads leave",
+   "asset": "psu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_ps_on",
+   "component_id": "edu_supervisor",
+   "position_mm": [
+    -8,
+    2,
+    20
+   ],
+   "note": "start request, function only",
+   "asset": "psu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_power_good",
+   "component_id": "edu_supervisor",
+   "position_mm": [
+    4,
+    2,
+    20
+   ],
+   "note": "power good, function only",
+   "asset": "psu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_supervisor",
+   "component_id": "edu_supervisor",
+   "position_mm": [
+    0,
+    3,
+    11
+   ],
+   "note": "supervision",
+   "asset": "psu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_losses",
+   "component_id": "edu_switching",
+   "position_mm": [
+    8,
+    4,
+    34
+   ],
+   "note": "heat from losses",
+   "asset": "psu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_heatsink",
+   "component_id": "edu_rectifier_lv",
+   "position_mm": [
+    0,
+    4,
+    32
+   ],
+   "note": "heat sink",
+   "asset": "psu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_fan",
+   "component_id": "fan_rotor",
+   "position_mm": [
+    0,
+    0,
+    22
+   ],
+   "note": "fan",
+   "asset": "psu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_exhaust",
+   "component_id": "chassis_base",
+   "position_mm": [
+    -20,
+    0,
+    0
+   ],
+   "note": "warm air leaves through the rear",
+   "asset": "psu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_board_atx",
+   "component_id": "context_board",
+   "position_mm": [
+    -53.2,
+    197.16,
+    199.17
+   ],
+   "note": "24-pin input of the example board",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_board_cpu",
+   "component_id": "context_board",
+   "position_mm": [
+    -53.2,
+    53.89,
+    295.49
+   ],
+   "note": "4-pin CPU input of the example board",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_card",
+   "component_id": "context_card",
+   "position_mm": [
+    63,
+    170,
+    125.6
+   ],
+   "note": "8-pin input of the example card",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_drive_power",
+   "component_id": "context_drive",
+   "position_mm": [
+    -68.6,
+    357.3,
+    -14.4
+   ],
+   "note": "power side of the drive",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_drive_data",
+   "component_id": "context_drive",
+   "position_mm": [
+    -54,
+    337.9,
+    -15
+   ],
+   "note": "data side of the drive",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_vent",
+   "component_id": "context_case",
+   "position_mm": [
+    0,
+    70,
+    -48
+   ],
+   "note": "vent in the case floor",
+   "asset": "context.glb"
+  }
+ ]
+}

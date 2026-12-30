@@ -1,0 +1,1768 @@
+{
+ "schema": "comlab.components/1.0.0",
+ "asset_id": "cooler_idcooling_se_214_xt_v2_plus",
+ "groups": {
+  "base": [
+   "Direct-Touch Base",
+   "ฐานสัมผัสตรง"
+  ],
+  "pipes": [
+   "Heat Pipes 01–04",
+   "ท่อนำความร้อน 01–04"
+  ],
+  "fins": [
+   "Aluminum Fin Stack",
+   "ชุดครีบอะลูมิเนียม"
+  ],
+  "fans": [
+   "Intake and Exhaust Fans",
+   "พัดลมเป่าเข้าและดึงออก"
+  ],
+  "leads": [
+   "Fan Clips and PWM Leads",
+   "คลิปพัดลมและสาย PWM"
+  ],
+  "mount": [
+   "AMD and Intel Mounting Hardware",
+   "ชุดยึด AMD และ Intel"
+  ],
+  "context": [
+   "CPU/RAM/Case Clearance",
+   "ซีพียู แรม และระยะในเคส"
+  ]
+ },
+ "search_aliases": {
+  "cooler_root": [
+   "SE-214-XT V2 PLUS",
+   "220 W",
+   "heatsink",
+   "ฮีตซิงก์",
+   "CPU cooler"
+  ],
+  "tower": [
+   "heatsink",
+   "ฮีตซิงก์"
+  ],
+  "fan_in": [
+   "AS-120-K V2"
+  ],
+  "fan_out": [
+   "AS-120-K V2"
+  ],
+  "mount_splitter": [
+   "Y cable",
+   "สาย Y"
+  ],
+  "context_paste": [
+   "TIM",
+   "thermal compound"
+  ]
+ },
+ "components": [
+  {
+   "component_id": "cooler_root",
+   "parent_id": null,
+   "component_group": "base",
+   "kind": "assembly",
+   "display_name_en": "Complete cooler",
+   "display_name_th": "ชุดระบายความร้อนทั้งตัว",
+   "description_en": "ID-COOLING SE-214-XT V2 PLUS, 128 x 100 x 150 mm, 680 g, with two 120 mm fans.",
+   "description_th": "ID-COOLING SE-214-XT V2 PLUS ขนาด 128 x 100 x 150 มม. หนัก 680 กรัม มีพัดลม 120 มม. สองตัว",
+   "material_type": "Not stated",
+   "material_type_th": "ผู้ผลิตไม่ได้ระบุ",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "idcooling_spec",
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "size_mm": [
+    128,
+    100,
+    150
+   ],
+   "mass_g": 680,
+   "tdp_rating_w": 220,
+   "sockets": [
+    "AM4",
+    "AM5",
+    "LGA1851",
+    "LGA1700",
+    "LGA1200",
+    "LGA115X"
+   ],
+   "ean": "6931393308432",
+   "socket_id": "AM4",
+   "fit_status": "clear",
+   "seated": true,
+   "clip_state": "closed",
+   "airflow_axis": [
+    0,
+    1,
+    0
+   ],
+   "header_id": "cpu_fan1",
+   "rpm_target": 1000,
+   "rpm_display": "chosen by the learner, not measured",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "cooler_root"
+   ],
+   "animation_ids": [
+    "check_fit"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "tower",
+   "parent_id": "cooler_root",
+   "component_group": "fins",
+   "kind": "assembly",
+   "display_name_en": "Tower",
+   "display_name_th": "ทาวเวอร์",
+   "description_en": "Base, four pipes, fins and cover as one piece.",
+   "description_th": "ฐาน ท่อสี่เส้น ครีบ และฝาบน รวมเป็นชิ้นเดียว",
+   "material_type": "Not stated",
+   "material_type_th": "ผู้ผลิตไม่ได้ระบุ",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "tower"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "base_direct_touch",
+   "parent_id": "tower",
+   "component_group": "base",
+   "kind": "physical",
+   "display_name_en": "Direct-touch base",
+   "display_name_th": "ฐานสัมผัสตรง",
+   "description_en": "The flattened pipes form part of the contact face. Shape measured from pictures.",
+   "description_th": "ผิวสัมผัสมีท่อที่กดแบนเป็นส่วนหนึ่ง รูปทรงวัดจากภาพ",
+   "learning_note_th": "ลองวางฐานแบบเอียง แล้วดูภาพตัดว่าส่วนไหนไม่แตะ",
+   "learning_note_en": "Tilt the base and see in the section which part does not touch.",
+   "material_type": "Aluminium block, copper pipe faces",
+   "material_type_th": "ก้อนอะลูมิเนียม ผิวท่อทองแดง",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "idcooling_gallery",
+    "idcooling_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "mount",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "base_direct_touch"
+   ],
+   "animation_ids": [
+    "mount_base",
+    "trace_heat"
+   ],
+   "anchor_ids": [
+    "anchor_contact",
+    "anchor_base"
+   ]
+  },
+  {
+   "component_id": "heatpipe_01",
+   "parent_id": "tower",
+   "component_group": "pipes",
+   "kind": "physical",
+   "display_name_en": "Heat pipe 01",
+   "display_name_th": "ท่อนำความร้อนแบบสัมผัสโดยตรง 01",
+   "description_en": "One of four 6 mm pipes. The bends are measured from pictures.",
+   "description_th": "ของเหลวภายในท่อรับความร้อนบริเวณฐานแล้วระเหย ไอเคลื่อนไปยังส่วนที่เย็นกว่าและควบแน่นพร้อมถ่ายเทความร้อนให้ครีบอะลูมิเนียม จากนั้นของเหลวไหลกลับตามวัสดุพรุนภายในท่อ",
+   "learning_note_th": "ลองติดตามท่อเส้นเดียวจากฐานขึ้นไปยังครีบ แล้วสังเกตว่าทิศทางไอกับของเหลวต่างกันอย่างไร",
+   "learning_note_en": "Follow one pipe from the base up to the fins and notice how vapour and liquid go different ways.",
+   "material_type": "Copper with a silver-coloured finish",
+   "material_type_th": "ทองแดงผิวสีเงิน",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "idcooling_spec",
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "heat",
+   "diameter_mm": 6,
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "heatpipe_01"
+   ],
+   "animation_ids": [
+    "trace_heat"
+   ],
+   "anchor_ids": [
+    "anchor_heatpipe_01_evaporator",
+    "anchor_heatpipe_01_condenser",
+    "anchor_heatpipe_01_return"
+   ]
+  },
+  {
+   "component_id": "heatpipe_02",
+   "parent_id": "tower",
+   "component_group": "pipes",
+   "kind": "physical",
+   "display_name_en": "Heat pipe 02",
+   "display_name_th": "ท่อนำความร้อนแบบสัมผัสโดยตรง 02",
+   "description_en": "One of four 6 mm pipes. The bends are measured from pictures.",
+   "description_th": "หนึ่งในท่อขนาด 6 มม. สี่เส้น แนวโค้งวัดจากภาพ",
+   "material_type": "Copper with a silver-coloured finish",
+   "material_type_th": "ทองแดงผิวสีเงิน",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "idcooling_spec",
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "heat",
+   "diameter_mm": 6,
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "heatpipe_02"
+   ],
+   "animation_ids": [
+    "trace_heat"
+   ],
+   "anchor_ids": [
+    "anchor_heatpipe_02_evaporator",
+    "anchor_heatpipe_02_condenser",
+    "anchor_heatpipe_02_return"
+   ]
+  },
+  {
+   "component_id": "heatpipe_03",
+   "parent_id": "tower",
+   "component_group": "pipes",
+   "kind": "physical",
+   "display_name_en": "Heat pipe 03",
+   "display_name_th": "ท่อนำความร้อนแบบสัมผัสโดยตรง 03",
+   "description_en": "One of four 6 mm pipes. The bends are measured from pictures.",
+   "description_th": "หนึ่งในท่อขนาด 6 มม. สี่เส้น แนวโค้งวัดจากภาพ",
+   "material_type": "Copper with a silver-coloured finish",
+   "material_type_th": "ทองแดงผิวสีเงิน",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "idcooling_spec",
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "heat",
+   "diameter_mm": 6,
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "heatpipe_03"
+   ],
+   "animation_ids": [
+    "trace_heat"
+   ],
+   "anchor_ids": [
+    "anchor_heatpipe_03_evaporator",
+    "anchor_heatpipe_03_condenser",
+    "anchor_heatpipe_03_return"
+   ]
+  },
+  {
+   "component_id": "heatpipe_04",
+   "parent_id": "tower",
+   "component_group": "pipes",
+   "kind": "physical",
+   "display_name_en": "Heat pipe 04",
+   "display_name_th": "ท่อนำความร้อนแบบสัมผัสโดยตรง 04",
+   "description_en": "One of four 6 mm pipes. The bends are measured from pictures.",
+   "description_th": "หนึ่งในท่อขนาด 6 มม. สี่เส้น แนวโค้งวัดจากภาพ",
+   "material_type": "Copper with a silver-coloured finish",
+   "material_type_th": "ทองแดงผิวสีเงิน",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "idcooling_spec",
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "heat",
+   "diameter_mm": 6,
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "heatpipe_04"
+   ],
+   "animation_ids": [
+    "trace_heat"
+   ],
+   "anchor_ids": [
+    "anchor_heatpipe_04_evaporator",
+    "anchor_heatpipe_04_condenser",
+    "anchor_heatpipe_04_return"
+   ]
+  },
+  {
+   "component_id": "fin_stack",
+   "parent_id": "tower",
+   "component_group": "fins",
+   "kind": "physical",
+   "display_name_en": "Fin stack",
+   "display_name_th": "ชุดครีบอะลูมิเนียม",
+   "description_en": "51 fins, counted in the side picture. The maker gives no number.",
+   "description_th": "ครีบ 51 แผ่น นับจากภาพด้านข้าง ผู้ผลิตไม่ได้ระบุจำนวน",
+   "material_type": "Aluminium",
+   "material_type_th": "อะลูมิเนียม",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "idcooling_gallery",
+    "idcooling_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "heat",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "fin_stack"
+   ],
+   "animation_ids": [
+    "trace_heat"
+   ],
+   "anchor_ids": [
+    "anchor_fin_stack",
+    "anchor_air",
+    "anchor_fin_entry",
+    "anchor_fin_exit"
+   ]
+  },
+  {
+   "component_id": "top_cover",
+   "parent_id": "tower",
+   "component_group": "fins",
+   "kind": "physical",
+   "display_name_en": "Top cover",
+   "display_name_th": "ฝาครอบบน",
+   "description_en": "Black cover with the maker's mark. Shape measured from pictures.",
+   "description_th": "ฝาสีดำมีเครื่องหมายของผู้ผลิต รูปทรงวัดจากภาพ",
+   "material_type": "Black cover",
+   "material_type_th": "ฝาครอบสีดำ",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "clearance",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "top_cover"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "mount_bridge",
+   "parent_id": "tower",
+   "component_group": "mount",
+   "kind": "physical",
+   "display_name_en": "Mounting bridge",
+   "display_name_th": "สะพานยึดฐาน",
+   "description_en": "Metal strip across the base that carries the two spring screws.",
+   "description_th": "แถบโลหะพาดเหนือฐาน มีสกรูสปริงสองตัว",
+   "material_type": "Metal",
+   "material_type_th": "โลหะ",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "mount",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "mount_bridge"
+   ],
+   "animation_ids": [
+    "mount_base"
+   ],
+   "anchor_ids": [
+    "anchor_bridge"
+   ]
+  },
+  {
+   "component_id": "bridge_screws",
+   "parent_id": "tower",
+   "component_group": "mount",
+   "kind": "physical",
+   "display_name_en": "Spring screws",
+   "display_name_th": "สกรูสปริง",
+   "description_en": "Two captive screws with springs. No tightening value was found.",
+   "description_th": "สกรูสองตัวพร้อมสปริง ติดอยู่กับสะพาน ไม่พบค่าแรงขันจากผู้ผลิต",
+   "material_type": "Metal",
+   "material_type_th": "โลหะ",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "mount",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "bridge_screws"
+   ],
+   "animation_ids": [
+    "mount_base"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "fan_in",
+   "parent_id": "cooler_root",
+   "component_group": "fans",
+   "kind": "assembly",
+   "display_name_en": "Intake fan assembly",
+   "display_name_th": "ชุดพัดลมด้านเป่าเข้า",
+   "description_en": "AS-120-K V2, 120 x 120 x 25 mm. The same model as the exhaust fan.",
+   "description_th": "พัดลม AS-120-K V2 ขนาด 120 x 120 x 25 มม. รุ่นเดียวกับด้านดึงออก",
+   "material_type": "Not stated",
+   "material_type_th": "ผู้ผลิตไม่ได้ระบุ",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "idcooling_spec",
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "orient",
+   "model": "AS-120-K V2",
+   "size_mm": [
+    120,
+    120,
+    25
+   ],
+   "rpm_range": [
+    300,
+    2000
+   ],
+   "rated_volts": 12,
+   "rated_amps": 0.13,
+   "rated_watts": 1.56,
+   "bearing": "hydraulic",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "fan_in"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "attach_fan",
+    "flip_frame"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "fan_in_frame",
+   "parent_id": "fan_in",
+   "component_group": "fans",
+   "kind": "physical",
+   "display_name_en": "Intake fan frame",
+   "display_name_th": "พัดลมด้านเป่าเข้า",
+   "description_en": "Outer size is published. Struts and corner pads come from pictures.",
+   "description_th": "ขนาดภายนอกมาจากสเปก ก้านและยางมุมมาจากภาพ",
+   "material_type": "Black plastic",
+   "material_type_th": "พลาสติกสีดำ",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "idcooling_spec",
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "orient",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "fan_in_frame"
+   ],
+   "animation_ids": [
+    "flip_frame",
+    "compare_airflow"
+   ],
+   "anchor_ids": [
+    "anchor_fan_in"
+   ]
+  },
+  {
+   "component_id": "fan_in_rotor",
+   "parent_id": "fan_in_frame",
+   "component_group": "fans",
+   "kind": "physical",
+   "display_name_en": "Intake rotor",
+   "display_name_th": "ใบพัดด้านเป่าเข้า",
+   "description_en": "Five blades, drawn from pictures.",
+   "description_th": "ห้าใบ วาดตามภาพของผู้ผลิต",
+   "learning_note_th": "เปิดภาพช้า แล้วดูว่าส่วนไหนอยู่กับที่",
+   "learning_note_en": "Use slow motion and see which parts stay still.",
+   "material_type": "Black plastic",
+   "material_type_th": "พลาสติกสีดำ",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "observe",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "fan_in_rotor"
+   ],
+   "animation_ids": [
+    "rotor_run"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "fan_out",
+   "parent_id": "cooler_root",
+   "component_group": "fans",
+   "kind": "assembly",
+   "display_name_en": "Exhaust fan assembly",
+   "display_name_th": "ชุดพัดลมด้านดึงออก",
+   "description_en": "AS-120-K V2, 120 x 120 x 25 mm. It faces the same way as the intake fan.",
+   "description_th": "พัดลม AS-120-K V2 ขนาด 120 x 120 x 25 มม. หันทางเดียวกับด้านเป่าเข้า",
+   "material_type": "Not stated",
+   "material_type_th": "ผู้ผลิตไม่ได้ระบุ",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "idcooling_spec",
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "orient",
+   "model": "AS-120-K V2",
+   "size_mm": [
+    120,
+    120,
+    25
+   ],
+   "rpm_range": [
+    300,
+    2000
+   ],
+   "rated_volts": 12,
+   "rated_amps": 0.13,
+   "rated_watts": 1.56,
+   "bearing": "hydraulic",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "fan_out"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "attach_fan",
+    "flip_frame"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "fan_out_frame",
+   "parent_id": "fan_out",
+   "component_group": "fans",
+   "kind": "physical",
+   "display_name_en": "Exhaust fan frame",
+   "display_name_th": "พัดลมด้านดึงออก",
+   "description_en": "Outer size is published. Struts and corner pads come from pictures.",
+   "description_th": "ขนาดภายนอกมาจากสเปก ก้านและยางมุมมาจากภาพ",
+   "learning_note_th": "กลับกรอบพัดลมตัวนี้ แล้วดูว่าลมไปเจอกันตรงไหน",
+   "learning_note_en": "Turn this frame around and see where the air meets.",
+   "material_type": "Black plastic",
+   "material_type_th": "พลาสติกสีดำ",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "idcooling_spec",
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "orient",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "fan_out_frame"
+   ],
+   "animation_ids": [
+    "flip_frame",
+    "compare_airflow"
+   ],
+   "anchor_ids": [
+    "anchor_fan_out"
+   ]
+  },
+  {
+   "component_id": "fan_out_rotor",
+   "parent_id": "fan_out_frame",
+   "component_group": "fans",
+   "kind": "physical",
+   "display_name_en": "Exhaust rotor",
+   "display_name_th": "ใบพัดด้านดึงออก",
+   "description_en": "Five blades, drawn from pictures.",
+   "description_th": "ห้าใบ วาดตามภาพของผู้ผลิต",
+   "material_type": "Black plastic",
+   "material_type_th": "พลาสติกสีดำ",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "observe",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "fan_out_rotor"
+   ],
+   "animation_ids": [
+    "rotor_run"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "clip_in_l",
+   "parent_id": "fan_in",
+   "component_group": "leads",
+   "kind": "physical",
+   "display_name_en": "Intake clip, left",
+   "display_name_th": "คลิปพัดลมด้านเป่าเข้า ซ้าย",
+   "description_en": "Bent wire that holds the fan on the fins.",
+   "description_th": "ลวดดัดที่รั้งพัดลมไว้กับครีบ",
+   "material_type": "Steel wire",
+   "material_type_th": "ลวดเหล็ก",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "orient",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "clip_in_l"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "attach_fan"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "clip_in_r",
+   "parent_id": "fan_in",
+   "component_group": "leads",
+   "kind": "physical",
+   "display_name_en": "Intake clip, right",
+   "display_name_th": "คลิปพัดลมด้านเป่าเข้า ขวา",
+   "description_en": "Bent wire that holds the fan on the fins.",
+   "description_th": "ลวดดัดที่รั้งพัดลมไว้กับครีบ",
+   "material_type": "Steel wire",
+   "material_type_th": "ลวดเหล็ก",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "orient",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "clip_in_r"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "attach_fan"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "clip_out_l",
+   "parent_id": "fan_out",
+   "component_group": "leads",
+   "kind": "physical",
+   "display_name_en": "Exhaust clip, left",
+   "display_name_th": "คลิปพัดลมด้านดึงออก ซ้าย",
+   "description_en": "Bent wire that holds the fan on the fins.",
+   "description_th": "ลวดดัดที่รั้งพัดลมไว้กับครีบ",
+   "material_type": "Steel wire",
+   "material_type_th": "ลวดเหล็ก",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "orient",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "clip_out_l"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "attach_fan"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "clip_out_r",
+   "parent_id": "fan_out",
+   "component_group": "leads",
+   "kind": "physical",
+   "display_name_en": "Exhaust clip, right",
+   "display_name_th": "คลิปพัดลมด้านดึงออก ขวา",
+   "description_en": "Bent wire that holds the fan on the fins.",
+   "description_th": "ลวดดัดที่รั้งพัดลมไว้กับครีบ",
+   "material_type": "Steel wire",
+   "material_type_th": "ลวดเหล็ก",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "orient",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "clip_out_r"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "attach_fan"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "pwm_in",
+   "parent_id": "fan_in",
+   "component_group": "leads",
+   "kind": "physical",
+   "display_name_en": "Intake fan lead",
+   "display_name_th": "สายพัดลมด้านเป่าเข้า",
+   "description_en": "Four-contact PWM plug. The drawn length of 200 mm is an example.",
+   "description_th": "หัว PWM สี่ช่อง ความยาว 200 มม. ในโมเดลเป็นตัวอย่าง ผู้ผลิตไม่ได้ระบุ",
+   "material_type": "Black wires and plug",
+   "material_type_th": "สายและปลั๊กสีดำ",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "idcooling_gallery",
+    "idcooling_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "connect",
+   "plug_type": "pwm_4pin",
+   "fan_id": "fan_in",
+   "allowed_target": [
+    "cpu_fan1",
+    "sys_fan1",
+    "splitter"
+   ],
+   "seated": false,
+   "target_id": null,
+   "pin_assignment": "UNKNOWN",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "pwm_in"
+   ],
+   "animation_ids": [
+    "connect_pwm"
+   ],
+   "anchor_ids": [
+    "anchor_supply_in",
+    "anchor_pwm_in",
+    "anchor_tach_in"
+   ]
+  },
+  {
+   "component_id": "pwm_out",
+   "parent_id": "fan_out",
+   "component_group": "leads",
+   "kind": "physical",
+   "display_name_en": "Exhaust fan lead",
+   "display_name_th": "สายพัดลมด้านดึงออก",
+   "description_en": "Four-contact PWM plug. The drawn length of 200 mm is an example.",
+   "description_th": "หัว PWM สี่ช่อง ความยาว 200 มม. ในโมเดลเป็นตัวอย่าง ผู้ผลิตไม่ได้ระบุ",
+   "material_type": "Black wires and plug",
+   "material_type_th": "สายและปลั๊กสีดำ",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "idcooling_gallery",
+    "idcooling_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "connect",
+   "plug_type": "pwm_4pin",
+   "fan_id": "fan_out",
+   "allowed_target": [
+    "cpu_fan1",
+    "sys_fan1",
+    "splitter"
+   ],
+   "seated": false,
+   "target_id": null,
+   "pin_assignment": "UNKNOWN",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "pwm_out"
+   ],
+   "animation_ids": [
+    "connect_pwm"
+   ],
+   "anchor_ids": [
+    "anchor_supply_out",
+    "anchor_pwm_out",
+    "anchor_tach_out"
+   ]
+  },
+  {
+   "component_id": "mount_splitter",
+   "parent_id": "cooler_root",
+   "component_group": "leads",
+   "kind": "physical",
+   "display_name_en": "PWM splitter",
+   "display_name_th": "สายแยก PWM",
+   "description_en": "Seen in the maker's picture of the parts. One plug, two sockets.",
+   "description_th": "เห็นในภาพชุดอุปกรณ์ของผู้ผลิต มีปลั๊กหนึ่งหัวและช่องสองช่อง",
+   "learning_note_th": "ลองรวมกระแสของพัดลมสองตัว แล้วเทียบกับคู่มือเมนบอร์ด",
+   "learning_note_en": "Add the current of both fans and compare it with the board manual.",
+   "material_type": "Black wires and plugs",
+   "material_type_th": "สายและปลั๊กสีดำ",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "connect",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "mount_splitter"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "connect_pwm"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "mount_bar_a",
+   "parent_id": "cooler_root",
+   "component_group": "mount",
+   "kind": "physical",
+   "display_name_en": "Mounting bar A",
+   "display_name_th": "แถบยึด A",
+   "description_en": "Bar from the kit picture. Hole spacing is our reading of that picture.",
+   "description_th": "แถบจากภาพชุดอุปกรณ์ ระยะรูเป็นการวัดของเราจากภาพ",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "platform",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "mount_bar_a"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "mount_bar_b",
+   "parent_id": "cooler_root",
+   "component_group": "mount",
+   "kind": "physical",
+   "display_name_en": "Mounting bar B",
+   "display_name_th": "แถบยึด B",
+   "description_en": "Bar from the kit picture. Hole spacing is our reading of that picture.",
+   "description_th": "แถบจากภาพชุดอุปกรณ์ ระยะรูเป็นการวัดของเราจากภาพ",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "platform",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "mount_bar_b"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "mount_spacers",
+   "parent_id": "cooler_root",
+   "component_group": "mount",
+   "kind": "physical",
+   "display_name_en": "Spacers",
+   "display_name_th": "เสารอง",
+   "description_en": "Four spacers with studs, seen in the kit picture. Their order is not confirmed.",
+   "description_th": "เสารองสี่ตัว เห็นในภาพชุดอุปกรณ์ ลำดับการใส่ยังไม่มีเอกสารยืนยัน",
+   "material_type": "Black plastic and steel",
+   "material_type_th": "พลาสติกสีดำและเหล็ก",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "mount",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "mount_spacers"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "mount_nuts",
+   "parent_id": "cooler_root",
+   "component_group": "mount",
+   "kind": "physical",
+   "display_name_en": "Hand nuts",
+   "display_name_th": "น็อตหมุนมือ",
+   "description_en": "Four knurled nuts, seen in the kit picture.",
+   "description_th": "น็อตสี่ตัว เห็นในภาพชุดอุปกรณ์",
+   "material_type": "Metal",
+   "material_type_th": "โลหะ",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "mount",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "mount_nuts"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "mount_backplate",
+   "parent_id": "cooler_root",
+   "component_group": "mount",
+   "kind": "physical",
+   "display_name_en": "Backplate",
+   "display_name_th": "แผ่นรองหลัง",
+   "description_en": "Seen in the kit picture. Shown for Intel sockets; no installation sheet was found to confirm it.",
+   "description_th": "เห็นในภาพชุดอุปกรณ์ โมเดลแสดงไว้สำหรับ Intel ยังไม่พบคู่มือที่ยืนยัน",
+   "material_type": "Black plate",
+   "material_type_th": "แผ่นสีดำ",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "mount",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "mount_backplate"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "mount_paste",
+   "parent_id": "cooler_root",
+   "component_group": "mount",
+   "kind": "physical",
+   "display_name_en": "Thermal paste sachet",
+   "display_name_th": "ซองซิลิโคนนำความร้อน",
+   "description_en": "The maker's picture says that paste is included.",
+   "description_th": "ภาพของผู้ผลิตระบุว่ามีซิลิโคนมาในชุด",
+   "material_type": "Foil sachet",
+   "material_type_th": "ซองฟอยล์",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "idcooling_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "mount",
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "mount_paste"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_pipe",
+   "parent_id": "cooler_root",
+   "component_group": "pipes",
+   "kind": "physical",
+   "display_name_en": "Enlarged pipe, cut open",
+   "display_name_th": "ท่อผ่าครึ่งแบบขยาย",
+   "description_en": "Wall and porous lining drawn large.",
+   "description_th": "วาดผนังท่อและชั้นพรุนให้ใหญ่ขึ้น",
+   "material_type": "Teaching part",
+   "material_type_th": "ชิ้นส่วนเพื่อการสอน",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "layers",
+   "inner": true,
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "edu_pipe"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_pipe_fins",
+   "parent_id": "edu_pipe",
+   "component_group": "pipes",
+   "kind": "physical",
+   "display_name_en": "Enlarged fins on the pipe",
+   "display_name_th": "ครีบรอบท่อแบบขยาย",
+   "description_en": "A few fins with the collar that holds the pipe.",
+   "description_th": "ครีบไม่กี่แผ่นพร้อมขอบที่โอบท่อ",
+   "material_type": "Teaching part",
+   "material_type_th": "ชิ้นส่วนเพื่อการสอน",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "layers",
+   "inner": true,
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "edu_pipe_fins"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_pipe_flow",
+   "parent_id": "edu_pipe",
+   "component_group": "pipes",
+   "kind": "physical",
+   "display_name_en": "Flow in the enlarged pipe",
+   "display_name_th": "ทิศการไหลในท่อแบบขยาย",
+   "description_en": "Arrows for vapour and liquid.",
+   "description_th": "ลูกศรแทนไอและของเหลว",
+   "material_type": "Teaching part",
+   "material_type_th": "ชิ้นส่วนเพื่อการสอน",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "layers",
+   "inner": true,
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "edu_pipe_flow"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_bearing",
+   "parent_id": "cooler_root",
+   "component_group": "fans",
+   "kind": "physical",
+   "display_name_en": "Hydraulic bearing idea",
+   "display_name_th": "หลักการแบริ่งไฮดรอลิก",
+   "description_en": "A shaft in a sleeve with a thin film of oil. Not the inside of this fan.",
+   "description_th": "แกนหมุนในปลอกที่มีฟิล์มน้ำมันบาง ๆ ไม่ใช่ภาพภายในจริงของพัดลมรุ่นนี้",
+   "material_type": "Teaching part",
+   "material_type_th": "ชิ้นส่วนเพื่อการสอน",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "edu_bearing"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_arrow_in",
+   "parent_id": "fan_in_frame",
+   "component_group": "fans",
+   "kind": "physical",
+   "display_name_en": "Intake direction arrow",
+   "display_name_th": "ลูกศรทิศลมด้านเป่าเข้า",
+   "description_en": "Fixed to the frame, so it turns with the frame.",
+   "description_th": "ติดกับกรอบ จึงหมุนตามเมื่อกลับกรอบ",
+   "material_type": "Teaching part",
+   "material_type_th": "ชิ้นส่วนเพื่อการสอน",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "orient",
+   "inner": true,
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "edu_arrow_in"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_arrow_out",
+   "parent_id": "fan_out_frame",
+   "component_group": "fans",
+   "kind": "physical",
+   "display_name_en": "Exhaust direction arrow",
+   "display_name_th": "ลูกศรทิศลมด้านดึงออก",
+   "description_en": "Fixed to the frame, so it turns with the frame.",
+   "description_th": "ติดกับกรอบ จึงหมุนตามเมื่อกลับกรอบ",
+   "material_type": "Teaching part",
+   "material_type_th": "ชิ้นส่วนเพื่อการสอน",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "orient",
+   "inner": true,
+   "asset": "cooler_web_*.glb",
+   "nodes": [
+    "edu_arrow_out"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "cycle_cpu",
+   "parent_id": "layers_root",
+   "component_group": "pipes",
+   "kind": "section",
+   "display_name_en": "Processor",
+   "display_name_th": "ซีพียู",
+   "description_en": "Source of the heat in this diagram.",
+   "description_th": "แหล่งความร้อนในแผนภาพนี้",
+   "material_type": "Teaching part",
+   "material_type_th": "ชิ้นส่วนเพื่อการสอน",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "cycle_cpu"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "cycle_paste",
+   "parent_id": "layers_root",
+   "component_group": "pipes",
+   "kind": "section",
+   "display_name_en": "Thermal paste",
+   "display_name_th": "ซิลิโคนนำความร้อน",
+   "description_en": "Fills tiny gaps. Drawn far too thick.",
+   "description_th": "เติมช่องว่างเล็ก ๆ วาดให้หนากว่าจริงมาก",
+   "material_type": "Teaching part",
+   "material_type_th": "ชิ้นส่วนเพื่อการสอน",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "cycle_paste"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "cycle_base",
+   "parent_id": "layers_root",
+   "component_group": "pipes",
+   "kind": "section",
+   "display_name_en": "Base",
+   "display_name_th": "ฐาน",
+   "description_en": "Brings heat to the pipe.",
+   "description_th": "พาความร้อนไปที่ท่อ",
+   "material_type": "Teaching part",
+   "material_type_th": "ชิ้นส่วนเพื่อการสอน",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "cycle_base"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "cycle_pipe",
+   "parent_id": "layers_root",
+   "component_group": "pipes",
+   "kind": "section",
+   "display_name_en": "Pipe wall",
+   "display_name_th": "ผนังท่อ",
+   "description_en": "One closed pipe, drawn thick and cut open.",
+   "description_th": "ท่อปิดหนึ่งเส้น วาดให้หนาและผ่าออก",
+   "material_type": "Teaching part",
+   "material_type_th": "ชิ้นส่วนเพื่อการสอน",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "cycle_pipe"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "cycle_wick",
+   "parent_id": "layers_root",
+   "component_group": "pipes",
+   "kind": "section",
+   "display_name_en": "Porous lining",
+   "display_name_th": "ชั้นวัสดุพรุน",
+   "description_en": "Lets liquid creep back to the warm end.",
+   "description_th": "ช่วยให้ของเหลวซึมกลับไปด้านที่ร้อน",
+   "material_type": "Teaching part",
+   "material_type_th": "ชิ้นส่วนเพื่อการสอน",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "cycle_wick"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "cycle_fins",
+   "parent_id": "layers_root",
+   "component_group": "pipes",
+   "kind": "section",
+   "display_name_en": "Fins",
+   "display_name_th": "ครีบ",
+   "description_en": "Take heat from the pipe and give it to the air.",
+   "description_th": "รับความร้อนจากท่อแล้วส่งต่อให้ลม",
+   "material_type": "Teaching part",
+   "material_type_th": "ชิ้นส่วนเพื่อการสอน",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "cycle_fins"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "cycle_vapour",
+   "parent_id": "layers_root",
+   "component_group": "pipes",
+   "kind": "section",
+   "display_name_en": "Vapour",
+   "display_name_th": "ไอ",
+   "description_en": "Moves from the warm base to the cooler fins.",
+   "description_th": "เคลื่อนจากฐานที่ร้อนไปยังครีบที่เย็นกว่า",
+   "material_type": "Teaching part",
+   "material_type_th": "ชิ้นส่วนเพื่อการสอน",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "cycle_vapour"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "cycle_liquid",
+   "parent_id": "layers_root",
+   "component_group": "pipes",
+   "kind": "section",
+   "display_name_en": "Returning liquid",
+   "display_name_th": "ของเหลวไหลกลับ",
+   "description_en": "Goes the other way, inside the lining.",
+   "description_th": "ไหลสวนทางกลับในชั้นพรุน",
+   "material_type": "Teaching part",
+   "material_type_th": "ชิ้นส่วนเพื่อการสอน",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "cycle_liquid"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "cycle_heat",
+   "parent_id": "layers_root",
+   "component_group": "pipes",
+   "kind": "section",
+   "display_name_en": "Heat from the processor",
+   "display_name_th": "ความร้อนจากซีพียู",
+   "description_en": "Enters from below.",
+   "description_th": "เข้ามาจากด้านล่าง",
+   "material_type": "Teaching part",
+   "material_type_th": "ชิ้นส่วนเพื่อการสอน",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "cycle_heat"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "cycle_air",
+   "parent_id": "layers_root",
+   "component_group": "pipes",
+   "kind": "section",
+   "display_name_en": "Moving air",
+   "display_name_th": "ลม",
+   "description_en": "Passes between the fins and carries heat away.",
+   "description_th": "ผ่านระหว่างครีบและพาความร้อนออกไป",
+   "material_type": "Teaching part",
+   "material_type_th": "ชิ้นส่วนเพื่อการสอน",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "cycle_air"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_board",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Example motherboard, AM4",
+   "display_name_th": "เมนบอร์ดตัวอย่าง AM4",
+   "description_en": "Our teaching model of the MSI A520M-A PRO.",
+   "description_th": "โมเดลสอนของเรา ทำตาม MSI A520M-A PRO",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "msi_board"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "platform",
+   "asset": "context.glb",
+   "nodes": [
+    "context_board"
+   ],
+   "animation_ids": [
+    "check_fit"
+   ],
+   "anchor_ids": [
+    "context_header_cpu"
+   ]
+  },
+  {
+   "component_id": "context_brackets",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Brackets of the board",
+   "display_name_th": "ขายึดเดิมของบอร์ด",
+   "description_en": "Plastic brackets that come off before this cooler goes on.",
+   "description_th": "ขายึดพลาสติกที่ต้องถอดก่อนใส่ชุดนี้",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "msi_board"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "platform",
+   "asset": "context.glb",
+   "nodes": [
+    "context_brackets"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_cpu",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Example AM4 processor",
+   "display_name_th": "ซีพียู AM4 ตัวอย่าง",
+   "description_en": "Has pins underneath.",
+   "description_th": "มีขาอยู่ด้านล่าง",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "mount",
+   "asset": "context.glb",
+   "nodes": [
+    "context_cpu"
+   ],
+   "animation_ids": [
+    "mount_base",
+    "trace_heat"
+   ],
+   "anchor_ids": [
+    "anchor_cpu_ihs"
+   ]
+  },
+  {
+   "component_id": "context_cpu_am5",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Example AM5 processor",
+   "display_name_th": "ซีพียู AM5 ตัวอย่าง",
+   "description_en": "Has flat contacts and cannot go in an AM4 socket.",
+   "description_th": "มีแผ่นสัมผัสแบน ใส่ในซ็อกเก็ต AM4 ไม่ได้",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "platform",
+   "asset": "context.glb",
+   "nodes": [
+    "context_cpu_am5"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_ram",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Example memory",
+   "display_name_th": "แรมตัวอย่าง",
+   "description_en": "Two plain modules. Tall ones have to be measured.",
+   "description_th": "แรมธรรมดาสองแถว ถ้าใช้แรมทรงสูงต้องวัดเอง",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "clearance",
+   "asset": "context.glb",
+   "nodes": [
+    "context_ram"
+   ],
+   "animation_ids": [
+    "check_fit"
+   ],
+   "anchor_ids": [
+    "anchor_ram_limit"
+   ]
+  },
+  {
+   "component_id": "context_paste",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Thermal paste",
+   "display_name_th": "ซิลิโคนนำความร้อน",
+   "description_en": "Drawn thicker than real.",
+   "description_th": "วาดให้หนากว่าจริง",
+   "material_type": "Teaching part",
+   "material_type_th": "ชิ้นส่วนเพื่อการสอน",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "mount",
+   "asset": "context.glb",
+   "nodes": [
+    "context_paste"
+   ],
+   "animation_ids": [
+    "mount_base",
+    "trace_heat"
+   ],
+   "anchor_ids": [
+    "anchor_tim"
+   ]
+  },
+  {
+   "component_id": "context_case",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Example case",
+   "display_name_th": "เคสตัวอย่าง",
+   "description_en": "Wall and rear vent with made-up sizes.",
+   "description_th": "ผนังและช่องลมด้านหลัง ขนาดสมมติ",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "clearance",
+   "asset": "context.glb",
+   "nodes": [
+    "context_case"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_case_intake",
+    "anchor_case_exhaust"
+   ]
+  },
+  {
+   "component_id": "context_side_panel",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Side panel",
+   "display_name_th": "ฝาข้างเคส",
+   "description_en": "Stands at the height limit you choose.",
+   "description_th": "อยู่ที่ระยะจำกัดความสูงที่เลือก",
+   "learning_note_th": "ลองเปลี่ยนระยะ 145, 150 และ 160 มม.",
+   "learning_note_en": "Try 145, 150 and 160 mm.",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "clearance",
+   "asset": "context.glb",
+   "nodes": [
+    "context_side_panel"
+   ],
+   "animation_ids": [
+    "check_fit"
+   ],
+   "anchor_ids": [
+    "anchor_side_panel"
+   ]
+  },
+  {
+   "component_id": "context_blocker",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Something behind the fan",
+   "display_name_th": "สิ่งที่ขวางหลังพัดลม",
+   "description_en": "Covers the way out of the air.",
+   "description_th": "ปิดทางออกของลม",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "heat",
+   "asset": "context.glb",
+   "nodes": [
+    "context_blocker"
+   ],
+   "animation_ids": [
+    "compare_airflow"
+   ],
+   "anchor_ids": []
+  }
+ ]
+}

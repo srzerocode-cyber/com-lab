@@ -1,0 +1,2254 @@
+{
+ "schema": "comlab.components/1.0.0",
+ "asset_id": "psu_gigabyte_gp_p650ss_ice",
+ "groups": {
+  "enclosure": [
+   "Enclosure Inlet and Switch",
+   "ตัวถัง ช่องเสียบไฟ และสวิตช์"
+  ],
+  "fan": [
+   "Fan and Ventilation",
+   "พัดลมและทางลม"
+  ],
+  "atx": [
+   "ATX Main and CPU/EPS",
+   "ไฟเมนบอร์ดและ CPU"
+  ],
+  "pcie": [
+   "PCIe Graphics Power",
+   "ไฟการ์ดจอ"
+  ],
+  "sata": [
+   "SATA and Peripheral Power",
+   "ไฟไดรฟ์และอุปกรณ์อื่น"
+  ],
+  "conversion": [
+   "Conversion and Isolation",
+   "การแปลงไฟและการแยกวงจร"
+  ],
+  "efficiency": [
+   "Efficiency and Protections",
+   "ประสิทธิภาพและการป้องกัน"
+  ],
+  "context": [
+   "Example Computer",
+   "เครื่องตัวอย่าง"
+  ]
+ },
+ "search_aliases": {
+  "psu_root": [
+   "GP-P650SS ICE",
+   "650 W",
+   "PSU",
+   "80 PLUS Silver"
+  ],
+  "eps_01": [
+   "EPS",
+   "8-pin CPU"
+  ],
+  "pcie_01": [
+   "VGA"
+  ],
+  "peripheral_01": [
+   "Molex"
+  ],
+  "edu_bearing": [
+   "FDB"
+  ]
+ },
+ "components": [
+  {
+   "component_id": "psu_root",
+   "parent_id": null,
+   "component_group": "enclosure",
+   "kind": "assembly",
+   "display_name_en": "Complete power supply",
+   "display_name_th": "พาวเวอร์ซัพพลายทั้งตัว",
+   "description_en": "GIGABYTE GP-P650SS ICE, 650 W, white, 150 x 140 x 86 mm, with leads that cannot be detached.",
+   "description_th": "GIGABYTE GP-P650SS ICE ขนาด 650 วัตต์ สีขาว 150 x 140 x 86 มม. สายไฟติดมากับตัวเครื่อง ถอดออกไม่ได้",
+   "material_type": "Not stated",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "gigabyte_spec",
+    "gigabyte_label_picture"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "output_w": 650,
+   "input_v_ac": [
+    155,
+    240
+   ],
+   "input_hz": [
+    50,
+    60
+   ],
+   "form_factor": "ATX12V v3.0",
+   "size_mm": [
+    150,
+    140,
+    86
+   ],
+   "rails_12v": 1,
+   "native_16pin": false,
+   "protections": [
+    "ovp",
+    "opp",
+    "scp",
+    "uvp",
+    "ocp",
+    "otp"
+   ],
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "psu_root"
+   ],
+   "animation_ids": [
+    "fit_psu"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "chassis",
+   "parent_id": "psu_root",
+   "component_group": "enclosure",
+   "kind": "physical",
+   "display_name_en": "Upper enclosure",
+   "display_name_th": "ตัวถังส่วนบน",
+   "description_en": "White steel cover. Outer size is published, folds and corners come from pictures.",
+   "description_th": "ฝาเหล็กสีขาว ขนาดภายนอกมาจากสเปก ส่วนรอยพับและมุมมาจากภาพ",
+   "material_type": "White painted steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_gallery",
+    "gigabyte_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "chassis"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "chassis_base",
+   "parent_id": "chassis",
+   "component_group": "enclosure",
+   "kind": "physical",
+   "display_name_en": "Lower enclosure and rear panel",
+   "display_name_th": "ตัวถังส่วนล่างและแผงหลัง",
+   "description_en": "White steel tray with the pattern of air holes on the rear. Hole count is measured from a picture.",
+   "description_th": "ถาดเหล็กสีขาว มีช่องลมลายรังผึ้งด้านหลัง จำนวนช่องนับจากภาพ",
+   "material_type": "White painted steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_gallery",
+    "gigabyte_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "chassis_base"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_exhaust"
+   ]
+  },
+  {
+   "component_id": "side_label_a",
+   "parent_id": "chassis",
+   "component_group": "enclosure",
+   "kind": "physical",
+   "display_name_en": "Side label",
+   "display_name_th": "ฉลากข้าง",
+   "description_en": "Redrawn from the maker's pictures.",
+   "description_th": "ฉลากที่วาดขึ้นใหม่ตามภาพของผู้ผลิต",
+   "material_type": "Printed label",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "side_label_a"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "side_label_b",
+   "parent_id": "chassis",
+   "component_group": "enclosure",
+   "kind": "physical",
+   "display_name_en": "Opposite side label",
+   "display_name_th": "ฉลากข้างอีกด้าน",
+   "description_en": "Redrawn from the maker's pictures.",
+   "description_th": "ฉลากที่วาดขึ้นใหม่ตามภาพของผู้ผลิต",
+   "material_type": "Printed label",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "side_label_b"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "spec_label",
+   "parent_id": "chassis",
+   "component_group": "enclosure",
+   "kind": "physical",
+   "display_name_en": "Rating label",
+   "display_name_th": "ฉลากบอกพิกัด",
+   "description_en": "Redrawn rating table. Serial number and certification marks are left out on purpose.",
+   "description_th": "ตารางพิกัดที่วาดขึ้นใหม่ ตั้งใจไม่ใส่หมายเลขเครื่องและเครื่องหมายรับรอง",
+   "material_type": "Printed label",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_gallery",
+    "gigabyte_label_picture"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "spec_label"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "panel_screws",
+   "parent_id": "chassis",
+   "component_group": "enclosure",
+   "kind": "physical",
+   "display_name_en": "Enclosure screws",
+   "display_name_th": "สกรูตัวถัง",
+   "description_en": "Shown only as part of the outside. There is nothing for the user to service inside.",
+   "description_th": "แสดงไว้เพราะเห็นจากภายนอกเท่านั้น ด้านในไม่มีส่วนที่ผู้ใช้ซ่อมเองได้",
+   "material_type": "Steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "panel_screws"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "rear_inlet",
+   "parent_id": "chassis",
+   "component_group": "enclosure",
+   "kind": "physical",
+   "display_name_en": "AC inlet",
+   "display_name_th": "ช่องเสียบสายไฟ AC",
+   "description_en": "Socket for the mains lead. This model is rated for 155-240 V, 50-60 Hz.",
+   "description_th": "ช่องเสียบสายไฟบ้าน รุ่นนี้รองรับ 155-240 โวลต์ 50-60 เฮิรตซ์",
+   "material_type": "Black plastic, metal blades",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "rear_inlet"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_ac_input"
+   ]
+  },
+  {
+   "component_id": "rear_switch",
+   "parent_id": "chassis",
+   "component_group": "enclosure",
+   "kind": "physical",
+   "display_name_en": "Power switch",
+   "display_name_th": "สวิตช์เปิดปิด",
+   "description_en": "Rocker switch beside the inlet, without a light.",
+   "description_th": "สวิตช์กระดกข้างช่องเสียบไฟ ไม่มีไฟแสดงสถานะ",
+   "material_type": "Black plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "rear_switch"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "intake_grille",
+   "parent_id": "chassis",
+   "component_group": "fan",
+   "kind": "physical",
+   "display_name_en": "Fan grille",
+   "display_name_th": "ตะแกรงพัดลม",
+   "description_en": "Pressed guard over the fan, shape taken from the pictures.",
+   "description_th": "ตะแกรงครอบพัดลม รูปร่างตามภาพของผู้ผลิต",
+   "material_type": "White painted steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fan",
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "intake_grille"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "grille_badge",
+   "parent_id": "chassis",
+   "component_group": "fan",
+   "kind": "physical",
+   "display_name_en": "Grille badge",
+   "display_name_th": "ป้ายกลางตะแกรง",
+   "description_en": "Badge redrawn from the pictures.",
+   "description_th": "ป้ายที่วาดขึ้นใหม่ตามภาพ",
+   "material_type": "Metal plate",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_gallery"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "grille_badge"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "fan_frame",
+   "parent_id": "chassis",
+   "component_group": "fan",
+   "kind": "physical",
+   "display_name_en": "Fan frame",
+   "display_name_th": "กรอบพัดลม",
+   "description_en": "One 120 mm fan. The frame is only partly visible through the grille.",
+   "description_th": "พัดลมขนาด 120 มม. ตัวเดียว มองเห็นกรอบได้บางส่วนผ่านตะแกรง",
+   "material_type": "Black plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_gallery",
+    "gigabyte_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fan",
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "fan_frame"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "fan_rotor",
+   "parent_id": "fan_frame",
+   "component_group": "fan",
+   "kind": "physical",
+   "display_name_en": "Fan rotor",
+   "display_name_th": "ใบพัดลม",
+   "description_en": "Seven blades are drawn. The number and the turning direction are not published.",
+   "description_th": "วาดไว้เจ็ดใบ ผู้ผลิตไม่ได้บอกจำนวนใบและทิศทางหมุน",
+   "learning_note_th": "เปิดภาพช้า แล้วดูว่าส่วนไหนอยู่กับที่",
+   "learning_note_en": "Use slow motion and see which parts stay still.",
+   "material_type": "Black plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_gallery",
+    "gigabyte_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fan",
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "fan_rotor"
+   ],
+   "animation_ids": [
+    "fan_demo"
+   ],
+   "anchor_ids": [
+    "anchor_fan"
+   ]
+  },
+  {
+   "component_id": "cable_exit",
+   "parent_id": "chassis",
+   "component_group": "atx",
+   "kind": "physical",
+   "display_name_en": "Cable exit",
+   "display_name_th": "ทางออกของสายไฟ",
+   "description_en": "All leads come out here and stay fixed to the supply.",
+   "description_th": "สายไฟทุกเส้นออกจากช่องนี้และติดอยู่กับตัวเครื่อง",
+   "learning_note_th": "ลองหันพัดลมเข้าแผ่นทึบ แล้วดูผลการตรวจ",
+   "learning_note_en": "Turn the fan to the closed plate and read the check.",
+   "material_type": "Plastic edge",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_gallery",
+    "gigabyte_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fit",
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "cable_exit"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_harness_root"
+   ]
+  },
+  {
+   "component_id": "harness_h01",
+   "parent_id": "chassis",
+   "component_group": "atx",
+   "kind": "physical",
+   "display_name_en": "Motherboard lead",
+   "display_name_th": "สายไฟเมนบอร์ด",
+   "description_en": "One 20+4 plug, 600 mm.",
+   "description_th": "หัว 20+4 หนึ่งหัว ยาว 600 มม.",
+   "material_type": "Flat white cable",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "gigabyte_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "board",
+   "harness_id": "h01",
+   "nominal_length_mm": 600,
+   "detachable": false,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "harness_h01"
+   ],
+   "animation_ids": [
+    "route_harness"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "harness_h02",
+   "parent_id": "chassis",
+   "component_group": "atx",
+   "kind": "physical",
+   "display_name_en": "CPU lead",
+   "display_name_th": "สายไฟ CPU",
+   "description_en": "Two 4+4 plugs, at 650 mm and another 120 mm.",
+   "description_th": "หัว 4+4 สองหัว อยู่ที่ 650 มม. และถัดไปอีก 120 มม.",
+   "material_type": "Flat white cable",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "gigabyte_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "board",
+   "harness_id": "h02",
+   "nominal_length_mm": 650,
+   "detachable": false,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "harness_h02"
+   ],
+   "animation_ids": [
+    "route_harness"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "harness_h03",
+   "parent_id": "chassis",
+   "component_group": "pcie",
+   "kind": "physical",
+   "display_name_en": "Graphics lead A",
+   "display_name_th": "สายไฟการ์ดจอ A",
+   "description_en": "One 6+2 plug, 600 mm.",
+   "description_th": "หัว 6+2 หนึ่งหัว ยาว 600 มม.",
+   "material_type": "Flat white cable",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "gigabyte_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "graphics",
+   "harness_id": "h03",
+   "nominal_length_mm": 600,
+   "detachable": false,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "harness_h03"
+   ],
+   "animation_ids": [
+    "route_harness"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "harness_h04",
+   "parent_id": "chassis",
+   "component_group": "pcie",
+   "kind": "physical",
+   "display_name_en": "Graphics lead B",
+   "display_name_th": "สายไฟการ์ดจอ B",
+   "description_en": "One 6+2 plug, 600 mm.",
+   "description_th": "หัว 6+2 หนึ่งหัว ยาว 600 มม.",
+   "material_type": "Flat white cable",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "gigabyte_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "graphics",
+   "harness_id": "h04",
+   "nominal_length_mm": 600,
+   "detachable": false,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "harness_h04"
+   ],
+   "animation_ids": [
+    "route_harness"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "harness_h05",
+   "parent_id": "chassis",
+   "component_group": "sata",
+   "kind": "physical",
+   "display_name_en": "Storage lead A",
+   "display_name_th": "สายไฟไดรฟ์ A",
+   "description_en": "Three SATA plugs and one 4-pin peripheral plug: 500 mm, then 120 mm between plugs.",
+   "description_th": "หัว SATA สามหัว และหัว 4 ขาหนึ่งหัว หัวแรกอยู่ที่ 500 มม. หัวต่อไปห่างกัน 120 มม.",
+   "material_type": "Flat white cable",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "gigabyte_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "storage",
+   "harness_id": "h05",
+   "nominal_length_mm": 500,
+   "detachable": false,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "harness_h05"
+   ],
+   "animation_ids": [
+    "route_harness"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "harness_h06",
+   "parent_id": "chassis",
+   "component_group": "sata",
+   "kind": "physical",
+   "display_name_en": "Storage lead B",
+   "display_name_th": "สายไฟไดรฟ์ B",
+   "description_en": "Two SATA plugs and two 4-pin peripheral plugs: 500 mm, then 120 mm between plugs.",
+   "description_th": "หัว SATA สองหัว และหัว 4 ขาสองหัว หัวแรกอยู่ที่ 500 มม. หัวต่อไปห่างกัน 120 มม.",
+   "material_type": "Flat white cable",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "gigabyte_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "storage",
+   "harness_id": "h06",
+   "nominal_length_mm": 500,
+   "detachable": false,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "harness_h06"
+   ],
+   "animation_ids": [
+    "route_harness"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "atx_main",
+   "parent_id": "harness_h01",
+   "component_group": "atx",
+   "kind": "physical",
+   "display_name_en": "20+4 motherboard plug",
+   "display_name_th": "หัวไฟเมนบอร์ด 20+4",
+   "description_en": "A 20-contact part and a 4-contact part that join into one 24-contact plug.",
+   "description_th": "ส่วน 20 ขากับส่วน 4 ขา ประกบกันเป็นหัว 24 ขา",
+   "learning_note_th": "ลองเสียบหัวการ์ดจอที่ช่อง CPU แล้วดูว่าโมเดลหยุดตรงไหน",
+   "learning_note_en": "Try a graphics plug at the CPU socket and see where it stops.",
+   "material_type": "White plastic, metal contacts",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_spec",
+    "gigabyte_gallery",
+    "connector_standard_practice"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "board",
+   "harness_id": "h01",
+   "segment_index": 1,
+   "nominal_length_mm": 600,
+   "plug_type": "atx",
+   "allowed_target": [
+    "atx_pwr1"
+   ],
+   "split_state": "whole",
+   "seated": false,
+   "target_id": null,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "atx_main"
+   ],
+   "animation_ids": [
+    "split_plug",
+    "seat_plug",
+    "seat_atx"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "eps_01",
+   "parent_id": "harness_h02",
+   "component_group": "atx",
+   "kind": "physical",
+   "display_name_en": "CPU plug 1 (4+4)",
+   "display_name_th": "หัวไฟ CPU หัวที่ 1 (4+4)",
+   "description_en": "Two equal halves. Boards with a 4-contact socket use one matching half.",
+   "description_th": "แบ่งเป็นสองซีกเท่ากัน เมนบอร์ดที่มีช่อง 4 ขาใช้ซีกเดียวที่รูปตรงกัน",
+   "material_type": "White plastic, metal contacts",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_spec",
+    "gigabyte_gallery",
+    "connector_standard_practice"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "board",
+   "harness_id": "h02",
+   "segment_index": 1,
+   "nominal_length_mm": 650,
+   "plug_type": "eps",
+   "allowed_target": [
+    "cpu_pwr1"
+   ],
+   "split_state": "whole",
+   "seated": false,
+   "target_id": null,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "eps_01"
+   ],
+   "animation_ids": [
+    "split_plug",
+    "seat_plug",
+    "match_eps"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "eps_02",
+   "parent_id": "harness_h02",
+   "component_group": "atx",
+   "kind": "physical",
+   "display_name_en": "CPU plug 2 (4+4)",
+   "display_name_th": "หัวไฟ CPU หัวที่ 2 (4+4)",
+   "description_en": "A second plug on the same lead.",
+   "description_th": "หัวที่สองบนสายเส้นเดียวกัน",
+   "material_type": "White plastic, metal contacts",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_spec",
+    "gigabyte_gallery",
+    "connector_standard_practice"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "board",
+   "harness_id": "h02",
+   "segment_index": 2,
+   "nominal_length_mm": 770,
+   "plug_type": "eps",
+   "allowed_target": [
+    "cpu_pwr1"
+   ],
+   "split_state": "whole",
+   "seated": false,
+   "target_id": null,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "eps_02"
+   ],
+   "animation_ids": [
+    "split_plug",
+    "seat_plug"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "pcie_01",
+   "parent_id": "harness_h03",
+   "component_group": "pcie",
+   "kind": "physical",
+   "display_name_en": "Graphics plug A (6+2)",
+   "display_name_th": "หัวไฟการ์ดจอ A (6+2)",
+   "description_en": "A 6-contact part and a narrow 2-contact part.",
+   "description_th": "ส่วน 6 ขากับส่วนแคบ 2 ขา ใช้รวมกันเป็น 8 ขาได้",
+   "learning_note_th": "เทียบการ์ดสองใบ แล้วดูว่าข้อใดไม่ผ่าน",
+   "learning_note_en": "Compare two cards and see which checks fail.",
+   "material_type": "White plastic, metal contacts",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_spec",
+    "gigabyte_gallery",
+    "connector_standard_practice"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "graphics",
+   "harness_id": "h03",
+   "segment_index": 1,
+   "nominal_length_mm": 600,
+   "plug_type": "pcie",
+   "allowed_target": [
+    "gpu_8pin"
+   ],
+   "split_state": "whole",
+   "seated": false,
+   "target_id": null,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "pcie_01"
+   ],
+   "animation_ids": [
+    "split_plug",
+    "seat_plug",
+    "match_pcie"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "pcie_02",
+   "parent_id": "harness_h04",
+   "component_group": "pcie",
+   "kind": "physical",
+   "display_name_en": "Graphics plug B (6+2)",
+   "display_name_th": "หัวไฟการ์ดจอ B (6+2)",
+   "description_en": "Same type, on its own lead.",
+   "description_th": "แบบเดียวกัน แต่อยู่บนสายคนละเส้น",
+   "material_type": "White plastic, metal contacts",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_spec",
+    "gigabyte_gallery",
+    "connector_standard_practice"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "graphics",
+   "harness_id": "h04",
+   "segment_index": 1,
+   "nominal_length_mm": 600,
+   "plug_type": "pcie",
+   "allowed_target": [
+    "gpu_8pin"
+   ],
+   "split_state": "whole",
+   "seated": false,
+   "target_id": null,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "pcie_02"
+   ],
+   "animation_ids": [
+    "split_plug",
+    "seat_plug",
+    "match_pcie"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "sata_01",
+   "parent_id": "harness_h05",
+   "component_group": "sata",
+   "kind": "physical",
+   "display_name_en": "SATA power plug 1",
+   "display_name_th": "หัวไฟ SATA 1",
+   "description_en": "Flat plug with an L-shaped key.",
+   "description_th": "หัวแบนที่มีร่องรูปตัว L",
+   "learning_note_th": "ต่อไฟให้ไดรฟ์อย่างเดียว แล้วดูว่ายังขาดอะไร",
+   "learning_note_en": "Power the drive alone and see what is missing.",
+   "material_type": "Plastic, metal contacts",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_spec",
+    "gigabyte_gallery",
+    "connector_standard_practice"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "storage",
+   "harness_id": "h05",
+   "segment_index": 1,
+   "nominal_length_mm": 500,
+   "plug_type": "sata",
+   "allowed_target": [
+    "drive_power"
+   ],
+   "split_state": null,
+   "seated": false,
+   "target_id": null,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "sata_01"
+   ],
+   "animation_ids": [
+    "seat_plug",
+    "connect_sata"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "sata_02",
+   "parent_id": "harness_h05",
+   "component_group": "sata",
+   "kind": "physical",
+   "display_name_en": "SATA power plug 2",
+   "display_name_th": "หัวไฟ SATA 2",
+   "description_en": "Flat plug with an L-shaped key.",
+   "description_th": "หัวแบนที่มีร่องรูปตัว L",
+   "material_type": "Plastic, metal contacts",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_spec",
+    "gigabyte_gallery",
+    "connector_standard_practice"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "storage",
+   "harness_id": "h05",
+   "segment_index": 2,
+   "nominal_length_mm": 620,
+   "plug_type": "sata",
+   "allowed_target": [
+    "drive_power"
+   ],
+   "split_state": null,
+   "seated": false,
+   "target_id": null,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "sata_02"
+   ],
+   "animation_ids": [
+    "seat_plug"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "sata_03",
+   "parent_id": "harness_h05",
+   "component_group": "sata",
+   "kind": "physical",
+   "display_name_en": "SATA power plug 3",
+   "display_name_th": "หัวไฟ SATA 3",
+   "description_en": "Flat plug with an L-shaped key.",
+   "description_th": "หัวแบนที่มีร่องรูปตัว L",
+   "material_type": "Plastic, metal contacts",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_spec",
+    "gigabyte_gallery",
+    "connector_standard_practice"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "storage",
+   "harness_id": "h05",
+   "segment_index": 3,
+   "nominal_length_mm": 740,
+   "plug_type": "sata",
+   "allowed_target": [
+    "drive_power"
+   ],
+   "split_state": null,
+   "seated": false,
+   "target_id": null,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "sata_03"
+   ],
+   "animation_ids": [
+    "seat_plug"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "sata_04",
+   "parent_id": "harness_h06",
+   "component_group": "sata",
+   "kind": "physical",
+   "display_name_en": "SATA power plug 4",
+   "display_name_th": "หัวไฟ SATA 4",
+   "description_en": "Flat plug with an L-shaped key.",
+   "description_th": "หัวแบนที่มีร่องรูปตัว L",
+   "material_type": "Plastic, metal contacts",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_spec",
+    "gigabyte_gallery",
+    "connector_standard_practice"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "storage",
+   "harness_id": "h06",
+   "segment_index": 1,
+   "nominal_length_mm": 500,
+   "plug_type": "sata",
+   "allowed_target": [
+    "drive_power"
+   ],
+   "split_state": null,
+   "seated": false,
+   "target_id": null,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "sata_04"
+   ],
+   "animation_ids": [
+    "seat_plug",
+    "connect_sata"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "sata_05",
+   "parent_id": "harness_h06",
+   "component_group": "sata",
+   "kind": "physical",
+   "display_name_en": "SATA power plug 5",
+   "display_name_th": "หัวไฟ SATA 5",
+   "description_en": "Flat plug with an L-shaped key.",
+   "description_th": "หัวแบนที่มีร่องรูปตัว L",
+   "material_type": "Plastic, metal contacts",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_spec",
+    "gigabyte_gallery",
+    "connector_standard_practice"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "storage",
+   "harness_id": "h06",
+   "segment_index": 2,
+   "nominal_length_mm": 620,
+   "plug_type": "sata",
+   "allowed_target": [
+    "drive_power"
+   ],
+   "split_state": null,
+   "seated": false,
+   "target_id": null,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "sata_05"
+   ],
+   "animation_ids": [
+    "seat_plug"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "peripheral_01",
+   "parent_id": "harness_h05",
+   "component_group": "sata",
+   "kind": "physical",
+   "display_name_en": "4-pin peripheral plug 1",
+   "display_name_th": "หัวไฟ 4 ขา 1",
+   "description_en": "Older plug with two bevelled corners.",
+   "description_th": "หัวแบบเดิมที่มีมุมตัดสองมุม",
+   "material_type": "White plastic, metal contacts",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_spec",
+    "gigabyte_gallery",
+    "connector_standard_practice"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "storage",
+   "harness_id": "h05",
+   "segment_index": 4,
+   "nominal_length_mm": 860,
+   "plug_type": "per",
+   "allowed_target": [],
+   "split_state": null,
+   "seated": false,
+   "target_id": null,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "peripheral_01"
+   ],
+   "animation_ids": [
+    "seat_plug"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "peripheral_02",
+   "parent_id": "harness_h06",
+   "component_group": "sata",
+   "kind": "physical",
+   "display_name_en": "4-pin peripheral plug 2",
+   "display_name_th": "หัวไฟ 4 ขา 2",
+   "description_en": "Older plug with two bevelled corners.",
+   "description_th": "หัวแบบเดิมที่มีมุมตัดสองมุม",
+   "material_type": "White plastic, metal contacts",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_spec",
+    "gigabyte_gallery",
+    "connector_standard_practice"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "storage",
+   "harness_id": "h06",
+   "segment_index": 3,
+   "nominal_length_mm": 740,
+   "plug_type": "per",
+   "allowed_target": [],
+   "split_state": null,
+   "seated": false,
+   "target_id": null,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "peripheral_02"
+   ],
+   "animation_ids": [
+    "seat_plug"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "peripheral_03",
+   "parent_id": "harness_h06",
+   "component_group": "sata",
+   "kind": "physical",
+   "display_name_en": "4-pin peripheral plug 3",
+   "display_name_th": "หัวไฟ 4 ขา 3",
+   "description_en": "Older plug with two bevelled corners.",
+   "description_th": "หัวแบบเดิมที่มีมุมตัดสองมุม",
+   "material_type": "White plastic, metal contacts",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "gigabyte_spec",
+    "gigabyte_gallery",
+    "connector_standard_practice"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "storage",
+   "harness_id": "h06",
+   "segment_index": 4,
+   "nominal_length_mm": 860,
+   "plug_type": "per",
+   "allowed_target": [],
+   "split_state": null,
+   "seated": false,
+   "target_id": null,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "peripheral_03"
+   ],
+   "animation_ids": [
+    "seat_plug"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_board",
+   "parent_id": "chassis",
+   "component_group": "conversion",
+   "kind": "physical",
+   "display_name_en": "Teaching board",
+   "display_name_th": "แผ่นวงจรจำลอง",
+   "description_en": "Shows the order of the functions. It is not a drawing of the real circuit board.",
+   "description_th": "แสดงลำดับหน้าที่ ไม่ใช่ผังวงจรจริง",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "edu_board"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_input_filter",
+   "parent_id": "edu_board",
+   "component_group": "conversion",
+   "kind": "physical",
+   "display_name_en": "Input filter",
+   "display_name_th": "วงจรกรองขาเข้า",
+   "description_en": "Function block.",
+   "description_th": "บล็อกแสดงหน้าที่",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "edu_input_filter"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_input_filter"
+   ]
+  },
+  {
+   "component_id": "edu_rectifier",
+   "parent_id": "edu_board",
+   "component_group": "conversion",
+   "kind": "physical",
+   "display_name_en": "Rectifier",
+   "display_name_th": "วงจรเรียงกระแส",
+   "description_en": "Function block.",
+   "description_th": "บล็อกแสดงหน้าที่",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "edu_rectifier"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_rectification"
+   ]
+  },
+  {
+   "component_id": "edu_pfc",
+   "parent_id": "edu_board",
+   "component_group": "conversion",
+   "kind": "physical",
+   "display_name_en": "Active PFC",
+   "display_name_th": "วงจรปรับตัวประกอบกำลัง",
+   "description_en": "Function block. A power factor above 0.9 is published.",
+   "description_th": "บล็อกแสดงหน้าที่ ผู้ผลิตระบุตัวประกอบกำลังมากกว่า 0.9",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "layers",
+   "inner": true,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "edu_pfc"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_pfc"
+   ]
+  },
+  {
+   "component_id": "edu_storage",
+   "parent_id": "edu_board",
+   "component_group": "conversion",
+   "kind": "physical",
+   "display_name_en": "High voltage storage",
+   "display_name_th": "ตัวเก็บประจุแรงดันสูง",
+   "description_en": "Function block. Value and size are not published.",
+   "description_th": "บล็อกแสดงหน้าที่ ผู้ผลิตไม่ได้บอกค่าและขนาด",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "layers",
+   "inner": true,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "edu_storage"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_dc_bus"
+   ]
+  },
+  {
+   "component_id": "edu_switching",
+   "parent_id": "edu_board",
+   "component_group": "conversion",
+   "kind": "physical",
+   "display_name_en": "High frequency switching",
+   "display_name_th": "วงจรสวิตชิ่ง",
+   "description_en": "Function block.",
+   "description_th": "บล็อกแสดงหน้าที่",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "edu_switching"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_switching",
+    "anchor_losses"
+   ]
+  },
+  {
+   "component_id": "edu_transformer",
+   "parent_id": "edu_board",
+   "component_group": "conversion",
+   "kind": "physical",
+   "display_name_en": "Isolation transformer",
+   "display_name_th": "หม้อแปลงแยกวงจร",
+   "description_en": "Function block on the line between both sides.",
+   "description_th": "บล็อกแสดงหน้าที่ อยู่บนเส้นแบ่งระหว่างสองฝั่ง",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "layers",
+   "inner": true,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "edu_transformer"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_isolation"
+   ]
+  },
+  {
+   "component_id": "edu_standby",
+   "parent_id": "edu_board",
+   "component_group": "conversion",
+   "kind": "physical",
+   "display_name_en": "Standby supply",
+   "display_name_th": "ไฟเลี้ยงขณะปิดเครื่อง",
+   "description_en": "Function block.",
+   "description_th": "บล็อกแสดงหน้าที่",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "edu_standby"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_standby"
+   ]
+  },
+  {
+   "component_id": "edu_rectifier_lv",
+   "parent_id": "edu_board",
+   "component_group": "conversion",
+   "kind": "physical",
+   "display_name_en": "Output rectifier",
+   "display_name_th": "วงจรเรียงกระแสขาออก",
+   "description_en": "Function block with a cooling plate.",
+   "description_th": "บล็อกแสดงหน้าที่ พร้อมแผ่นระบายความร้อน",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "edu_rectifier_lv"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_secondary",
+    "anchor_heatsink"
+   ]
+  },
+  {
+   "component_id": "edu_output_filter",
+   "parent_id": "edu_board",
+   "component_group": "conversion",
+   "kind": "physical",
+   "display_name_en": "Output filter",
+   "display_name_th": "วงจรกรองขาออก",
+   "description_en": "Function block.",
+   "description_th": "บล็อกแสดงหน้าที่",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "edu_output_filter"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_filter",
+    "anchor_12v"
+   ]
+  },
+  {
+   "component_id": "edu_regulation",
+   "parent_id": "edu_board",
+   "component_group": "conversion",
+   "kind": "physical",
+   "display_name_en": "Smaller output voltages",
+   "display_name_th": "ส่วนสร้างแรงดัน 5 V และ 3.3 V",
+   "description_en": "Function block. How this unit makes them was not checked.",
+   "description_th": "บล็อกแสดงหน้าที่ ยังไม่ได้ตรวจว่ารุ่นนี้สร้างแรงดันอย่างไร",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "edu_regulation"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_5v",
+    "anchor_3v3"
+   ]
+  },
+  {
+   "component_id": "edu_supervisor",
+   "parent_id": "edu_board",
+   "component_group": "efficiency",
+   "kind": "physical",
+   "display_name_en": "Supervision and protection",
+   "display_name_th": "ส่วนเฝ้าดูและป้องกัน",
+   "description_en": "Function block for the six listed protections.",
+   "description_th": "บล็อกแสดงหน้าที่ของการป้องกันหกแบบที่ผู้ผลิตระบุ",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "edu_supervisor"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_ps_on",
+    "anchor_power_good",
+    "anchor_supervisor"
+   ]
+  },
+  {
+   "component_id": "edu_fan_frame",
+   "parent_id": "chassis",
+   "component_group": "fan",
+   "kind": "physical",
+   "display_name_en": "Fan frame (copy)",
+   "display_name_th": "กรอบพัดลม (ภาพแยก)",
+   "description_en": "Copy for learning. The fan of the product stays in place.",
+   "description_th": "ภาพสำเนาเพื่อการเรียนรู้ พัดลมของตัวจริงยังอยู่ที่เดิม",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "edu_fan_frame"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_fan_rotor",
+   "parent_id": "chassis",
+   "component_group": "fan",
+   "kind": "physical",
+   "display_name_en": "Fan rotor (copy)",
+   "display_name_th": "ใบพัด (ภาพแยก)",
+   "description_en": "Copy for learning.",
+   "description_th": "ภาพสำเนาเพื่อการเรียนรู้",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "edu_fan_rotor"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_bearing",
+   "parent_id": "chassis",
+   "component_group": "fan",
+   "kind": "physical",
+   "display_name_en": "Fluid dynamic bearing",
+   "display_name_th": "แบริ่งของไหล (FDB)",
+   "description_en": "Teaching copy. The maker names the type, not its shape.",
+   "description_th": "ภาพสำเนาเพื่อการเรียนรู้ ผู้ผลิตระบุชนิด แต่ไม่ได้บอกรูปร่าง",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "psu_web_*.glb",
+   "nodes": [
+    "edu_bearing"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_slab_hv",
+   "parent_id": "layers_root",
+   "component_group": "conversion",
+   "kind": "section",
+   "display_name_en": "High voltage side",
+   "display_name_th": "ฝั่งแรงดันสูง",
+   "description_en": "Plate that marks the dangerous side.",
+   "description_th": "แผ่นพื้นที่แสดงฝั่งอันตราย",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_slab_hv"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_slab_lv",
+   "parent_id": "layers_root",
+   "component_group": "conversion",
+   "kind": "section",
+   "display_name_en": "Low voltage side",
+   "display_name_th": "ฝั่งแรงดันต่ำ",
+   "description_en": "Plate that marks the output side.",
+   "description_th": "แผ่นพื้นที่แสดงฝั่งขาออก",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_slab_lv"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_chain_ac_input",
+   "parent_id": "layers_root",
+   "component_group": "conversion",
+   "kind": "section",
+   "display_name_en": "AC input",
+   "display_name_th": "ไฟกระแสสลับขาเข้า",
+   "description_en": "Start of the chain.",
+   "description_th": "จุดเริ่มของแผนภาพ",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_chain_ac_input"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_chain_filter",
+   "parent_id": "layers_root",
+   "component_group": "conversion",
+   "kind": "section",
+   "display_name_en": "Filter",
+   "display_name_th": "กรองสัญญาณรบกวน",
+   "description_en": "Function block.",
+   "description_th": "บล็อกแสดงหน้าที่",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_chain_filter"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_chain_rectifier",
+   "parent_id": "layers_root",
+   "component_group": "conversion",
+   "kind": "section",
+   "display_name_en": "Rectifier",
+   "display_name_th": "เรียงกระแส",
+   "description_en": "Function block.",
+   "description_th": "บล็อกแสดงหน้าที่",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_chain_rectifier"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_chain_pfc",
+   "parent_id": "layers_root",
+   "component_group": "conversion",
+   "kind": "section",
+   "display_name_en": "Active PFC",
+   "display_name_th": "ปรับตัวประกอบกำลัง",
+   "description_en": "Function block.",
+   "description_th": "บล็อกแสดงหน้าที่",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_chain_pfc"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_chain_storage",
+   "parent_id": "layers_root",
+   "component_group": "conversion",
+   "kind": "section",
+   "display_name_en": "Storage",
+   "display_name_th": "เก็บพลังงาน",
+   "description_en": "Function block.",
+   "description_th": "บล็อกแสดงหน้าที่",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_chain_storage"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_chain_switching",
+   "parent_id": "layers_root",
+   "component_group": "conversion",
+   "kind": "section",
+   "display_name_en": "Switching",
+   "display_name_th": "สวิตชิ่ง",
+   "description_en": "Function block.",
+   "description_th": "บล็อกแสดงหน้าที่",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_chain_switching"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_chain_transformer",
+   "parent_id": "layers_root",
+   "component_group": "conversion",
+   "kind": "section",
+   "display_name_en": "Isolation",
+   "display_name_th": "แยกวงจร",
+   "description_en": "Transformer on the barrier.",
+   "description_th": "หม้อแปลงบนเส้นแบ่ง",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_chain_transformer"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_chain_secondary",
+   "parent_id": "layers_root",
+   "component_group": "conversion",
+   "kind": "section",
+   "display_name_en": "Output rectifier",
+   "display_name_th": "เรียงกระแสขาออก",
+   "description_en": "Function block.",
+   "description_th": "บล็อกแสดงหน้าที่",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_chain_secondary"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_chain_smoothing",
+   "parent_id": "layers_root",
+   "component_group": "conversion",
+   "kind": "section",
+   "display_name_en": "Output filter",
+   "display_name_th": "กรองขาออก",
+   "description_en": "Function block.",
+   "description_th": "บล็อกแสดงหน้าที่",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_chain_smoothing"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_chain_regulation",
+   "parent_id": "layers_root",
+   "component_group": "conversion",
+   "kind": "section",
+   "display_name_en": "Smaller voltages",
+   "display_name_th": "แรงดันค่าที่ต่ำลง",
+   "description_en": "Function block.",
+   "description_th": "บล็อกแสดงหน้าที่",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_chain_regulation"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_chain_outputs",
+   "parent_id": "layers_root",
+   "component_group": "conversion",
+   "kind": "section",
+   "display_name_en": "DC outputs",
+   "display_name_th": "ไฟกระแสตรงขาออก",
+   "description_en": "End of the chain.",
+   "description_th": "จุดสุดท้ายของแผนภาพ",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_chain_outputs"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_chain_supervision",
+   "parent_id": "layers_root",
+   "component_group": "efficiency",
+   "kind": "section",
+   "display_name_en": "Supervision",
+   "display_name_th": "เฝ้าดูและป้องกัน",
+   "description_en": "Function block.",
+   "description_th": "บล็อกแสดงหน้าที่",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_chain_supervision"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_chain_standby",
+   "parent_id": "layers_root",
+   "component_group": "efficiency",
+   "kind": "section",
+   "display_name_en": "Standby",
+   "display_name_th": "ไฟเลี้ยงขณะปิดเครื่อง",
+   "description_en": "Function block on the barrier.",
+   "description_th": "บล็อกแสดงหน้าที่บนเส้นแบ่ง",
+   "material_type": "Not stated",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "layers",
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_chain_standby"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_case",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Example case",
+   "display_name_th": "เคสตัวอย่าง",
+   "description_en": "A made-up case with a vent in the floor.",
+   "description_th": "เคสสมมติที่มีช่องลมอยู่ใต้พาวเวอร์ซัพพลาย",
+   "material_type": "Example part",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fit",
+   "asset": "context.glb",
+   "nodes": [
+    "context_case"
+   ],
+   "animation_ids": [
+    "fit_psu"
+   ],
+   "anchor_ids": [
+    "anchor_vent"
+   ]
+  },
+  {
+   "component_id": "context_board",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Example motherboard",
+   "display_name_th": "เมนบอร์ดตัวอย่าง",
+   "description_en": "MSI A520M-A PRO: ATX_PWR1 with 24 contacts, CPU_PWR1 with 4.",
+   "description_th": "MSI A520M-A PRO มี ATX_PWR1 แบบ 24 ขา และ CPU_PWR1 แบบ 4 ขา",
+   "material_type": "Example part",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "board",
+   "asset": "context.glb",
+   "nodes": [
+    "context_board"
+   ],
+   "animation_ids": [
+    "seat_atx",
+    "match_eps"
+   ],
+   "anchor_ids": [
+    "anchor_board_atx",
+    "anchor_board_cpu"
+   ]
+  },
+  {
+   "component_id": "context_card",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Example graphics card",
+   "display_name_th": "การ์ดจอตัวอย่าง",
+   "description_en": "Plain card in the size of the GIGABYTE GV-N4060WF2OC-8GD, with one 8-pin input.",
+   "description_th": "การ์ดแบบเรียบขนาดเท่า GIGABYTE GV-N4060WF2OC-8GD มีช่องไฟ 8 ขาหนึ่งช่อง",
+   "material_type": "Example part",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "graphics",
+   "asset": "context.glb",
+   "nodes": [
+    "context_card"
+   ],
+   "animation_ids": [
+    "match_pcie"
+   ],
+   "anchor_ids": [
+    "anchor_card"
+   ]
+  },
+  {
+   "component_id": "context_drive",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Example hard disk",
+   "display_name_th": "ฮาร์ดดิสก์ตัวอย่าง",
+   "description_en": "A SATA drive with separate data and power connections.",
+   "description_th": "ไดรฟ์ SATA ที่มีช่องข้อมูลกับช่องไฟแยกกัน",
+   "material_type": "Example part",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "storage",
+   "asset": "context.glb",
+   "nodes": [
+    "context_drive"
+   ],
+   "animation_ids": [
+    "connect_sata"
+   ],
+   "anchor_ids": [
+    "anchor_drive_power",
+    "anchor_drive_data"
+   ]
+  },
+  {
+   "component_id": "context_drive_cage",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Drive tray",
+   "display_name_th": "ถาดไดรฟ์",
+   "description_en": "Example part.",
+   "description_th": "ชิ้นส่วนตัวอย่าง",
+   "material_type": "Example part",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "storage",
+   "asset": "context.glb",
+   "nodes": [
+    "context_drive_cage"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_sata_data",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "SATA data lead",
+   "display_name_th": "สายข้อมูล SATA",
+   "description_en": "Comes with the motherboard, not with the power supply.",
+   "description_th": "มากับเมนบอร์ด ไม่ใช่สายของพาวเวอร์ซัพพลาย",
+   "material_type": "Example part",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "storage",
+   "asset": "context.glb",
+   "nodes": [
+    "context_sata_data"
+   ],
+   "animation_ids": [
+    "connect_sata"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_shroud",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Clear cover",
+   "display_name_th": "ฝาครอบแบบใส",
+   "description_en": "Covers the supply in the example case.",
+   "description_th": "ฝาครอบพาวเวอร์ซัพพลายในเคสตัวอย่าง",
+   "material_type": "Example part",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fit",
+   "asset": "context.glb",
+   "nodes": [
+    "context_shroud"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_grommets",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Cable openings",
+   "display_name_th": "ช่องร้อยสาย",
+   "description_en": "Openings with soft edges.",
+   "description_th": "ช่องที่มีขอบยางนิ่ม",
+   "material_type": "Example part",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fit",
+   "asset": "context.glb",
+   "nodes": [
+    "context_grommets"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_pads",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Soft pads",
+   "display_name_th": "แผ่นรองนิ่ม",
+   "description_en": "Under the supply.",
+   "description_th": "อยู่ใต้พาวเวอร์ซัพพลาย",
+   "material_type": "Example part",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fit",
+   "asset": "context.glb",
+   "nodes": [
+    "context_pads"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_filter",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Dust filter",
+   "display_name_th": "แผ่นกรองฝุ่น",
+   "description_en": "Under the vent.",
+   "description_th": "อยู่ใต้ช่องลม",
+   "material_type": "Example part",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fit",
+   "asset": "context.glb",
+   "nodes": [
+    "context_filter"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_blocker",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Something over the vent",
+   "display_name_th": "ของที่ปิดช่องลม",
+   "description_en": "Tap it to move it away.",
+   "description_th": "แตะเพื่อย้ายออก",
+   "material_type": "Example part",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fit",
+   "asset": "context.glb",
+   "nodes": [
+    "context_blocker"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_screws",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Mounting screws",
+   "display_name_th": "สกรูยึดพาวเวอร์ซัพพลาย",
+   "description_en": "Four screws at the rear of the case. Check the type for your case.",
+   "description_th": "สกรูสี่ตัวด้านหลังเคส ชนิดสกรูให้ดูจากคู่มือเคส",
+   "material_type": "Example part",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fit",
+   "asset": "context.glb",
+   "nodes": [
+    "context_screws"
+   ],
+   "animation_ids": [
+    "fit_psu"
+   ],
+   "anchor_ids": []
+  }
+ ]
+}

@@ -1,0 +1,876 @@
+{
+ "schema": "comlab.exploded_view/1.0.0",
+ "units": "mm, Blender Z-up",
+ "note": "offset(t)=explode_vector*ease((t-w0)/(w1-w0)) in the frame of the component's own assembly node; ease=quintic smoothstep. A display of the parts, not a procedure for opening a real drive; the factory heatsink is not meant to be removed.",
+ "stages": {
+  "0": "assembled drive",
+  "0.25": "factory heatsink leaves the top as one piece",
+  "0.5": "light guide separates from the heatsink, upper pads lift",
+  "0.75": "lower support and its pads move down",
+  "1": "circuit board visible; soldered parts stay on the board"
+ },
+ "components": [
+  {
+   "component_id": "pcb_main",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "contacts_top",
+   "parent": "pcb_main__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "contacts_bottom",
+   "parent": "pcb_main__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "key_m",
+   "parent": "pcb_main__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "mounting_cutout",
+   "parent": "pcb_main__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "controller",
+   "parent": "pcb_main__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "nand_group",
+   "parent": "pcb_main__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dram_cache",
+   "parent": "pcb_main__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "power_management",
+   "parent": "pcb_main__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "clock_part",
+   "parent": "pcb_main__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "passives",
+   "parent": "pcb_main__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "led_source",
+   "parent": "pcb_main__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "heatsink_top",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    34
+   ],
+   "explode_window": [
+    0.08,
+    0.64
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.1,
+    "rot": 0.3,
+    "freq": 0.18,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "heatsink_tabs",
+   "parent": "heatsink_top__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "heatsink_print",
+   "parent": "heatsink_top__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "led_window",
+   "parent": "heatsink_top__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    -13,
+    6.5
+   ],
+   "explode_window": [
+    0.4,
+    0.76
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.06,
+    "rot": 0.2,
+    "freq": 0.2,
+    "phase": 1.1
+   }
+  },
+  {
+   "component_id": "led_holder",
+   "parent": "led_window__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "pads_upper",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    11
+   ],
+   "explode_window": [
+    0.3,
+    0.78
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.06,
+    "rot": 0.2,
+    "freq": 0.21,
+    "phase": 2.0
+   }
+  },
+  {
+   "component_id": "pads_lower",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    -8
+   ],
+   "explode_window": [
+    0.5,
+    0.92
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.2,
+    "freq": 0.2,
+    "phase": 3.1
+   }
+  },
+  {
+   "component_id": "support_lower",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    -18
+   ],
+   "explode_window": [
+    0.42,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.08,
+    "rot": 0.25,
+    "freq": 0.17,
+    "phase": 4.0
+   }
+  },
+  {
+   "component_id": "support_clips_key_side",
+   "parent": "support_lower__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    11.35,
+    2.4
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   },
+   "swing": {
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "degrees": -36,
+    "open": [
+     0,
+     0.09
+    ],
+    "close": [
+     0.94,
+     1
+    ],
+    "note": "the hooks bend outwards while the heatsink and the board pass"
+   }
+  },
+  {
+   "component_id": "support_clips_light_side",
+   "parent": "support_lower__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    -11.35,
+    2.4
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   },
+   "swing": {
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "degrees": 36,
+    "open": [
+     0,
+     0.09
+    ],
+    "close": [
+     0.94,
+     1
+    ],
+    "note": "the hooks bend outwards while the heatsink and the board pass"
+   }
+  },
+  {
+   "component_id": "label",
+   "parent": "support_lower__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    -6
+   ],
+   "explode_window": [
+    0.7,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  }
+ ]
+}

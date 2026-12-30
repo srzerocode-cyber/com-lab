@@ -1,0 +1,133 @@
+{
+ "schema": "comlab.anchors/1.0.0",
+ "count": 18,
+ "notice": "Logical anchors for teaching. None corresponds to a verified pin, voltage or signal.",
+ "anchors": [
+  {
+   "anchor_id": "anchor_drive_data",
+   "component_id": "sata_data",
+   "function": "7-contact data connector",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "hdd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_drive_power",
+   "component_id": "sata_power",
+   "function": "15-contact power connector",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "hdd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_controller",
+   "component_id": "controller",
+   "function": "controller function",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "hdd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_buffer",
+   "component_id": "cache_buffer",
+   "function": "64 MB buffer function",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "hdd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_read_channel",
+   "component_id": "controller",
+   "function": "read channel function, place not verified",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "hdd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_regulator",
+   "component_id": "motor_driver",
+   "function": "supply conversion function, place not verified",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "hdd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_motor_driver",
+   "component_id": "motor_driver",
+   "function": "motor and coil driver function, place not verified",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "hdd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_preamp",
+   "component_id": "actuator_arm",
+   "function": "head amplifier function, place not verified",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "hdd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_head",
+   "component_id": "slider_head",
+   "function": "read and write elements, on the slider",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "hdd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_sector",
+   "component_id": "platter",
+   "function": "example sector, turns with the disk",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "hdd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_spindle",
+   "component_id": "spindle_rotor",
+   "function": "spindle axis",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "hdd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_pivot",
+   "component_id": "base_casting",
+   "function": "actuator pivot axis, fixed to the base",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "hdd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_coil",
+   "component_id": "voice_coil",
+   "function": "voice coil",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "hdd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_park",
+   "component_id": "parking_ramp",
+   "function": "parking ramp, form not verified",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "hdd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_host_sata",
+   "component_id": "context_host",
+   "function": "SATA port of the host",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_data_plug",
+   "component_id": "context_data_plug",
+   "function": "drive end of the data lead",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_psu",
+   "component_id": "context_psu",
+   "function": "power supply outlet, function only",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_host_memory",
+   "component_id": "context_host",
+   "function": "host side, function only",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "context.glb"
+  }
+ ]
+}

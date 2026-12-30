@@ -1,0 +1,17 @@
+// Two flat drawings: the contact between processor and base, and the way of the heat. Pictures of an idea; sizes and gaps are exaggerated.
+const INK = '#192125', MUTED = '#56646b', HEAT = '#c2410c', TEAL = '#0a7872', CU = '#b9713f', ALU = '#bcc5ca', AIR = '#2f7fc4';
+const font = (g, px, b = 500) => { g.font = `${b} ${px}px "IBM Plex Sans Thai", "Leelawadee UI", sans-serif`; }, clear = (g, w, h) => { g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = '#ffffff'; g.fillRect(0, 0, w, h); g.textBaseline = 'middle'; };
+const arrow = (g, x, y, dx, dy, c, s = 8) => { const l = Math.hypot(dx, dy), u = dx / l, v = dy / l, ex = x + dx, ey = y + dy; g.strokeStyle = g.fillStyle = c; g.lineWidth = s * .55; g.beginPath(); g.moveTo(x, y); g.lineTo(ex - u * s, ey - v * s); g.stroke(); g.beginPath(); g.moveTo(ex, ey); g.lineTo(ex - u * s * 1.6 - v * s, ey - v * s * 1.6 + u * s); g.lineTo(ex - u * s * 1.6 + v * s, ey - v * s * 1.6 - u * s); g.fill(); };
+/** state: { paste, tilt, seated } */
+export function drawContact(g, w, h, s, t) {
+  clear(g, w, h); const cx = w / 2, top = 214, half = 150; g.fillStyle = '#2f6a58'; g.fillRect(cx - 210, top + 44, 420, 16); g.fillStyle = '#9aa4aa'; g.beginPath(); g.moveTo(cx - half - 16, top + 44); g.lineTo(cx - half, top); g.lineTo(cx + half, top); g.lineTo(cx + half + 16, top + 44); g.fill();
+  const a = s.tilt ? .075 : 0, lift = s.seated ? 0 : 46, py = top - (s.paste ? 7 : 1) - lift; if (s.paste) { g.fillStyle = '#dfe3e6'; g.strokeStyle = MUTED; g.lineWidth = 1; g.beginPath(); if (s.tilt && s.seated) { g.moveTo(cx - half, top); g.lineTo(cx + half * .15, top); g.lineTo(cx + half * .05, top - 14); g.lineTo(cx - half, top - 4); } else { g.rect(cx - half + 4, top - 7, half * 2 - 8, 7); } g.fill(); g.stroke(); }
+  g.save(); g.translate(cx - half - 10, py); g.rotate(-a); g.fillStyle = ALU; g.fillRect(-20, -62, half * 2 + 60, 62); for (let i = 0; i < 4; i++) { g.fillStyle = CU; g.beginPath(); g.roundRect(20 + i * 74, -30, 62, 30, [15, 15, 0, 0]); g.fill(); } g.restore();
+  if (s.seated) for (let i = 0; i < 5; i++) { const x = cx - 120 + i * 60, reach = !s.paste ? .4 : s.tilt ? Math.max(0, 1 - i * .28) : 1; if (reach > .15) arrow(g, x, top + 38, 0, -(26 + 30 * reach), HEAT, 4 + 4 * reach); }
+  font(g, 30, 600); g.textAlign = 'center'; g.fillStyle = !s.seated ? MUTED : s.tilt || !s.paste ? HEAT : TEAL; g.fillText(t(!s.seated ? 'ct_wait' : !s.paste ? 'ct_dry' : s.tilt ? 'ct_tilt' : 'ct_ok'), cx, 34); font(g, 26); g.fillStyle = INK; g.textAlign = 'left'; g.fillText(t('ct_cpu'), 20, h - 26); g.textAlign = 'right'; g.fillText(t('ct_base'), w - 20, 74);
+}
+/** Six stations of the heat, the present one filled. Arrow width never stands for an amount. */
+export function drawChain(g, w, h, stages, now, t) {
+  clear(g, w, h); const n = stages.length, i0 = stages.indexOf(now), x0 = 60, x1 = w - 60, y = i => h - 46 - i * (h - 92) / (n - 1), cx = 92; for (let i = 0; i < n - 1; i++) arrow(g, cx, y(i) - 15, 0, -((h - 92) / (n - 1) - 30), i < i0 ? HEAT : '#c9d0d3', 6);
+  stages.forEach((s, i) => { const on = i === i0, past = i < i0; g.beginPath(); g.arc(cx, y(i), on ? 14 : 10, 0, 7); g.fillStyle = on || past ? (s === 'air' ? AIR : HEAT) : '#ffffff'; g.fill(); g.lineWidth = 2.5; g.strokeStyle = on || past ? (s === 'air' ? AIR : HEAT) : '#8b979c'; g.stroke(); font(g, on ? 23 : 19, on ? 600 : 500); g.textAlign = 'left'; g.fillStyle = on ? INK : MUTED; g.fillText(t('hs_' + s), cx + 34, y(i)); });
+}

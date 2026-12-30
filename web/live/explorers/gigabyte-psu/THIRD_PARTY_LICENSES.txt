@@ -1,0 +1,6 @@
+three.js (vendor/three)                          MIT License, see vendor/three/LICENSE
+Draco decoder (vendor/three/addons/libs/draco)   Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0
+IBM Plex Sans Thai (fonts)                       SIL Open Font License 1.1, see fonts/OFL-LICENSE.txt
+
+GIGABYTE, COLORFUL, NVIDIA, MSI and 80 PLUS are trademarks of their owners. This is an independent educational model.
+It is not made or endorsed by GIGABYTE. Internal parts are teaching approximations.

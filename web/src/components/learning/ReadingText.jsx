@@ -59,6 +59,9 @@ function toBlocks(text) {
 // การ์ดที่วางต่อจากตำแหน่งโมเดลซึ่งยังไม่ได้ใส่ เพราะเนื้อหาก่อนหน้าพูดถึงอุปกรณ์นั้นด้วย
 const extraCards = { เลนส์และเซนเซอร์กล้อง: 'mic', ชุดลำโพง: 'headset' };
 
+// การ์ดที่วางใต้หัวข้อย่อย ใช้กับหัวข้อที่เนื้อหาไม่ได้เว้นตำแหน่งโมเดลไว้
+const headingCards = { ติดตั้งชุดระบายความร้อน: 'cooler', ติดตั้งแหล่งจ่ายไฟ: 'psu' };
+
 export default function ReadingText({ text, showPlaceholders = false }) {
   return (
     <div className="reading">
@@ -71,7 +74,16 @@ export default function ReadingText({ text, showPlaceholders = false }) {
 
 function Block({ block, showPlaceholders }) {
   const { type, title, text, items, rows } = block;
-  if (type === 'heading') return <h3>{inline(text)}</h3>;
+  if (type === 'heading') {
+    // ตัดเลขหัวข้อออกก่อนเทียบ เช่น 2.7
+    const device = headingCards[text.replace(/^[\d.]+\s+/, '').trim()];
+    return (
+      <>
+        <h3>{inline(text)}</h3>
+        {device && <ExplorerCard device={device} />}
+      </>
+    );
+  }
   if (type === 'ul' || type === 'ol') {
     const List = type;
     return (
@@ -98,9 +110,12 @@ function Block({ block, showPlaceholders }) {
   if (type === 'flow') return <TypingFlow />;
   if (type === 'hdd') {
     return (
-      <Suspense fallback={<PageLoading />}>
-        <HddModel />
-      </Suspense>
+      <>
+        <Suspense fallback={<PageLoading />}>
+          <HddModel />
+        </Suspense>
+        <ExplorerCard device="hdd" />
+      </>
     );
   }
   if (type === 'model' && text.trim() === 'แป้นพิมพ์และเมาส์') {
@@ -122,6 +137,12 @@ function Block({ block, showPlaceholders }) {
   }
   if (type === 'model' && text.trim() === 'แผง RAM และรอยบาก') {
     return <ExplorerCard device="ram" />;
+  }
+  if (type === 'model' && text.trim() === 'SSD และขั้วต่อ') {
+    return <ExplorerCard device="ssd" />;
+  }
+  if (type === 'model' && text.trim() === 'การ์ดแสดงผลและพอร์ต') {
+    return <ExplorerCard device="gpu" />;
   }
   if (type === 'model') {
     const device = extraCards[text.trim()];

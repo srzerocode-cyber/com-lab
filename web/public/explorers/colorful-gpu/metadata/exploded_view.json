@@ -1,0 +1,1130 @@
+{
+ "schema": "comlab.exploded_view/1.0.0",
+ "units": "mm, Blender Z-up",
+ "note": "offset(t)=explode_vector*ease((t-w0)/(w1-w0)) in the frame of the component's own assembly node; ease=quintic smoothstep. A display of the parts only.",
+ "stages": {
+  "0": "assembled card, fans and power stopped",
+  "0.25": "power lead, display lead and case are out of the way, fasteners leave first",
+  "0.5": "back plate, and shroud with its fans, move apart",
+  "0.75": "cooler and heat-transfer layers separate",
+  "1": "GPU, memory, power stage and outputs are open to view; soldered parts stay on the board"
+ },
+ "components": [
+  {
+   "component_id": "shroud",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    150
+   ],
+   "explode_window": [
+    0.2,
+    0.66
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.16,
+    "rot": 0.12,
+    "freq": 0.15,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "shroud_print",
+   "parent": "shroud__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "shroud_windows",
+   "parent": "shroud__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "light_strip",
+   "parent": "shroud__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "fan_01",
+   "parent": "shroud__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    57.3,
+    65.2,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    34
+   ],
+   "explode_window": [
+    0.4,
+    0.86
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.07,
+    "rot": 0.2,
+    "freq": 0.18,
+    "phase": 1.1
+   }
+  },
+  {
+   "component_id": "fan_01_rotor",
+   "parent": "fan_01__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    30
+   ],
+   "explode_window": [
+    0.56,
+    0.98
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "fan_02",
+   "parent": "shroud__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    152.4,
+    65.2,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    34
+   ],
+   "explode_window": [
+    0.4,
+    0.86
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.07,
+    "rot": 0.2,
+    "freq": 0.18,
+    "phase": 2.1
+   }
+  },
+  {
+   "component_id": "fan_02_rotor",
+   "parent": "fan_02__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    30
+   ],
+   "explode_window": [
+    0.56,
+    0.98
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "fan_03",
+   "parent": "shroud__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    247.5,
+    65.2,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    34
+   ],
+   "explode_window": [
+    0.4,
+    0.86
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.07,
+    "rot": 0.2,
+    "freq": 0.18,
+    "phase": 3.1
+   }
+  },
+  {
+   "component_id": "fan_03_rotor",
+   "parent": "fan_03__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    30
+   ],
+   "explode_window": [
+    0.56,
+    0.98
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "heatsink",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    78
+   ],
+   "explode_window": [
+    0.36,
+    0.84
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.12,
+    "rot": 0.12,
+    "freq": 0.17,
+    "phase": 2.0
+   }
+  },
+  {
+   "component_id": "heat_pipes",
+   "parent": "heatsink__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    -22
+   ],
+   "explode_window": [
+    0.62,
+    0.98
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "cold_plate",
+   "parent": "heatsink__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    -38
+   ],
+   "explode_window": [
+    0.62,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "thermal_pads",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    20
+   ],
+   "explode_window": [
+    0.5,
+    0.95
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.1,
+    "freq": 0.2,
+    "phase": 3.1
+   }
+  },
+  {
+   "component_id": "thermal_paste",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    13
+   ],
+   "explode_window": [
+    0.5,
+    0.95
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "pcb_main",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "pcie_edge",
+   "parent": "pcb_main__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "gpu_package",
+   "parent": "pcb_main__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "gddr7_group",
+   "parent": "pcb_main__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "vrm_group",
+   "parent": "pcb_main__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "power_16pin",
+   "parent": "pcb_main__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dp_1",
+   "parent": "pcb_main__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    88.78,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dp_2",
+   "parent": "pcb_main__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    68.43,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "dp_3",
+   "parent": "pcb_main__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    47.73,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "hdmi_1",
+   "parent": "pcb_main__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    26,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "bracket_io",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    -46,
+    0,
+    0
+   ],
+   "explode_window": [
+    0.14,
+    0.6
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.08,
+    "rot": 0.1,
+    "freq": 0.19,
+    "phase": 4.0
+   }
+  },
+  {
+   "component_id": "bracket_screws",
+   "parent": "bracket_io__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    -16,
+    0,
+    0
+   ],
+   "explode_window": [
+    0.02,
+    0.4
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "oc_control",
+   "parent": "bracket_io__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    85.05,
+    24.88
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "backplate",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    -62
+   ],
+   "explode_window": [
+    0.14,
+    0.5
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.14,
+    "rot": 0.12,
+    "freq": 0.16,
+    "phase": 5.0
+   }
+  },
+  {
+   "component_id": "backplate_screws",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    -84
+   ],
+   "explode_window": [
+    0.02,
+    0.46
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.1,
+    "rot": 0.1,
+    "freq": 0.2,
+    "phase": 0.6
+   }
+  },
+  {
+   "component_id": "gpu_clamp",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    -32
+   ],
+   "explode_window": [
+    0.3,
+    0.7
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.08,
+    "rot": 0.1,
+    "freq": 0.18,
+    "phase": 2.6
+   }
+  }
+ ]
+}

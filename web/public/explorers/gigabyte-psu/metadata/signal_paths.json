@@ -1,0 +1,300 @@
+{
+ "schema": "comlab.signal_paths/1.0.0",
+ "notice": "Functional teaching paths for a later stage. Not a schematic and not test points. No pin, wire colour, trip value or routing is implied.",
+ "isolation_rule": "No path crosses the barrier as a conductor; the two field paths carry conductor:false.",
+ "published_timing_ms": {
+  "power_good": [
+   100,
+   150
+  ],
+  "hold_up_min": 16
+ },
+ "line_styles": {
+  "hv": "solid orange",
+  "lv": "solid teal",
+  "field": "gradient",
+  "control": "dotted",
+  "heat": "dashed",
+  "air": "arrows"
+ },
+ "disabled_when": [
+  "exploded",
+  "rear switch off"
+ ],
+ "paths": [
+  {
+   "path_id": "ac_filter",
+   "category": "hv",
+   "source_anchor": "anchor_ac_input",
+   "destination_anchor": "anchor_input_filter",
+   "label_th": "ไฟขาเข้าไปวงจรกรอง",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general switching supply principle, not a schematic of this unit"
+  },
+  {
+   "path_id": "filter_rectifier",
+   "category": "hv",
+   "source_anchor": "anchor_input_filter",
+   "destination_anchor": "anchor_rectification",
+   "label_th": "วงจรกรองไปวงจรเรียงกระแส",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general switching supply principle, not a schematic of this unit"
+  },
+  {
+   "path_id": "rectifier_pfc",
+   "category": "hv",
+   "source_anchor": "anchor_rectification",
+   "destination_anchor": "anchor_pfc",
+   "label_th": "เรียงกระแสไปปรับตัวประกอบกำลัง",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general switching supply principle, not a schematic of this unit"
+  },
+  {
+   "path_id": "pfc_bus",
+   "category": "hv",
+   "source_anchor": "anchor_pfc",
+   "destination_anchor": "anchor_dc_bus",
+   "label_th": "ไปตัวเก็บประจุแรงดันสูง",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general switching supply principle, not a schematic of this unit"
+  },
+  {
+   "path_id": "bus_switching",
+   "category": "hv",
+   "source_anchor": "anchor_dc_bus",
+   "destination_anchor": "anchor_switching",
+   "label_th": "ไปวงจรสวิตชิ่ง",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general switching supply principle, not a schematic of this unit"
+  },
+  {
+   "path_id": "switching_isolation",
+   "category": "hv",
+   "source_anchor": "anchor_switching",
+   "destination_anchor": "anchor_isolation",
+   "label_th": "ไปหม้อแปลงฝั่งแรงดันสูง",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general switching supply principle, not a schematic of this unit"
+  },
+  {
+   "path_id": "isolation_secondary",
+   "category": "field",
+   "source_anchor": "anchor_isolation",
+   "destination_anchor": "anchor_secondary",
+   "label_th": "พลังงานข้ามฝั่งด้วยสนามแม่เหล็ก",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general switching supply principle, not a schematic of this unit",
+   "conductor": false
+  },
+  {
+   "path_id": "secondary_filter",
+   "category": "lv",
+   "source_anchor": "anchor_secondary",
+   "destination_anchor": "anchor_filter",
+   "label_th": "ไปวงจรกรองขาออก",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general switching supply principle, not a schematic of this unit"
+  },
+  {
+   "path_id": "filter_12v",
+   "category": "lv",
+   "source_anchor": "anchor_filter",
+   "destination_anchor": "anchor_12v",
+   "label_th": "ขาออก 12 V",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general switching supply principle, not a schematic of this unit"
+  },
+  {
+   "path_id": "out_5v",
+   "category": "lv",
+   "source_anchor": "anchor_12v",
+   "destination_anchor": "anchor_5v",
+   "label_th": "ส่วนสร้าง 5 V",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general switching supply principle, not a schematic of this unit"
+  },
+  {
+   "path_id": "out_3v3",
+   "category": "lv",
+   "source_anchor": "anchor_12v",
+   "destination_anchor": "anchor_3v3",
+   "label_th": "ส่วนสร้าง 3.3 V",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general switching supply principle, not a schematic of this unit"
+  },
+  {
+   "path_id": "out_harness",
+   "category": "lv",
+   "source_anchor": "anchor_12v",
+   "destination_anchor": "anchor_harness_root",
+   "label_th": "ขาออกไปทางออกของสาย",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general switching supply principle, not a schematic of this unit"
+  },
+  {
+   "path_id": "standby_field",
+   "category": "field",
+   "source_anchor": "anchor_dc_bus",
+   "destination_anchor": "anchor_standby",
+   "label_th": "พลังงานไปไฟเลี้ยงขณะปิดเครื่อง",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general switching supply principle, not a schematic of this unit",
+   "conductor": false
+  },
+  {
+   "path_id": "ps_on",
+   "category": "control",
+   "source_anchor": "anchor_harness_root",
+   "destination_anchor": "anchor_ps_on",
+   "label_th": "คำสั่งเปิดเครื่องจากเมนบอร์ด",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general switching supply principle, not a schematic of this unit"
+  },
+  {
+   "path_id": "power_good",
+   "category": "control",
+   "source_anchor": "anchor_power_good",
+   "destination_anchor": "anchor_harness_root",
+   "label_th": "แจ้งว่าไฟพร้อม",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general switching supply principle, not a schematic of this unit"
+  },
+  {
+   "path_id": "heat_out",
+   "category": "heat",
+   "source_anchor": "anchor_losses",
+   "destination_anchor": "anchor_exhaust",
+   "label_th": "ความร้อนออกด้านหลัง",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general switching supply principle, not a schematic of this unit"
+  },
+  {
+   "path_id": "air_in",
+   "category": "air",
+   "source_anchor": "anchor_fan",
+   "destination_anchor": "anchor_heatsink",
+   "label_th": "ลมเย็นผ่านแผ่นระบายความร้อน",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general switching supply principle, not a schematic of this unit"
+  }
+ ]
+}

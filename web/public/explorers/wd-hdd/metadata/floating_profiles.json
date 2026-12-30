@@ -1,0 +1,101 @@
+{
+ "schema": "comlab.floating/1.0.0",
+ "levels": {
+  "off": 0,
+  "subtle": 0.6,
+  "normal": 1,
+  "cinematic": 1.2
+ },
+ "default": "subtle",
+ "formula": "offset = level * state_weight * amp * sin(2*pi*freq*t + phase); phase = index * 2.399963",
+ "bounds_mm": 0.12,
+ "bounds_deg": 0.5,
+ "rules": [
+  "selected component weight 0.1",
+  "zero while the disk runs, during every lesson, recording diagram, macro camera, cutaway, installed view and reduced motion",
+  "parts fixed to the base have no profile; the disk stays on its hub and the head stays on its arm"
+ ],
+ "assembled_idle": {
+  "levels": [
+   "subtle",
+   "normal",
+   "cinematic"
+  ],
+  "lift_mm": 0.12,
+  "yaw_deg": 0.3,
+  "frequency_hz": 0.16,
+  "note": "moves the picture as a whole about the middle of the drive"
+ },
+ "profiles": [
+  {
+   "component_id": "lid_screws",
+   "amplitude_mm": 0.1,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.13,
+   "phase": 0
+  },
+  {
+   "component_id": "lid",
+   "amplitude_mm": 0.1,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.14,
+   "phase": 2.4
+  },
+  {
+   "component_id": "seal",
+   "amplitude_mm": 0.07,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.15,
+   "phase": 4.7999
+  },
+  {
+   "component_id": "spindle_rotor",
+   "amplitude_mm": 0.05,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.16,
+   "phase": 0.9167
+  },
+  {
+   "component_id": "platter_group",
+   "amplitude_mm": 0.06,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.17,
+   "phase": 3.3167
+  },
+  {
+   "component_id": "clamp",
+   "amplitude_mm": 0.06,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.18,
+   "phase": 5.7166
+  },
+  {
+   "component_id": "actuator_group",
+   "amplitude_mm": 0.07,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.19,
+   "phase": 1.8334
+  },
+  {
+   "component_id": "magnet_yoke_top",
+   "amplitude_mm": 0.07,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.2,
+   "phase": 4.2334
+  },
+  {
+   "component_id": "pcb_main",
+   "amplitude_mm": 0.08,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.21,
+   "phase": 0.3501
+  },
+  {
+   "component_id": "pcb_screws",
+   "amplitude_mm": 0.08,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.22,
+   "phase": 2.7501
+  }
+ ]
+}

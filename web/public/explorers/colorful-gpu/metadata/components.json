@@ -1,0 +1,1601 @@
+{
+ "schema": "comlab.components/1.0.0",
+ "asset_id": "gpu_colorful_5u70te2_01",
+ "groups": {
+  "shroud": [
+   "Shroud, Fans and RGB",
+   "ฝาครอบ พัดลม และแถบไฟ"
+  ],
+  "cooling": [
+   "Heatsink and Thermal Interfaces",
+   "ชุดระบายความร้อน"
+  ],
+  "gpu": [
+   "GPU and GDDR7",
+   "GPU และหน่วยความจำ GDDR7"
+  ],
+  "power": [
+   "VRM and 16-pin Power",
+   "ภาคจ่ายไฟและขั้วต่อ 16-pin"
+  ],
+  "pcie": [
+   "PCIe Edge and Bracket",
+   "ขั้ว PCIe และแผงยึด"
+  ],
+  "io": [
+   "HDMI, DisplayPort and OC Control",
+   "พอร์ตจอภาพและปุ่ม OC"
+  ],
+  "case": [
+   "Backplate, Case and Host",
+   "แผ่นหลัง เคส และเครื่อง"
+  ]
+ },
+ "id_aliases": {
+  "cooler": [
+   "heatsink"
+  ],
+  "bracket": [
+   "bracket_io"
+  ]
+ },
+ "search_aliases": {
+  "gpu_card_root": [
+   "RTX 5070 Ti",
+   "5U70TE2-01",
+   "COLORFUL",
+   "iGame",
+   "VGA"
+  ],
+  "gddr7_group": [
+   "VRAM",
+   "16 GB",
+   "memory"
+  ],
+  "power_16pin": [
+   "16 pin",
+   "power"
+  ],
+  "light_strip": [
+   "RGB"
+  ],
+  "vrm_group": [
+   "VRM"
+  ],
+  "context_radiator": [
+   "AIO"
+  ]
+ },
+ "components": [
+  {
+   "component_id": "gpu_card_root",
+   "parent_id": null,
+   "component_group": "shroud",
+   "kind": "assembly",
+   "display_name_en": "Complete graphics card",
+   "display_name_th": "การ์ดจอทั้งใบ",
+   "description_en": "COLORFUL iGame GeForce RTX 5070 Ti Ultra W OC SFF with 16 GB GDDR7. 300.5 x 120 x 50 mm without the bracket.",
+   "description_th": "COLORFUL iGame GeForce RTX 5070 Ti Ultra W OC SFF หน่วยความจำ GDDR7 16 GB ขนาด 300.5 x 120 x 50 มม. ไม่รวมแผงยึด",
+   "material_type": "Generic",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "colorful_product",
+    "nvidia_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fit",
+   "memory_gb": 16,
+   "memory_type": "GDDR7",
+   "memory_bus_bits": 256,
+   "card_power_w": 300,
+   "recommended_system_power_w": 750,
+   "clocks_mhz": {
+    "default": [
+     2295,
+     2452
+    ],
+    "turbo": [
+     2295,
+     2497
+    ]
+   },
+   "size_mm": [
+    300.5,
+    120,
+    50
+   ],
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "gpu_card_root"
+   ],
+   "animation_ids": [
+    "seat_card",
+    "check_fit"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "shroud",
+   "parent_id": "gpu_card_root",
+   "component_group": "shroud",
+   "kind": "physical",
+   "display_name_en": "Shroud",
+   "display_name_th": "ฝาครอบพัดลม",
+   "description_en": "White cover that holds three fans. It does not turn.",
+   "description_th": "ฝาครอบสีขาวที่ยึดพัดลมสามตัว ฝาครอบไม่หมุน",
+   "material_type": "White plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "colorful_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fans",
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "shroud"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "shroud_print",
+   "parent_id": "shroud",
+   "component_group": "shroud",
+   "kind": "physical",
+   "display_name_en": "Printed lines",
+   "display_name_th": "เส้นลายพิมพ์",
+   "description_en": "Pink lines redrawn from the maker's pictures.",
+   "description_th": "เส้นสีชมพูที่วาดใหม่ตามภาพของผู้ผลิต",
+   "material_type": "Print",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "colorful_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "shroud_print"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "shroud_windows",
+   "parent_id": "shroud",
+   "component_group": "shroud",
+   "kind": "physical",
+   "display_name_en": "Shroud windows",
+   "display_name_th": "ช่องใสบนฝาครอบ",
+   "description_en": "Thin tinted panels in the cover.",
+   "description_th": "แผ่นบางใสบนฝาครอบ",
+   "material_type": "Film",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "colorful_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "shroud_windows"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "light_strip",
+   "parent_id": "shroud",
+   "component_group": "shroud",
+   "kind": "physical",
+   "display_name_en": "Light strip",
+   "display_name_th": "แถบไฟ",
+   "description_en": "Light on the top edge. Its colour here is only a preview.",
+   "description_th": "แถบไฟที่ขอบบน สีที่เห็นเป็นเพียงตัวอย่าง",
+   "material_type": "Light diffuser",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "colorful_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fans",
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "light_strip"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "fan_01",
+   "parent_id": "shroud",
+   "component_group": "shroud",
+   "kind": "physical",
+   "display_name_en": "Fan 1 mount",
+   "display_name_th": "ฐานพัดลม 1",
+   "description_en": "Fixed frame and motor of the fan near the bracket.",
+   "description_th": "โครงและมอเตอร์ที่อยู่กับที่ของพัดลมใกล้แผงยึด",
+   "material_type": "Plastic and motor",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "colorful_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fans",
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "fan_01"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "fan_demo"
+   ],
+   "anchor_ids": [
+    "anchor_fan_01"
+   ]
+  },
+  {
+   "component_id": "fan_01_rotor",
+   "parent_id": "fan_01",
+   "component_group": "shroud",
+   "kind": "physical",
+   "display_name_en": "Fan 1 blades",
+   "display_name_th": "ใบพัดลม 1",
+   "description_en": "Nine blades joined by an outer ring. Turns anticlockwise seen from the front.",
+   "description_th": "ใบพัดเก้าใบเชื่อมกันด้วยวงแหวนด้านนอก หมุนทวนเข็มเมื่อมองจากด้านหน้า",
+   "material_type": "White plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "colorful_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fans",
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "fan_01_rotor"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "fan_spin_up",
+    "fan_spin",
+    "fan_spin_down"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "fan_02",
+   "parent_id": "shroud",
+   "component_group": "shroud",
+   "kind": "physical",
+   "display_name_en": "Fan 2 mount",
+   "display_name_th": "ฐานพัดลม 2",
+   "description_en": "Fixed frame and motor of the middle fan.",
+   "description_th": "โครงและมอเตอร์ที่อยู่กับที่ของพัดลมตัวกลาง",
+   "material_type": "Plastic and motor",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "colorful_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fans",
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "fan_02"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "fan_demo"
+   ],
+   "anchor_ids": [
+    "anchor_fan_02"
+   ]
+  },
+  {
+   "component_id": "fan_02_rotor",
+   "parent_id": "fan_02",
+   "component_group": "shroud",
+   "kind": "physical",
+   "display_name_en": "Fan 2 blades",
+   "display_name_th": "ใบพัดลม 2",
+   "description_en": "The middle fan turns clockwise seen from the front, the opposite way to its neighbours.",
+   "description_th": "พัดลมตัวกลางหมุนตามเข็มเมื่อมองจากด้านหน้า สวนทางกับสองตัวข้าง",
+   "learning_note_th": "เปิดภาพช้า แล้วเทียบทิศการหมุนกับพัดลมตัวข้าง",
+   "learning_note_en": "Turn on slow motion and compare its direction with the fans beside it.",
+   "material_type": "White plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "colorful_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fans",
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "fan_02_rotor"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "fan_spin_up",
+    "fan_spin",
+    "fan_spin_down"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "fan_03",
+   "parent_id": "shroud",
+   "component_group": "shroud",
+   "kind": "physical",
+   "display_name_en": "Fan 3 mount",
+   "display_name_th": "ฐานพัดลม 3",
+   "description_en": "Fixed frame and motor of the fan at the far end.",
+   "description_th": "โครงและมอเตอร์ที่อยู่กับที่ของพัดลมด้านท้าย",
+   "material_type": "Plastic and motor",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "colorful_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fans",
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "fan_03"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "fan_demo"
+   ],
+   "anchor_ids": [
+    "anchor_fan_03"
+   ]
+  },
+  {
+   "component_id": "fan_03_rotor",
+   "parent_id": "fan_03",
+   "component_group": "shroud",
+   "kind": "physical",
+   "display_name_en": "Fan 3 blades",
+   "display_name_th": "ใบพัดลม 3",
+   "description_en": "Turns anticlockwise, like fan 1. The circuit board ends before this fan.",
+   "description_th": "หมุนทวนเข็มเหมือนตัวที่ 1 แผงวงจรสิ้นสุดก่อนถึงพัดลมตัวนี้",
+   "material_type": "White plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "colorful_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fans",
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "fan_03_rotor"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "fan_spin_up",
+    "fan_spin",
+    "fan_spin_down"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "heatsink",
+   "parent_id": "gpu_card_root",
+   "component_group": "cooling",
+   "kind": "physical",
+   "display_name_en": "Heatsink fins",
+   "display_name_th": "ครีบระบายความร้อน",
+   "description_en": "Stack of thin fins. The outer shape follows pictures; the number of fins is an estimate.",
+   "description_th": "ครีบบางเรียงซ้อนกัน รูปทรงด้านนอกอ้างอิงจากภาพ ส่วนจำนวนครีบเป็นการประมาณ",
+   "material_type": "Metal fins",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "colorful_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fans",
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "heatsink"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_fins"
+   ]
+  },
+  {
+   "component_id": "heat_pipes",
+   "parent_id": "heatsink",
+   "component_group": "cooling",
+   "kind": "physical",
+   "display_name_en": "Heat pipes",
+   "display_name_th": "ท่อความร้อน",
+   "description_en": "Pipes from the base to the fins. Their number and route are an example.",
+   "description_th": "ท่อที่พาความร้อนจากฐานไปยังครีบ จำนวนและแนวท่อเป็นตัวอย่าง",
+   "material_type": "Metal pipes",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "colorful_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "deep": true,
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "heat_pipes"
+   ],
+   "animation_ids": [
+    "explode_full"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "cold_plate",
+   "parent_id": "heatsink",
+   "component_group": "cooling",
+   "kind": "physical",
+   "display_name_en": "Base plate",
+   "display_name_th": "แผ่นฐานรับความร้อน",
+   "description_en": "The maker states a nickel-plated copper base. Its size here is an estimate.",
+   "description_th": "ผู้ผลิตระบุว่าเป็นฐานทองแดงชุบนิกเกิล ขนาดในโมเดลเป็นการประมาณ",
+   "material_type": "Nickel-plated copper",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "colorful_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "deep": true,
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "cold_plate"
+   ],
+   "animation_ids": [
+    "explode_full"
+   ],
+   "anchor_ids": [
+    "anchor_cold_plate"
+   ]
+  },
+  {
+   "component_id": "thermal_pads",
+   "parent_id": "gpu_card_root",
+   "component_group": "cooling",
+   "kind": "physical",
+   "display_name_en": "Thermal pads",
+   "display_name_th": "แผ่นนำความร้อน",
+   "description_en": "Soft pads on memory and power parts. Positions are examples.",
+   "description_th": "แผ่นนิ่มที่วางบนหน่วยความจำและภาคจ่ายไฟ ตำแหน่งเป็นตัวอย่าง",
+   "material_type": "Soft pad",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "deep": true,
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "thermal_pads"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "thermal_paste",
+   "parent_id": "gpu_card_root",
+   "component_group": "cooling",
+   "kind": "physical",
+   "display_name_en": "Thermal paste",
+   "display_name_th": "ซิลิโคนนำความร้อน",
+   "description_en": "Thin layer between the GPU and the base plate.",
+   "description_th": "ชั้นบางระหว่าง GPU กับแผ่นฐาน",
+   "material_type": "Paste",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "deep": true,
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "thermal_paste"
+   ],
+   "animation_ids": [
+    "explode_full"
+   ],
+   "anchor_ids": [
+    "anchor_interface"
+   ]
+  },
+  {
+   "component_id": "gpu_clamp",
+   "parent_id": "gpu_card_root",
+   "component_group": "cooling",
+   "kind": "physical",
+   "display_name_en": "Cooler clamp",
+   "display_name_th": "แผ่นยึดชุดระบายความร้อน",
+   "description_en": "Spring plate behind the GPU that holds the cooler.",
+   "description_th": "แผ่นสปริงด้านหลัง GPU ที่ยึดชุดระบายความร้อน",
+   "material_type": "Steel",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "colorful_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "gpu_clamp"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "gpu_package",
+   "parent_id": "pcb_main",
+   "component_group": "gpu",
+   "kind": "physical",
+   "display_name_en": "Graphics processor (GPU)",
+   "display_name_th": "หน่วยประมวลผลกราฟิก (GPU)",
+   "description_en": "The chip that makes the pictures. NVIDIA lists 8960 CUDA cores; they are not separate parts.",
+   "description_th": "ชิปที่สร้างภาพ NVIDIA ระบุว่ามี CUDA Core 8960 หน่วย ซึ่งไม่ใช่ชิ้นที่แยกออกได้",
+   "learning_note_th": "กดทีละขั้นเพื่อดูสามเหลี่ยมหนึ่งรูปกลายเป็นภาพ",
+   "learning_note_en": "Step through how one triangle becomes a picture.",
+   "material_type": "Silicon on a carrier",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nvidia_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "frame",
+   "inner": true,
+   "cuda_cores": 8960,
+   "cuda_cores_note": "a published total, not separate parts",
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "gpu_package"
+   ],
+   "animation_ids": [
+    "frame_step"
+   ],
+   "anchor_ids": [
+    "anchor_command_input",
+    "anchor_gpu",
+    "anchor_display_engine",
+    "anchor_gpu_supply",
+    "anchor_gpu_heat"
+   ]
+  },
+  {
+   "component_id": "gddr7_group",
+   "parent_id": "pcb_main",
+   "component_group": "gpu",
+   "kind": "physical",
+   "display_name_en": "GDDR7 video memory",
+   "display_name_th": "หน่วยความจำกราฟิก GDDR7",
+   "description_en": "16 GB in total on a 256-bit bus. Eight chips are drawn as an example.",
+   "description_th": "หน่วยความจำบนการ์ดจอมีความจุรวม 16 GB ใช้เก็บข้อมูลที่ GPU ต้องเข้าถึงระหว่างสร้างภาพ เช่น พื้นผิวและภาพที่กำลังประมวลผล",
+   "learning_note_th": "ลองสลับจากภาพโครงลวดเป็นภาพที่มีพื้นผิว แล้วสังเกตขั้นตอนที่ GPU อ่านข้อมูลจากหน่วยความจำกราฟิก",
+   "learning_note_en": "Switch from wireframe to the textured picture and watch the step where the GPU reads graphics memory.",
+   "material_type": "Memory chips",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "nvidia_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "profiles",
+   "inner": true,
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "gddr7_group"
+   ],
+   "animation_ids": [
+    "frame_step"
+   ],
+   "anchor_ids": [
+    "anchor_vram",
+    "anchor_framebuffer"
+   ]
+  },
+  {
+   "component_id": "vrm_group",
+   "parent_id": "pcb_main",
+   "component_group": "power",
+   "kind": "physical",
+   "display_name_en": "Power stage (VRM)",
+   "display_name_th": "ภาคจ่ายไฟ (VRM)",
+   "description_en": "Coils, chips and capacitors beside the GPU. Number and places are an example.",
+   "description_th": "ขดลวด ชิป และตัวเก็บประจุใกล้ GPU จำนวนและตำแหน่งเป็นตัวอย่าง",
+   "material_type": "Coils and capacitors",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "power",
+   "inner": true,
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "vrm_group"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_vrm",
+    "anchor_memory_supply"
+   ]
+  },
+  {
+   "component_id": "power_16pin",
+   "parent_id": "pcb_main",
+   "component_group": "power",
+   "kind": "physical",
+   "display_name_en": "16-pin power connector",
+   "display_name_th": "ขั้วต่อไฟ 16-pin",
+   "description_en": "One connector on the top edge. The exact revision was not confirmed.",
+   "description_th": "ขั้วต่อหนึ่งช่องที่ขอบบน ยังไม่ยืนยันว่าเป็นรุ่นย่อยใด",
+   "learning_note_th": "ดันหัวสายครั้งแรก แล้วลองเปิดเครื่องก่อนดันให้สุด",
+   "learning_note_en": "Push the plug once and try to switch on before it is fully in.",
+   "material_type": "Black plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "colorful_product",
+    "nvidia_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "power",
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "power_16pin"
+   ],
+   "animation_ids": [
+    "connect_power"
+   ],
+   "anchor_ids": [
+    "anchor_aux_power"
+   ]
+  },
+  {
+   "component_id": "pcb_main",
+   "parent_id": "gpu_card_root",
+   "component_group": "pcie",
+   "kind": "physical",
+   "display_name_en": "Circuit board",
+   "display_name_th": "แผงวงจร",
+   "description_en": "Shorter than the cooler. Its outline follows pictures; parts and lines on it are drawn.",
+   "description_th": "สั้นกว่าชุดระบายความร้อน เส้นรอบรูปอ้างอิงจากภาพ ส่วนชิ้นส่วนและลายบนแผงเป็นการวาด",
+   "material_type": "Circuit board",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "colorful_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "pcb_main"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_slot_latch"
+   ]
+  },
+  {
+   "component_id": "pcie_edge",
+   "parent_id": "pcb_main",
+   "component_group": "pcie",
+   "kind": "physical",
+   "display_name_en": "PCIe x16 edge",
+   "display_name_th": "ขั้วต่อ PCIe x16",
+   "description_en": "Edge contacts that go into the long slot. The card supports PCI Express 5.0.",
+   "description_th": "แถบหน้าสัมผัสที่เสียบลงในสล็อตยาว การ์ดรองรับ PCI Express 5.0",
+   "material_type": "Gold-plated contacts",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nvidia_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "profiles",
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "pcie_edge"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_pcie_edge",
+    "anchor_slot_power"
+   ]
+  },
+  {
+   "component_id": "bracket_io",
+   "parent_id": "gpu_card_root",
+   "component_group": "pcie",
+   "kind": "physical",
+   "display_name_en": "Bracket",
+   "display_name_th": "แผงยึดและช่องพอร์ต",
+   "description_en": "Steel plate with openings for four ports.",
+   "description_th": "แผ่นเหล็กที่มีช่องสำหรับพอร์ตสี่ช่อง",
+   "material_type": "Steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "colorful_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "seat",
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "bracket_io"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "secure_bracket"
+   ],
+   "anchor_ids": [
+    "anchor_bracket"
+   ]
+  },
+  {
+   "component_id": "bracket_screws",
+   "parent_id": "bracket_io",
+   "component_group": "pcie",
+   "kind": "physical",
+   "display_name_en": "Bracket fixings",
+   "display_name_th": "สกรูของแผงยึด",
+   "description_en": "Small screws that hold the bracket to the card.",
+   "description_th": "สกรูเล็กที่ยึดแผงเข้ากับตัวการ์ด",
+   "material_type": "Steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "colorful_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "seat",
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "bracket_screws"
+   ],
+   "animation_ids": [
+    "explode_full"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "dp_1",
+   "parent_id": "pcb_main",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "DisplayPort 1",
+   "display_name_th": "DisplayPort ช่อง 1",
+   "description_en": "One of three DisplayPort 2.1b outputs. The numbering is ours.",
+   "description_th": "หนึ่งในพอร์ต DisplayPort 2.1b สามช่อง หมายเลขตั้งขึ้นเพื่อบทเรียน",
+   "material_type": "Metal shell",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "colorful_product",
+    "nvidia_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "display",
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "dp_1"
+   ],
+   "animation_ids": [
+    "connect_display"
+   ],
+   "anchor_ids": [
+    "anchor_dp_1"
+   ]
+  },
+  {
+   "component_id": "dp_2",
+   "parent_id": "pcb_main",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "DisplayPort 2",
+   "display_name_th": "DisplayPort ช่อง 2",
+   "description_en": "One of three DisplayPort 2.1b outputs. The numbering is ours.",
+   "description_th": "หนึ่งในพอร์ต DisplayPort 2.1b สามช่อง หมายเลขตั้งขึ้นเพื่อบทเรียน",
+   "material_type": "Metal shell",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "colorful_product",
+    "nvidia_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "display",
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "dp_2"
+   ],
+   "animation_ids": [
+    "connect_display"
+   ],
+   "anchor_ids": [
+    "anchor_dp_2"
+   ]
+  },
+  {
+   "component_id": "dp_3",
+   "parent_id": "pcb_main",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "DisplayPort 3",
+   "display_name_th": "DisplayPort ช่อง 3",
+   "description_en": "One of three DisplayPort 2.1b outputs. The numbering is ours.",
+   "description_th": "หนึ่งในพอร์ต DisplayPort 2.1b สามช่อง หมายเลขตั้งขึ้นเพื่อบทเรียน",
+   "material_type": "Metal shell",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "colorful_product",
+    "nvidia_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "display",
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "dp_3"
+   ],
+   "animation_ids": [
+    "connect_display"
+   ],
+   "anchor_ids": [
+    "anchor_dp_3"
+   ]
+  },
+  {
+   "component_id": "hdmi_1",
+   "parent_id": "pcb_main",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "HDMI port",
+   "display_name_th": "พอร์ต HDMI",
+   "description_en": "One HDMI 2.1b output.",
+   "description_th": "พอร์ต HDMI 2.1b หนึ่งช่อง",
+   "material_type": "Metal shell",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "colorful_product",
+    "nvidia_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "display",
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "hdmi_1"
+   ],
+   "animation_ids": [
+    "connect_display"
+   ],
+   "anchor_ids": [
+    "anchor_hdmi_1"
+   ]
+  },
+  {
+   "component_id": "oc_control",
+   "parent_id": "bracket_io",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "One-key OC button",
+   "display_name_th": "ปุ่ม OC",
+   "description_en": "Button near the ports, placed from pictures. How to use it is in the maker's manual.",
+   "description_th": "ปุ่มใกล้พอร์ต วางตำแหน่งตามภาพ วิธีใช้ให้ดูจากคู่มือของผู้ผลิต",
+   "material_type": "Plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "colorful_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "profiles",
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "oc_control"
+   ],
+   "animation_ids": [
+    "compare_profiles"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "backplate",
+   "parent_id": "gpu_card_root",
+   "component_group": "case",
+   "kind": "physical",
+   "display_name_en": "Back plate",
+   "display_name_th": "แผ่นหลัง",
+   "description_en": "Plate on the back of the card with openings near the far end.",
+   "description_th": "แผ่นปิดด้านหลังการ์ด มีช่องเปิดทางด้านท้าย",
+   "material_type": "Metal",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "colorful_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "backplate"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "backplate_screws",
+   "parent_id": "gpu_card_root",
+   "component_group": "case",
+   "kind": "physical",
+   "display_name_en": "Back plate screws",
+   "display_name_th": "สกรูแผ่นหลัง",
+   "description_en": "Screws on the back, placed from pictures.",
+   "description_th": "สกรูด้านหลัง วางตำแหน่งตามภาพ",
+   "material_type": "Steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "colorful_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "gpu_web_*.glb",
+   "nodes": [
+    "backplate_screws"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_host",
+   "parent_id": "context_root",
+   "component_group": "case",
+   "kind": "context",
+   "display_name_en": "Example motherboard",
+   "display_name_th": "เมนบอร์ดตัวอย่าง",
+   "description_en": "COM-LAB model of the MSI A520M-A PRO. PCI_E2 is its long slot, PCI_E1 the short one.",
+   "description_th": "โมเดล MSI A520M-A PRO ของ COM-LAB PCI_E2 เป็นสล็อตยาว PCI_E1 เป็นสล็อตสั้น",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "comlab_a520m_model"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "seat",
+   "asset": "context.glb",
+   "nodes": [
+    "context_host"
+   ],
+   "animation_ids": [
+    "seat_card"
+   ],
+   "anchor_ids": [
+    "anchor_host_pcie",
+    "anchor_host_hdmi"
+   ]
+  },
+  {
+   "component_id": "context_slot_latch",
+   "parent_id": "context_root",
+   "component_group": "case",
+   "kind": "context",
+   "display_name_en": "Slot latch",
+   "display_name_th": "ตัวล็อกปลายสล็อต",
+   "description_en": "Small lever at the end of the long slot.",
+   "description_th": "คันเล็กที่ปลายสล็อตยาว",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "comlab_a520m_model"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "seat",
+   "asset": "context.glb",
+   "nodes": [
+    "context_slot_latch"
+   ],
+   "animation_ids": [
+    "seat_card"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_case",
+   "parent_id": "context_root",
+   "component_group": "case",
+   "kind": "context",
+   "display_name_en": "Back of the case",
+   "display_name_th": "ผนังหลังเคส",
+   "description_en": "Generic rear wall with openings for expansion cards.",
+   "description_th": "ผนังหลังแบบทั่วไป มีช่องสำหรับการ์ดเสริม",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "context.glb",
+   "nodes": [
+    "context_case"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_air"
+   ]
+  },
+  {
+   "component_id": "context_tray",
+   "parent_id": "context_root",
+   "component_group": "case",
+   "kind": "context",
+   "display_name_en": "Motherboard tray",
+   "display_name_th": "แผ่นรองเมนบอร์ด",
+   "description_en": "Generic plate behind the board.",
+   "description_th": "แผ่นแบบทั่วไปที่อยู่หลังเมนบอร์ด",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "context.glb",
+   "nodes": [
+    "context_tray"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_front",
+   "parent_id": "context_root",
+   "component_group": "case",
+   "kind": "context",
+   "display_name_en": "Front of the case",
+   "display_name_th": "ด้านหน้าเคส",
+   "description_en": "Front wall with fans. It moves to show a 290 mm and a 320 mm case.",
+   "description_th": "ผนังหน้าพร้อมพัดลม เลื่อนได้เพื่อแสดงเคส 290 และ 320 มม.",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fit",
+   "asset": "context.glb",
+   "nodes": [
+    "context_front"
+   ],
+   "animation_ids": [
+    "check_fit"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_radiator",
+   "parent_id": "context_root",
+   "component_group": "case",
+   "kind": "context",
+   "display_name_en": "Front radiator",
+   "display_name_th": "หม้อน้ำด้านหน้า",
+   "description_en": "Example radiator, 30 mm thick.",
+   "description_th": "หม้อน้ำตัวอย่าง หนา 30 มม.",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fit",
+   "asset": "context.glb",
+   "nodes": [
+    "context_radiator"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_side",
+   "parent_id": "context_root",
+   "component_group": "case",
+   "kind": "context",
+   "display_name_en": "Side panel",
+   "display_name_th": "ฝาข้างเคส",
+   "description_en": "Clear panel shown at two example heights.",
+   "description_th": "ฝาใสที่แสดงความสูงตัวอย่างสองระดับ",
+   "learning_note_th": "สลับฝาข้างเตี้ยกับสูง แล้วดูที่หัวสายไฟ",
+   "learning_note_en": "Switch between the low and tall panel and look at the power plug.",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fit",
+   "asset": "context.glb",
+   "nodes": [
+    "context_side"
+   ],
+   "animation_ids": [
+    "check_fit"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_screws",
+   "parent_id": "context_root",
+   "component_group": "case",
+   "kind": "context",
+   "display_name_en": "Bracket screws",
+   "display_name_th": "สกรูยึดการ์ดกับเคส",
+   "description_en": "Two screws that fix the bracket to the case.",
+   "description_th": "สกรูสองตัวที่ยึดแผงของการ์ดกับเคส",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "seat",
+   "asset": "context.glb",
+   "nodes": [
+    "context_screws"
+   ],
+   "animation_ids": [
+    "secure_bracket"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_blocker",
+   "parent_id": "context_root",
+   "component_group": "case",
+   "kind": "context",
+   "display_name_en": "Obstacle",
+   "display_name_th": "ของที่ขวาง",
+   "description_en": "Something left above the power connector for the lesson.",
+   "description_th": "ของที่วางขวางเหนือขั้วต่อไฟในบทเรียน",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "power",
+   "asset": "context.glb",
+   "nodes": [
+    "context_blocker"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_power_plug",
+   "parent_id": "context_root",
+   "component_group": "power",
+   "kind": "context",
+   "display_name_en": "16-pin plug",
+   "display_name_th": "หัวสาย 16-pin",
+   "description_en": "Example plug. The green line is a teaching aid. It sits against the edge of the socket when the plug is fully in.",
+   "description_th": "หัวสายตัวอย่าง เส้นสีเขียวเป็นตัวช่วยสอน จะแนบขอบช่องเสียบเมื่อเสียบสุด",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "power",
+   "asset": "context.glb",
+   "nodes": [
+    "context_power_plug"
+   ],
+   "animation_ids": [
+    "connect_power"
+   ],
+   "anchor_ids": [
+    "anchor_psu"
+   ]
+  },
+  {
+   "component_id": "context_cpu_plug",
+   "parent_id": "context_root",
+   "component_group": "power",
+   "kind": "context",
+   "display_name_en": "CPU power plug",
+   "display_name_th": "หัวสายไฟ CPU",
+   "description_en": "Lead for the motherboard, shown to compare the shape.",
+   "description_th": "สายสำหรับเมนบอร์ด นำมาให้เทียบรูปหัว",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "power",
+   "asset": "context.glb",
+   "nodes": [
+    "context_cpu_plug"
+   ],
+   "animation_ids": [
+    "connect_power"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_dp_plug",
+   "parent_id": "context_root",
+   "component_group": "io",
+   "kind": "context",
+   "display_name_en": "DisplayPort cable",
+   "display_name_th": "สาย DisplayPort",
+   "description_en": "Example cable to the monitor.",
+   "description_th": "สายตัวอย่างที่ต่อไปยังจอ",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "display",
+   "asset": "context.glb",
+   "nodes": [
+    "context_dp_plug"
+   ],
+   "animation_ids": [
+    "connect_display"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_hdmi_plug",
+   "parent_id": "context_root",
+   "component_group": "io",
+   "kind": "context",
+   "display_name_en": "HDMI cable",
+   "display_name_th": "สาย HDMI",
+   "description_en": "Example cable to the monitor.",
+   "description_th": "สายตัวอย่างที่ต่อไปยังจอ",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "display",
+   "asset": "context.glb",
+   "nodes": [
+    "context_hdmi_plug"
+   ],
+   "animation_ids": [
+    "connect_display"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_monitor",
+   "parent_id": "context_root",
+   "component_group": "io",
+   "kind": "context",
+   "display_name_en": "Example monitor",
+   "display_name_th": "จอตัวอย่าง",
+   "description_en": "Small generic monitor. Tap it to change its input in the lesson.",
+   "description_th": "จอแบบทั่วไปขนาดย่อ แตะเพื่อเปลี่ยนช่องสัญญาณในบทเรียน",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "display",
+   "asset": "context.glb",
+   "nodes": [
+    "context_monitor"
+   ],
+   "animation_ids": [
+    "connect_display"
+   ],
+   "anchor_ids": [
+    "anchor_monitor"
+   ]
+  },
+  {
+   "component_id": "context_screen",
+   "parent_id": "context_root",
+   "component_group": "io",
+   "kind": "context",
+   "display_name_en": "Monitor picture",
+   "display_name_th": "ภาพบนจอตัวอย่าง",
+   "description_en": "Picture drawn by this page.",
+   "description_th": "ภาพที่หน้านี้วาดขึ้น",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "display",
+   "asset": "context.glb",
+   "nodes": [
+    "context_screen"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_board",
+   "parent_id": "layers_root",
+   "component_group": "cooling",
+   "kind": "section",
+   "display_name_en": "Board (diagram)",
+   "display_name_th": "แผงวงจรในภาพอธิบาย",
+   "description_en": "Bottom layer of the diagram.",
+   "description_th": "ชั้นล่างสุดของภาพ",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_board"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_gpu",
+   "parent_id": "layers_root",
+   "component_group": "cooling",
+   "kind": "section",
+   "display_name_en": "GPU (diagram)",
+   "display_name_th": "GPU ในภาพอธิบาย",
+   "description_en": "Where the heat comes from.",
+   "description_th": "จุดที่ความร้อนเกิดขึ้น",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_gpu"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_paste",
+   "parent_id": "layers_root",
+   "component_group": "cooling",
+   "kind": "section",
+   "display_name_en": "Paste (diagram)",
+   "display_name_th": "ซิลิโคนนำความร้อนในภาพอธิบาย",
+   "description_en": "Drawn thicker than it is.",
+   "description_th": "วาดให้หนากว่าความจริง",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_paste"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_base_plate",
+   "parent_id": "layers_root",
+   "component_group": "cooling",
+   "kind": "section",
+   "display_name_en": "Base plate (diagram)",
+   "display_name_th": "แผ่นฐานในภาพอธิบาย",
+   "description_en": "Spreads the heat sideways.",
+   "description_th": "กระจายความร้อนออกด้านข้าง",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_base_plate"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_heat_pipe",
+   "parent_id": "layers_root",
+   "component_group": "cooling",
+   "kind": "section",
+   "display_name_en": "Heat pipe (diagram)",
+   "display_name_th": "ท่อความร้อนในภาพอธิบาย",
+   "description_en": "Carries heat to fins that are not above the GPU.",
+   "description_th": "พาความร้อนไปยังครีบที่ไม่ได้อยู่เหนือ GPU",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_heat_pipe"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_fins",
+   "parent_id": "layers_root",
+   "component_group": "cooling",
+   "kind": "section",
+   "display_name_en": "Fins (diagram)",
+   "display_name_th": "ครีบในภาพอธิบาย",
+   "description_en": "Hand the heat to the air.",
+   "description_th": "ถ่ายความร้อนให้อากาศ",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_fins"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_fan",
+   "parent_id": "layers_root",
+   "component_group": "cooling",
+   "kind": "section",
+   "display_name_en": "Fan (diagram)",
+   "display_name_th": "พัดลมในภาพอธิบาย",
+   "description_en": "Brings in cooler air.",
+   "description_th": "พาอากาศที่เย็นกว่าเข้ามา",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_fan"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  }
+ ]
+}

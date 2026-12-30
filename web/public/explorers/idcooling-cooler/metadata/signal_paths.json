@@ -1,0 +1,499 @@
+{
+ "schema": "comlab.signal_paths/1.0.0",
+ "notice": "Functional teaching paths for a later stage. No pin, wire colour, voltage at a contact, temperature or amount is implied.",
+ "working_fluid": "UNKNOWN",
+ "wick_material": "UNKNOWN",
+ "line_styles": {
+  "heat": "solid orange",
+  "vapour": "arrows, middle of the pipe",
+  "liquid": "arrows, along the wall",
+  "air": "blue arrows",
+  "control": "dotted"
+ },
+ "disabled_when": [
+  "exploded",
+  "a clip is open"
+ ],
+ "paths": [
+  {
+   "path_id": "heat_contact",
+   "category": "heat",
+   "source_anchor": "anchor_cpu_ihs",
+   "destination_anchor": "anchor_tim",
+   "label_th": "ซีพียูไปซิลิโคน",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "heat_base",
+   "category": "heat",
+   "source_anchor": "anchor_tim",
+   "destination_anchor": "anchor_base",
+   "label_th": "ซิลิโคนไปฐาน",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "heatpipe_01_warm",
+   "category": "heat",
+   "source_anchor": "anchor_base",
+   "destination_anchor": "anchor_heatpipe_01_evaporator",
+   "label_th": "ฐานไปท่อ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "heatpipe_01_vapour",
+   "category": "vapour",
+   "source_anchor": "anchor_heatpipe_01_evaporator",
+   "destination_anchor": "anchor_heatpipe_01_condenser",
+   "label_th": "ไอไปยังส่วนที่เย็นกว่า",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "heatpipe_01_liquid",
+   "category": "liquid",
+   "source_anchor": "anchor_heatpipe_01_condenser",
+   "destination_anchor": "anchor_heatpipe_01_return",
+   "label_th": "ของเหลวไหลกลับ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "heatpipe_01_fins",
+   "category": "heat",
+   "source_anchor": "anchor_heatpipe_01_condenser",
+   "destination_anchor": "anchor_fin_stack",
+   "label_th": "ท่อไปครีบ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "heatpipe_02_warm",
+   "category": "heat",
+   "source_anchor": "anchor_base",
+   "destination_anchor": "anchor_heatpipe_02_evaporator",
+   "label_th": "ฐานไปท่อ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "heatpipe_02_vapour",
+   "category": "vapour",
+   "source_anchor": "anchor_heatpipe_02_evaporator",
+   "destination_anchor": "anchor_heatpipe_02_condenser",
+   "label_th": "ไอไปยังส่วนที่เย็นกว่า",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "heatpipe_02_liquid",
+   "category": "liquid",
+   "source_anchor": "anchor_heatpipe_02_condenser",
+   "destination_anchor": "anchor_heatpipe_02_return",
+   "label_th": "ของเหลวไหลกลับ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "heatpipe_02_fins",
+   "category": "heat",
+   "source_anchor": "anchor_heatpipe_02_condenser",
+   "destination_anchor": "anchor_fin_stack",
+   "label_th": "ท่อไปครีบ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "heatpipe_03_warm",
+   "category": "heat",
+   "source_anchor": "anchor_base",
+   "destination_anchor": "anchor_heatpipe_03_evaporator",
+   "label_th": "ฐานไปท่อ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "heatpipe_03_vapour",
+   "category": "vapour",
+   "source_anchor": "anchor_heatpipe_03_evaporator",
+   "destination_anchor": "anchor_heatpipe_03_condenser",
+   "label_th": "ไอไปยังส่วนที่เย็นกว่า",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "heatpipe_03_liquid",
+   "category": "liquid",
+   "source_anchor": "anchor_heatpipe_03_condenser",
+   "destination_anchor": "anchor_heatpipe_03_return",
+   "label_th": "ของเหลวไหลกลับ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "heatpipe_03_fins",
+   "category": "heat",
+   "source_anchor": "anchor_heatpipe_03_condenser",
+   "destination_anchor": "anchor_fin_stack",
+   "label_th": "ท่อไปครีบ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "heatpipe_04_warm",
+   "category": "heat",
+   "source_anchor": "anchor_base",
+   "destination_anchor": "anchor_heatpipe_04_evaporator",
+   "label_th": "ฐานไปท่อ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "heatpipe_04_vapour",
+   "category": "vapour",
+   "source_anchor": "anchor_heatpipe_04_evaporator",
+   "destination_anchor": "anchor_heatpipe_04_condenser",
+   "label_th": "ไอไปยังส่วนที่เย็นกว่า",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "heatpipe_04_liquid",
+   "category": "liquid",
+   "source_anchor": "anchor_heatpipe_04_condenser",
+   "destination_anchor": "anchor_heatpipe_04_return",
+   "label_th": "ของเหลวไหลกลับ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "heatpipe_04_fins",
+   "category": "heat",
+   "source_anchor": "anchor_heatpipe_04_condenser",
+   "destination_anchor": "anchor_fin_stack",
+   "label_th": "ท่อไปครีบ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "heat_air",
+   "category": "heat",
+   "source_anchor": "anchor_fin_stack",
+   "destination_anchor": "anchor_air",
+   "label_th": "ครีบไปลม",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "air_to_fan",
+   "category": "air",
+   "source_anchor": "anchor_case_intake",
+   "destination_anchor": "anchor_fan_in",
+   "label_th": "ลมเข้าพัดลมด้านเป่าเข้า",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "air_push",
+   "category": "air",
+   "source_anchor": "anchor_fan_in",
+   "destination_anchor": "anchor_fin_entry",
+   "label_th": "ดันลมเข้าครีบ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "air_through",
+   "category": "air",
+   "source_anchor": "anchor_fin_entry",
+   "destination_anchor": "anchor_fin_exit",
+   "label_th": "ลมผ่านช่องระหว่างครีบ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "air_pull",
+   "category": "air",
+   "source_anchor": "anchor_fin_exit",
+   "destination_anchor": "anchor_fan_out",
+   "label_th": "ดึงลมออกจากครีบ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "air_leave",
+   "category": "air",
+   "source_anchor": "anchor_fan_out",
+   "destination_anchor": "anchor_case_exhaust",
+   "label_th": "ลมออกหลังเคส",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "supply_in",
+   "category": "control",
+   "source_anchor": "context_header_cpu",
+   "destination_anchor": "anchor_supply_in",
+   "label_th": "ไฟเลี้ยงพัดลม",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "pwm_in",
+   "category": "control",
+   "source_anchor": "context_header_cpu",
+   "destination_anchor": "anchor_pwm_in",
+   "label_th": "คำสั่งความเร็ว",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "tach_in",
+   "category": "control",
+   "source_anchor": "anchor_tach_in",
+   "destination_anchor": "context_header_cpu",
+   "label_th": "รายงานรอบพัดลม",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "supply_out",
+   "category": "control",
+   "source_anchor": "context_header_cpu",
+   "destination_anchor": "anchor_supply_out",
+   "label_th": "ไฟเลี้ยงพัดลม",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "pwm_out",
+   "category": "control",
+   "source_anchor": "context_header_cpu",
+   "destination_anchor": "anchor_pwm_out",
+   "label_th": "คำสั่งความเร็ว",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  },
+  {
+   "path_id": "tach_out",
+   "category": "control",
+   "source_anchor": "anchor_tach_out",
+   "destination_anchor": "context_header_cpu",
+   "label_th": "รายงานรอบพัดลม",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general principle, not a measurement of this unit"
+  }
+ ]
+}

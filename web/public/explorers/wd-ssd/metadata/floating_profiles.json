@@ -1,0 +1,66 @@
+{
+ "schema": "comlab.floating/1.0.0",
+ "levels": {
+  "off": 0,
+  "subtle": 0.6,
+  "normal": 1,
+  "cinematic": 1.2
+ },
+ "default": "subtle",
+ "formula": "offset = level * state_weight * amp * sin(2*pi*freq*t + phase); phase = index * 2.399963",
+ "bounds_mm": 0.12,
+ "bounds_deg": 0.5,
+ "rules": [
+  "selected component weight 0.1",
+  "zero during every lesson, keying view, flash diagram, macro camera, cutaway, installed view and reduced motion",
+  "the circuit board and every soldered part have no profile of their own, so they stay locked together"
+ ],
+ "assembled_idle": {
+  "levels": [
+   "subtle",
+   "normal",
+   "cinematic"
+  ],
+  "lift_mm": 0.12,
+  "yaw_deg": 0.3,
+  "frequency_hz": 0.16,
+  "note": "moves the picture as a whole about the middle of the drive"
+ },
+ "profiles": [
+  {
+   "component_id": "heatsink_top",
+   "amplitude_mm": 0.1,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.13,
+   "phase": 0
+  },
+  {
+   "component_id": "led_window",
+   "amplitude_mm": 0.06,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.14,
+   "phase": 2.4
+  },
+  {
+   "component_id": "pads_upper",
+   "amplitude_mm": 0.06,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.15,
+   "phase": 4.7999
+  },
+  {
+   "component_id": "pads_lower",
+   "amplitude_mm": 0.05,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.16,
+   "phase": 0.9167
+  },
+  {
+   "component_id": "support_lower",
+   "amplitude_mm": 0.08,
+   "rotation_deg": 0.3,
+   "frequency_hz": 0.17,
+   "phase": 3.3167
+  }
+ ]
+}

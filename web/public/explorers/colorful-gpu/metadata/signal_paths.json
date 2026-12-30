@@ -1,0 +1,484 @@
+{
+ "schema": "comlab.signal_paths/1.0.0",
+ "notice": "Functional teaching paths for a later stage. Not a netlist. No pin, voltage, current, resistance or routing is implied.",
+ "facts_th": [
+  "ภาพที่เสร็จแล้วส่งจากการ์ดไปจอโดยตรง ไม่ย้อนกลับไปทาง PCIe",
+  "896 GB/s เป็นค่าสูงสุดตามทฤษฎีของหน่วยความจำบนการ์ด ไม่ใช่ของ PCIe"
+ ],
+ "line_styles": {
+  "command_data": "solid",
+  "memory_read": "solid",
+  "memory_write": "dashed",
+  "display": "solid with arrows",
+  "power": "solid thick",
+  "heat": "gradient",
+  "airflow": "arrows"
+ },
+ "fan_anchor_rule": "fan anchors sit on the fixed mounts, never on the blades",
+ "disabled_when": [
+  "exploded",
+  "power plug not fully in",
+  "no display cable"
+ ],
+ "context_anchors": [
+  {
+   "anchor_id": "anchor_host_pcie",
+   "component_id": "context_host"
+  },
+  {
+   "anchor_id": "anchor_monitor",
+   "component_id": "context_monitor"
+  },
+  {
+   "anchor_id": "anchor_host_hdmi",
+   "component_id": "context_host"
+  },
+  {
+   "anchor_id": "anchor_psu",
+   "component_id": "context_power_plug"
+  },
+  {
+   "anchor_id": "anchor_air",
+   "component_id": "context_case"
+  }
+ ],
+ "paths": [
+  {
+   "path_id": "host_edge",
+   "category": "command_data",
+   "source_anchor": "anchor_host_pcie",
+   "destination_anchor": "anchor_pcie_edge",
+   "related_components": [
+    "pcie_edge"
+   ],
+   "label_th": "สล็อตกับขั้ว PCIe",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "confidence": "low: function only",
+   "evidence": "general graphics card principle, not a netlist"
+  },
+  {
+   "path_id": "edge_gpu",
+   "category": "command_data",
+   "source_anchor": "anchor_pcie_edge",
+   "destination_anchor": "anchor_command_input",
+   "related_components": [
+    "gpu_package"
+   ],
+   "label_th": "ขั้ว PCIe กับ GPU",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "confidence": "low: function only",
+   "evidence": "general graphics card principle, not a netlist"
+  },
+  {
+   "path_id": "vram_read",
+   "category": "memory_read",
+   "source_anchor": "anchor_vram",
+   "destination_anchor": "anchor_gpu",
+   "related_components": [
+    "gddr7_group"
+   ],
+   "label_th": "หน่วยความจำไป GPU",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "confidence": "low: function only",
+   "evidence": "general graphics card principle, not a netlist"
+  },
+  {
+   "path_id": "vram_write",
+   "category": "memory_write",
+   "source_anchor": "anchor_gpu",
+   "destination_anchor": "anchor_framebuffer",
+   "related_components": [
+    "gddr7_group"
+   ],
+   "label_th": "GPU ไปหน่วยความจำ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "confidence": "low: function only",
+   "evidence": "general graphics card principle, not a netlist"
+  },
+  {
+   "path_id": "frame_engine",
+   "category": "display",
+   "source_anchor": "anchor_framebuffer",
+   "destination_anchor": "anchor_display_engine",
+   "related_components": [
+    "gpu_package"
+   ],
+   "label_th": "ภาพที่เสร็จแล้วไปส่วนส่งภาพ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "confidence": "low: function only",
+   "evidence": "general graphics card principle, not a netlist"
+  },
+  {
+   "path_id": "engine_dp_1",
+   "category": "display",
+   "source_anchor": "anchor_display_engine",
+   "destination_anchor": "anchor_dp_1",
+   "related_components": [
+    "dp_1"
+   ],
+   "label_th": "ส่วนส่งภาพไปพอร์ต",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "confidence": "low: function only",
+   "evidence": "general graphics card principle, not a netlist"
+  },
+  {
+   "path_id": "engine_dp_2",
+   "category": "display",
+   "source_anchor": "anchor_display_engine",
+   "destination_anchor": "anchor_dp_2",
+   "related_components": [
+    "dp_2"
+   ],
+   "label_th": "ส่วนส่งภาพไปพอร์ต",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "confidence": "low: function only",
+   "evidence": "general graphics card principle, not a netlist"
+  },
+  {
+   "path_id": "engine_dp_3",
+   "category": "display",
+   "source_anchor": "anchor_display_engine",
+   "destination_anchor": "anchor_dp_3",
+   "related_components": [
+    "dp_3"
+   ],
+   "label_th": "ส่วนส่งภาพไปพอร์ต",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "confidence": "low: function only",
+   "evidence": "general graphics card principle, not a netlist"
+  },
+  {
+   "path_id": "engine_hdmi_1",
+   "category": "display",
+   "source_anchor": "anchor_display_engine",
+   "destination_anchor": "anchor_hdmi_1",
+   "related_components": [
+    "hdmi_1"
+   ],
+   "label_th": "ส่วนส่งภาพไปพอร์ต",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "confidence": "low: function only",
+   "evidence": "general graphics card principle, not a netlist"
+  },
+  {
+   "path_id": "dp_monitor",
+   "category": "display",
+   "source_anchor": "anchor_dp_1",
+   "destination_anchor": "anchor_monitor",
+   "related_components": [],
+   "label_th": "พอร์ตไปจอ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "confidence": "low: function only",
+   "evidence": "general graphics card principle, not a netlist"
+  },
+  {
+   "path_id": "psu_aux",
+   "category": "power",
+   "source_anchor": "anchor_psu",
+   "destination_anchor": "anchor_aux_power",
+   "related_components": [
+    "power_16pin"
+   ],
+   "label_th": "พาวเวอร์ซัพพลายไปขั้วต่อ 16-pin",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "confidence": "low: function only",
+   "evidence": "general graphics card principle, not a netlist"
+  },
+  {
+   "path_id": "slot_vrm",
+   "category": "power",
+   "source_anchor": "anchor_slot_power",
+   "destination_anchor": "anchor_vrm",
+   "related_components": [
+    "vrm_group"
+   ],
+   "label_th": "ไฟจากสล็อตไปภาคจ่ายไฟ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "confidence": "low: function only",
+   "evidence": "general graphics card principle, not a netlist"
+  },
+  {
+   "path_id": "aux_vrm",
+   "category": "power",
+   "source_anchor": "anchor_aux_power",
+   "destination_anchor": "anchor_vrm",
+   "related_components": [
+    "vrm_group"
+   ],
+   "label_th": "ขั้วต่อ 16-pin ไปภาคจ่ายไฟ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "confidence": "low: function only",
+   "evidence": "general graphics card principle, not a netlist"
+  },
+  {
+   "path_id": "vrm_gpu",
+   "category": "power",
+   "source_anchor": "anchor_vrm",
+   "destination_anchor": "anchor_gpu_supply",
+   "related_components": [
+    "gpu_package"
+   ],
+   "label_th": "ภาคจ่ายไฟไป GPU",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "confidence": "low: function only",
+   "evidence": "general graphics card principle, not a netlist"
+  },
+  {
+   "path_id": "vrm_memory",
+   "category": "power",
+   "source_anchor": "anchor_vrm",
+   "destination_anchor": "anchor_memory_supply",
+   "related_components": [
+    "gddr7_group"
+   ],
+   "label_th": "ภาคจ่ายไฟไปหน่วยความจำ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "confidence": "low: function only",
+   "evidence": "general graphics card principle, not a netlist"
+  },
+  {
+   "path_id": "gpu_paste",
+   "category": "heat",
+   "source_anchor": "anchor_gpu_heat",
+   "destination_anchor": "anchor_interface",
+   "related_components": [
+    "thermal_paste"
+   ],
+   "label_th": "GPU ไปซิลิโคนนำความร้อน",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "confidence": "low: function only",
+   "evidence": "general graphics card principle, not a netlist"
+  },
+  {
+   "path_id": "paste_plate",
+   "category": "heat",
+   "source_anchor": "anchor_interface",
+   "destination_anchor": "anchor_cold_plate",
+   "related_components": [
+    "cold_plate"
+   ],
+   "label_th": "ซิลิโคนนำความร้อนไปแผ่นฐาน",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "confidence": "low: function only",
+   "evidence": "general graphics card principle, not a netlist"
+  },
+  {
+   "path_id": "plate_fins",
+   "category": "heat",
+   "source_anchor": "anchor_cold_plate",
+   "destination_anchor": "anchor_fins",
+   "related_components": [
+    "heat_pipes",
+    "heatsink"
+   ],
+   "label_th": "แผ่นฐานไปครีบ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "confidence": "low: function only",
+   "evidence": "general graphics card principle, not a netlist"
+  },
+  {
+   "path_id": "air_fan_1",
+   "category": "airflow",
+   "source_anchor": "anchor_fan_01",
+   "destination_anchor": "anchor_fins",
+   "related_components": [
+    "heatsink"
+   ],
+   "label_th": "พัดลมพาลมไปครีบ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "confidence": "low: function only",
+   "evidence": "general graphics card principle, not a netlist"
+  },
+  {
+   "path_id": "air_fan_2",
+   "category": "airflow",
+   "source_anchor": "anchor_fan_02",
+   "destination_anchor": "anchor_fins",
+   "related_components": [
+    "heatsink"
+   ],
+   "label_th": "พัดลมพาลมไปครีบ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "confidence": "low: function only",
+   "evidence": "general graphics card principle, not a netlist"
+  },
+  {
+   "path_id": "air_fan_3",
+   "category": "airflow",
+   "source_anchor": "anchor_fan_03",
+   "destination_anchor": "anchor_fins",
+   "related_components": [
+    "heatsink"
+   ],
+   "label_th": "พัดลมพาลมไปครีบ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "confidence": "low: function only",
+   "evidence": "general graphics card principle, not a netlist"
+  },
+  {
+   "path_id": "air_out",
+   "category": "airflow",
+   "source_anchor": "anchor_fins",
+   "destination_anchor": "anchor_air",
+   "related_components": [],
+   "label_th": "ลมอุ่นออกจากครีบ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "confidence": "low: function only",
+   "evidence": "general graphics card principle, not a netlist"
+  }
+ ]
+}

@@ -1,0 +1,1559 @@
+{
+ "schema": "comlab.components/1.0.0",
+ "asset_id": "hdd_wd_blue_wd10earz",
+ "groups": {
+  "enclosure": [
+   "Enclosure and Label",
+   "ตัวเครื่องและฉลาก"
+  ],
+  "spindle": [
+   "Spindle, Hub and Platters",
+   "มอเตอร์ แกนหมุน และจาน"
+  ],
+  "actuator": [
+   "Actuator, Voice Coil and Heads",
+   "แขน ขดลวด และหัวอ่าน"
+  ],
+  "board": [
+   "Controller and Cache",
+   "แผงวงจร ชิปควบคุม และแคช"
+  ],
+  "sata": [
+   "SATA Data and Power",
+   "ขั้วต่อและสาย SATA"
+  ],
+  "bay": [
+   "Drive Bay and Host",
+   "ช่องใส่ไดรฟ์และคอมพิวเตอร์"
+  ],
+  "edu": [
+   "Tracks, Sectors and Magnetic Recording",
+   "แทร็ก เซกเตอร์ และการบันทึกแม่เหล็ก"
+  ]
+ },
+ "id_aliases": {
+  "actuator": [
+   "actuator_group"
+  ],
+  "base": [
+   "base_casting"
+  ]
+ },
+ "search_aliases": {
+  "hdd_root": [
+   "1 TB",
+   "WD10EARZ",
+   "WD Blue",
+   "3.5",
+   "HDD"
+  ],
+  "platter": [
+   "disk",
+   "platter",
+   "track",
+   "sector"
+  ],
+  "voice_coil": [
+   "VCM"
+  ],
+  "cache_buffer": [
+   "64 MB",
+   "buffer",
+   "DRAM"
+  ],
+  "context_data_plug": [
+   "SATA"
+  ],
+  "context_power_plug": [
+   "SATA"
+  ]
+ },
+ "components": [
+  {
+   "component_id": "hdd_root",
+   "parent_id": null,
+   "component_group": "enclosure",
+   "kind": "assembly",
+   "display_name_en": "Complete drive",
+   "display_name_th": "ฮาร์ดดิสก์ทั้งตัว",
+   "description_en": "WD Blue WD10EARZ, 1 TB, 3.5-inch, 5400 RPM, CMR, 64 MB cache, SATA 6 Gb/s.",
+   "description_th": "WD Blue รุ่น WD10EARZ ขนาด 1 TB แบบ 3.5 นิ้ว จานหมุน 5400 รอบต่อนาที บันทึกแบบ CMR แคช 64 MB ต่อผ่าน SATA 6 Gb/s",
+   "material_type": "Generic",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "wd_thai_listing",
+    "wd_blue_data_sheet"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "capacity_tb": 1,
+   "form_factor_in": 3.5,
+   "rpm": 5400,
+   "recording": "CMR",
+   "cache_mb": 64,
+   "interface": "SATA 6 Gb/s",
+   "transfer_rates": [
+    {
+     "value": 150,
+     "label": "up to 150 MB/s",
+     "source": "Thai product listing"
+    },
+    {
+     "value": 180,
+     "label": "180 MB/s, maximum internal rate",
+     "source": "data sheet, page 3"
+    }
+   ],
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "hdd_root"
+   ],
+   "animation_ids": [
+    "mount_drive"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "lid",
+   "parent_id": "hdd_root",
+   "component_group": "enclosure",
+   "kind": "physical",
+   "display_name_en": "Top cover",
+   "display_name_th": "ฝาบน",
+   "description_en": "Metal cover with a raised middle. Outline rebuilt from photographs of this model.",
+   "description_th": "ฝาโลหะที่ส่วนกลางนูนขึ้น เส้นรอบรูปสร้างขึ้นใหม่จากภาพถ่ายของรุ่นนี้",
+   "material_type": "Bright metal",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "listing_photographs",
+    "sff_8301_8323"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "lid"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "lid_screws",
+   "parent_id": "hdd_root",
+   "component_group": "enclosure",
+   "kind": "physical",
+   "display_name_en": "Cover screws",
+   "display_name_th": "สกรูยึดฝา",
+   "description_en": "Six screws around the edge, placed from photographs.",
+   "description_th": "สกรูหกตัวรอบขอบฝา วางตำแหน่งตามภาพถ่าย",
+   "material_type": "Steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "listing_photographs"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "lid_screws"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "label_top",
+   "parent_id": "lid",
+   "component_group": "enclosure",
+   "kind": "physical",
+   "display_name_en": "Product label",
+   "display_name_th": "ฉลากสินค้า",
+   "description_en": "Redrawn label with the model and capacity. Serial number, codes and dates are left out on purpose.",
+   "description_th": "ฉลากที่วาดขึ้นใหม่ มีชื่อรุ่นและความจุ ตั้งใจไม่ใส่หมายเลขเครื่อง รหัส และวันที่",
+   "material_type": "Printed label",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "listing_photographs"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "label_top"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "seal",
+   "parent_id": "hdd_root",
+   "component_group": "enclosure",
+   "kind": "physical",
+   "display_name_en": "Cover seal",
+   "display_name_th": "ยางขอบฝา",
+   "description_en": "Soft strip between the cover and the base. Its shape is an estimate.",
+   "description_th": "แถบยางนิ่มระหว่างฝากับฐาน รูปทรงเป็นการประมาณ",
+   "material_type": "Rubber",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "seal"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "base_casting",
+   "parent_id": "hdd_root",
+   "component_group": "enclosure",
+   "kind": "physical",
+   "display_name_en": "Base casting",
+   "display_name_th": "ฐานโลหะ",
+   "description_en": "Black base that carries every part. Outer size from the listing, screw holes from SFF-8301, other details from photographs.",
+   "description_th": "ฐานสีดำที่รับชิ้นส่วนทั้งหมด ขนาดภายนอกมาจากหน้าสินค้า ตำแหน่งรูสกรูมาจากมาตรฐาน SFF-8301 ส่วนอื่นมาจากภาพถ่าย",
+   "material_type": "Black painted cast metal",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "listing_photographs",
+    "sff_8301_8323"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "base_casting"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_pivot"
+   ]
+  },
+  {
+   "component_id": "spindle_stator",
+   "parent_id": "hdd_root",
+   "component_group": "spindle",
+   "kind": "physical",
+   "display_name_en": "Motor stator",
+   "display_name_th": "ขดลวดมอเตอร์ส่วนที่อยู่กับที่",
+   "description_en": "Ring of coils fixed to the base. The number of coils is an example.",
+   "description_th": "วงขดลวดที่ยึดติดกับฐาน จำนวนขดเป็นตัวอย่าง",
+   "material_type": "Steel and copper",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "observe",
+   "inner": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "spindle_stator"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "spindle_group",
+   "parent_id": "hdd_root",
+   "component_group": "spindle",
+   "kind": "assembly",
+   "display_name_en": "Turning group",
+   "display_name_th": "ชุดที่หมุน",
+   "description_en": "Everything that turns together: hub, disk and clamp.",
+   "description_th": "ทุกชิ้นที่หมุนไปด้วยกัน คือแกนหมุน จาน และแผ่นล็อกจาน",
+   "material_type": "Mixed",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "observe",
+   "inner": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "spindle_group"
+   ],
+   "animation_ids": [
+    "spin_up",
+    "sector_wait",
+    "spin_down"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "spindle_rotor",
+   "parent_id": "spindle_group",
+   "component_group": "spindle",
+   "kind": "physical",
+   "display_name_en": "Hub",
+   "display_name_th": "แกนหมุน",
+   "description_en": "Turning centre that holds the disk. The motor magnet sits inside it.",
+   "description_th": "แกนกลางที่จับจานไว้ ด้านในมีแม่เหล็กของมอเตอร์",
+   "material_type": "Bright metal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "observe",
+   "inner": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "spindle_rotor"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_spindle"
+   ]
+  },
+  {
+   "component_id": "platter_group",
+   "parent_id": "spindle_group",
+   "component_group": "spindle",
+   "kind": "assembly",
+   "display_name_en": "Platter group",
+   "display_name_th": "ชุดจานแม่เหล็ก",
+   "description_en": "One disk is drawn as an example. The real number of disks was not found.",
+   "description_th": "วาดไว้หนึ่งแผ่นเป็นตัวอย่าง ไม่พบข้อมูลจำนวนจานจริงของรุ่นนี้",
+   "material_type": "Coated disk",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "seek",
+   "inner": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "platter_group"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "platter",
+   "parent_id": "platter_group",
+   "component_group": "spindle",
+   "kind": "physical",
+   "display_name_en": "Platter",
+   "display_name_th": "จานแม่เหล็ก",
+   "description_en": "Smooth disk with a thin magnetic layer. Its size is an estimate.",
+   "description_th": "จานผิวเรียบเคลือบชั้นแม่เหล็กบาง ๆ ขนาดเป็นการประมาณ",
+   "learning_note_th": "เลือกแทร็กกับเซกเตอร์บนจาน แล้วดูว่าหัวอ่านต้องรอนานเท่าไร",
+   "learning_note_en": "Choose a track and sector and see how long the head waits.",
+   "material_type": "Coated disk",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "seek",
+   "inner": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "platter"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_sector"
+   ]
+  },
+  {
+   "component_id": "clamp",
+   "parent_id": "spindle_group",
+   "component_group": "spindle",
+   "kind": "physical",
+   "display_name_en": "Disk clamp",
+   "display_name_th": "แผ่นล็อกจาน",
+   "description_en": "Ring that presses the disk onto the hub.",
+   "description_th": "วงแหวนที่กดจานให้แน่นกับแกนหมุน",
+   "material_type": "Bright metal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "clamp"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "actuator_pivot",
+   "parent_id": "hdd_root",
+   "component_group": "actuator",
+   "kind": "physical",
+   "display_name_en": "Pivot post",
+   "display_name_th": "แกนหมุนของแขน",
+   "description_en": "Post fixed to the base. The arm turns around it.",
+   "description_th": "เสาที่ยึดกับฐาน แขนหัวอ่านหมุนรอบเสานี้",
+   "material_type": "Steel",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "actuator_pivot"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "actuator_group",
+   "parent_id": "hdd_root",
+   "component_group": "actuator",
+   "kind": "assembly",
+   "display_name_en": "Arm group",
+   "display_name_th": "ชุดแขนหัวอ่าน",
+   "description_en": "Everything that swings together: arm, suspension, head and coil.",
+   "description_th": "ทุกชิ้นที่แกว่งไปด้วยกัน คือแขน แผ่นสปริง หัวอ่าน และขดลวด",
+   "material_type": "Mixed",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "observe",
+   "inner": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "actuator_group"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "load_head",
+    "seek_track",
+    "park_head"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "pivot_bearing",
+   "parent_id": "actuator_group",
+   "component_group": "actuator",
+   "kind": "physical",
+   "display_name_en": "Pivot bearing",
+   "display_name_th": "ตลับลูกปืนแกนแขน",
+   "description_en": "Lets the arm turn smoothly on the post.",
+   "description_th": "ช่วยให้แขนหมุนบนเสาได้ลื่น",
+   "material_type": "Steel",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "pivot_bearing"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "actuator_arm",
+   "parent_id": "actuator_group",
+   "component_group": "actuator",
+   "kind": "physical",
+   "display_name_en": "Actuator arm",
+   "display_name_th": "แขนหัวอ่าน",
+   "description_en": "One arm is drawn as an example.",
+   "description_th": "วาดแขนไว้หนึ่งข้างเป็นตัวอย่าง",
+   "material_type": "Aluminium",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "seek",
+   "inner": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "actuator_arm"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_preamp"
+   ]
+  },
+  {
+   "component_id": "suspension",
+   "parent_id": "actuator_group",
+   "component_group": "actuator",
+   "kind": "physical",
+   "display_name_en": "Suspension",
+   "display_name_th": "แผ่นสปริงรับหัวอ่าน",
+   "description_en": "Thin spring that holds the slider close to the disk.",
+   "description_th": "สปริงแผ่นบางที่ประคองหัวอ่านให้อยู่ใกล้จาน",
+   "material_type": "Thin steel",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "suspension"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "slider_head",
+   "parent_id": "actuator_group",
+   "component_group": "actuator",
+   "kind": "physical",
+   "display_name_en": "Slider and head",
+   "display_name_th": "หัวอ่านเขียน",
+   "description_en": "Tiny block that carries the read and write parts. It is drawn larger than in a real drive.",
+   "description_th": "ชิ้นเล็กมากที่มีทั้งส่วนอ่านและส่วนเขียน ในภาพวาดใหญ่กว่าของจริง",
+   "learning_note_th": "เริ่มหมุนจาน แล้วดูว่าหัวอ่านเลื่อนออกมาเมื่อไร",
+   "learning_note_en": "Start the disk and see when the head moves out.",
+   "material_type": "Ceramic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "observe",
+   "inner": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "slider_head"
+   ],
+   "animation_ids": [
+    "read_sample",
+    "write_sample"
+   ],
+   "anchor_ids": [
+    "anchor_head"
+   ]
+  },
+  {
+   "component_id": "voice_coil",
+   "parent_id": "actuator_group",
+   "component_group": "actuator",
+   "kind": "physical",
+   "display_name_en": "Voice coil",
+   "display_name_th": "ขดลวดขับแขน",
+   "description_en": "Flat coil on the back of the arm, between two magnets.",
+   "description_th": "ขดลวดแบนที่ท้ายแขน อยู่ระหว่างแม่เหล็กสองชั้น",
+   "material_type": "Copper",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "observe",
+   "inner": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "voice_coil"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_coil"
+   ]
+  },
+  {
+   "component_id": "magnet_yoke",
+   "parent_id": "hdd_root",
+   "component_group": "actuator",
+   "kind": "physical",
+   "display_name_en": "Lower magnet plate",
+   "display_name_th": "แผ่นแม่เหล็กล่าง",
+   "description_en": "Lower half of the magnet pair around the coil.",
+   "description_th": "แม่เหล็กครึ่งล่างที่ประกบขดลวด",
+   "material_type": "Steel and magnet",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "magnet_yoke"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "magnet_yoke_top",
+   "parent_id": "hdd_root",
+   "component_group": "actuator",
+   "kind": "physical",
+   "display_name_en": "Upper magnet plate",
+   "display_name_th": "แผ่นแม่เหล็กบน",
+   "description_en": "Upper half of the magnet pair around the coil.",
+   "description_th": "แม่เหล็กครึ่งบนที่ประกบขดลวด",
+   "material_type": "Steel and magnet",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "magnet_yoke_top"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "parking_ramp",
+   "parent_id": "hdd_root",
+   "component_group": "actuator",
+   "kind": "physical",
+   "display_name_en": "Parking ramp",
+   "display_name_th": "ที่จอดหัวอ่าน",
+   "description_en": "Small ramp beside the disk. The data sheet rates load and unload cycles; the shape and place of the ramp are estimates.",
+   "description_th": "ทางลาดเล็กข้างจาน เอกสารรุ่นระบุจำนวนรอบการจอดหัวอ่านไว้ ส่วนรูปทรงและตำแหน่งในภาพเป็นการประมาณ",
+   "material_type": "Plastic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "observe",
+   "inner": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "parking_ramp"
+   ],
+   "animation_ids": [
+    "park_head"
+   ],
+   "anchor_ids": [
+    "anchor_park"
+   ]
+  },
+  {
+   "component_id": "flex_lead",
+   "parent_id": "hdd_root",
+   "component_group": "actuator",
+   "kind": "physical",
+   "display_name_en": "Flexible lead",
+   "display_name_th": "สายแพของแขน",
+   "description_en": "Soft lead between the moving arm and the base.",
+   "description_th": "สายอ่อนที่ต่อระหว่างแขนที่ขยับกับฐาน",
+   "material_type": "Flexible film",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "observe",
+   "inner": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "flex_lead"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "head_connector",
+   "parent_id": "hdd_root",
+   "component_group": "actuator",
+   "kind": "physical",
+   "display_name_en": "Head connector",
+   "display_name_th": "ขั้วต่อสายแพ",
+   "description_en": "Passes the head signals through the base to the board.",
+   "description_th": "ส่งสัญญาณจากหัวอ่านผ่านฐานไปยังแผงวงจร",
+   "material_type": "Black plastic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "head_connector"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "pcb_main",
+   "parent_id": "hdd_root",
+   "component_group": "board",
+   "kind": "physical",
+   "display_name_en": "Circuit board",
+   "display_name_th": "แผงวงจร",
+   "description_en": "Outline, screws and test points from photographs. The chips face the drive and are not visible there.",
+   "description_th": "เส้นรอบรูป สกรู และจุดทดสอบมาจากภาพถ่าย ส่วนชิปหันเข้าหาตัวไดรฟ์จึงมองไม่เห็นในภาพ",
+   "material_type": "Green circuit board",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "listing_photographs"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "below": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "pcb_main"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "pcb_screws",
+   "parent_id": "hdd_root",
+   "component_group": "board",
+   "kind": "physical",
+   "display_name_en": "Board screws",
+   "display_name_th": "สกรูยึดแผงวงจร",
+   "description_en": "Five screws placed from photographs.",
+   "description_th": "สกรูห้าตัว วางตำแหน่งตามภาพถ่าย",
+   "material_type": "Steel",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "listing_photographs"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "below": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "pcb_screws"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "controller",
+   "parent_id": "pcb_main",
+   "component_group": "board",
+   "kind": "physical",
+   "display_name_en": "Drive controller",
+   "display_name_th": "ชิปควบคุมไดรฟ์",
+   "description_en": "Shown by function. Its real name, size and place were not confirmed.",
+   "description_th": "แสดงตามหน้าที่ ยังไม่ยืนยันชื่อ ขนาด และตำแหน่งจริง",
+   "material_type": "Black chip",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "below": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "controller"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_controller",
+    "anchor_read_channel"
+   ]
+  },
+  {
+   "component_id": "cache_buffer",
+   "parent_id": "pcb_main",
+   "component_group": "board",
+   "kind": "physical",
+   "display_name_en": "Cache memory",
+   "display_name_th": "หน่วยความจำแคช",
+   "description_en": "64 MB is published. Whether it is a separate chip is not confirmed.",
+   "description_th": "ขนาด 64 MB มาจากสเปกที่ประกาศ แต่ยังไม่ยืนยันว่าเป็นชิปแยกหรือไม่",
+   "learning_note_th": "อ่านสี่เซกเตอร์ แล้วขอข้อมูลชุดเดิมจากแคชเพื่อเทียบเวลา",
+   "learning_note_en": "Read four sectors, then ask the cache for the same data and compare the time.",
+   "material_type": "Black chip",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "wd_thai_listing",
+    "wd_blue_data_sheet"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "compare",
+   "below": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "cache_buffer"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_buffer"
+   ]
+  },
+  {
+   "component_id": "motor_driver",
+   "parent_id": "pcb_main",
+   "component_group": "board",
+   "kind": "physical",
+   "display_name_en": "Motor and arm driver",
+   "display_name_th": "ชิปขับมอเตอร์และแขน",
+   "description_en": "Shown by function. Its real name and place were not confirmed.",
+   "description_th": "แสดงตามหน้าที่ ยังไม่ยืนยันชื่อและตำแหน่งจริง",
+   "material_type": "Black chip",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "below": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "motor_driver"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_regulator",
+    "anchor_motor_driver"
+   ]
+  },
+  {
+   "component_id": "passives",
+   "parent_id": "pcb_main",
+   "component_group": "board",
+   "kind": "physical",
+   "display_name_en": "Small electronic parts",
+   "display_name_th": "อุปกรณ์อิเล็กทรอนิกส์ขนาดเล็ก",
+   "description_en": "Decorative small parts. Number and place are examples.",
+   "description_th": "ชิ้นเล็กที่ใส่ไว้ให้เห็นภาพ จำนวนและตำแหน่งเป็นตัวอย่าง",
+   "material_type": "Mixed",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "below": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "passives"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "service_pins",
+   "parent_id": "pcb_main",
+   "component_group": "board",
+   "kind": "physical",
+   "display_name_en": "Service pins",
+   "display_name_th": "ขาสำหรับศูนย์บริการ",
+   "description_en": "Pins beside the SATA connector, seen in photographs. Do not connect anything here.",
+   "description_th": "ขาโลหะข้างขั้วต่อ SATA เห็นในภาพถ่าย ห้ามเสียบอะไรตรงนี้",
+   "material_type": "Metal pins",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "listing_photographs"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "below": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "service_pins"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "motor_flex",
+   "parent_id": "hdd_root",
+   "component_group": "spindle",
+   "kind": "physical",
+   "display_name_en": "Motor lead",
+   "display_name_th": "สายแพของมอเตอร์",
+   "description_en": "Carries power from the board to the motor.",
+   "description_th": "นำไฟจากแผงวงจรไปยังมอเตอร์",
+   "material_type": "Flexible film",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "motor_flex"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "sata_housing",
+   "parent_id": "pcb_main",
+   "component_group": "sata",
+   "kind": "physical",
+   "display_name_en": "Connector housing",
+   "display_name_th": "ตัวเรือนขั้วต่อ",
+   "description_en": "Plastic body that holds both connectors.",
+   "description_th": "ตัวพลาสติกที่รวมขั้วต่อทั้งสองช่องไว้ด้วยกัน",
+   "material_type": "Black plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "listing_photographs",
+    "sff_8301_8323"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "cable",
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "sata_housing"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "sata_data",
+   "parent_id": "pcb_main",
+   "component_group": "sata",
+   "kind": "physical",
+   "display_name_en": "SATA data connector",
+   "display_name_th": "ขั้วต่อข้อมูล SATA",
+   "description_en": "Short connector with 7 contacts. The place follows the standard.",
+   "description_th": "ช่องสั้น มีหน้าสัมผัส 7 จุด ตำแหน่งตามมาตรฐาน",
+   "material_type": "Plastic and gold contacts",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "sff_8301_8323"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "cable",
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "sata_data"
+   ],
+   "animation_ids": [
+    "connect_data"
+   ],
+   "anchor_ids": [
+    "anchor_drive_data"
+   ]
+  },
+  {
+   "component_id": "sata_power",
+   "parent_id": "pcb_main",
+   "component_group": "sata",
+   "kind": "physical",
+   "display_name_en": "SATA power connector",
+   "display_name_th": "ขั้วต่อไฟ SATA",
+   "description_en": "Long connector with 15 contacts. The place follows the standard.",
+   "description_th": "ช่องยาว มีหน้าสัมผัส 15 จุด ตำแหน่งตามมาตรฐาน",
+   "learning_note_th": "เปิดเครื่องโดยเสียบแค่สายไฟ แล้วดูว่าเกิดอะไรขึ้น",
+   "learning_note_en": "Switch on with only the power lead and see what happens.",
+   "material_type": "Plastic and gold contacts",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "sff_8301_8323"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "cable",
+   "asset": "hdd_web_*.glb",
+   "nodes": [
+    "sata_power"
+   ],
+   "animation_ids": [
+    "connect_power"
+   ],
+   "anchor_ids": [
+    "anchor_drive_power"
+   ]
+  },
+  {
+   "component_id": "context_data_plug",
+   "parent_id": "context_root",
+   "component_group": "sata",
+   "kind": "context",
+   "display_name_en": "SATA data plug",
+   "display_name_th": "หัวสายข้อมูล SATA",
+   "description_en": "Short plug with an L-shaped key.",
+   "description_th": "หัวสั้น มีร่องรูปตัว L กันเสียบผิดด้าน",
+   "material_type": "Plastic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "sff_8301_8323"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "cable",
+   "asset": "context.glb",
+   "nodes": [
+    "context_data_plug"
+   ],
+   "animation_ids": [
+    "connect_data"
+   ],
+   "anchor_ids": [
+    "anchor_data_plug"
+   ]
+  },
+  {
+   "component_id": "context_power_plug",
+   "parent_id": "context_root",
+   "component_group": "sata",
+   "kind": "context",
+   "display_name_en": "SATA power plug",
+   "display_name_th": "หัวสายไฟ SATA",
+   "description_en": "Long plug with an L-shaped key.",
+   "description_th": "หัวยาว มีร่องรูปตัว L กันเสียบผิดด้าน",
+   "material_type": "Plastic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "sff_8301_8323"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "cable",
+   "asset": "context.glb",
+   "nodes": [
+    "context_power_plug"
+   ],
+   "animation_ids": [
+    "connect_power"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_data_lead",
+   "parent_id": "context_root",
+   "component_group": "sata",
+   "kind": "context",
+   "display_name_en": "SATA data lead",
+   "display_name_th": "สายข้อมูล SATA",
+   "description_en": "Goes from the drive to the motherboard.",
+   "description_th": "ต่อจากไดรฟ์ไปยังเมนบอร์ด",
+   "material_type": "Flat cable",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "cable",
+   "asset": "context.glb",
+   "nodes": [
+    "context_data_lead"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_power_lead",
+   "parent_id": "context_root",
+   "component_group": "sata",
+   "kind": "context",
+   "display_name_en": "SATA power lead",
+   "display_name_th": "สายไฟ SATA",
+   "description_en": "Comes from the power supply.",
+   "description_th": "ต่อมาจากพาวเวอร์ซัพพลาย",
+   "material_type": "Wires",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "cable",
+   "asset": "context.glb",
+   "nodes": [
+    "context_power_lead"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_bay",
+   "parent_id": "context_root",
+   "component_group": "bay",
+   "kind": "context",
+   "display_name_en": "3.5-inch bay",
+   "display_name_th": "ช่องใส่ไดรฟ์ 3.5 นิ้ว",
+   "description_en": "Generic teaching bay. Screw holes follow the standard positions.",
+   "description_th": "ช่องฝึกแบบทั่วไป รูสกรูตรงกับตำแหน่งมาตรฐาน",
+   "learning_note_th": "ลองเลื่อนไดรฟ์เข้าช่อง 2.5 นิ้ว แล้วเปลี่ยนเป็นช่อง 3.5 นิ้ว",
+   "learning_note_en": "Try the 2.5-inch bay, then change to the 3.5-inch bay.",
+   "material_type": "Steel",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "sff_8301_8323"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "mount",
+   "insertion_axis": [
+    -1,
+    0,
+    0
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_bay"
+   ],
+   "animation_ids": [
+    "mount_drive"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_bay_25",
+   "parent_id": "context_root",
+   "component_group": "bay",
+   "kind": "context",
+   "display_name_en": "2.5-inch bay",
+   "display_name_th": "ช่องใส่ไดรฟ์ 2.5 นิ้ว",
+   "description_en": "Narrower bay for small drives. A 3.5-inch drive does not fit.",
+   "description_th": "ช่องแคบสำหรับไดรฟ์เล็ก ไดรฟ์ 3.5 นิ้วใส่ไม่ได้",
+   "material_type": "Steel",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "mount",
+   "insertion_axis": [
+    -1,
+    0,
+    0
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_bay_25"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_blocker",
+   "parent_id": "context_root",
+   "component_group": "bay",
+   "kind": "context",
+   "display_name_en": "Object in the bay",
+   "display_name_th": "ของที่ขวางในช่อง",
+   "description_en": "Something left in the bay. Take it out before you slide the drive in.",
+   "description_th": "ของที่ค้างอยู่ในช่อง ต้องเอาออกก่อนเลื่อนไดรฟ์เข้า",
+   "material_type": "Card",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "trouble",
+   "asset": "context.glb",
+   "nodes": [
+    "context_blocker"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_bay_screws",
+   "parent_id": "context_root",
+   "component_group": "bay",
+   "kind": "context",
+   "display_name_en": "Bay screws",
+   "display_name_th": "สกรูยึดไดรฟ์",
+   "description_en": "Four side screws hold the drive in this example bay.",
+   "description_th": "สกรูด้านข้างสี่ตัวยึดไดรฟ์ไว้ในช่องตัวอย่าง",
+   "material_type": "Steel",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "sff_8301_8323"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "mount",
+   "insertion_axis": [
+    -1,
+    0,
+    0
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_bay_screws"
+   ],
+   "animation_ids": [
+    "mount_drive"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_host",
+   "parent_id": "context_root",
+   "component_group": "bay",
+   "kind": "context",
+   "display_name_en": "Motherboard SATA ports",
+   "display_name_th": "พอร์ต SATA บนเมนบอร์ด",
+   "description_en": "Part of a generic board with two SATA ports.",
+   "description_th": "ส่วนหนึ่งของบอร์ดแบบทั่วไป มีพอร์ต SATA สองช่อง",
+   "material_type": "Green circuit board",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "detect",
+   "asset": "context.glb",
+   "nodes": [
+    "context_host"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_host_sata",
+    "anchor_host_memory"
+   ]
+  },
+  {
+   "component_id": "context_host_plug",
+   "parent_id": "context_root",
+   "component_group": "bay",
+   "kind": "context",
+   "display_name_en": "Motherboard end of the data lead",
+   "display_name_th": "หัวสายข้อมูลฝั่งเมนบอร์ด",
+   "description_en": "Other end of the data lead.",
+   "description_th": "ปลายอีกด้านของสายข้อมูล",
+   "material_type": "Plastic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "detect",
+   "asset": "context.glb",
+   "nodes": [
+    "context_host_plug"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_psu",
+   "parent_id": "context_root",
+   "component_group": "bay",
+   "kind": "context",
+   "display_name_en": "Power supply",
+   "display_name_th": "พาวเวอร์ซัพพลาย",
+   "description_en": "Stands for the power supply. No voltage is shown.",
+   "description_th": "ใช้แทนพาวเวอร์ซัพพลาย ไม่ได้แสดงค่าแรงดันไฟ",
+   "material_type": "Steel",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "detect",
+   "asset": "context.glb",
+   "nodes": [
+    "context_psu"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_psu"
+   ]
+  },
+  {
+   "component_id": "edu_tracks",
+   "parent_id": "platter",
+   "component_group": "edu",
+   "kind": "overlay",
+   "display_name_en": "Example tracks and sectors",
+   "display_name_th": "แทร็กและเซกเตอร์ตัวอย่าง",
+   "description_en": "8 tracks and 12 sectors, drawn so they can be seen. A real disk has far more and shows no lines.",
+   "description_th": "วาดไว้ 8 แทร็ก แทร็กละ 12 เซกเตอร์ให้มองเห็นได้ จานจริงมีมากกว่านี้มากและไม่มีเส้นให้เห็น",
+   "material_type": "Drawn marks",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "seek",
+   "asset": "overlay",
+   "nodes": [],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_plate",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Disk body",
+   "display_name_th": "เนื้อจาน",
+   "description_en": "Stiff base of the disk under the magnetic layers.",
+   "description_th": "แผ่นฐานแข็งใต้ชั้นแม่เหล็ก",
+   "material_type": "Drawing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_plate"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_underlayer",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Soft layer under the tracks",
+   "display_name_th": "ชั้นรองใต้แทร็ก",
+   "description_en": "Helps the magnetic field from the head pass through the recording layer.",
+   "description_th": "ช่วยให้สนามแม่เหล็กจากหัวเขียนผ่านชั้นบันทึกได้ดี",
+   "material_type": "Drawing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_underlayer"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_track_inner",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Neighbouring track, inner side",
+   "display_name_th": "แทร็กข้างเคียงด้านใน",
+   "description_en": "Another track beside the one in use.",
+   "description_th": "แทร็กที่อยู่ติดกับแทร็กที่กำลังใช้",
+   "material_type": "Drawing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_track_inner"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_track_target",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Track in use",
+   "display_name_th": "แทร็กที่กำลังใช้",
+   "description_en": "Small areas magnetised one way or the other.",
+   "description_th": "บริเวณเล็ก ๆ ที่ถูกทำให้เป็นแม่เหล็กสองทิศ",
+   "material_type": "Drawing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_track_target"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_track_outer",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Neighbouring track, outer side",
+   "display_name_th": "แทร็กข้างเคียงด้านนอก",
+   "description_en": "CMR keeps tracks apart, so writing one does not overwrite the next.",
+   "description_th": "CMR วางแทร็กไม่ให้ทับกัน เขียนแทร็กหนึ่งจึงไม่ทับแทร็กข้าง ๆ",
+   "material_type": "Drawing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_track_outer"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_slider",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Slider, enlarged",
+   "display_name_th": "ตัวหัวอ่าน (ขยาย)",
+   "description_en": "The gap above the disk is drawn far larger than it is.",
+   "description_th": "ช่องว่างเหนือจานในภาพวาดใหญ่กว่าของจริงมาก",
+   "material_type": "Drawing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_slider"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_writer",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Write element",
+   "display_name_th": "ส่วนเขียน",
+   "description_en": "Makes a magnetic field that sets the direction of each small area.",
+   "description_th": "สร้างสนามแม่เหล็กเพื่อกำหนดทิศของแต่ละบริเวณ",
+   "material_type": "Drawing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_writer"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_reader",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Read element",
+   "display_name_th": "ส่วนอ่าน",
+   "description_en": "Senses the direction of each area as it passes below.",
+   "description_th": "รับรู้ทิศแม่เหล็กของแต่ละบริเวณที่หมุนผ่านด้านล่าง",
+   "material_type": "Drawing",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_reader"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  }
+ ]
+}

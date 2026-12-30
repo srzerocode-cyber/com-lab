@@ -1,0 +1,653 @@
+{
+ "schema": "comlab.anchors/1.0.0",
+ "count": 34,
+ "notice": "Logical anchors for teaching. None is a verified pin or a measured temperature point.",
+ "anchors": [
+  {
+   "anchor_id": "anchor_contact",
+   "component_id": "base_direct_touch",
+   "local_position": [
+    0,
+    0,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "centre of the milled contact face",
+   "reference_status": "RECONSTRUCTED",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_base",
+   "component_id": "base_direct_touch",
+   "local_position": [
+    0,
+    0,
+    3
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "heat enters the base and the flattened pipes",
+   "reference_status": "RECONSTRUCTED",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_fin_stack",
+   "component_id": "fin_stack",
+   "local_position": [
+    0,
+    5,
+    88
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "middle of the fin stack",
+   "reference_status": "RECONSTRUCTED",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_air",
+   "component_id": "fin_stack",
+   "local_position": [
+    0,
+    35,
+    88
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "air that has taken up heat",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_bridge",
+   "component_id": "mount_bridge",
+   "local_position": [
+    0,
+    0,
+    11.6
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "mounting bridge",
+   "reference_status": "RECONSTRUCTED",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_fin_entry",
+   "component_id": "fin_stack",
+   "local_position": [
+    0,
+    -18,
+    88
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "air enters the fin passages",
+   "reference_status": "RECONSTRUCTED",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_fin_exit",
+   "component_id": "fin_stack",
+   "local_position": [
+    0,
+    28,
+    88
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "air leaves the fin passages",
+   "reference_status": "RECONSTRUCTED",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_heatpipe_01_evaporator",
+   "component_id": "heatpipe_01",
+   "local_position": [
+    0,
+    11.1,
+    2.4
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "warm end, conceptual",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_heatpipe_01_condenser",
+   "component_id": "heatpipe_01",
+   "local_position": [
+    29.3,
+    15.7,
+    110
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "cooler part inside the fins, conceptual",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_heatpipe_01_return",
+   "component_id": "heatpipe_01",
+   "local_position": [
+    29.3,
+    15.7,
+    30
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "liquid returns through the wick, conceptual",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_heatpipe_02_evaporator",
+   "component_id": "heatpipe_02",
+   "local_position": [
+    0,
+    3.7,
+    2.4
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "warm end, conceptual",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_heatpipe_02_condenser",
+   "component_id": "heatpipe_02",
+   "local_position": [
+    45.2,
+    8,
+    110
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "cooler part inside the fins, conceptual",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_heatpipe_02_return",
+   "component_id": "heatpipe_02",
+   "local_position": [
+    45.2,
+    8,
+    30
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "liquid returns through the wick, conceptual",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_heatpipe_03_evaporator",
+   "component_id": "heatpipe_03",
+   "local_position": [
+    0,
+    -3.7,
+    2.4
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "warm end, conceptual",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_heatpipe_03_condenser",
+   "component_id": "heatpipe_03",
+   "local_position": [
+    29.3,
+    2,
+    110
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "cooler part inside the fins, conceptual",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_heatpipe_03_return",
+   "component_id": "heatpipe_03",
+   "local_position": [
+    29.3,
+    2,
+    30
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "liquid returns through the wick, conceptual",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_heatpipe_04_evaporator",
+   "component_id": "heatpipe_04",
+   "local_position": [
+    0,
+    -11.1,
+    2.4
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "warm end, conceptual",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_heatpipe_04_condenser",
+   "component_id": "heatpipe_04",
+   "local_position": [
+    45.2,
+    -5.7,
+    110
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "cooler part inside the fins, conceptual",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_heatpipe_04_return",
+   "component_id": "heatpipe_04",
+   "local_position": [
+    45.2,
+    -5.7,
+    30
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "liquid returns through the wick, conceptual",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_fan_in",
+   "component_id": "fan_in_frame",
+   "local_position": [
+    0,
+    0,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "fan axis on the frame; airflow arrow follows local -z",
+   "reference_status": "VERIFIED",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_supply_in",
+   "component_id": "pwm_in",
+   "local_position": [
+    -2,
+    6,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "supply function; not a pin position",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_pwm_in",
+   "component_id": "pwm_in",
+   "local_position": [
+    0,
+    6,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "speed command function; not a pin position",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_tach_in",
+   "component_id": "pwm_in",
+   "local_position": [
+    2,
+    6,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "speed feedback function; not a pin position",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_fan_out",
+   "component_id": "fan_out_frame",
+   "local_position": [
+    0,
+    0,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "fan axis on the frame; airflow arrow follows local -z",
+   "reference_status": "VERIFIED",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_supply_out",
+   "component_id": "pwm_out",
+   "local_position": [
+    -2,
+    6,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "supply function; not a pin position",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_pwm_out",
+   "component_id": "pwm_out",
+   "local_position": [
+    0,
+    6,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "speed command function; not a pin position",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_tach_out",
+   "component_id": "pwm_out",
+   "local_position": [
+    2,
+    6,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "speed feedback function; not a pin position",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "cooler_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_cpu_ihs",
+   "component_id": "context_cpu",
+   "local_position": [
+    0,
+    0,
+    -1
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "context frame, equal to the cooler frame, mm, Blender Z-up",
+   "intended_function": "top of the processor",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_tim",
+   "component_id": "context_paste",
+   "local_position": [
+    0,
+    0,
+    -0.03
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "context frame, equal to the cooler frame, mm, Blender Z-up",
+   "intended_function": "thermal interface",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_ram_limit",
+   "component_id": "context_ram",
+   "local_position": [
+    0,
+    -52.89,
+    23.6
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "context frame, equal to the cooler frame, mm, Blender Z-up",
+   "intended_function": "nearest upper edge of the example memory",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_side_panel",
+   "component_id": "context_side_panel",
+   "local_position": [
+    0,
+    5,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "context frame, equal to the cooler frame, mm, Blender Z-up",
+   "intended_function": "inside face of the side panel",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_case_intake",
+   "component_id": "context_case",
+   "local_position": [
+    0,
+    -170,
+    88
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "context frame, equal to the cooler frame, mm, Blender Z-up",
+   "intended_function": "room air enters the example case",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_case_exhaust",
+   "component_id": "context_case",
+   "local_position": [
+    0,
+    124,
+    88
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "context frame, equal to the cooler frame, mm, Blender Z-up",
+   "intended_function": "rear vent of the example case",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "context_header_cpu",
+   "component_id": "context_board",
+   "local_position": [
+    66.83,
+    -38.94,
+    -3.5999999999999996
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "context frame, equal to the cooler frame, mm, Blender Z-up",
+   "intended_function": "CPU_FAN1 of the example board, function only",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "context.glb"
+  }
+ ]
+}

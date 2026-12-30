@@ -1,0 +1,316 @@
+{
+ "schema": "comlab.signal_paths/1.0.0",
+ "notice": "Functional teaching paths for a later stage. Not a netlist. No pin, voltage, current, resistance or routing is implied.",
+ "facts_th": [
+  "ความเร็วลิงก์เป็นเพดานตามมาตรฐาน ไม่ใช่ความเร็วของไดรฟ์",
+  "ลบไฟล์แล้วบล็อกในแฟลชยังไม่ถูกลบทันที"
+ ],
+ "line_styles": {
+  "data": "solid",
+  "power": "solid thick",
+  "heat": "gradient",
+  "control": "dotted",
+  "mechanical": "dashed"
+ },
+ "disabled_when": [
+  "unseated",
+  "exploded",
+  "power off"
+ ],
+ "context_anchors": [
+  {
+   "anchor_id": "anchor_pcie_host",
+   "component_id": "context_board"
+  },
+  {
+   "anchor_id": "anchor_host_memory",
+   "component_id": "context_board"
+  },
+  {
+   "anchor_id": "anchor_nvme_queue",
+   "component_id": "context_board"
+  },
+  {
+   "anchor_id": "anchor_m2_slot",
+   "component_id": "context_slot"
+  },
+  {
+   "anchor_id": "anchor_slot_power",
+   "component_id": "context_board"
+  },
+  {
+   "anchor_id": "anchor_slot_key",
+   "component_id": "context_slot"
+  },
+  {
+   "anchor_id": "anchor_standoff",
+   "component_id": "context_standoff"
+  },
+  {
+   "anchor_id": "anchor_retainer",
+   "component_id": "context_retainer"
+  },
+  {
+   "anchor_id": "anchor_air",
+   "component_id": "context_board"
+  }
+ ],
+ "paths": [
+  {
+   "path_id": "host_queue",
+   "category": "control",
+   "source_anchor": "anchor_host_memory",
+   "destination_anchor": "anchor_nvme_queue",
+   "label_th": "หน่วยความจำของเครื่องกับคิวคำสั่ง NVMe",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general NVMe principle, not a netlist"
+  },
+  {
+   "path_id": "queue_pcie",
+   "category": "control",
+   "source_anchor": "anchor_nvme_queue",
+   "destination_anchor": "anchor_pcie_host",
+   "label_th": "คิวคำสั่งกับฝั่ง PCIe ของเครื่อง",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general NVMe principle, not a netlist"
+  },
+  {
+   "path_id": "pcie_slot",
+   "category": "data",
+   "source_anchor": "anchor_pcie_host",
+   "destination_anchor": "anchor_m2_slot",
+   "label_th": "PCIe กับสล็อต M.2",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general NVMe principle, not a netlist"
+  },
+  {
+   "path_id": "slot_edge",
+   "category": "data",
+   "source_anchor": "anchor_m2_slot",
+   "destination_anchor": "anchor_edge",
+   "label_th": "สล็อตกับหน้าสัมผัส",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general NVMe principle, not a netlist"
+  },
+  {
+   "path_id": "edge_controller",
+   "category": "data",
+   "source_anchor": "anchor_edge",
+   "destination_anchor": "anchor_controller",
+   "label_th": "หน้าสัมผัสกับคอนโทรลเลอร์",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general NVMe principle, not a netlist"
+  },
+  {
+   "path_id": "controller_mapping",
+   "category": "control",
+   "source_anchor": "anchor_controller",
+   "destination_anchor": "anchor_mapping",
+   "label_th": "คอนโทรลเลอร์กับตารางตำแหน่งข้อมูล",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general NVMe principle, not a netlist"
+  },
+  {
+   "path_id": "mapping_nand",
+   "category": "data",
+   "source_anchor": "anchor_mapping",
+   "destination_anchor": "anchor_nand_group",
+   "label_th": "ตารางตำแหน่งกับชิปแฟลช",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general NVMe principle, not a netlist"
+  },
+  {
+   "path_id": "slot_regulator",
+   "category": "power",
+   "source_anchor": "anchor_slot_power",
+   "destination_anchor": "anchor_regulator",
+   "label_th": "ไฟจากสล็อตเข้าวงจรแปลงไฟ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general NVMe principle, not a netlist"
+  },
+  {
+   "path_id": "regulator_controller",
+   "category": "power",
+   "source_anchor": "anchor_regulator",
+   "destination_anchor": "anchor_controller_power",
+   "label_th": "วงจรแปลงไฟกับคอนโทรลเลอร์",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general NVMe principle, not a netlist"
+  },
+  {
+   "path_id": "regulator_nand",
+   "category": "power",
+   "source_anchor": "anchor_regulator",
+   "destination_anchor": "anchor_nand_power",
+   "label_th": "วงจรแปลงไฟกับชิปแฟลช",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general NVMe principle, not a netlist"
+  },
+  {
+   "path_id": "heat_pad",
+   "category": "heat",
+   "source_anchor": "anchor_controller_heat",
+   "destination_anchor": "anchor_interface",
+   "label_th": "ความร้อนจากชิปไปยังแผ่นนำความร้อน",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general NVMe principle, not a netlist"
+  },
+  {
+   "path_id": "heat_sink",
+   "category": "heat",
+   "source_anchor": "anchor_interface",
+   "destination_anchor": "anchor_heatsink",
+   "label_th": "แผ่นนำความร้อนกับฮีตซิงก์",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general NVMe principle, not a netlist"
+  },
+  {
+   "path_id": "heat_air",
+   "category": "heat",
+   "source_anchor": "anchor_heatsink",
+   "destination_anchor": "anchor_air",
+   "label_th": "ฮีตซิงก์กับอากาศ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general NVMe principle, not a netlist"
+  },
+  {
+   "path_id": "key_match",
+   "category": "mechanical",
+   "source_anchor": "anchor_key",
+   "destination_anchor": "anchor_slot_key",
+   "label_th": "ร่องบากกับสันในสล็อต",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general NVMe principle, not a netlist"
+  },
+  {
+   "path_id": "screw_hold",
+   "category": "mechanical",
+   "source_anchor": "anchor_cutout",
+   "destination_anchor": "anchor_standoff",
+   "label_th": "รอยเว้ากับแท่นรอง",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general NVMe principle, not a netlist"
+  },
+  {
+   "path_id": "retain",
+   "category": "mechanical",
+   "source_anchor": "anchor_retainer",
+   "destination_anchor": "anchor_standoff",
+   "label_th": "สกรูกับแท่นรอง",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general NVMe principle, not a netlist"
+  }
+ ]
+}

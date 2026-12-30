@@ -1,0 +1,154 @@
+{
+ "schema": "comlab.anchors/1.0.0",
+ "count": 21,
+ "notice": "Logical anchors for teaching. None corresponds to a verified pin, voltage or signal.",
+ "anchors": [
+  {
+   "anchor_id": "anchor_edge",
+   "component_id": "contacts_top",
+   "function": "edge contacts, all lanes",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "ssd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_controller",
+   "component_id": "controller",
+   "function": "controller",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "ssd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_mapping",
+   "component_id": "controller",
+   "function": "logical to physical mapping step, reserved",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "ssd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_nand_group",
+   "component_id": "nand_group",
+   "function": "flash packages as one group",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "ssd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_regulator",
+   "component_id": "power_management",
+   "function": "on-drive power conversion",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "ssd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_controller_power",
+   "component_id": "controller",
+   "function": "converted supply towards the controller",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "ssd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_nand_power",
+   "component_id": "nand_group",
+   "function": "converted supply towards the flash",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "ssd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_controller_heat",
+   "component_id": "controller",
+   "function": "heat source",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "ssd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_interface",
+   "component_id": "pads_upper",
+   "function": "thermal pad",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "ssd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_heatsink",
+   "component_id": "heatsink_top",
+   "function": "heatsink outside face",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "ssd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_key",
+   "component_id": "key_m",
+   "function": "M-key notch",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "ssd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_cutout",
+   "component_id": "mounting_cutout",
+   "function": "screw cutout",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "ssd_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_pcie_host",
+   "component_id": "context_board",
+   "function": "PCIe side of the host",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_host_memory",
+   "component_id": "context_board",
+   "function": "host memory, function only",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_nvme_queue",
+   "component_id": "context_board",
+   "function": "NVMe queue, function only",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_m2_slot",
+   "component_id": "context_slot",
+   "function": "M.2 slot",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_slot_power",
+   "component_id": "context_board",
+   "function": "slot supply, function only",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_slot_key",
+   "component_id": "context_slot",
+   "function": "key rib in the slot",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_standoff",
+   "component_id": "context_standoff",
+   "function": "standoff top",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_retainer",
+   "component_id": "context_retainer",
+   "function": "retaining screw",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_air",
+   "component_id": "context_board",
+   "function": "air above the heatsink",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "asset": "context.glb"
+  }
+ ]
+}

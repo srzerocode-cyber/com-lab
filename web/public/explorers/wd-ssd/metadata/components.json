@@ -1,0 +1,1276 @@
+{
+ "schema": "comlab.components/1.0.0",
+ "asset_id": "ssd_wd_black_sn850x_2tb_wds200t2xhe",
+ "groups": {
+  "heatsink": [
+   "Factory Heatsink and LED",
+   "ฮีตซิงก์จากโรงงานและแถบไฟ"
+  ],
+  "thermal": [
+   "Thermal Interfaces",
+   "แผ่นนำความร้อน"
+  ],
+  "pcb": [
+   "PCB, M-Key and Contacts",
+   "แผ่นวงจร ร่องบาก และหน้าสัมผัส"
+  ],
+  "flash": [
+   "Controller and NAND Flash",
+   "คอนโทรลเลอร์และชิปแฟลช NAND"
+  ],
+  "power": [
+   "Working Memory and Power",
+   "หน่วยความจำทำงานและวงจรไฟ"
+  ],
+  "slot": [
+   "M.2 Slot, Standoff and Retainer",
+   "สล็อต M.2 แท่นรอง และสกรูยึด"
+  ],
+  "host": [
+   "Host Compatibility and Link Speed",
+   "เครื่องตัวอย่างและความเร็วลิงก์"
+  ],
+  "edu": [
+   "Inside a Flash Package",
+   "ภายในชิปแฟลช"
+  ]
+ },
+ "id_aliases": {
+  "edge_contacts": [
+   "contacts_top",
+   "contacts_bottom"
+  ],
+  "thermal_interface": [
+   "pads_upper",
+   "pads_lower"
+  ]
+ },
+ "search_aliases": {
+  "ssd_root": [
+   "2 TB",
+   "WDS200T2XHE-00BCA0",
+   "WDS200T2XHE-00BCAO",
+   "SN850X",
+   "NVMe",
+   "M.2 2280"
+  ],
+  "context_host_gen3": [
+   "A520M-A PRO",
+   "M2_1"
+  ],
+  "nand_group": [
+   "TLC 3D NAND"
+  ]
+ },
+ "components": [
+  {
+   "component_id": "ssd_root",
+   "parent_id": null,
+   "component_group": "heatsink",
+   "kind": "assembly",
+   "display_name_en": "Complete drive with factory heatsink",
+   "display_name_th": "SSD ทั้งตัวพร้อมฮีตซิงก์",
+   "description_en": "WD_BLACK SN850X 2 TB, model WDS200T2XHE-00BCA0. The heatsink is fitted at the factory and is part of the drive.",
+   "description_th": "WD_BLACK SN850X ขนาด 2 TB รุ่น WDS200T2XHE-00BCA0 ฮีตซิงก์ติดมาจากโรงงานและเป็นส่วนหนึ่งของไดรฟ์",
+   "material_type": "Generic",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "sandisk_product",
+    "sandisk_datasheet"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "identify",
+   "capacity_tb": 2,
+   "installed_host_id": null,
+   "occupied": false,
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "ssd_root"
+   ],
+   "animation_ids": [
+    "align_m2",
+    "insert_edge",
+    "lower_drive",
+    "release_drive"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "heatsink_top",
+   "parent_id": "ssd_root",
+   "component_group": "heatsink",
+   "kind": "physical",
+   "display_name_en": "Factory heatsink",
+   "display_name_th": "ฮีตซิงก์จากโรงงาน",
+   "description_en": "Black ribbed cover over the whole board. Shape rebuilt from photographs of the 2 TB version.",
+   "description_th": "ฝาสีดำมีสันครอบแผ่นวงจรทั้งแผ่น รูปทรงสร้างขึ้นใหม่จากภาพถ่ายรุ่น 2 TB",
+   "material_type": "Black painted metal",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "kitguru_photos",
+    null
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "heatsink_top"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "inspect_thermal"
+   ],
+   "anchor_ids": [
+    "anchor_heatsink"
+   ]
+  },
+  {
+   "component_id": "heatsink_tabs",
+   "parent_id": "heatsink_top",
+   "component_group": "heatsink",
+   "kind": "physical",
+   "display_name_en": "Heatsink edge tabs",
+   "display_name_th": "แถบเกาะขอบฮีตซิงก์",
+   "description_en": "Four small tabs that reach over the lower support.",
+   "description_th": "แถบเล็กสี่จุดที่เกี่ยวขอบถาดรองด้านล่าง",
+   "material_type": "Black plastic or metal",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "kitguru_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "heatsink_tabs"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "heatsink_print",
+   "parent_id": "heatsink_top",
+   "component_group": "heatsink",
+   "kind": "physical",
+   "display_name_en": "Printed name",
+   "display_name_th": "ชื่อที่พิมพ์บนฮีตซิงก์",
+   "description_en": "Product name in white. The code square is left blank on purpose.",
+   "description_th": "ชื่อรุ่นสีขาว ช่องรหัสเว้นว่างไว้โดยตั้งใจ",
+   "material_type": "White print",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "kitguru_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "heatsink_print"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "led_window",
+   "parent_id": "heatsink_top",
+   "component_group": "heatsink",
+   "kind": "physical",
+   "display_name_en": "Light strip",
+   "display_name_th": "แถบไฟ",
+   "description_en": "Translucent strip on one long side. This is the only area that lights up in the photographs.",
+   "description_th": "แถบโปร่งแสงที่ขอบด้านยาวหนึ่งด้าน เป็นบริเวณเดียวที่เห็นไฟสว่างในภาพถ่าย",
+   "learning_note_th": "เปิดปิดไฟขณะอ่านข้อมูล แล้วดูว่าการอ่านเปลี่ยนหรือไม่",
+   "learning_note_en": "Switch the light while reading and see whether the reading changes.",
+   "material_type": "Translucent plastic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "kitguru_photos",
+    "thetechrevolutionist_light",
+    "technorapper_light"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "operate",
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "led_window"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "led_holder",
+   "parent_id": "led_window",
+   "component_group": "heatsink",
+   "kind": "physical",
+   "display_name_en": "Light holder",
+   "display_name_th": "ตัวบังแสง",
+   "description_en": "Small frame between the light source and the strip. Position is an estimate.",
+   "description_th": "กรอบเล็กระหว่างหลอดไฟกับแถบไฟ ตำแหน่งเป็นการประมาณ",
+   "material_type": "Black plastic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "servethehome_sn850_opened"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "led_holder"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "support_lower",
+   "parent_id": "ssd_root",
+   "component_group": "heatsink",
+   "kind": "physical",
+   "display_name_en": "Lower support",
+   "display_name_th": "ถาดรองด้านล่าง",
+   "description_en": "Shallow tray under the board. Its hooks hold the heatsink.",
+   "description_th": "ถาดตื้นใต้แผ่นวงจร มีขาล็อกยึดฮีตซิงก์ไว้",
+   "material_type": "Black painted metal",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "kitguru_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "support_lower"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "support_clips_key_side",
+   "parent_id": "support_lower",
+   "component_group": "heatsink",
+   "kind": "physical",
+   "display_name_en": "Hooks, key side",
+   "display_name_th": "ขาล็อกด้านร่องบาก",
+   "description_en": "Two hooks on the side of the M-key notch.",
+   "description_th": "ขาล็อกสองจุดด้านเดียวกับร่องบาก",
+   "material_type": "Black painted metal",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "kitguru_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "support_clips_key_side"
+   ],
+   "animation_ids": [
+    "explode_full"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "support_clips_light_side",
+   "parent_id": "support_lower",
+   "component_group": "heatsink",
+   "kind": "physical",
+   "display_name_en": "Hooks, light side",
+   "display_name_th": "ขาล็อกด้านแถบไฟ",
+   "description_en": "Two hooks on the side of the light strip.",
+   "description_th": "ขาล็อกสองจุดด้านเดียวกับแถบไฟ",
+   "material_type": "Black painted metal",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "kitguru_photos"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "support_clips_light_side"
+   ],
+   "animation_ids": [
+    "explode_full"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "label",
+   "parent_id": "support_lower",
+   "component_group": "heatsink",
+   "kind": "physical",
+   "display_name_en": "Rear label",
+   "display_name_th": "ฉลากด้านล่าง",
+   "description_en": "A teaching label with the model name. Serial numbers, codes and certification marks are left out.",
+   "description_th": "ฉลากสำหรับการเรียนรู้ที่บอกชื่อรุ่น ไม่ใส่หมายเลขเครื่อง รหัส และเครื่องหมายรับรอง",
+   "material_type": "Printed film",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "kitguru_photos"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "label"
+   ],
+   "animation_ids": [
+    "explode_full"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "pads_upper",
+   "parent_id": "ssd_root",
+   "component_group": "thermal",
+   "kind": "physical",
+   "display_name_en": "Upper thermal pads",
+   "display_name_th": "แผ่นนำความร้อนด้านบน",
+   "description_en": "Soft pads between the chips and the heatsink, as seen in an opened SN850. Not confirmed for this exact drive.",
+   "description_th": "แผ่นนุ่มระหว่างชิปกับฮีตซิงก์ ตามที่เห็นในภาพ SN850 ที่ถูกแกะ ยังไม่ยืนยันสำหรับรุ่นนี้",
+   "learning_note_th": "เปิดเส้นทางความร้อน แล้วไล่ดูจากชิปขึ้นไปถึงฮีตซิงก์",
+   "learning_note_en": "Turn on the heat path and follow it from the chip up to the heatsink.",
+   "material_type": "Soft thermal pad",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "servethehome_sn850_opened"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "operate",
+   "inner": true,
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "pads_upper"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "inspect_thermal"
+   ],
+   "anchor_ids": [
+    "anchor_interface"
+   ]
+  },
+  {
+   "component_id": "pads_lower",
+   "parent_id": "ssd_root",
+   "component_group": "thermal",
+   "kind": "physical",
+   "display_name_en": "Lower pads",
+   "display_name_th": "แผ่นรองด้านล่าง",
+   "description_en": "Pads between the board and the lower support. Position is an estimate.",
+   "description_th": "แผ่นรองระหว่างแผ่นวงจรกับถาดล่าง ตำแหน่งเป็นการประมาณ",
+   "material_type": "Soft thermal pad",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "servethehome_sn850_opened"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "pads_lower"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "pcb_main",
+   "parent_id": "ssd_root",
+   "component_group": "pcb",
+   "kind": "physical",
+   "display_name_en": "Circuit board, M.2 2280",
+   "display_name_th": "แผ่นวงจร M.2 2280",
+   "description_en": "Bare board 22 mm wide and 80 mm long. With the heatsink the drive measures 23.4 mm wide and 8.9 mm high.",
+   "description_th": "แผ่นวงจรกว้าง 22 มม. ยาว 80 มม. เมื่อรวมฮีตซิงก์ ไดรฟ์กว้าง 23.4 มม. และสูง 8.9 มม.",
+   "material_type": "Fibreglass and copper",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "m2_specification_copy",
+    "thinkcomputers_board"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "pcb_main"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "contacts_top",
+   "parent_id": "pcb_main",
+   "component_group": "pcb",
+   "kind": "physical",
+   "display_name_en": "Edge contacts, top",
+   "display_name_th": "หน้าสัมผัสด้านบน",
+   "description_en": "34 contacts on the top face of an M-key card.",
+   "description_th": "หน้าสัมผัสด้านบนของการ์ดแบบ M-Key มี 34 ช่อง",
+   "material_type": "Gold plated copper",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "m2_specification_copy"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "install",
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "contacts_top"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_edge"
+   ]
+  },
+  {
+   "component_id": "contacts_bottom",
+   "parent_id": "pcb_main",
+   "component_group": "pcb",
+   "kind": "physical",
+   "display_name_en": "Edge contacts, bottom",
+   "display_name_th": "หน้าสัมผัสด้านล่าง",
+   "description_en": "33 contacts on the bottom face, half a step apart from the top row.",
+   "description_th": "หน้าสัมผัสด้านล่างมี 33 ช่อง วางเหลื่อมกับแถวบนครึ่งช่อง",
+   "material_type": "Gold plated copper",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "m2_specification_copy"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "install",
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "contacts_bottom"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "key_m",
+   "parent_id": "pcb_main",
+   "component_group": "pcb",
+   "kind": "physical",
+   "display_name_en": "M-key notch",
+   "display_name_th": "ร่องบากแบบ M-Key",
+   "description_en": "The notch decides which way round the SSD goes into the M.2 slot. Before fitting, also check that the slot supports PCIe for NVMe drives.",
+   "description_th": "ร่องบากช่วยกำหนดทิศทางในการเสียบ SSD เข้ากับสล็อต M.2 ก่อนติดตั้งต้องตรวจด้วยว่าสล็อตนั้นรองรับ PCIe สำหรับไดรฟ์ NVMe",
+   "learning_note_th": "ลองเปลี่ยนจากสล็อต Gen4 เป็น Gen3 แล้วสังเกตว่าความจุและความเร็วลิงก์เปลี่ยนไปอย่างไร",
+   "learning_note_en": "Switch from the Gen4 slot to the Gen3 slot and see what happens to the capacity and the link speed.",
+   "material_type": "Generic",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "m2_specification_copy"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "key",
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "key_m"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_key"
+   ]
+  },
+  {
+   "component_id": "mounting_cutout",
+   "parent_id": "pcb_main",
+   "component_group": "pcb",
+   "kind": "physical",
+   "display_name_en": "Screw cutout",
+   "display_name_th": "รอยเว้าสำหรับสกรู",
+   "description_en": "Half-round cutout at the end of the board, where the motherboard's screw holds the drive.",
+   "description_th": "รอยเว้าครึ่งวงกลมที่ปลายแผ่นวงจร เป็นจุดที่สกรูของเมนบอร์ดยึดไดรฟ์",
+   "material_type": "Gold plated copper",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "m2_specification_copy"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "install",
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "mounting_cutout"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_cutout"
+   ]
+  },
+  {
+   "component_id": "controller",
+   "parent_id": "pcb_main",
+   "component_group": "flash",
+   "kind": "physical",
+   "display_name_en": "Controller",
+   "display_name_th": "ชิปคอนโทรลเลอร์",
+   "description_en": "Main chip nearest the slot. Position taken from an opened 2 TB drive without heatsink.",
+   "description_th": "ชิปหลักที่อยู่ใกล้สล็อตที่สุด ตำแหน่งอ้างอิงจาก SN850X 2 TB รุ่นไม่มีฮีตซิงก์ที่ถูกแกะ",
+   "material_type": "Plastic package",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "thinkcomputers_board"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "operate",
+   "inner": true,
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "controller"
+   ],
+   "animation_ids": [
+    "inspect_thermal"
+   ],
+   "anchor_ids": [
+    "anchor_controller",
+    "anchor_mapping",
+    "anchor_controller_power",
+    "anchor_controller_heat"
+   ]
+  },
+  {
+   "component_id": "nand_group",
+   "parent_id": "pcb_main",
+   "component_group": "flash",
+   "kind": "physical",
+   "display_name_en": "NAND flash",
+   "display_name_th": "ชิปแฟลช NAND",
+   "description_en": "TLC 3D NAND. Two packages are visible in the opened 2 TB drive without heatsink. The number of chips inside each is not known.",
+   "description_th": "TLC 3D NAND เห็นสองตัวในภาพ SN850X 2 TB รุ่นไม่มีฮีตซิงก์ จำนวนชิปที่ซ้อนอยู่ข้างในยังไม่ทราบ",
+   "material_type": "Plastic package",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "thinkcomputers_board"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "operate",
+   "inner": true,
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "nand_group"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_nand_group",
+    "anchor_nand_power"
+   ]
+  },
+  {
+   "component_id": "dram_cache",
+   "parent_id": "pcb_main",
+   "component_group": "power",
+   "kind": "physical",
+   "display_name_en": "Working memory",
+   "display_name_th": "หน่วยความจำทำงาน",
+   "description_en": "One memory chip beside the controller. Its size is not given in the data sheet.",
+   "description_th": "ชิปหน่วยความจำหนึ่งตัวข้างคอนโทรลเลอร์ เอกสารของผู้ผลิตไม่ได้บอกขนาด",
+   "material_type": "Plastic package",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "thinkcomputers_board"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "dram_cache"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "power_management",
+   "parent_id": "pcb_main",
+   "component_group": "power",
+   "kind": "physical",
+   "display_name_en": "Power conversion",
+   "display_name_th": "วงจรแปลงไฟ",
+   "description_en": "Small chip and four inductors in the middle of the board.",
+   "description_th": "ชิปเล็กกับตัวเหนี่ยวนำสี่ตัวกลางแผ่นวงจร",
+   "material_type": "Silicon and ferrite",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "thinkcomputers_board"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "power_management"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_regulator"
+   ]
+  },
+  {
+   "component_id": "clock_part",
+   "parent_id": "pcb_main",
+   "component_group": "power",
+   "kind": "physical",
+   "display_name_en": "Timing part",
+   "display_name_th": "ตัวกำเนิดสัญญาณนาฬิกา",
+   "description_en": "Small metal can beside the controller. Its role is assumed from its look.",
+   "description_th": "ชิ้นส่วนฝาโลหะเล็กข้างคอนโทรลเลอร์ หน้าที่สันนิษฐานจากลักษณะ",
+   "material_type": "Metal can",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "thinkcomputers_board"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "clock_part"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "led_source",
+   "parent_id": "pcb_main",
+   "component_group": "power",
+   "kind": "physical",
+   "display_name_en": "Light source",
+   "display_name_th": "หลอดไฟบนแผ่นวงจร",
+   "description_en": "Drawn as one part under the strip. The real number is not known.",
+   "description_th": "วาดเป็นหนึ่งชิ้นใต้แถบไฟ จำนวนจริงยังไม่ทราบ",
+   "material_type": "Light source",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "servethehome_sn850_opened"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "led_source"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "passives",
+   "parent_id": "pcb_main",
+   "component_group": "power",
+   "kind": "physical",
+   "display_name_en": "Small passives",
+   "display_name_th": "ตัวเก็บประจุและตัวต้านทาน",
+   "description_en": "Tiny capacitors and resistors, placed from a photograph.",
+   "description_th": "ตัวเก็บประจุและตัวต้านทานขนาดเล็ก วางตำแหน่งตามภาพถ่าย",
+   "material_type": "Ceramic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "thinkcomputers_board"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "inner": true,
+   "asset": "ssd_web_*.glb",
+   "nodes": [
+    "passives"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_board",
+   "parent_id": "context_root",
+   "component_group": "slot",
+   "kind": "context",
+   "display_name_en": "Teaching board",
+   "display_name_th": "บอร์ดฝึก",
+   "description_en": "A generic piece of motherboard, not a real product.",
+   "description_th": "ชิ้นส่วนเมนบอร์ดแบบทั่วไป ไม่ใช่รุ่นที่มีขายจริง",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "context.glb",
+   "nodes": [
+    "context_board"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_pcie_host",
+    "anchor_host_memory",
+    "anchor_nvme_queue",
+    "anchor_slot_power",
+    "anchor_air"
+   ]
+  },
+  {
+   "component_id": "context_slot",
+   "parent_id": "context_root",
+   "component_group": "slot",
+   "kind": "context",
+   "display_name_en": "M.2 slot, M key",
+   "display_name_th": "สล็อต M.2 แบบ M-Key",
+   "description_en": "Generic slot, 3.2 mm high. The rib inside matches the notch.",
+   "description_th": "สล็อตแบบทั่วไป สูง 3.2 มม. สันด้านในตรงกับร่องบาก",
+   "material_type": "Plastic and gold plated copper",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "m2_specification_copy"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "install",
+   "insertion_axis": [
+    -1,
+    0,
+    0
+   ],
+   "key_y_mm": 6.125,
+   "insertion_angle_deg": 20,
+   "retention_type": "screw",
+   "occupied": false,
+   "asset": "context.glb",
+   "nodes": [
+    "context_slot"
+   ],
+   "animation_ids": [
+    "insert_edge"
+   ],
+   "anchor_ids": [
+    "anchor_m2_slot",
+    "anchor_slot_key"
+   ]
+  },
+  {
+   "component_id": "context_standoff",
+   "parent_id": "context_root",
+   "component_group": "slot",
+   "kind": "context",
+   "display_name_en": "Standoff",
+   "display_name_th": "แท่นรองสกรู",
+   "description_en": "Belongs to the motherboard. It moves to match the length of the drive.",
+   "description_th": "เป็นของเมนบอร์ด ย้ายตำแหน่งได้ตามความยาวของไดรฟ์",
+   "learning_note_th": "ย้ายแท่นรองไปที่ 2260 แล้วลองกดปลายไดรฟ์ลง",
+   "learning_note_en": "Move the standoff to 2260 and try to lower the end of the drive.",
+   "material_type": "Metal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "m2_specification_copy"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "install",
+   "asset": "context.glb",
+   "nodes": [
+    "context_standoff"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_standoff"
+   ]
+  },
+  {
+   "component_id": "context_screw_pads",
+   "parent_id": "context_root",
+   "component_group": "slot",
+   "kind": "context",
+   "display_name_en": "Standoff positions",
+   "display_name_th": "ตำแหน่งใส่แท่นรอง",
+   "description_en": "Holes for 2242, 2260 and 2280 drives.",
+   "description_th": "รูสำหรับไดรฟ์ยาว 42, 60 และ 80 มม.",
+   "material_type": "Gold plated copper",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "m2_specification_copy"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "install",
+   "asset": "context.glb",
+   "nodes": [
+    "context_screw_pads"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_retainer",
+   "parent_id": "context_root",
+   "component_group": "slot",
+   "kind": "context",
+   "display_name_en": "Retaining screw",
+   "display_name_th": "สกรูยึด",
+   "description_en": "Belongs to the motherboard. Some boards use a latch instead of a screw.",
+   "description_th": "เป็นของเมนบอร์ด บางรุ่นใช้สลักหมุนแทนสกรู",
+   "material_type": "Metal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "m2_specification_copy"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "install",
+   "asset": "context.glb",
+   "nodes": [
+    "context_retainer"
+   ],
+   "animation_ids": [
+    "release_drive",
+    "secure_drive"
+   ],
+   "anchor_ids": [
+    "anchor_retainer"
+   ]
+  },
+  {
+   "component_id": "context_host_gen4",
+   "parent_id": "context_root",
+   "component_group": "host",
+   "kind": "context",
+   "display_name_en": "PCIe 4.0 x4 example",
+   "display_name_th": "เครื่องตัวอย่าง PCIe 4.0",
+   "description_en": "Teaching computer whose M.2 slot supports PCIe 4.0 x4.",
+   "description_th": "เครื่องสำหรับฝึกที่สล็อต M.2 รองรับ PCIe 4.0 x4",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "sandisk_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "host",
+   "supported_protocols": [
+    "PCIe"
+   ],
+   "link_generation": 4,
+   "lane_count": 4,
+   "clearance_status": "sufficient in this example",
+   "insertion_axis": [
+    -1,
+    0,
+    0
+   ],
+   "retention_type": "screw",
+   "occupied": false,
+   "installed_host_id": null,
+   "asset": "context.glb",
+   "nodes": [
+    "context_host_gen4"
+   ],
+   "animation_ids": [
+    "compare_links"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_host_gen3",
+   "parent_id": "context_root",
+   "component_group": "host",
+   "kind": "context",
+   "display_name_en": "PCIe 3.0 x4 example, MSI A520M-A PRO",
+   "display_name_th": "เครื่องตัวอย่าง PCIe 3.0, MSI A520M-A PRO",
+   "description_en": "MSI lists the M2_1 slot of this board as PCIe 3.0 x4 with supported Ryzen processors. The drawing itself is generic.",
+   "description_th": "MSI ระบุว่าสล็อต M2_1 ของบอร์ดนี้เป็น PCIe 3.0 x4 เมื่อใช้ซีพียู Ryzen ที่รองรับ ภาพบอร์ดเป็นแบบทั่วไป",
+   "material_type": "Generic",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "msi_a520m_specification"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "host",
+   "supported_protocols": [
+    "PCIe"
+   ],
+   "link_generation": 3,
+   "lane_count": 4,
+   "clearance_status": "sufficient in this example",
+   "insertion_axis": [
+    -1,
+    0,
+    0
+   ],
+   "retention_type": "screw",
+   "occupied": false,
+   "installed_host_id": null,
+   "asset": "context.glb",
+   "nodes": [
+    "context_host_gen3"
+   ],
+   "animation_ids": [
+    "compare_links"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_host_sata",
+   "parent_id": "context_root",
+   "component_group": "host",
+   "kind": "context",
+   "display_name_en": "SATA-only example",
+   "display_name_th": "เครื่องตัวอย่างที่รองรับเฉพาะ SATA",
+   "description_en": "The drive goes in, but an NVMe drive cannot work over SATA.",
+   "description_th": "เสียบไดรฟ์ลงได้ แต่ไดรฟ์ NVMe ทำงานผ่าน SATA ไม่ได้",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "m2_specification_copy"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "host",
+   "supported_protocols": [
+    "SATA"
+   ],
+   "link_generation": null,
+   "lane_count": 0,
+   "clearance_status": "sufficient in this example",
+   "insertion_axis": [
+    -1,
+    0,
+    0
+   ],
+   "retention_type": "screw",
+   "occupied": false,
+   "installed_host_id": null,
+   "asset": "context.glb",
+   "nodes": [
+    "context_host_sata"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_host_unknown",
+   "parent_id": "context_root",
+   "component_group": "host",
+   "kind": "context",
+   "display_name_en": "Example with unknown clearance",
+   "display_name_th": "เครื่องตัวอย่างที่ไม่ทราบระยะว่าง",
+   "description_en": "The height above the slot is not known, so no answer is given.",
+   "description_th": "ยังไม่รู้ความสูงเหนือสล็อต จึงยังบอกไม่ได้ว่าใส่ได้หรือไม่",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "host",
+   "supported_protocols": [
+    "PCIe"
+   ],
+   "link_generation": 4,
+   "lane_count": 4,
+   "clearance_status": "UNKNOWN",
+   "insertion_axis": [
+    -1,
+    0,
+    0
+   ],
+   "retention_type": "screw",
+   "occupied": false,
+   "installed_host_id": null,
+   "asset": "context.glb",
+   "nodes": [
+    "context_host_unknown"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_host_lid",
+   "parent_id": "context_root",
+   "component_group": "host",
+   "kind": "context",
+   "display_name_en": "Part above the slot",
+   "display_name_th": "ชิ้นส่วนเหนือสล็อต",
+   "description_en": "Stands for a graphics card or the board's own heatsink. Its real height is not known.",
+   "description_th": "แทนการ์ดจอหรือฮีตซิงก์ของเมนบอร์ด ความสูงจริงยังไม่ทราบ",
+   "material_type": "Transparent block",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "host",
+   "asset": "context.glb",
+   "nodes": [
+    "context_host_lid"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_board",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Circuit board",
+   "display_name_th": "แผ่นวงจร",
+   "description_en": "Copper pads carry signals to the package.",
+   "description_th": "จุดทองแดงส่งสัญญาณไปยังตัวชิป",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_board"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_balls",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Solder balls",
+   "display_name_th": "ลูกบัดกรี",
+   "description_en": "They join the package to the board.",
+   "description_th": "ต่อตัวชิปเข้ากับแผ่นวงจร",
+   "material_type": "Solder",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_balls"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_substrate",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Package substrate",
+   "display_name_th": "ฐานรองชิป",
+   "description_en": "Spreads the tiny connections of the chips out to the solder balls.",
+   "description_th": "กระจายจุดต่อเล็ก ๆ ของชิปออกไปยังลูกบัดกรี",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_substrate"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_die",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Stacked flash chips",
+   "display_name_th": "ชิปแฟลชที่ซ้อนกัน",
+   "description_en": "Four chips are drawn as an example. The number in this drive is not known.",
+   "description_th": "วาดไว้สี่ชั้นเป็นตัวอย่าง จำนวนในไดรฟ์รุ่นนี้ยังไม่ทราบ",
+   "material_type": "Silicon",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_die"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_banks",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Blocks and pages",
+   "display_name_th": "บล็อกและหน้า",
+   "description_en": "Four blocks with six pages each, drawn large. Real blocks hold many more pages.",
+   "description_th": "สี่บล็อก บล็อกละหกหน้า วาดขยาย บล็อกจริงมีหน้ามากกว่านี้มาก",
+   "material_type": "Generic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_banks"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_mould",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Plastic cover",
+   "display_name_th": "พลาสติกหุ้มชิป",
+   "description_en": "Protects the chips inside.",
+   "description_th": "ป้องกันชิปข้างใน",
+   "material_type": "Plastic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_mould"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_tim",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Thermal pad",
+   "display_name_th": "แผ่นนำความร้อน",
+   "description_en": "Joins the package to the heatsink.",
+   "description_th": "เชื่อมตัวชิปกับฮีตซิงก์",
+   "material_type": "Soft thermal pad",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_tim"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_spreader",
+   "parent_id": "layers_root",
+   "component_group": "edu",
+   "kind": "section",
+   "display_name_en": "Heatsink",
+   "display_name_th": "ฮีตซิงก์",
+   "description_en": "Passes the heat on to the air.",
+   "description_th": "ส่งความร้อนต่อให้อากาศ",
+   "material_type": "Metal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "asset": "layers.glb",
+   "nodes": [
+    "edu_spreader"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  }
+ ]
+}

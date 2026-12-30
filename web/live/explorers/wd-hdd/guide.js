@@ -1,0 +1,1165 @@
+// หน้าจอพาดูฮาร์ดดิสก์ทีละขั้นของ COM-LAB ใช้หน้าตาและลำดับเดียวกับหน้าเมาส์ (explorers/viper-mouse)
+// ไฟล์นี้ดูแลปุ่ม คำอธิบาย และภาพเคลื่อนไหวในขั้นที่ 3 ส่วนการแสดงโมเดลอยู่ในโฟลเดอร์ js
+import * as THREE from 'three';
+import { Explorer } from './js/Explorer.js';
+import { DRIVE, SCREWS, readout } from './js/hdd.js';
+import { mainParts, presses, questions, steps } from './guide-text.js';
+
+const byId = (id) => document.getElementById(id);
+const panel = byId('g-panel');
+
+// สถานะของหน้าจอ: mode คือ home, explore, press หรือ work
+const ui = {
+  mode: 'home',
+  press: null,
+  search: '',
+  open: {},
+  look: 'solid', // การแสดงผลที่เลือกในหน้าตั้งค่า
+  light: 'clean_engineering',
+  labels: false,
+  speed: 1,
+  playing: true,
+  story: null, // เรื่องที่กำลังเล่นในขั้นที่ 3
+  todo: [], // สิ่งที่จะเกิดต่อในขั้นที่ 2 ตามเวลา
+  time: 0,
+  step: 0,
+  busy: null, // กำลังเปลี่ยนฉาก เวลาจะหยุดรอ
+};
+let app; // ระบบ 3D
+let text; // ชื่อและคำอธิบายชิ้นส่วนภาษาไทย
+let english;
+
+start();
+
+async function start() {
+  byId('g-back').onclick = goBack;
+  byId('g-full').hidden = !document.fullscreenEnabled;
+  byId('g-full').onclick = () =>
+    document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
+  byId('k-retry').onclick = () => location.reload();
+  try {
+    app = new Explorer(byId('k-view'), { assetBase: 'models', metadataBase: 'metadata' });
+    app.addEventListener('progress', (event) => {
+      byId('k-bar').style.transform = `scaleX(${event.detail})`;
+    });
+    const packs = await app.loader.metadata(['localization_th', 'localization_en']);
+    text = packs.localization_th;
+    english = packs.localization_en;
+    app.name = (id) => text.ui[id] ?? partName(id); // ชื่อบนป้ายข้างโมเดล
+    const calm = matchMedia('(prefers-reduced-motion: reduce)');
+    app.setReduced(calm.matches);
+    calm.addEventListener('change', () => app.setReduced(calm.matches));
+    app.onResize = fitView;
+    await app.init();
+  } catch (error) {
+    console.error(error);
+    byId('k-loading').textContent = 'เปิดโมเดลไม่สำเร็จ ตรวจสอบอินเทอร์เน็ตแล้วลองอีกครั้ง';
+    byId('k-retry').hidden = false;
+    panel.replaceChildren();
+    return;
+  }
+  setLight('clean_engineering');
+  app.onStep = tick;
+  app.onFrame = drawOverlay;
+  app.onPick = pickPart;
+  app.addEventListener('select', onSelect);
+  app.addEventListener('change', () => (syncSplit(), render()));
+  app.addEventListener('motion', syncSplit);
+  app.addEventListener('level', () => partRecords.clear());
+  buildTools();
+  buildSettings();
+  buildKeyboardControl();
+  byId('k-cover').hidden = true;
+  render();
+  window.explorer = app;
+}
+
+// อยู่ในบทเรียน: บอกหน้าเว็บให้ปิด เปิดเดี่ยว ๆ: กลับหน้าเว็บ
+function goBack() {
+  if (window.parent !== window) window.parent.postMessage('comlab:close-explorer', location.origin);
+  else location.href = '../../index.html';
+}
+/* ---------- เปลี่ยนขั้นและสั่งโมเดล ---------- */
+
+function go(mode) {
+  stopShow();
+  if (app.materials.isolated) app.isolate(false);
+  Object.assign(ui, { mode, press: null, open: {}, playing: true });
+  if (app.selected) app.select(null);
+  app.camera.controls.autoRotate = false;
+  if (mode === 'explore') takeApart();
+  else app.explodeTo(0);
+  applyLook();
+  render();
+  panel.scrollTop = 0;
+}
+
+// ฉากพิเศษคือฉากติดตั้ง ฉากจานหมุน และภาพผิวจานขยาย ฉากเหล่านี้กำหนดการแสดงผลเอง
+const inScene = () => !!app.lesson || app.section;
+
+function applyLook() {
+  if (inScene()) return;
+  const look = ui.story || ui.press ? 'solid' : ui.look;
+  app.look(look === 'cutaway' ? 'solid' : look);
+  app.cut(look === 'cutaway' && app.explosion.target < 0.3); // ผ่าครึ่งได้เฉพาะตอนประกอบอยู่
+}
+
+// แยกชิ้นส่วน ถ้าอยู่ในฉากให้ปิดฉากก่อน จานจะได้หยุดและหัวอ่านกลับที่จอด
+function takeApart() {
+  if (inScene()) app.explodeTo(0, { camera: false });
+  app.explodeTo(1);
+}
+
+// สายแพเส้นนี้ซ่อนไว้ตอนแยกชิ้น จึงต้องดูตอนประกอบอยู่
+const HIDDEN_APART = ['motor_flex'];
+
+// ชิ้นนี้ต้องดูในฉากไหน ไม่มีฉากคือดูที่ตัวฮาร์ดดิสก์
+const OWN_SCENE = { edu_tracks: 'seek', flex_lead: 'observe', context_blocker: 'jam' };
+function sceneOf(id) {
+  if (app.registry.inSection(id)) return 'layers';
+  if (OWN_SCENE[id]) return OWN_SCENE[id];
+  return app.registry.inContext(id) ? (app.registry.get(id).used_in ?? 'cable') : null;
+}
+// ฉาก jam คือช่องที่มีของขวางอยู่
+const sceneNow = () => {
+  if (app.section) return 'layers';
+  return app.lesson === 'trouble' ? 'jam' : app.lesson;
+};
+const loadScene = (name) =>
+  name === 'jam' ? app.setLesson('trouble', { scenario: 'bay' }) : app.setLesson(name);
+
+// ทำให้เสร็จทันที ใช้เตรียมฉากก่อนเริ่ม
+const atOnce = (...actions) => {
+  actions.forEach((action) => action());
+  app.build.finish();
+};
+// ฉาก mount เริ่มด้วยเครื่องเปิดอยู่และเป็นช่อง 2.5 นิ้ว จึงเปลี่ยนให้ตรงกับชิ้นที่เลือกดู
+const reveal = {
+  context_bay: () => atOnce(() => app.restart(), off, wideBay),
+  context_bay_25: () => atOnce(() => app.restart()),
+  context_bay_screws: () => atOnce(() => app.restart(), off, wideBay, slide, screw, screw),
+};
+
+// เปิดฉาก คืนค่า false ถ้าเปิดไม่ได้ หรือผู้ใช้เปลี่ยนไปเรื่องอื่นระหว่างรอโหลด
+async function openScene(name) {
+  const mine = (ui.busy = Symbol(name));
+  try {
+    await loadScene(name);
+  } catch (error) {
+    console.error(error);
+    if (ui.busy !== mine) return false;
+    ui.busy = null;
+    byId('g-hint').textContent = 'เปิดภาพนี้ไม่สำเร็จ ลองอีกครั้ง';
+    return false;
+  }
+  if (ui.busy !== mine) return false;
+  ui.busy = null;
+  return true;
+}
+
+async function showPart(id) {
+  const scene = sceneOf(id);
+  ui.busy = null;
+  if (scene) {
+    if (sceneNow() !== scene && !(await openScene(scene))) return;
+    reveal[id]?.();
+  } else if (HIDDEN_APART.includes(id)) app.explodeTo(0, { camera: false });
+  else if (inScene()) takeApart();
+  app.select(id);
+  if (!scene) lookAt(id);
+}
+
+// ทิศที่กล้องมองแต่ละชิ้น ไม่ใส่คือมองจากด้านบนเฉียง ๆ
+const ABOVE = [0.35, 1, 0.75];
+const BELOW = [0.35, -1, 0.6];
+const INSIDE = [0.5, 0.42, 1]; // มองลอดใต้ฝาที่ยกขึ้น
+const SATA_END = [1, 0.35, 0.45];
+const viewOf = (id) => {
+  if (/^(motor_flex|pcb_screws)$/.test(id)) return BELOW;
+  if (/^(sata_|service_pins|pcb_main|controller|cache_buffer|motor_driver|passives)/.test(id))
+    return SATA_END;
+  return /^(hdd_root|lid|label_top|seal)/.test(id) ? ABOVE : INSIDE;
+};
+// หัวอ่านเล็กมาก จึงถอยกล้องให้เห็นปลายแขนด้วย
+const WIDE = { slider_head: 6, suspension: 2, lid_screws: 1 };
+const lookAt = (id) => app.focus(id, viewOf(id), WIDE[id] ?? 1.25);
+
+// แตะที่โมเดล แตะที่ว่างในฉากพิเศษคือกลับไปที่ตัวฮาร์ดดิสก์
+function pickPart(id) {
+  ui.busy = null;
+  if (!id && inScene()) takeApart();
+  app.select(id);
+}
+
+function onSelect({ detail: id }) {
+  if (id && ui.mode !== 'explore') {
+    stopShow();
+    ui.mode = 'explore';
+  }
+  ui.open = {};
+  applyLook();
+  panel.scrollTop = 0;
+  render();
+}
+
+function resetAll() {
+  byId('g-settings').hidePopover();
+  stopShow();
+  Object.assign(ui, { look: 'solid', light: 'clean_engineering', labels: false, speed: 1 });
+  app.reset();
+  lightReady = false; // app.reset คืนแสงเอง จึงต้องใส่สีพื้นหลังใหม่
+  setLight(ui.light);
+  go('home');
+}
+
+let lightReady = false;
+function setLight(name) {
+  if (app.lighting.name === name && lightReady) return;
+  lightReady = true;
+  app.lighting.set(name);
+  const dark = name === 'premium_dark';
+  if (!dark) app.scene.background.set('#dbe7fb');
+  document.querySelector('.explorer').dataset.dark = dark;
+  app.dirty = true;
+}
+
+// แถบแสดงการทำงานทับด้านล่างของโมเดลบนจอกว้าง จึงเลื่อนภาพขึ้นไม่ให้บังกัน
+function fitView(w = app.canvas.clientWidth, h = app.canvas.clientHeight) {
+  const { camera } = app.camera;
+  const covered = !byId('g-demo').hidden && innerWidth > 900;
+  // ฉากต่อสายกว้างกว่าฉากอื่น เลื่อนไปทางขวาให้พ้นแถบสถานะ
+  const aside = /^(cable|detect)$/.test(app.lesson) ? -110 : 0;
+  // จานหมุนอยู่ชิดขอบบน จึงเลื่อนลงแทน
+  const up = app.build?.run ? -34 : 56;
+  if (covered) camera.setViewOffset(w, h, aside, up, w, h);
+  else camera.clearViewOffset();
+  app.dirty = true;
+}
+/* ---------- ขั้นที่ 2: ลองติดตั้ง ---------- */
+
+// scene คือฉากที่เปิด before คือสิ่งที่ทำไว้ก่อนเริ่ม do คือสิ่งที่เกิดตามเวลา (วินาที) status คือสิ่งที่แสดงในแถบล่าง
+// ทุกคำสั่งผ่านการตรวจใน js/hdd.js ถ้าใส่ไม่ได้ ชิ้นนั้นจะถอยกลับเอง
+const off = () => app.setOn(false);
+const on = () => app.setOn(true);
+const wideBay = () => app.setBay('b35');
+const slide = () => app.slideIn();
+const screw = () => app.screwIn();
+const plug = (lead) => () => app.plugIn(lead);
+const turnPlug = () => app.flipPlug('power');
+// ฉาก mount เริ่มด้วยเครื่องเปิดอยู่และเป็นช่อง 2.5 นิ้ว ฉาก cable เริ่มด้วยหัวสายไฟกลับด้าน
+const pressActions = {
+  mount: {
+    scene: 'mount',
+    status: 'mount',
+    before: [off, wideBay],
+    do: [[1.4, slide], ...[4, 4.7, 5.4, 6.1].map((at) => [at, screw])],
+  },
+  cable: {
+    scene: 'cable',
+    status: 'wire',
+    before: [turnPlug],
+    do: [
+      [1.4, plug('data')],
+      [3, plug('power')],
+      [5, on],
+    ],
+  },
+  narrow: { scene: 'mount', status: 'mount', before: [off], do: [[1.4, slide]] },
+  jam: {
+    scene: 'jam',
+    status: 'mount',
+    do: [
+      [1.4, slide],
+      [5.4, () => app.clearBay()],
+      [7, slide],
+    ],
+  },
+  reversed: {
+    scene: 'cable',
+    status: 'wire',
+    do: [
+      [1.4, plug('power')],
+      [4.4, turnPlug],
+      [6, plug('power')],
+    ],
+  },
+  nodata: { scene: 'detect', status: 'wire', before: [plug('power')], do: [[1.4, on]] },
+  nopower: { scene: 'detect', status: 'wire', before: [plug('data')], do: [[1.4, on]] },
+  remove: {
+    scene: 'mount',
+    status: 'mount',
+    before: [off, wideBay, slide, screw, screw, screw, screw],
+    do: [
+      [1.4, () => app.unscrew()],
+      [3.4, () => app.pullOut()],
+    ],
+  },
+};
+
+async function press(item) {
+  const action = pressActions[item.id];
+  stopShow();
+  if (app.selected) app.select(null);
+  Object.assign(ui, { press: item, time: 0, todo: [] });
+  app.lockPick = true;
+  applyLook();
+  render();
+  if (!(await openScene(action.scene))) return;
+  if (action.before) atOnce(...action.before);
+  Object.assign(ui, { time: 0, todo: [...action.do] });
+}
+
+/* ---------- ขั้นที่ 3: ภาพเคลื่อนไหวพร้อมคำอธิบาย ---------- */
+
+// steps ต้องตรงกับ captions ใน guide-text.js
+// scene = ฉาก ไม่ใส่คือตัวฮาร์ดดิสก์, view = มุมกล้อง ไม่ใส่คือมุมของฉาก, layer = ส่วนที่เน้นในภาพผิวจานขยาย
+// run = สิ่งที่ทำเมื่อเริ่มขั้น, status = สิ่งที่แสดงในแถบล่าง
+// เวลาในแบบจำลองคำนวณใน js/sim.js ภาพช้ากว่าของจริง slow ช้ากว่า teach
+const spin = (speed) => () => {
+  app.restart();
+  app.setScale(speed);
+  app.start();
+};
+const stories = {
+  full: {
+    status: 'disk',
+    steps: [
+      { seconds: 8, scene: 'seek', run: () => (spin('teach')(), app.choose(4, 6)) },
+      { seconds: 6, scene: 'seek', run: () => app.seek() },
+      { seconds: 11, scene: 'seek', run: () => (app.setScale('slow'), app.access('read')) },
+      { seconds: 8, scene: 'seek', run: () => (app.setScale('teach'), app.stop()) },
+    ],
+  },
+  scatter: {
+    status: 'job',
+    steps: [
+      { seconds: 6, scene: 'compare', run: spin('teach') },
+      { seconds: 9, scene: 'compare', run: () => app.runJob('adjacent') },
+      { seconds: 14, scene: 'compare', run: () => app.runJob('scattered') },
+      { seconds: 8, scene: 'compare', run: () => app.runJob('cached') },
+    ],
+  },
+  magnet: {
+    status: 'layers',
+    steps: ['edu_track_target', 'edu_writer', 'edu_reader', 'edu_track_outer'].map((layer) => ({
+      seconds: 8,
+      scene: 'layers',
+      layer,
+    })),
+  },
+  park: {
+    status: 'disk',
+    steps: [
+      { seconds: 9, scene: 'observe', run: spin('teach') },
+      { seconds: 8, scene: 'observe', run: () => app.stop() },
+      { seconds: 8, scene: 'observe', view: 'head_macro' },
+    ],
+  },
+  speed: {
+    status: 'speed',
+    steps: [
+      { seconds: 9, scene: 'cable', run: () => (app.restart(), app.plugIn('data')) },
+      { seconds: 12, scene: 'compare', run: spin('teach') },
+    ],
+  },
+};
+
+function watch(id) {
+  stopShow();
+  const story = questions.find((item) => item.id === id);
+  Object.assign(ui, { mode: 'work', open: {}, press: null, playing: true });
+  if (app.selected) app.select(null);
+  app.lockPick = true;
+  Object.assign(ui, { story, time: 0, step: 0, view: null });
+  enterStep(0);
+  panel.scrollTop = 0;
+}
+
+// หยุดภาพเคลื่อนไหวทั้งหมด แล้วคืนค่าที่ภาพเปลี่ยนไว้ ฉากจะปิดเมื่อเปิดฉากใหม่หรือเรียก explodeTo
+function stopShow() {
+  Object.assign(ui, {
+    story: null,
+    press: null,
+    todo: [],
+    step: 0,
+    view: null,
+    busy: null,
+  });
+  app.paused = false;
+  app.want = null; // ยกเลิกฉากที่ยังโหลดไม่เสร็จ
+  app.lockPick = false;
+  app.cap?.select(null);
+}
+
+async function enterStep(index) {
+  const { story } = ui;
+  const step = stories[story.id].steps[index];
+  Object.assign(ui, { step: index, time: 0, todo: [] });
+  app.paused = false;
+  render();
+  const scene = step.scene ?? null;
+  if (sceneNow() !== scene) {
+    if (!(await openScene(scene))) return;
+    ui.view = null;
+  }
+  if (!scene) app.look(step.look ?? 'solid');
+  step.run?.();
+  // กล้องขยับเฉพาะเมื่อขั้นนี้ดูคนละที่กับขั้นก่อน
+  if ((step.view ?? null) !== ui.view) {
+    ui.view = step.view ?? null;
+    resetCamera();
+  }
+  app.cap?.select(step.layer ?? null);
+  ui.time = 0;
+  app.paused = !ui.playing;
+  render();
+}
+
+// เรียกก่อนวาดทุกภาพ
+function tick(dt) {
+  app.simRate = ui.story ? ui.speed : 1; // จานหมุนตามความเร็วที่เลือก
+  if (ui.busy) return;
+  if (ui.press) {
+    ui.time += dt;
+    runDue();
+    return;
+  }
+  if (!ui.story || !ui.playing) return;
+  const { steps: list } = stories[ui.story.id];
+  ui.time += dt * ui.speed;
+  runDue();
+  if (ui.time >= list[ui.step].seconds) enterStep((ui.step + 1) % list.length);
+}
+
+// ทำสิ่งที่ถึงเวลาแล้ว
+function runDue() {
+  while (ui.todo.length && ui.time >= ui.todo[0][0]) ui.todo.shift()[1]();
+  drawStatus();
+}
+
+/* ---------- วาดหน้าจอ ---------- */
+
+function render() {
+  const focused = panel.contains(document.activeElement) && document.activeElement.dataset.key;
+  const screens = { home: homeScreen, explore: exploreScreen, press: pressScreen, work: workScreen };
+  panel.replaceChildren(...screens[ui.mode]().filter(Boolean));
+  if (focused) panel.querySelector(`[data-key="${CSS.escape(focused)}"]`)?.focus();
+
+  byId('g-hint').hidden = byId('g-view').hidden = false;
+  if (byId('g-hint').textContent !== hint()) byId('g-hint').textContent = hint();
+  byId('g-split').hidden = ui.mode !== 'explore' || inScene();
+  byId('g-steps').hidden = ui.mode === 'home';
+  byId('g-steps').replaceChildren(
+    ...steps.map((step, i) =>
+      el(
+        'button',
+        { type: 'button', 'aria-current': ui.mode === step.id && 'step', onclick: () => go(step.id) },
+        `${i + 1}  ${step.name}`,
+      ),
+    ),
+  );
+  drawDemo();
+  drawSpots();
+  drawLabels();
+  app.dirty = true;
+}
+// ป้ายบอกทางมุมซ้ายบน
+function hint() {
+  if (ui.mode === 'home') return 'นี่คือฮาร์ดดิสก์ที่เราจะสำรวจกัน';
+  if (ui.mode === 'explore')
+    return app.selected ? `กำลังดู: ${partName(app.selected)}` : 'แตะวงกลมบนชิ้นที่อยากรู้จัก';
+  const side = innerWidth > 900 ? 'ทางขวา' : 'ข้างล่าง';
+  if (ui.mode === 'press') return ui.press ? `กำลังดู: ${ui.press.name}` : `กดปุ่ม${side} แล้วดูตรงนี้`;
+  if (!ui.story) return `เลือกเรื่องที่อยากรู้${side}`;
+  if (app.section) return 'ผิวจานและหัวอ่านแบบขยาย';
+  return app.build?.run ? 'ภาพช้ากว่าของจริงหลายเท่า' : 'ดูที่โมเดล';
+}
+
+// กล่อง "ทำอะไรต่อ" มีปุ่มหลักปุ่มเดียว
+const nextBox = (say, label, onclick) =>
+  el(
+    'div',
+    { class: 'g-next' },
+    el('p', {}, el('strong', {}, 'ทำอะไรต่อ'), say),
+    el('button', { type: 'button', 'data-key': 'next', onclick }, label),
+  );
+
+const intro = (title, about) => el('div', { class: 'g-intro' }, el('h2', {}, title), el('p', {}, about));
+function homeScreen() {
+  return [
+    intro(
+      'มาดูว่าฮาร์ดดิสก์ทำหน้าที่อะไร',
+      'ฮาร์ดดิสก์เก็บไฟล์บนจานแม่เหล็กที่หมุนได้ ไฟล์ยังอยู่แม้ปิดเครื่อง รุ่นนี้จุ 1 TB หน้านี้จะพาดูทีละขั้น ใช้แค่การกดปุ่ม ไม่มีอะไรเสียหาย',
+    ),
+    nextBox('กดปุ่มนี้ แล้วฮาร์ดดิสก์จะแยกออกเป็นชั้น ๆ', 'เริ่มขั้นที่ 1: แยกดูข้างใน', () => go('explore')),
+    el('h3', {}, 'มีทั้งหมด 3 ขั้น กดข้ามไปขั้นไหนก็ได้'),
+    el(
+      'div',
+      { class: 'g-list' },
+      ...steps.map((step, i) => choice(step.name, step.about, () => go(step.id), { number: i + 1 })),
+    ),
+  ];
+}
+
+function exploreScreen() {
+  const { selected } = app;
+  const place = mainParts.findIndex((part) => part.id === selected);
+  const following = mainParts[place + 1];
+  let next;
+  if (!selected) next = nextBox('เริ่มจากชิ้นที่อยู่นอกสุดก่อน', 'ดูฝาบน', () => showPart(mainParts[0].id));
+  else if (following)
+    next = nextBox(
+      place < 0 ? 'กลับไปดูชิ้นหลักกันต่อ' : `ดูไปแล้ว ${place + 1} จาก ${mainParts.length} ชิ้นหลัก`,
+      `ชิ้นต่อไป: ${partName(following.id)}`,
+      () => showPart(following.id),
+    );
+  else next = nextBox('ดูครบทุกชิ้นหลักแล้ว ต่อไปลองติดตั้งในเครื่อง', 'ไปขั้นที่ 2: ลองติดตั้ง', () => go('press'));
+
+  return [
+    selected
+      ? partCard(selected)
+      : intro(
+          'ฮาร์ดดิสก์แยกออกเป็นชั้นแล้ว',
+          'ข้างในมีจาน แขน และหัวอ่าน ใต้ฐานคือแผงวงจร แตะชิ้นไหนก็ได้เพื่ออ่านว่าชิ้นนั้นทำอะไร ส่วนของจริงห้ามเปิดฝา เพราะฝุ่นจะทำให้จานเสียหาย',
+        ),
+    next,
+    selected && partDetails(selected),
+    el('h3', {}, 'หรือเลือกชิ้นเอง'),
+    el(
+      'div',
+      { class: 'g-list' },
+      ...mainParts
+        .filter((part) => part.id !== selected)
+        .map((part) => choice(partName(part.id), selected ? '' : part.easy, () => showPart(part.id))),
+    ),
+    partList(selected),
+  ];
+}
+
+// ชิ้นที่มีภาพเคลื่อนไหวเกี่ยวข้อง: ชื่อในขั้นที่ 2 หรือเรื่องในขั้นที่ 3
+const WORKING_PART = {
+  lid_screws: 'mount',
+  base_casting: 'mount',
+  spindle_stator: 'full',
+  spindle_group: 'full',
+  spindle_rotor: 'full',
+  platter_group: 'full',
+  platter: 'full',
+  edu_tracks: 'full',
+  actuator_group: 'scatter',
+  actuator_arm: 'scatter',
+  voice_coil: 'scatter',
+  cache_buffer: 'scatter',
+  slider_head: 'park',
+  parking_ramp: 'park',
+  sata_data: 'cable',
+  sata_power: 'cable',
+  context_data_plug: 'cable',
+  context_power_plug: 'reversed',
+  context_data_lead: 'nodata',
+  context_power_lead: 'nopower',
+  context_bay: 'mount',
+  context_bay_25: 'narrow',
+  context_blocker: 'jam',
+  context_bay_screws: 'mount',
+  context_host: 'nodata',
+  context_host_plug: 'nodata',
+  context_psu: 'nopower',
+};
+const workingOf = (id) => (app.registry.inSection(id) ? 'magnet' : WORKING_PART[id]);
+
+// คำอธิบายชิ้นที่เลือก
+function partCard(id) {
+  const part = text.components[id];
+  const main = mainParts.find((item) => item.id === id);
+  const isolated = !!app.materials.isolated;
+  const working = workingOf(id);
+  return el(
+    'div',
+    { class: 'g-explain' },
+    el('h2', {}, part.name),
+    el('p', { class: 'g-alt', lang: 'en' }, english.components[id].name),
+    el('p', {}, part.description),
+    main && el('p', { class: 'g-soft' }, main.example),
+    el(
+      'div',
+      { class: 'g-row' },
+      app.registry.get(id).isolatable &&
+        !inScene() &&
+        button(isolated ? 'แสดงทุกชิ้น' : 'ดูชิ้นนี้ชิ้นเดียว', () => app.isolate(!isolated), isolated),
+      working && button('ดูตอนทำงาน', () => showWorking(working)),
+    ),
+  );
+}
+
+// ไปดูภาพเคลื่อนไหวที่เกี่ยวกับชิ้นนั้น
+function showWorking(id) {
+  const item = presses.find((entry) => entry.id === id);
+  go(item ? 'press' : 'work');
+  if (item) press(item);
+  else watch(id);
+}
+
+function partDetails(id) {
+  const part = text.components[id];
+  const rows = [
+    ['หลักการทำงาน', part.principle],
+    ['ที่มาของรูปร่าง', part.notice],
+  ];
+  return more('details', 'อ่านเพิ่มเติม', () =>
+    rows.filter(([, body]) => body).flatMap(([title, body]) => [el('h4', {}, title), el('p', {}, body)]),
+  );
+}
+
+// รายชื่อทุกชิ้น พร้อมช่องค้นหา
+function partList(selected) {
+  return more('list', `ดูรายชื่อทั้งหมด ${allParts().length} รายการ`, () => {
+    const results = el('div', { class: 'g-list' });
+    const fill = () => {
+      const word = ui.search.trim().toLowerCase();
+      const items = [];
+      for (const [group, title] of Object.entries(text.groups)) {
+        const found = allParts().filter(
+          ({ component_group: own, component_id: id }) =>
+            own === group && `${partName(id)} ${english.components[id].name}`.toLowerCase().includes(word),
+        );
+        if (!found.length) continue;
+        items.push(el('h4', {}, title));
+        for (const { component_id: id } of found)
+          items.push(choice(partName(id), '', () => showPart(id), { current: id === selected }));
+      }
+      results.replaceChildren(...(items.length ? items : [el('p', {}, 'ไม่พบชิ้นส่วนที่ค้นหา')]));
+    };
+    const search = el('input', {
+      class: 'g-search',
+      type: 'search',
+      placeholder: 'ค้นหาชิ้นส่วน',
+      'aria-label': 'ค้นหาชิ้นส่วน',
+      oninput: () => {
+        ui.search = search.value;
+        fill();
+      },
+    });
+    search.value = ui.search;
+    fill();
+    return [search, results];
+  });
+}
+function pressScreen() {
+  return [
+    ui.press
+      ? el('div', { class: 'g-explain' }, el('h2', {}, ui.press.name), el('p', {}, ui.press.text))
+      : intro('ลองติดตั้งดู', 'กดปุ่มข้างล่างนี้ แล้วมองที่โมเดล บางปุ่มตั้งใจทำผิดเพื่อให้เห็นว่าจะเกิดอะไรขึ้น'),
+    el('h3', {}, ui.press ? 'กดซ้ำหรือลองปุ่มอื่นได้' : 'กดปุ่มไหนก็ได้'),
+    el(
+      'div',
+      { class: 'g-grid' },
+      ...presses.map((item) => button(item.name, () => press(item), ui.press === item)),
+    ),
+    ui.press
+      ? nextBox('ลองจนพอใจแล้ว ไปดูว่าฮาร์ดดิสก์ทำงานยังไง', 'ไปขั้นที่ 3: ดูวิธีทำงาน', () => go('work'))
+      : nextBox('เริ่มจากการใส่ให้ถูกก่อน', 'ใส่เข้าช่อง', () => press(presses[0])),
+    el(
+      'a',
+      {
+        class: 'g-link',
+        href: '#',
+        onclick: (event) => {
+          event.preventDefault();
+          watch('speed');
+        },
+      },
+      'ดูว่าเลข SATA 6 Gb/s หมายถึงอะไร',
+    ),
+  ];
+}
+
+function workScreen() {
+  const { story } = ui;
+  if (!story)
+    return [
+      intro('อยากรู้เรื่องไหน', 'เลือกหนึ่งข้อ จะมีภาพเคลื่อนไหวพร้อมคำอธิบายทีละขั้น'),
+      nextBox('ถ้าไม่รู้จะเลือกอะไร เริ่มจากภาพรวมก่อน', questions[0].ask, () => watch(questions[0].id)),
+      el('h3', {}, 'หรือเลือกคำถามเอง'),
+      el(
+        'div',
+        { class: 'g-list' },
+        ...questions.slice(1).map((item) => choice(item.ask, item.title, () => watch(item.id))),
+      ),
+    ];
+
+  const following = questions[questions.indexOf(story) + 1];
+  const current = Math.max(0, ui.step);
+  const speed = el(
+    'select',
+    { onchange: () => (ui.speed = Number(speed.value)) },
+    ...[
+      [0.25, 'ช้ามาก'],
+      [0.5, 'ช้า'],
+      [1, 'ปกติ'],
+      [1.5, 'เร็ว'],
+      [2, 'เร็วมาก'],
+    ].map(([value, name]) => el('option', { value }, name)),
+  );
+  speed.value = ui.speed;
+  speed.dataset.key = 'speed';
+  return [
+    el(
+      'div',
+      { class: 'g-explain' },
+      el('h2', {}, story.ask),
+      el('p', { class: 'g-alt' }, `ขั้นที่ ${current + 1} จาก ${story.captions.length}`),
+      el(
+        'ol',
+        { class: 'g-captions' },
+        ...story.captions.map((line, i) => el('li', { 'aria-current': i === current && 'step' }, line)),
+      ),
+    ),
+    el(
+      'div',
+      { class: 'g-row' },
+      button(ui.playing ? 'หยุดภาพ' : 'เล่นต่อ', togglePlay),
+      button('ดูใหม่อีกรอบ', () => {
+        ui.playing = true;
+        enterStep(0);
+      }),
+    ),
+    following
+      ? nextBox('ดูจนเข้าใจแล้ว ไปเรื่องต่อไปได้เลย', `ต่อไป: ${following.ask}`, () => watch(following.id))
+      : nextBox('ดูครบทุกเรื่องแล้ว', 'กลับบทเรียน', goBack),
+    el(
+      'div',
+      { class: 'g-row' },
+      button('เลือกเรื่องอื่น', () => go('work')),
+    ),
+    el('label', { class: 'g-speed' }, 'ความเร็ว', speed),
+  ];
+}
+
+function togglePlay() {
+  ui.playing = !ui.playing;
+  app.paused = !ui.playing;
+  render();
+  // ปุ่มเปลี่ยนชื่อหลังกด จึงต้องคืนโฟกัสเอง
+  panel.querySelector('.g-row .g-btn')?.focus();
+}
+/* ---------- แถบแสดงการทำงาน: สถานะของฮาร์ดดิสก์และเครื่องตัวอย่าง ---------- */
+
+// แต่ละแบบคืนแถว [ชื่อ, ค่า, เน้นหรือไม่] อ่านจากโมเดลทุกครั้งที่ภาพขยับ
+const state = () => app.build.state;
+const powerRow = () => ['เครื่อง', state().on ? 'เปิดอยู่' : 'ปิดอยู่'];
+function driveRow() {
+  const { msg, drive } = app.build;
+  const { inBay, screws } = state();
+  if (drive.queue.length) return ['ฮาร์ดดิสก์', 'กำลังขยับ'];
+  if (msg?.ok === false) return ['ฮาร์ดดิสก์', 'ใส่ไม่ได้'];
+  if (!inBay) return ['ฮาร์ดดิสก์', 'อยู่นอกช่อง'];
+  return ['ฮาร์ดดิสก์', screws === SCREWS ? 'ยึดแล้ว' : 'อยู่ในช่องแล้ว', screws === SCREWS];
+}
+const leadRow = (name, lead) => {
+  const { plugs, msg } = app.build;
+  if (plugs[lead].queue.length) return [name, 'กำลังขยับ'];
+  if (state()[lead]) return [name, 'เสียบแล้ว', true];
+  return [name, lead === 'power' && msg?.reason === 'reversed' ? 'เสียบไม่เข้า' : 'ยังไม่ได้เสียบ'];
+};
+const seenRow = () => {
+  const { detected } = readout(state());
+  const found = detected ? 'พบ 1 TB' : 'ไม่พบไดรฟ์';
+  return ['เครื่องมองเห็น', detected === null ? 'ยังไม่ได้เปิดเครื่อง' : found, !!detected];
+};
+const spinRow = () => ['ความเร็วจาน', `${Math.round(app.sim.rpm).toLocaleString('en-US')} รอบต่อนาที`];
+// ค่า status จาก js/sim.js
+const HEAD = {
+  stopped: 'อยู่ที่จอด',
+  starting: 'รอจานหมุนเร็วพอ',
+  stopping: 'อยู่ที่จอด',
+  parked: 'อยู่ที่จอด',
+  loading: 'กำลังออกจากที่จอด',
+  loaded: 'ลอยเหนือจาน',
+  seeking: 'กำลังไปที่แทร็ก',
+  waiting: 'รอเซกเตอร์หมุนมา',
+  read: 'กำลังอ่าน',
+  write: 'กำลังเขียน',
+  parking: 'กำลังกลับที่จอด',
+};
+const headRow = () => ['หัวอ่าน', HEAD[app.sim.status] ?? '', app.sim.status === 'read'];
+const JOB = { adjacent: 'อยู่ติดกัน', scattered: 'กระจายกัน', cached: 'อยู่ในแคช' };
+// ฉากที่ใช้ภาพผิวจานขยายไม่มีสถานะของเครื่อง
+const readings = {
+  mount: () => [
+    powerRow(),
+    ['ขนาดช่อง', state().bay === 'b35' ? '3.5 นิ้ว' : '2.5 นิ้ว'],
+    driveRow(),
+    ['สกรู', `${state().screws} จาก ${SCREWS} ตัว`],
+  ],
+  wire: () => [
+    leadRow('สายข้อมูล', 'data'),
+    leadRow('สายไฟ', 'power'),
+    ['จาน', app.sim.rest ? 'ไม่หมุน' : 'หมุนอยู่', !app.sim.rest],
+    seenRow(),
+  ],
+  disk: () => [spinRow(), headRow()],
+  job: () => {
+    const { seeks, cached, total } = app.sim.totals();
+    const started = !!app.job;
+    return [
+      ['ข้อมูล 4 เซกเตอร์', started ? JOB[app.job] : 'ยังไม่เริ่มอ่าน'],
+      ['แขนขยับ', `${started ? seeks : 0} ครั้ง`],
+      // เวลาหยิบจากแคชไม่ได้จำลองไว้ จึงไม่แสดงเป็นตัวเลข
+      [
+        'เวลาในแบบจำลอง',
+        started && cached ? 'ไม่ต้องรอจาน' : `${(started ? total : 0).toFixed(1)} ms`,
+        started,
+      ],
+    ];
+  },
+  speed: () => [
+    ['เพดานของสาย SATA', 'ราว 600 MB/s'],
+    ['หน้าเว็บไทยของ WD', `${DRIVE.rates[0].value} MB/s`, true],
+    ['เอกสารข้อมูลของ WD', `สูงสุด ${DRIVE.rates[1].value} MB/s`, true],
+  ],
+  layers: () => [
+    ['ส่วนที่เน้น', app.cap && ui.story ? partName(stories.magnet.steps[ui.step].layer) : '', true],
+    ['ภาพนี้', 'ขยายและวาดให้ดูง่าย'],
+  ],
+};
+
+let status;
+function drawDemo() {
+  const box = byId('g-demo');
+  const now = ui.story ? stories[ui.story.id] : ui.press && pressActions[ui.press.id];
+  const show = !!now;
+  box.hidden = !show;
+  fitView();
+  const name = now?.status;
+  if (!show || box.dataset.name === name) return drawStatus();
+  status = null;
+  // ฉากยังโหลดไม่เสร็จ
+  if (!app.build && name !== 'layers') {
+    box.dataset.name = '';
+    return;
+  }
+  box.dataset.name = name;
+  const rows = readings[name]().map(([label]) => [el('span', {}, label), el('b', {})]);
+  status = { name, cells: rows };
+  box.replaceChildren(
+    el('div', { class: 'k-gauge' }, ...rows.map(([label, cell]) => el('div', {}, label, cell))),
+  );
+  drawStatus();
+}
+
+function drawStatus() {
+  if (!status || byId('g-demo').hidden) return;
+  readings[status.name]().forEach(([label, value, hit], i) => {
+    const [name, cell] = status.cells[i];
+    if (name.textContent !== label) name.textContent = label;
+    if (cell.textContent !== value) cell.textContent = value;
+    cell.dataset.hit = !!hit;
+  });
+}
+
+/* ---------- เครื่องมือรอบโมเดล ---------- */
+
+let slider;
+function resetCamera() {
+  if (app.section) app.frameSection();
+  else if (ui.view) app.camera.goTo(ui.view);
+  else if (app.lesson) app.camera.goTo(app.lessonView);
+  else app.camera.goTo(app.explosion.target > 0.3 ? app.exView : 'hero');
+}
+
+function buildTools() {
+  byId('g-view').append(
+    button('หมุนกลับที่เดิม', resetCamera),
+    button('ย้ายมาตรงกลาง', () => (app.selected && !inScene() ? lookAt(app.selected) : resetCamera())),
+  );
+  slider = el('input', {
+    type: 'range',
+    min: 0,
+    max: 100,
+    'aria-label': 'ระยะแยกชิ้นส่วน',
+    oninput: () => {
+      app.scrub(slider.valueAsNumber / 100);
+      applyLook();
+    },
+  });
+  byId('g-split').append(
+    button('ประกอบกลับ', () => split(0)),
+    slider,
+    button('แยกออก', () => split(1)),
+  );
+  syncSplit();
+}
+
+function split(amount) {
+  app.explodeTo(amount);
+  applyLook();
+}
+
+function syncSplit() {
+  if (!slider.matches(':active')) slider.value = Math.round(app.explosion.value * 100);
+  slider.style.setProperty('--fill', `${slider.value}%`);
+}
+
+// ใช้คีย์บอร์ดหมุนและซูมโมเดล
+function buildKeyboardControl() {
+  app.canvas.addEventListener('keydown', (event) => {
+    const { camera, controls } = app.camera;
+    const view = camera.position.clone().sub(controls.target);
+    const turn = { ArrowLeft: -0.14, ArrowRight: 0.14 }[event.key];
+    const tilt = { ArrowUp: 0.1, ArrowDown: -0.1 }[event.key];
+    const zoom = { '+': 0.88, '=': 0.88, '-': 1.14 }[event.key];
+    if (turn) view.applyAxisAngle(camera.up, turn);
+    else if (tilt) view.y += view.length() * tilt;
+    else if (zoom) view.multiplyScalar(zoom);
+    else return;
+    event.preventDefault();
+    Object.assign(app.camera, { move: null, userMoved: true, current: null });
+    camera.position.copy(controls.target).add(view);
+    app.dirty = true;
+  });
+}
+
+function buildSettings() {
+  const select = (label, options, value, change) => {
+    const node = el(
+      'select',
+      { onchange: () => change(node.value) },
+      ...options.map(([id, name]) => el('option', { value: id }, name)),
+    );
+    node.value = value;
+    return el('label', {}, label, node);
+  };
+  const check = (label, value, change) => {
+    const node = el('input', { type: 'checkbox', onchange: () => change(node.checked) });
+    node.checked = value;
+    return el('label', {}, label, node);
+  };
+  const views = [
+    ['hero', 'มุมเฉียง'],
+    ['top', 'ด้านบน'],
+    ['bottom', 'ด้านล่าง'],
+    ['left', 'ด้านซ้าย'],
+    ['right', 'ด้านขวา'],
+    ['front', 'ด้านที่เสียบสาย'],
+    ['rear', 'ด้านตรงข้ามสาย'],
+  ];
+  const modes = [
+    ['solid', 'ปกติ'],
+    ['transparent', 'ชิ้นส่วนใส'],
+    ['xray', 'เอกซเรย์'],
+    ['cutaway', 'ผ่าครึ่ง'],
+  ];
+  const floats = [
+    ['off', 'ปิด'],
+    ['subtle', 'เบา'],
+    ['normal', 'ปกติ'],
+    ['cinematic', 'มาก'],
+  ];
+  const lights = [
+    ['clean_engineering', 'สตูดิโอ'],
+    ['premium_dark', 'เข้ม'],
+    ['macro_component', 'ส่องตรวจ'],
+  ];
+  const qualities = [
+    ['high', 'สูง'],
+    ['balanced', 'สมดุล'],
+    ['low', 'ประหยัด'],
+  ];
+  const fill = () =>
+    byId('g-settings').replaceChildren(
+      select('มุมมอง', views, app.camera.current, (id) => {
+        if (inScene()) go(ui.mode);
+        app.camera.goTo(id);
+      }),
+      select('การแสดงผล', modes, ui.look, (id) => {
+        ui.look = id;
+        if (id === 'cutaway') {
+          if (inScene() || app.explosion.target > 0) app.explodeTo(0, { camera: false });
+          app.camera.goTo('cut_view');
+        }
+        applyLook();
+      }),
+      select('การลอย', floats, app.floating.level, (id) => app.floating.setLevel(id)),
+      select('แสง', lights, ui.light, (id) => {
+        ui.light = id;
+        setLight(id);
+      }),
+      select('คุณภาพภาพ', qualities, app.level, (id) =>
+        app.setLevel(id).catch((error) => {
+          console.error(error);
+          byId('g-hint').textContent = 'เปลี่ยนคุณภาพภาพไม่สำเร็จ';
+        }),
+      ),
+      check('หมุนอัตโนมัติ', app.camera.controls.autoRotate, (on) => {
+        app.camera.controls.autoRotate = on;
+        app.dirty = true;
+      }),
+      check('แสดงชื่อชิ้นส่วน', ui.labels, (on) => {
+        ui.labels = on;
+        render();
+      }),
+      check('ลดการเคลื่อนไหว', !!app.reduced, (on) => {
+        app.setReduced(on);
+        if (!on) app.floating.setLevel('subtle');
+        fill();
+      }),
+      button('เริ่มใหม่ทั้งหมด', resetAll),
+    );
+  fill();
+  byId('g-settings').addEventListener('beforetoggle', (event) => event.newState === 'open' && fill());
+}
+/* ---------- สิ่งที่วางทับโมเดล: วงกลมและป้ายชื่อ ---------- */
+
+// กล่องล้อมชิ้นส่วน หน่วยมิลลิเมตร จำรายการชิ้นไว้เพราะเรียกทุกภาพ
+const partRecords = new Map();
+function boxOf(id) {
+  if (app.registry.inSection(id) || app.registry.inContext(id)) return app.box(id);
+  if (!partRecords.has(id)) {
+    const own = app.batches.records.filter((record) => app.materials.belongs(record, id, app.registry));
+    partRecords.set(id, new Set(own));
+  }
+  const own = partRecords.get(id);
+  return app.batches.bounds((record) => own.has(record)) ?? new THREE.Box3();
+}
+
+// ตำแหน่งบนจอของจุดในโมเดล
+function onScreen(point) {
+  const p = point.clone().project(app.camera.camera);
+  return {
+    x: ((p.x + 1) / 2) * app.canvas.clientWidth,
+    y: ((1 - p.y) / 2) * app.canvas.clientHeight,
+    seen: Math.abs(p.x) < 1 && Math.abs(p.y) < 1 && p.z < 1,
+  };
+}
+// ตำแหน่งวงกลมบนชิ้น (0 ถึง 1 ตามแกน x y z) ไม่ใส่คือกลางชิ้น
+const SPOT_AT = { lid: [0.2, 1, 0.8], platter: [0.15, 1, 0.5], pcb_main: [0.7, 1, 0.6] };
+function spotPoint(id) {
+  const { min, max } = boxOf(id);
+  const at = SPOT_AT[id] ?? [0.5, 0.5, 0.5];
+  return new THREE.Vector3(
+    min.x + (max.x - min.x) * at[0],
+    min.y + (max.y - min.y) * at[1],
+    min.z + (max.z - min.z) * at[2],
+  );
+}
+let spots = [];
+function drawSpots() {
+  const { selected } = app;
+  spots = [];
+  if (ui.mode === 'explore' && !app.materials.isolated && !inScene())
+    for (const { id } of mainParts)
+      if (id !== selected)
+        spots.push({
+          id,
+          node: el('button', {
+            type: 'button',
+            title: partName(id),
+            'aria-label': `ดู${partName(id)}`,
+            onclick: () => showPart(id),
+          }),
+        });
+  // ฉากพิเศษมีป้ายชื่อข้างโมเดลอยู่แล้ว
+  if (selected && !inScene())
+    spots.push({ id: selected, tag: true, node: el('p', {}, el('span', {}, partName(selected))) });
+  byId('g-spots').replaceChildren(...spots.map((spot) => spot.node));
+}
+
+// ชื่อที่แสดงเมื่อเปิด "แสดงชื่อชิ้นส่วน" ในหน้าตั้งค่า
+const NAMED = ['lid', 'label_top', 'base_casting', 'sata_data', 'sata_power'];
+let labels = [];
+function drawLabels() {
+  // ตอนดูชิ้นใกล้ ๆ ซ่อนป้ายของภาพขยายที่อยู่นอกจอ
+  byId('labels').classList.toggle('off', !!ui.view || (!!app.selected && !inScene()));
+  labels = (ui.labels && !inScene() ? NAMED : [])
+    .filter((id) => id !== app.selected)
+    .map((id) => ({ id, line: el('i', {}), name: el('span', {}, partName(id)) }));
+  byId('k-labels').replaceChildren(...labels.flatMap(({ line, name }) => [line, name]));
+}
+
+let drawn = '';
+function drawOverlay() {
+  const apart = app.explosion.value;
+  for (const { id, tag, node } of spots) {
+    const { x, y, seen } = onScreen(spotPoint(id));
+    node.hidden = (!tag && apart < 0.6) || !seen;
+    node.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`;
+  }
+
+  // ป้ายวางเหนือชิ้น มีเส้นลากลงมา ถ้าชนป้ายก่อนหน้าให้ขยับขึ้นอีกชั้น
+  const width = app.canvas.clientWidth;
+  const placed = [];
+  for (const { id, line, name } of labels) {
+    const { x, y, seen } = onScreen(spotPoint(id));
+    line.hidden = name.hidden = !seen;
+    if (!seen) continue;
+    const w = name.offsetWidth;
+    const left = Math.min(Math.max(8, x - w / 2), width - w - 8);
+    let top = Math.max(62, y - 86);
+    while (placed.some((p) => left < p.left + p.w + 6 && left + w + 6 > p.left && Math.abs(top - p.top) < 34))
+      top -= 36;
+    placed.push({ left, top, w });
+    const [dx, dy] = [x - (left + w / 2), y - (top + 30)];
+    name.style.transform = `translate(${left.toFixed(1)}px, ${top.toFixed(1)}px)`;
+    line.style.width = `${Math.hypot(dx, dy).toFixed(1)}px`;
+    line.style.transform = `translate(${(left + w / 2).toFixed(1)}px, ${(top + 30).toFixed(1)}px) rotate(${Math.atan2(dy, dx)}rad)`;
+  }
+}
+
+/* ---------- ตัวช่วย ---------- */
+
+const partName = (id) => text.components[id].name;
+
+const allParts = () => app.registry.list;
+
+const button = (label, onclick, pressed) =>
+  el(
+    'button',
+    {
+      type: 'button',
+      class: 'g-btn',
+      'data-key': label,
+      'aria-pressed': pressed === undefined ? null : String(!!pressed),
+      onclick,
+    },
+    label,
+  );
+
+const choice = (title, about, onclick, { number, current } = {}) =>
+  el(
+    'button',
+    { type: 'button', class: 'g-choice', 'data-key': title, 'aria-current': current && 'true', onclick },
+    number && el('i', {}, String(number)),
+    el('span', {}, el('b', {}, title), about && el('small', {}, about)),
+  );
+
+// กล่องพับ จำไว้ว่าเปิดอยู่หรือไม่ เนื้อหาสร้างเมื่อเปิด
+function more(key, title, content) {
+  const body = el('div', {});
+  const node = el(
+    'details',
+    { class: 'g-more', open: !!ui.open[key] },
+    el('summary', { 'data-key': key }, title),
+    body,
+  );
+  const fill = () => body.replaceChildren(...content());
+  if (ui.open[key]) fill();
+  node.ontoggle = () => {
+    if (!node.isConnected || node.open === !!ui.open[key]) return; // กล่องเก่าที่ถูกแทนแล้วไม่นับ
+    ui.open[key] = node.open;
+    if (node.open) fill();
+  };
+  return node;
+}
+
+// สร้างแท็ก HTML: el('p', { class: 'x' }, 'ข้อความ')
+function el(tag, props, ...children) {
+  const node = document.createElement(tag);
+  for (const [key, value] of Object.entries(props)) {
+    if (typeof value === 'function') node[key] = value;
+    else if (value !== false && value !== null && value !== undefined)
+      node.setAttribute(key, value === true ? '' : value);
+  }
+  node.append(...children.filter((child) => child || child === 0));
+  return node;
+}

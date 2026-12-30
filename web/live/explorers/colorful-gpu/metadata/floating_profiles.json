@@ -1,0 +1,101 @@
+{
+ "schema": "comlab.floating/1.0.0",
+ "levels": {
+  "off": 0,
+  "subtle": 0.6,
+  "normal": 1,
+  "cinematic": 1.2
+ },
+ "default": "subtle",
+ "formula": "offset = level * state_weight * amp * sin(2*pi*freq*t + phase); phase = index * 2.399963",
+ "bounds_mm": 0.192,
+ "bounds_deg": 0.3,
+ "rules": [
+  "selected component weight 0.1",
+  "zero while the fans turn, during every lesson, the heat diagram, macro camera, cutaway, installed view and reduced motion",
+  "soldered parts have no profile and stay on the board; blades stay on their hubs"
+ ],
+ "assembled_idle": {
+  "levels": [
+   "subtle",
+   "normal",
+   "cinematic"
+  ],
+  "lift_mm": 0.2,
+  "yaw_deg": 0.3,
+  "frequency_hz": 0.16,
+  "note": "moves the picture as a whole about the middle of the card"
+ },
+ "profiles": [
+  {
+   "component_id": "shroud",
+   "amplitude_mm": 0.16,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.13,
+   "phase": 0
+  },
+  {
+   "component_id": "fan_01",
+   "amplitude_mm": 0.07,
+   "rotation_deg": 0.2,
+   "frequency_hz": 0.14,
+   "phase": 2.4
+  },
+  {
+   "component_id": "fan_02",
+   "amplitude_mm": 0.07,
+   "rotation_deg": 0.2,
+   "frequency_hz": 0.15,
+   "phase": 4.7999
+  },
+  {
+   "component_id": "fan_03",
+   "amplitude_mm": 0.07,
+   "rotation_deg": 0.2,
+   "frequency_hz": 0.16,
+   "phase": 0.9167
+  },
+  {
+   "component_id": "heatsink",
+   "amplitude_mm": 0.12,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.17,
+   "phase": 3.3167
+  },
+  {
+   "component_id": "thermal_pads",
+   "amplitude_mm": 0.05,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.18,
+   "phase": 5.7166
+  },
+  {
+   "component_id": "bracket_io",
+   "amplitude_mm": 0.08,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.19,
+   "phase": 1.8334
+  },
+  {
+   "component_id": "backplate",
+   "amplitude_mm": 0.14,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.2,
+   "phase": 4.2334
+  },
+  {
+   "component_id": "backplate_screws",
+   "amplitude_mm": 0.1,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.21,
+   "phase": 0.3501
+  },
+  {
+   "component_id": "gpu_clamp",
+   "amplitude_mm": 0.08,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.22,
+   "phase": 2.7501
+  }
+ ]
+}

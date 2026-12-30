@@ -1,6 +1,20 @@
 // การ์ดเปิดหน้าสำรวจอุปกรณ์ 3D แบบเต็มจอ ตัวหน้าอยู่ที่ public/explorers
 import { useEffect, useRef, useState } from 'react';
-import { CircuitBoard, Cpu, Headphones, Keyboard, MemoryStick, Mic, Monitor, Mouse } from 'lucide-react';
+import {
+  CircuitBoard,
+  Cpu,
+  Disc3,
+  Fan,
+  Gpu,
+  HardDrive,
+  Headphones,
+  Keyboard,
+  MemoryStick,
+  Mic,
+  Monitor,
+  Mouse,
+  PlugZap,
+} from 'lucide-react';
 import Button from '@/components/ui/Button';
 
 const devices = {
@@ -67,6 +81,46 @@ const devices = {
     action: 'เปิดดูแรม 3D',
     title: 'สำรวจแรม 3D',
     page: './explorers/gskill-ram/index.html',
+  },
+  gpu: {
+    icon: Gpu,
+    name: 'การ์ดจอ COLORFUL iGame RTX 5070 Ti',
+    detail: 'แยกการ์ดจอดูข้างใน ลองเสียบการ์ด ต่อไฟและต่อจอ และดูว่าการ์ดจอวาดภาพยังไง',
+    action: 'เปิดดูการ์ดจอ 3D',
+    title: 'สำรวจการ์ดจอ 3D',
+    page: './explorers/colorful-gpu/index.html',
+  },
+  cooler: {
+    icon: Fan,
+    name: 'ชุดระบายความร้อน ID-COOLING SE-214-XT V2 PLUS',
+    detail: 'แยกชิ้นส่วนดู ลองวางฐาน ใส่พัดลมและต่อสาย และดูว่าความร้อนออกจาก CPU ไปทางไหน',
+    action: 'เปิดดูชุดระบายความร้อน 3D',
+    title: 'สำรวจชุดระบายความร้อน 3D',
+    page: './explorers/idcooling-cooler/index.html',
+  },
+  psu: {
+    icon: PlugZap,
+    name: 'พาวเวอร์ซัพพลาย GIGABYTE P650SS ICE',
+    detail: 'ดูภาพจำลองข้างใน ลองใส่ลงเคสและต่อสายไฟ และดูว่าไฟบ้านกลายเป็นไฟของคอมพิวเตอร์ยังไง',
+    action: 'เปิดดูพาวเวอร์ซัพพลาย 3D',
+    title: 'สำรวจพาวเวอร์ซัพพลาย 3D',
+    page: './explorers/gigabyte-psu/index.html',
+  },
+  hdd: {
+    icon: Disc3,
+    name: 'ฮาร์ดดิสก์ WD Blue 1 TB',
+    detail: 'แยกฮาร์ดดิสก์ดูข้างใน ลองใส่เข้าช่องและต่อสาย และดูว่าจานหมุนอ่านไฟล์ยังไง',
+    action: 'เปิดดูฮาร์ดดิสก์ 3D',
+    title: 'สำรวจฮาร์ดดิสก์ 3D',
+    page: './explorers/wd-hdd/index.html',
+  },
+  ssd: {
+    icon: HardDrive,
+    name: 'SSD WD_BLACK SN850X 2 TB',
+    detail: 'แยก SSD ดูข้างใน ลองใส่ลงสล็อต M.2 และดูว่าไฟล์เดินทางยังไง',
+    action: 'เปิดดู SSD 3D',
+    title: 'สำรวจ SSD 3D',
+    page: './explorers/wd-ssd/index.html',
   },
 };
 

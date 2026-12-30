@@ -1,0 +1,311 @@
+{
+ "schema": "comlab.signal_paths/1.0.0",
+ "notice": "Functional teaching paths for a later stage. Not a netlist. No pin, voltage, current, resistance or routing is implied.",
+ "facts_th": [
+  "SATA 6 Gb/s เป็นอัตราสัญญาณของสาย ไม่ใช่ความเร็วที่จานอ่านได้",
+  "เวลารอเฉลี่ยครึ่งรอบมาจากความเร็วรอบเท่านั้น"
+ ],
+ "rates_kept_apart": {
+  "link": "SATA 6 Gb/s signalling",
+  "drive": [
+   {
+    "value": 150,
+    "label": "up to 150 MB/s",
+    "source": "Thai product listing"
+   },
+   {
+    "value": 180,
+    "label": "180 MB/s, maximum internal rate",
+    "source": "data sheet, page 3"
+   }
+  ]
+ },
+ "line_styles": {
+  "data": "solid",
+  "signal": "dotted",
+  "power": "solid thick",
+  "magnetic": "gradient",
+  "mechanical": "dashed"
+ },
+ "disabled_when": [
+  "exploded",
+  "power lead out",
+  "heads parked"
+ ],
+ "context_anchors": [
+  {
+   "anchor_id": "anchor_host_sata",
+   "component_id": "context_host"
+  },
+  {
+   "anchor_id": "anchor_data_plug",
+   "component_id": "context_data_plug"
+  },
+  {
+   "anchor_id": "anchor_psu",
+   "component_id": "context_psu"
+  },
+  {
+   "anchor_id": "anchor_host_memory",
+   "component_id": "context_host"
+  }
+ ],
+ "paths": [
+  {
+   "path_id": "host_sata",
+   "category": "data",
+   "source_anchor": "anchor_host_memory",
+   "destination_anchor": "anchor_host_sata",
+   "label_th": "หน่วยความจำของเครื่องกับพอร์ต SATA",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general hard disk principle, not a netlist"
+  },
+  {
+   "path_id": "sata_lead",
+   "category": "data",
+   "source_anchor": "anchor_host_sata",
+   "destination_anchor": "anchor_data_plug",
+   "label_th": "พอร์ต SATA กับหัวสายข้อมูล",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general hard disk principle, not a netlist"
+  },
+  {
+   "path_id": "plug_drive",
+   "category": "data",
+   "source_anchor": "anchor_data_plug",
+   "destination_anchor": "anchor_drive_data",
+   "label_th": "หัวสายกับขั้วต่อของไดรฟ์",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general hard disk principle, not a netlist"
+  },
+  {
+   "path_id": "drive_buffer",
+   "category": "data",
+   "source_anchor": "anchor_drive_data",
+   "destination_anchor": "anchor_buffer",
+   "label_th": "ขั้วต่อกับแคช",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general hard disk principle, not a netlist"
+  },
+  {
+   "path_id": "buffer_controller",
+   "category": "data",
+   "source_anchor": "anchor_buffer",
+   "destination_anchor": "anchor_controller",
+   "label_th": "แคชกับชิปควบคุม",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general hard disk principle, not a netlist"
+  },
+  {
+   "path_id": "controller_channel",
+   "category": "data",
+   "source_anchor": "anchor_controller",
+   "destination_anchor": "anchor_read_channel",
+   "label_th": "ชิปควบคุมกับวงจรอ่านเขียน",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general hard disk principle, not a netlist"
+  },
+  {
+   "path_id": "channel_preamp",
+   "category": "signal",
+   "source_anchor": "anchor_read_channel",
+   "destination_anchor": "anchor_preamp",
+   "label_th": "วงจรอ่านเขียนกับวงจรขยายสัญญาณ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general hard disk principle, not a netlist"
+  },
+  {
+   "path_id": "preamp_head",
+   "category": "signal",
+   "source_anchor": "anchor_preamp",
+   "destination_anchor": "anchor_head",
+   "label_th": "วงจรขยายสัญญาณกับหัวอ่าน",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general hard disk principle, not a netlist"
+  },
+  {
+   "path_id": "head_sector",
+   "category": "magnetic",
+   "source_anchor": "anchor_head",
+   "destination_anchor": "anchor_sector",
+   "label_th": "หัวอ่านกับเซกเตอร์",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general hard disk principle, not a netlist"
+  },
+  {
+   "path_id": "psu_drive",
+   "category": "power",
+   "source_anchor": "anchor_psu",
+   "destination_anchor": "anchor_drive_power",
+   "label_th": "พาวเวอร์ซัพพลายกับขั้วต่อไฟ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general hard disk principle, not a netlist"
+  },
+  {
+   "path_id": "power_regulator",
+   "category": "power",
+   "source_anchor": "anchor_drive_power",
+   "destination_anchor": "anchor_regulator",
+   "label_th": "ขั้วต่อไฟกับวงจรแปลงไฟ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general hard disk principle, not a netlist"
+  },
+  {
+   "path_id": "regulator_driver",
+   "category": "power",
+   "source_anchor": "anchor_regulator",
+   "destination_anchor": "anchor_motor_driver",
+   "label_th": "วงจรแปลงไฟกับวงจรขับมอเตอร์",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general hard disk principle, not a netlist"
+  },
+  {
+   "path_id": "driver_spindle",
+   "category": "power",
+   "source_anchor": "anchor_motor_driver",
+   "destination_anchor": "anchor_spindle",
+   "label_th": "วงจรขับกับมอเตอร์แกนหมุน",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general hard disk principle, not a netlist"
+  },
+  {
+   "path_id": "driver_coil",
+   "category": "power",
+   "source_anchor": "anchor_motor_driver",
+   "destination_anchor": "anchor_coil",
+   "label_th": "วงจรขับกับขดลวดของแขน",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general hard disk principle, not a netlist"
+  },
+  {
+   "path_id": "coil_pivot",
+   "category": "mechanical",
+   "source_anchor": "anchor_coil",
+   "destination_anchor": "anchor_pivot",
+   "label_th": "ขดลวดกับแกนแขน",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general hard disk principle, not a netlist"
+  },
+  {
+   "path_id": "head_park",
+   "category": "mechanical",
+   "source_anchor": "anchor_head",
+   "destination_anchor": "anchor_park",
+   "label_th": "หัวอ่านกับที่จอด",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general hard disk principle, not a netlist"
+  }
+ ]
+}

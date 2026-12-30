@@ -1,0 +1,297 @@
+{
+ "schema": "comlab.anchors/1.0.0",
+ "count": 29,
+ "notice": "Logical anchors for teaching. None corresponds to a verified pin, voltage or signal.",
+ "anchors": [
+  {
+   "anchor_id": "anchor_pcie_edge",
+   "component_id": "pcie_edge",
+   "function": "x16 edge contacts",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "x16 edge contacts",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_command_input",
+   "component_id": "gpu_package",
+   "function": "commands reach the GPU, function only",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "commands reach the GPU, function only",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_gpu",
+   "component_id": "gpu_package",
+   "function": "GPU",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "GPU",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_vram",
+   "component_id": "gddr7_group",
+   "function": "graphics memory",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "graphics memory",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_framebuffer",
+   "component_id": "gddr7_group",
+   "function": "finished picture kept in memory, place is an example",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "finished picture kept in memory, place is an example",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_display_engine",
+   "component_id": "gpu_package",
+   "function": "display output function, place not verified",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "display output function, place not verified",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_slot_power",
+   "component_id": "pcie_edge",
+   "function": "power from the slot, function only",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "power from the slot, function only",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_aux_power",
+   "component_id": "power_16pin",
+   "function": "16-pin power entry",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "16-pin power entry",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_vrm",
+   "component_id": "vrm_group",
+   "function": "voltage conversion parts",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "voltage conversion parts",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_gpu_supply",
+   "component_id": "gpu_package",
+   "function": "supply of the GPU, function only",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "supply of the GPU, function only",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_memory_supply",
+   "component_id": "vrm_group",
+   "function": "supply of the memory, place not verified",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "supply of the memory, place not verified",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_gpu_heat",
+   "component_id": "gpu_package",
+   "function": "heat leaves the die",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "heat leaves the die",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_interface",
+   "component_id": "thermal_paste",
+   "function": "heat-transfer paste",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "heat-transfer paste",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_cold_plate",
+   "component_id": "cold_plate",
+   "function": "nickel-plated copper base",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "nickel-plated copper base",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_fins",
+   "component_id": "heatsink",
+   "function": "fins",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "fins",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_bracket",
+   "component_id": "bracket_io",
+   "function": "bracket screw notch",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "bracket screw notch",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_slot_latch",
+   "component_id": "pcb_main",
+   "function": "slot latch hook",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "slot latch hook",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_hdmi_1",
+   "component_id": "hdmi_1",
+   "function": "HDMI output",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "HDMI output",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_dp_1",
+   "component_id": "dp_1",
+   "function": "DisplayPort output 1, counted from the top edge",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "DisplayPort output 1, counted from the top edge",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_dp_2",
+   "component_id": "dp_2",
+   "function": "DisplayPort output 2, counted from the top edge",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "DisplayPort output 2, counted from the top edge",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_dp_3",
+   "component_id": "dp_3",
+   "function": "DisplayPort output 3, counted from the top edge",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "DisplayPort output 3, counted from the top edge",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_fan_01",
+   "component_id": "fan_01",
+   "function": "fan axis",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "fan axis",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_fan_02",
+   "component_id": "fan_02",
+   "function": "fan axis",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "fan axis",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_fan_03",
+   "component_id": "fan_03",
+   "function": "fan axis",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "fan axis",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "gpu_web_*.glb"
+  },
+  {
+   "anchor_id": "anchor_host_pcie",
+   "component_id": "context_host",
+   "function": "x16 slot of the host",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "x16 slot of the host",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_monitor",
+   "component_id": "context_monitor",
+   "function": "monitor input, function only",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "monitor input, function only",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_host_hdmi",
+   "component_id": "context_host",
+   "function": "motherboard display output, a different output from the card",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "motherboard display output, a different output from the card",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_psu",
+   "component_id": "context_power_plug",
+   "function": "power supply lead, function only",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "power supply lead, function only",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "context.glb"
+  },
+  {
+   "anchor_id": "anchor_air",
+   "component_id": "context_case",
+   "function": "air in front of the fans",
+   "status": "logical teaching anchor, not a pin or a trace",
+   "intended_function": "air in front of the fans",
+   "coordinate_space": "component",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "asset": "context.glb"
+  }
+ ]
+}
