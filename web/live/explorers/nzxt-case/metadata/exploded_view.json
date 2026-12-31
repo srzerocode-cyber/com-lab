@@ -1,0 +1,2030 @@
+{
+ "schema": "comlab.exploded_view/1.0.0",
+ "units": "mm, Blender Z-up",
+ "note": "offset(t)=explode_vector*ease((t-w0)/(w1-w0)) in the frame of the component's own assembly node; ease=quintic smoothstep. The chassis, its riveted parts and the feet stay on the floor at every stage.",
+ "stages": {
+  "0": "state recorded, fans stopped, simulated power off",
+  "0.25": "glass panes, right steel panel and both filters released along the path shown in the manual; glass stays upright",
+  "0.5": "cable space open; 2.5-inch bracket and front connector module out, leads stay with their owner",
+  "0.75": "side fan unit out as one piece, angled intake along its own axis, rear fan along the wall normal",
+  "1": "slot covers and shield out; tray, standoffs, storage and power supply mounts in view"
+ },
+ "components": [
+  {
+   "component_id": "chassis",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "chassis_frame",
+   "parent": "chassis__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "chassis_rear",
+   "parent": "chassis__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "chassis_floor",
+   "parent": "chassis__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "chassis_roof",
+   "parent": "chassis__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "lower_mesh_left",
+   "parent": "chassis__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "front_cover",
+   "parent": "chassis__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "shroud",
+   "parent": "chassis__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "angled_basin",
+   "parent": "chassis__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "feet",
+   "parent": "chassis__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "tray",
+   "parent": "chassis__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "standoffs",
+   "parent": "tray__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "glass_left",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    -105,
+    0,
+    81
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    -265,
+    0,
+    0
+   ],
+   "explode_window": [
+    0.02,
+    0.3
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.06,
+    "rot": 0.12,
+    "freq": 0.17,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "glass_front",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    -211.5,
+    81
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    -180,
+    0
+   ],
+   "explode_window": [
+    0.02,
+    0.3
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.06,
+    "rot": 0.12,
+    "freq": 0.18,
+    "phase": 1
+   }
+  },
+  {
+   "component_id": "panel_right",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    105,
+    0,
+    12
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    190,
+    0,
+    0
+   ],
+   "explode_window": [
+    0.02,
+    0.32
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.06,
+    "rot": 0.1,
+    "freq": 0.16,
+    "phase": 2
+   }
+  },
+  {
+   "component_id": "filter_top",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    480
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    95
+   ],
+   "explode_window": [
+    0,
+    0.24
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.07,
+    "rot": 0.14,
+    "freq": 0.2,
+    "phase": 3
+   }
+  },
+  {
+   "component_id": "filter_bottom",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    10.3
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    -330,
+    0
+   ],
+   "explode_window": [
+    0,
+    0.26
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "side_frame_360",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    85,
+    -129,
+    292.8
+   ],
+   "assembly_rotation_quat": [
+    0.5,
+    0.5,
+    -0.5,
+    -0.5
+   ],
+   "explode_vector": [
+    0,
+    0,
+    190
+   ],
+   "explode_window": [
+    0.5,
+    0.76
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.06,
+    "rot": 0.1,
+    "freq": 0.18,
+    "phase": 4
+   }
+  },
+  {
+   "component_id": "side_rotor_01",
+   "parent": "side_frame_360__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    120,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "side_rotor_02",
+   "parent": "side_frame_360__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "side_rotor_03",
+   "parent": "side_frame_360__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    -120,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "bottom_angle_frame",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    -10,
+    -123,
+    92.65
+   ],
+   "assembly_rotation_quat": [
+    0.984808,
+    -0.173648,
+    0.0,
+    0.0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    72
+   ],
+   "explode_window": [
+    0.55,
+    0.8
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.07,
+    "rot": 0.16,
+    "freq": 0.2,
+    "phase": 5
+   }
+  },
+  {
+   "component_id": "bottom_rotor",
+   "parent": "bottom_angle_frame__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "rear_frame",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    -37.5,
+    197,
+    358.5
+   ],
+   "assembly_rotation_quat": [
+    0.707107,
+    0.707107,
+    0.0,
+    0.0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    70
+   ],
+   "explode_window": [
+    0.55,
+    0.8
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.07,
+    "rot": 0.16,
+    "freq": 0.21,
+    "phase": 6
+   }
+  },
+  {
+   "component_id": "rear_rotor",
+   "parent": "rear_frame__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "front_io",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    -211.5,
+    46.5
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    -78,
+    0
+   ],
+   "explode_window": [
+    0.3,
+    0.52
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.12,
+    "freq": 0.2,
+    "phase": 7
+   }
+  },
+  {
+   "component_id": "power_button",
+   "parent": "front_io__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    -46,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "usb_a_01",
+   "parent": "front_io__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    -14.2,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "usb_a_02",
+   "parent": "front_io__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    4.8,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "usb_c",
+   "parent": "front_io__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    21.6,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "headset_jack",
+   "parent": "front_io__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    37.6,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "bay_25",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    81.5,
+    115.0,
+    205.75
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    62,
+    0,
+    0
+   ],
+   "explode_window": [
+    0.34,
+    0.58
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.06,
+    "rot": 0.14,
+    "freq": 0.2,
+    "phase": 8
+   }
+  },
+  {
+   "component_id": "bay_35",
+   "parent": "chassis__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "psu_mount",
+   "parent": "chassis__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "slot_shield",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    210.5,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    -30,
+    62,
+    0
+   ],
+   "explode_window": [
+    0.36,
+    0.6
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.12,
+    "freq": 0.2,
+    "phase": 9
+   }
+  },
+  {
+   "component_id": "expansion_slot_01",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    209.5,
+    261.5
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    26,
+    0
+   ],
+   "explode_window": [
+    0.58,
+    0.84
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.12,
+    "freq": 0.2,
+    "phase": 10
+   }
+  },
+  {
+   "component_id": "expansion_slot_02",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    209.5,
+    241.18
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    30,
+    0
+   ],
+   "explode_window": [
+    0.58,
+    0.84
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.12,
+    "freq": 0.2,
+    "phase": 11
+   }
+  },
+  {
+   "component_id": "expansion_slot_03",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    209.5,
+    220.86
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    34,
+    0
+   ],
+   "explode_window": [
+    0.58,
+    0.84
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.12,
+    "freq": 0.2,
+    "phase": 12
+   }
+  },
+  {
+   "component_id": "expansion_slot_04",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    209.5,
+    200.54
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    38,
+    0
+   ],
+   "explode_window": [
+    0.58,
+    0.84
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.12,
+    "freq": 0.2,
+    "phase": 13
+   }
+  },
+  {
+   "component_id": "expansion_slot_05",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    209.5,
+    180.22
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    42,
+    0
+   ],
+   "explode_window": [
+    0.58,
+    0.84
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.12,
+    "freq": 0.2,
+    "phase": 14
+   }
+  },
+  {
+   "component_id": "expansion_slot_06",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    209.5,
+    159.9
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    46,
+    0
+   ],
+   "explode_window": [
+    0.58,
+    0.84
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.12,
+    "freq": 0.2,
+    "phase": 15
+   }
+  },
+  {
+   "component_id": "expansion_slot_07",
+   "parent": "presentation_root",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    209.5,
+    139.58
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    50,
+    0
+   ],
+   "explode_window": [
+    0.58,
+    0.84
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.12,
+    "freq": 0.2,
+    "phase": 16
+   }
+  },
+  {
+   "component_id": "lead_side_pwm",
+   "parent": "side_frame_360__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "lead_side_argb",
+   "parent": "side_frame_360__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "lead_bottom_pwm",
+   "parent": "bottom_angle_frame__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "lead_bottom_argb",
+   "parent": "bottom_angle_frame__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "lead_rear_pwm",
+   "parent": "rear_frame__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "lead_rear_argb",
+   "parent": "rear_frame__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "lead_f_panel",
+   "parent": "front_io__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "lead_usb_a",
+   "parent": "front_io__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "lead_usb_c",
+   "parent": "front_io__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "lead_audio",
+   "parent": "front_io__pivot",
+   "kind": "physical",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  },
+  {
+   "component_id": "edu_plug_pwm",
+   "parent": "presentation_root",
+   "kind": "edu",
+   "assembly_position": [
+    196,
+    -276,
+    120
+   ],
+   "assembly_rotation_quat": [
+    0.0,
+    0.92388,
+    -0.382683,
+    0.0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0.78,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.1,
+    "freq": 0.2,
+    "phase": 20
+   }
+  },
+  {
+   "component_id": "edu_plug_argb",
+   "parent": "presentation_root",
+   "kind": "edu",
+   "assembly_position": [
+    254,
+    -334,
+    120
+   ],
+   "assembly_rotation_quat": [
+    0.0,
+    0.92388,
+    -0.382683,
+    0.0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0.78,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.1,
+    "freq": 0.2,
+    "phase": 21
+   }
+  },
+  {
+   "component_id": "edu_plug_rgb",
+   "parent": "presentation_root",
+   "kind": "edu",
+   "assembly_position": [
+    312,
+    -392,
+    120
+   ],
+   "assembly_rotation_quat": [
+    0.0,
+    0.92388,
+    -0.382683,
+    0.0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0.78,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0.05,
+    "rot": 0.1,
+    "freq": 0.2,
+    "phase": 22
+   }
+  },
+  {
+   "component_id": "edu_airflow",
+   "parent": "presentation_root",
+   "kind": "edu_overlay",
+   "assembly_position": [
+    0,
+    0,
+    0
+   ],
+   "assembly_rotation_quat": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "explode_vector": [
+    0,
+    0,
+    0
+   ],
+   "explode_window": [
+    0,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "floating": {
+    "amp": 0,
+    "rot": 0,
+    "freq": 0.2,
+    "phase": 0
+   }
+  }
+ ]
+}

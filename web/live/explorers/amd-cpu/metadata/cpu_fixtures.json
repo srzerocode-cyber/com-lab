@@ -1,0 +1,351 @@
+{
+ "schema": "comlab.cpu_fixtures/1.0.0",
+ "notice": "Synthetic teaching data. Nothing here is measured. Steps have no time, voltage or watt values.",
+ "package_dies": [
+  "ccd_zen3",
+  "iod"
+ ],
+ "stack": {
+  "ccd_zen3": [
+   "vcache_64"
+  ]
+ },
+ "l3_mb": {
+  "native": 32,
+  "stacked": 64,
+  "total": 96
+ },
+ "traces": [
+  {
+   "scenario_id": "l3_hit",
+   "step": 1,
+   "source_id": "anchor_core__01",
+   "destination_id": "anchor_l1__01",
+   "ccd_role": "ccd_zen3",
+   "cache_result": "miss",
+   "overlay_type": "data",
+   "caption_th": "คอร์ค้นข้อมูลใน L1 ก่อน แต่ไม่พบ",
+   "evidence_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "scenario_id": "l3_hit",
+   "step": 2,
+   "source_id": "anchor_l1__01",
+   "destination_id": "anchor_l2__01",
+   "ccd_role": "ccd_zen3",
+   "cache_result": "miss",
+   "overlay_type": "data",
+   "caption_th": "ค้นต่อใน L2 และยังไม่พบ",
+   "evidence_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "scenario_id": "l3_hit",
+   "step": 3,
+   "source_id": "anchor_l2__01",
+   "destination_id": "anchor_l3_local",
+   "ccd_role": "ccd_zen3",
+   "cache_result": "hit",
+   "overlay_type": "data",
+   "caption_th": "พบข้อมูลใน L3",
+   "evidence_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "scenario_id": "l3_hit",
+   "step": 4,
+   "source_id": "anchor_l3_local",
+   "destination_id": "anchor_core__01",
+   "ccd_role": "ccd_zen3",
+   "cache_result": "return",
+   "overlay_type": "data",
+   "caption_th": "ส่งข้อมูลกลับไปที่คอร์ ไม่ต้องไปถึง RAM",
+   "evidence_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "scenario_id": "l3_miss_ddr4",
+   "step": 1,
+   "source_id": "anchor_core__01",
+   "destination_id": "anchor_l1__01",
+   "ccd_role": "ccd_zen3",
+   "cache_result": "miss",
+   "overlay_type": "data",
+   "caption_th": "คอร์ค้นข้อมูลใน L1 แต่ไม่พบ",
+   "evidence_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "scenario_id": "l3_miss_ddr4",
+   "step": 2,
+   "source_id": "anchor_l1__01",
+   "destination_id": "anchor_l2__01",
+   "ccd_role": "ccd_zen3",
+   "cache_result": "miss",
+   "overlay_type": "data",
+   "caption_th": "ค้นต่อใน L2 แต่ไม่พบ",
+   "evidence_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "scenario_id": "l3_miss_ddr4",
+   "step": 3,
+   "source_id": "anchor_l2__01",
+   "destination_id": "anchor_l3_local",
+   "ccd_role": "ccd_zen3",
+   "cache_result": "miss",
+   "overlay_type": "data",
+   "caption_th": "L3 ก็ไม่มีข้อมูล",
+   "evidence_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "scenario_id": "l3_miss_ddr4",
+   "step": 4,
+   "source_id": "anchor_l3_local",
+   "destination_id": "anchor_fabric__iod",
+   "ccd_role": "ccd_zen3",
+   "cache_result": "request",
+   "overlay_type": "data",
+   "caption_th": "ส่งคำขอไปที่ชิป I/O",
+   "evidence_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "scenario_id": "l3_miss_ddr4",
+   "step": 5,
+   "source_id": "anchor_fabric__iod",
+   "destination_id": "anchor_memory_controller",
+   "ccd_role": "ccd_zen3",
+   "cache_result": "request",
+   "overlay_type": "data",
+   "caption_th": "ตัวควบคุมหน่วยความจำรับคำขอ",
+   "evidence_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "scenario_id": "l3_miss_ddr4",
+   "step": 6,
+   "source_id": "anchor_memory_controller",
+   "destination_id": "anchor_ddr4",
+   "ccd_role": "ccd_zen3",
+   "cache_result": "request",
+   "overlay_type": "data",
+   "caption_th": "อ่านข้อมูลจากแรม DDR4",
+   "evidence_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "scenario_id": "l3_miss_ddr4",
+   "step": 7,
+   "source_id": "anchor_ddr4",
+   "destination_id": "anchor_memory_controller",
+   "ccd_role": "ccd_zen3",
+   "cache_result": "return",
+   "overlay_type": "data",
+   "caption_th": "แรมส่งข้อมูลกลับ",
+   "evidence_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "scenario_id": "l3_miss_ddr4",
+   "step": 8,
+   "source_id": "anchor_memory_controller",
+   "destination_id": "anchor_core__01",
+   "ccd_role": "ccd_zen3",
+   "cache_result": "return",
+   "overlay_type": "data",
+   "caption_th": "ข้อมูลผ่านชิป I/O กลับถึงคอร์",
+   "evidence_status": "EDUCATIONAL_APPROXIMATION"
+  }
+ ],
+ "working_set": {
+  "size_mb": 48,
+  "cases": [
+   {
+    "case": "hypothetical_without_stack",
+    "l3_mb": 32,
+    "fits": false
+   },
+   {
+    "case": "this_processor",
+    "l3_mb": 96,
+    "fits": true
+   }
+  ],
+  "caption_th": "ข้อมูลที่ใช้บ่อย 48 MB ใส่ใน L3 ขนาด 96 MB ได้หมด แต่เกินขนาด 32 MB ผลนี้เป็นตัวอย่าง ไม่ได้แปลว่าทุกโปรแกรมจะเร็วขึ้น"
+ },
+ "power_relative": {
+  "unit": "relative, no watts",
+  "levels": [
+   "idle",
+   "light",
+   "heavy"
+  ],
+  "steps": [
+   {
+    "scenario_id": "power",
+    "step": 1,
+    "source_id": "anchor_socket_supply",
+    "destination_id": "anchor_package_supply",
+    "ccd_role": "ccd_zen3",
+    "cache_result": "none",
+    "overlay_type": "power",
+    "caption_th": "ไฟเลี้ยงจากเมนบอร์ดเข้าทางขาหลายขาพร้อมกัน",
+    "evidence_status": "EDUCATIONAL_APPROXIMATION"
+   },
+   {
+    "scenario_id": "power",
+    "step": 2,
+    "source_id": "anchor_package_supply",
+    "destination_id": "anchor_ccd_power",
+    "ccd_role": "ccd_zen3",
+    "cache_result": "none",
+    "overlay_type": "power",
+    "caption_th": "จ่ายให้ชิปคอร์",
+    "evidence_status": "EDUCATIONAL_APPROXIMATION"
+   },
+   {
+    "scenario_id": "power",
+    "step": 3,
+    "source_id": "anchor_ccd_power",
+    "destination_id": "anchor_vcache_power",
+    "ccd_role": "ccd_zen3",
+    "cache_result": "none",
+    "overlay_type": "power",
+    "caption_th": "ชั้นแคชรับไฟผ่านชิปคอร์",
+    "evidence_status": "EDUCATIONAL_APPROXIMATION"
+   },
+   {
+    "scenario_id": "power",
+    "step": 4,
+    "source_id": "anchor_package_supply",
+    "destination_id": "anchor_iod_power",
+    "ccd_role": "ccd_zen3",
+    "cache_result": "none",
+    "overlay_type": "power",
+    "caption_th": "จ่ายให้ชิป I/O",
+    "evidence_status": "EDUCATIONAL_APPROXIMATION"
+   }
+  ]
+ },
+ "heat_relative": {
+  "unit": "relative, no temperature",
+  "steps": [
+   {
+    "scenario_id": "heat",
+    "step": 1,
+    "source_id": "anchor_die_heat__ccd",
+    "destination_id": "anchor_tim_internal",
+    "ccd_role": "ccd_zen3",
+    "cache_result": "none",
+    "overlay_type": "heat",
+    "caption_th": "ความร้อนออกจากชิปผ่านตัวนำความร้อนภายใน",
+    "evidence_status": "EDUCATIONAL_APPROXIMATION"
+   },
+   {
+    "scenario_id": "heat",
+    "step": 2,
+    "source_id": "anchor_tim_internal",
+    "destination_id": "anchor_ihs",
+    "ccd_role": "ccd_zen3",
+    "cache_result": "none",
+    "overlay_type": "heat",
+    "caption_th": "ฝาครอบกระจายความร้อน",
+    "evidence_status": "EDUCATIONAL_APPROXIMATION"
+   },
+   {
+    "scenario_id": "heat",
+    "step": 3,
+    "source_id": "anchor_ihs",
+    "destination_id": "anchor_tim_external",
+    "ccd_role": "ccd_zen3",
+    "cache_result": "none",
+    "overlay_type": "heat",
+    "caption_th": "ผ่านซิลิโคนที่ผู้ใช้ทา",
+    "evidence_status": "EDUCATIONAL_APPROXIMATION"
+   },
+   {
+    "scenario_id": "heat",
+    "step": 4,
+    "source_id": "anchor_tim_external",
+    "destination_id": "anchor_cooler",
+    "ccd_role": "ccd_zen3",
+    "cache_result": "none",
+    "overlay_type": "heat",
+    "caption_th": "ฮีตซิงก์พาความร้อนออกไป",
+    "evidence_status": "EDUCATIONAL_APPROXIMATION"
+   }
+  ]
+ },
+ "display": {
+  "integrated_graphics": false,
+  "monitor_cable_input": "HDMI 1",
+  "cases": [
+   {
+    "cable": "mainboard",
+    "input": "HDMI 1",
+    "picture": false
+   },
+   {
+    "cable": "mainboard",
+    "input": "HDMI 2",
+    "picture": false
+   },
+   {
+    "cable": "graphics_card",
+    "input": "HDMI 2",
+    "picture": false
+   },
+   {
+    "cable": "graphics_card",
+    "input": "HDMI 1",
+    "picture": true
+   }
+  ]
+ },
+ "compatibility": [
+  {
+   "id": "j1",
+   "prompt_th": "เมนบอร์ดที่มีซ็อกเก็ต AM4 เช่น MSI A520M-A PRO ในแง่ขนาดซ็อกเก็ต",
+   "reason_th": "ซ็อกเก็ตเป็น AM4 เหมือนกัน ขาซีพียูจึงลงได้ แต่ยังต้องตรวจ BIOS อีกข้อ",
+   "answer": "yes"
+  },
+  {
+   "id": "j2",
+   "prompt_th": "MSI A520M-A PRO เปิดเครื่องกับซีพียูรุ่นนี้ได้แน่นอนหรือยัง",
+   "reason_th": "ยังไม่ยืนยัน ต้องดูรายชื่อซีพียูและรุ่น BIOS ในหน้าเว็บของผู้ผลิตเมนบอร์ดก่อน",
+   "answer": "check"
+  },
+  {
+   "id": "j3",
+   "prompt_th": "แรม DDR4",
+   "reason_th": "ซีพียูรุ่นนี้ใช้แรม DDR4",
+   "answer": "yes"
+  },
+  {
+   "id": "j4",
+   "prompt_th": "แรม DDR5",
+   "reason_th": "ตัวควบคุมแรมของซีพียูรุ่นนี้ใช้ DDR4 และร่องของแรม DDR5 ก็ไม่ตรงกับช่องบนเมนบอร์ด",
+   "answer": "no"
+  },
+  {
+   "id": "j5",
+   "prompt_th": "เมนบอร์ดที่มีซ็อกเก็ต AM5",
+   "reason_th": "AM5 ใช้หน้าสัมผัสแบบแผ่นเรียบ ซีพียูที่มีขาแบบ AM4 จึงวางไม่ได้",
+   "answer": "no"
+  },
+  {
+   "id": "j6",
+   "prompt_th": "การ์ดจอ PCIe 4.0 จะวิ่งเต็มความเร็ว 4.0 ทุกเมนบอร์ดหรือไม่",
+   "reason_th": "ซีพียูรองรับ 4.0 แต่เมนบอร์ดบางรุ่นจำกัดไว้ที่ 3.0 การ์ดยังทำงานได้ที่ความเร็วของเมนบอร์ด",
+   "answer": "check"
+  },
+  {
+   "id": "j7",
+   "prompt_th": "ฮีตซิงก์ที่ไม่ได้ระบุว่ารองรับ AM4",
+   "reason_th": "ดูในสเปกฮีตซิงก์ก่อนว่ามีขายึดสำหรับ AM4 ซีพียูรุ่นนี้ไม่มีฮีตซิงก์แถมในกล่อง",
+   "answer": "check"
+  },
+  {
+   "id": "j8",
+   "prompt_th": "ติดฮีตซิงก์โดยไม่มีซิลิโคนระบายความร้อน",
+   "reason_th": "ต้องมีซิลิโคนหรือแผ่นนำความร้อนคั่น และเสียบสายพัดลมที่ช่อง CPU_FAN ก่อนเปิดเครื่อง",
+   "answer": "no"
+  }
+ ],
+ "prompts_th": [
+  "หากพบข้อมูลใน L3 แล้ว ยังต้องอ่านข้อมูลชุดนี้จาก RAM หรือไม่",
+  "แคชส่วนเพิ่มอยู่ด้านใดของชิปเมื่อเทียบกับฝาครอบโลหะ"
+ ]
+}

@@ -312,18 +312,18 @@
   },
   "teaching_macro": {
    "position": [
-    -20,
-    -72,
-    38
+    -26,
+    -86,
+    40
    ],
    "target": [
-    -9.5,
+    -16,
     -13,
-    23
+    20
    ],
-   "focal_length_mm": 78,
-   "fov_h_deg": 25.99,
-   "focus_distance": 61.8,
+   "focal_length_mm": 66,
+   "fov_h_deg": 30.51,
+   "focus_distance": 76.3,
    "near": 0.5,
    "far": 6000,
    "transition_s": 1.0,
@@ -332,20 +332,42 @@
     "max_distance": 900
    }
   },
-  "diffuser_macro": {
+  "label_macro": {
    "position": [
-    -50,
-    -78,
-    88
+    26,
+    120,
+    44
    ],
    "target": [
-    -8,
-    0,
-    38
+    9,
+    13,
+    19
    ],
-   "focal_length_mm": 70,
-   "fov_h_deg": 28.84,
-   "focus_distance": 101.7,
+   "focal_length_mm": 66,
+   "fov_h_deg": 30.51,
+   "focus_distance": 111.2,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 20,
+    "max_distance": 900
+   }
+  },
+  "logo_macro": {
+   "position": [
+    -26,
+    -120,
+    44
+   ],
+   "target": [
+    -9,
+    -13,
+    20
+   ],
+   "focal_length_mm": 62,
+   "fov_h_deg": 32.38,
+   "focus_distance": 111.0,
    "near": 0.5,
    "far": 6000,
    "transition_s": 1.0,
@@ -574,7 +596,7 @@
     "max_distance": 900
    }
   },
-  "profile_lesson": {
+  "speed_lesson": {
    "position": [
     -90,
     -190,
@@ -588,6 +610,50 @@
    "focal_length_mm": 52,
    "fov_h_deg": 38.19,
    "focus_distance": 236.9,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 20,
+    "max_distance": 900
+   }
+  },
+  "data_lesson": {
+   "position": [
+    -58,
+    -172,
+    128
+   ],
+   "target": [
+    8,
+    12,
+    12
+   ],
+   "focal_length_mm": 46,
+   "fov_h_deg": 42.74,
+   "focus_distance": 227.3,
+   "near": 0.5,
+   "far": 6000,
+   "transition_s": 1.0,
+   "orbit": {
+    "min_distance": 20,
+    "max_distance": 900
+   }
+  },
+  "installed_exploded": {
+   "position": [
+    -190,
+    -300,
+    190
+   ],
+   "target": [
+    0,
+    0,
+    52
+   ],
+   "focal_length_mm": 50,
+   "fov_h_deg": 39.6,
+   "focus_distance": 381.0,
    "near": 0.5,
    "far": 6000,
    "transition_s": 1.0,

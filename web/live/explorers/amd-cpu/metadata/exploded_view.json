@@ -5,9 +5,9 @@
  "stages": {
   "0": "assembled",
   "0.25": "lid raised with its engraving",
-  "0.5": "thermal interface and dies exposed",
-  "0.75": "three functional groups lifted",
-  "1": "stacked-cache inset open (gap exaggerated; permanently bonded in the real part)"
+  "0.5": "thermal interface, CCD assembly and I/O die exposed",
+  "0.75": "two functional groups lifted",
+  "1": "stacked SRAM raised towards the lid, compute die underneath (gap exaggerated; permanently bonded in the real part)"
  },
  "components": [
   {
@@ -69,7 +69,7 @@
    }
   },
   {
-   "component_id": "land_array",
+   "component_id": "pin_array",
    "parent": "substrate__pivot",
    "kind": "physical",
    "assembly_position": [
@@ -167,7 +167,7 @@
    "explode_vector": [
     0,
     0,
-    30
+    41
    ],
    "explode_window": [
     0,
@@ -254,7 +254,7 @@
    "explode_vector": [
     0,
     0,
-    20.5
+    24
    ],
    "explode_window": [
     0.1,
@@ -272,18 +272,18 @@
    }
   },
   {
-   "component_id": "ccd_cache",
+   "component_id": "ccd_zen3",
    "parent": "package_frame",
    "kind": "physical",
    "assembly_position": [
-    -4.73645137342242,
-    -8.908685968819599,
+    7.267355982274741,
+    5.760709010339734,
     0
    ],
    "explode_vector": [
-    -5.5,
-    -1.5,
-    12.6
+    3,
+    1.5,
+    9.5
    ],
    "explode_window": [
     0.28,
@@ -302,7 +302,7 @@
   },
   {
    "component_id": "vcache_64",
-   "parent": "ccd_cache__pivot",
+   "parent": "ccd_zen3__pivot",
    "kind": "physical",
    "assembly_position": [
     0,
@@ -312,7 +312,7 @@
    "explode_vector": [
     0,
     0,
-    -5.2
+    6.5
    ],
    "explode_window": [
     0.74,
@@ -330,46 +330,17 @@
    }
   },
   {
-   "component_id": "ccd_standard",
-   "parent": "package_frame",
-   "kind": "physical",
-   "assembly_position": [
-    4.766146993318485,
-    -8.908685968819599,
-    0
-   ],
-   "explode_vector": [
-    5.5,
-    -1.5,
-    12.6
-   ],
-   "explode_window": [
-    0.31,
-    0.74
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0.06,
-    "rot": 0.14,
-    "freq": 0.22
-   }
-  },
-  {
    "component_id": "iod",
    "parent": "package_frame",
    "kind": "physical",
    "assembly_position": [
-    0.014847809948032697,
-    3.429844097995545,
+    -5.8936484490398815,
+    0.029542097488922003,
     0
    ],
    "explode_vector": [
-    0,
-    5.0,
+    -3,
+    -1.5,
     7.6
    ],
    "explode_window": [
@@ -388,8 +359,8 @@
    }
   },
   {
-   "component_id": "edu_core_map_cache",
-   "parent": "ccd_cache__pivot",
+   "component_id": "edu_core_map",
+   "parent": "ccd_zen3__pivot",
    "kind": "edu",
    "assembly_position": [
     0,
@@ -417,12 +388,12 @@
    }
   },
   {
-   "component_id": "edu_cache_core_0",
-   "parent": "edu_core_map_cache__pivot",
+   "component_id": "edu_core_01",
+   "parent": "edu_core_map__pivot",
    "kind": "edu",
    "assembly_position": [
-    -2.8281254639940614,
-    2.718958797327395,
+    -2.733220088626292,
+    3.6086656819300833,
     0
    ],
    "explode_vector": [
@@ -446,8 +417,8 @@
    }
   },
   {
-   "component_id": "edu_cache_core_0_threads",
-   "parent": "edu_cache_core_0__pivot",
+   "component_id": "edu_core_01_threads",
+   "parent": "edu_core_01__pivot",
    "kind": "edu_smt",
    "assembly_position": [
     0,
@@ -475,12 +446,12 @@
    }
   },
   {
-   "component_id": "edu_cache_core_1",
-   "parent": "edu_core_map_cache__pivot",
+   "component_id": "edu_core_02",
+   "parent": "edu_core_map__pivot",
    "kind": "edu",
    "assembly_position": [
-    -2.8281254639940614,
-    0.9063195991091315,
+    -2.733220088626292,
+    0.0,
     0
    ],
    "explode_vector": [
@@ -504,8 +475,8 @@
    }
   },
   {
-   "component_id": "edu_cache_core_1_threads",
-   "parent": "edu_cache_core_1__pivot",
+   "component_id": "edu_core_02_threads",
+   "parent": "edu_core_02__pivot",
    "kind": "edu_smt",
    "assembly_position": [
     0,
@@ -533,12 +504,12 @@
    }
   },
   {
-   "component_id": "edu_cache_core_2",
-   "parent": "edu_core_map_cache__pivot",
+   "component_id": "edu_core_03",
+   "parent": "edu_core_map__pivot",
    "kind": "edu",
    "assembly_position": [
-    -2.8281254639940614,
-    -0.9063195991091315,
+    -2.733220088626292,
+    -3.6086656819300824,
     0
    ],
    "explode_vector": [
@@ -562,8 +533,8 @@
    }
   },
   {
-   "component_id": "edu_cache_core_2_threads",
-   "parent": "edu_cache_core_2__pivot",
+   "component_id": "edu_core_03_threads",
+   "parent": "edu_core_03__pivot",
    "kind": "edu_smt",
    "assembly_position": [
     0,
@@ -591,12 +562,12 @@
    }
   },
   {
-   "component_id": "edu_cache_core_3",
-   "parent": "edu_core_map_cache__pivot",
+   "component_id": "edu_core_04",
+   "parent": "edu_core_map__pivot",
    "kind": "edu",
    "assembly_position": [
-    -2.8281254639940614,
-    -2.7189587973273945,
+    2.733220088626292,
+    3.6086656819300833,
     0
    ],
    "explode_vector": [
@@ -620,8 +591,8 @@
    }
   },
   {
-   "component_id": "edu_cache_core_3_threads",
-   "parent": "edu_cache_core_3__pivot",
+   "component_id": "edu_core_04_threads",
+   "parent": "edu_core_04__pivot",
    "kind": "edu_smt",
    "assembly_position": [
     0,
@@ -649,12 +620,12 @@
    }
   },
   {
-   "component_id": "edu_cache_core_4",
-   "parent": "edu_core_map_cache__pivot",
+   "component_id": "edu_core_05",
+   "parent": "edu_core_map__pivot",
    "kind": "edu",
    "assembly_position": [
-    2.8281254639940614,
-    2.718958797327395,
+    2.733220088626292,
+    0.0,
     0
    ],
    "explode_vector": [
@@ -678,8 +649,8 @@
    }
   },
   {
-   "component_id": "edu_cache_core_4_threads",
-   "parent": "edu_cache_core_4__pivot",
+   "component_id": "edu_core_05_threads",
+   "parent": "edu_core_05__pivot",
    "kind": "edu_smt",
    "assembly_position": [
     0,
@@ -707,12 +678,12 @@
    }
   },
   {
-   "component_id": "edu_cache_core_5",
-   "parent": "edu_core_map_cache__pivot",
+   "component_id": "edu_core_06",
+   "parent": "edu_core_map__pivot",
    "kind": "edu",
    "assembly_position": [
-    2.8281254639940614,
-    0.9063195991091315,
+    2.733220088626292,
+    -3.6086656819300824,
     0
    ],
    "explode_vector": [
@@ -736,8 +707,8 @@
    }
   },
   {
-   "component_id": "edu_cache_core_5_threads",
-   "parent": "edu_cache_core_5__pivot",
+   "component_id": "edu_core_06_threads",
+   "parent": "edu_core_06__pivot",
    "kind": "edu_smt",
    "assembly_position": [
     0,
@@ -765,124 +736,8 @@
    }
   },
   {
-   "component_id": "edu_cache_core_6",
-   "parent": "edu_core_map_cache__pivot",
-   "kind": "edu",
-   "assembly_position": [
-    2.8281254639940614,
-    -0.9063195991091315,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.15
-   }
-  },
-  {
-   "component_id": "edu_cache_core_6_threads",
-   "parent": "edu_cache_core_6__pivot",
-   "kind": "edu_smt",
-   "assembly_position": [
-    0,
-    0,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.15
-   }
-  },
-  {
-   "component_id": "edu_cache_core_7",
-   "parent": "edu_core_map_cache__pivot",
-   "kind": "edu",
-   "assembly_position": [
-    2.8281254639940614,
-    -2.7189587973273945,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.15
-   }
-  },
-  {
-   "component_id": "edu_cache_core_7_threads",
-   "parent": "edu_cache_core_7__pivot",
-   "kind": "edu_smt",
-   "assembly_position": [
-    0,
-    0,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.15
-   }
-  },
-  {
-   "component_id": "edu_l3_cache",
-   "parent": "edu_core_map_cache__pivot",
+   "component_id": "edu_l3_total",
+   "parent": "edu_core_map__pivot",
    "kind": "edu",
    "assembly_position": [
     0,
@@ -910,502 +765,9 @@
    }
   },
   {
-   "component_id": "edu_core_map_standard",
-   "parent": "ccd_standard__pivot",
-   "kind": "edu",
-   "assembly_position": [
-    0,
-    0,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.15
-   }
-  },
-  {
-   "component_id": "edu_standard_core_0",
-   "parent": "edu_core_map_standard__pivot",
-   "kind": "edu",
-   "assembly_position": [
-    -2.8281254639940614,
-    2.718958797327395,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.15
-   }
-  },
-  {
-   "component_id": "edu_standard_core_0_threads",
-   "parent": "edu_standard_core_0__pivot",
-   "kind": "edu_smt",
-   "assembly_position": [
-    0,
-    0,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.15
-   }
-  },
-  {
-   "component_id": "edu_standard_core_1",
-   "parent": "edu_core_map_standard__pivot",
-   "kind": "edu",
-   "assembly_position": [
-    -2.8281254639940614,
-    0.9063195991091315,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.15
-   }
-  },
-  {
-   "component_id": "edu_standard_core_1_threads",
-   "parent": "edu_standard_core_1__pivot",
-   "kind": "edu_smt",
-   "assembly_position": [
-    0,
-    0,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.15
-   }
-  },
-  {
-   "component_id": "edu_standard_core_2",
-   "parent": "edu_core_map_standard__pivot",
-   "kind": "edu",
-   "assembly_position": [
-    -2.8281254639940614,
-    -0.9063195991091315,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.15
-   }
-  },
-  {
-   "component_id": "edu_standard_core_2_threads",
-   "parent": "edu_standard_core_2__pivot",
-   "kind": "edu_smt",
-   "assembly_position": [
-    0,
-    0,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.15
-   }
-  },
-  {
-   "component_id": "edu_standard_core_3",
-   "parent": "edu_core_map_standard__pivot",
-   "kind": "edu",
-   "assembly_position": [
-    -2.8281254639940614,
-    -2.7189587973273945,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.15
-   }
-  },
-  {
-   "component_id": "edu_standard_core_3_threads",
-   "parent": "edu_standard_core_3__pivot",
-   "kind": "edu_smt",
-   "assembly_position": [
-    0,
-    0,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.15
-   }
-  },
-  {
-   "component_id": "edu_standard_core_4",
-   "parent": "edu_core_map_standard__pivot",
-   "kind": "edu",
-   "assembly_position": [
-    2.8281254639940614,
-    2.718958797327395,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.15
-   }
-  },
-  {
-   "component_id": "edu_standard_core_4_threads",
-   "parent": "edu_standard_core_4__pivot",
-   "kind": "edu_smt",
-   "assembly_position": [
-    0,
-    0,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.15
-   }
-  },
-  {
-   "component_id": "edu_standard_core_5",
-   "parent": "edu_core_map_standard__pivot",
-   "kind": "edu",
-   "assembly_position": [
-    2.8281254639940614,
-    0.9063195991091315,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.15
-   }
-  },
-  {
-   "component_id": "edu_standard_core_5_threads",
-   "parent": "edu_standard_core_5__pivot",
-   "kind": "edu_smt",
-   "assembly_position": [
-    0,
-    0,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.15
-   }
-  },
-  {
-   "component_id": "edu_standard_core_6",
-   "parent": "edu_core_map_standard__pivot",
-   "kind": "edu",
-   "assembly_position": [
-    2.8281254639940614,
-    -0.9063195991091315,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.15
-   }
-  },
-  {
-   "component_id": "edu_standard_core_6_threads",
-   "parent": "edu_standard_core_6__pivot",
-   "kind": "edu_smt",
-   "assembly_position": [
-    0,
-    0,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.15
-   }
-  },
-  {
-   "component_id": "edu_standard_core_7",
-   "parent": "edu_core_map_standard__pivot",
-   "kind": "edu",
-   "assembly_position": [
-    2.8281254639940614,
-    -2.7189587973273945,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.15
-   }
-  },
-  {
-   "component_id": "edu_standard_core_7_threads",
-   "parent": "edu_standard_core_7__pivot",
-   "kind": "edu_smt",
-   "assembly_position": [
-    0,
-    0,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.15
-   }
-  },
-  {
-   "component_id": "edu_l3_standard",
-   "parent": "edu_core_map_standard__pivot",
-   "kind": "edu",
+   "component_id": "edu_l3_native",
+   "parent": "ccd_zen3__pivot",
+   "kind": "edu_native",
    "assembly_position": [
     0,
     0,
@@ -1465,8 +827,8 @@
    "parent": "edu_iod_map__pivot",
    "kind": "edu",
    "assembly_position": [
+    3.509675036927621,
     0.0,
-    -3.45,
     0
    ],
    "explode_vector": [
@@ -1494,8 +856,8 @@
    "parent": "edu_iod_map__pivot",
    "kind": "edu",
    "assembly_position": [
-    -4.05,
-    1.2249999999999999,
+    -1.25,
+    3.184859675036927,
     0
    ],
    "explode_vector": [
@@ -1523,37 +885,8 @@
    "parent": "edu_iod_map__pivot",
    "kind": "edu",
    "assembly_position": [
-    4.05,
-    1.2249999999999999,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.15
-   }
-  },
-  {
-   "component_id": "edu_display_graphics",
-   "parent": "edu_iod_map__pivot",
-   "kind": "edu",
-   "assembly_position": [
-    0.0,
-    1.2249999999999999,
+    -1.25,
+    -3.184859675036927,
     0
    ],
    "explode_vector": [

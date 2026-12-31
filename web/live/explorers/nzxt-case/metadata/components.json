@@ -1,0 +1,3868 @@
+{
+ "schema": "comlab.components/1.0.0",
+ "asset_id": "case_nzxt_s5_rgb_deluxe_cc_s51fb_d1",
+ "groups": {
+  "frame": [
+   "Frame and Motherboard Tray",
+   "โครงและถาดเมนบอร์ด"
+  ],
+  "panels": [
+   "Glass, Mesh and Filters",
+   "กระจก ตะแกรง และแผ่นกรอง"
+  ],
+  "fans": [
+   "Side Intakes / Angled Intake / Rear Exhaust",
+   "พัดลมที่ติดตั้งมาให้"
+  ],
+  "leads": [
+   "RGB and Fan Connections",
+   "สายพัดลมและสายไฟสี"
+  ],
+  "io": [
+   "Front I/O and Cables",
+   "พอร์ตด้านหน้าและสาย"
+  ],
+  "mounts": [
+   "Expansion, PSU and Drive Mounts",
+   "สล็อต พาวเวอร์ซัพพลาย และไดรฟ์"
+  ],
+  "context": [
+   "Optional Build and Clearances",
+   "อุปกรณ์ตัวอย่างและระยะเผื่อ"
+  ]
+ },
+ "search_aliases": {
+  "case_root": [
+   "CC-S51FB-D1",
+   "S5 RGB",
+   "chassis",
+   "เคส"
+  ],
+  "side_frame_360": [
+   "F360",
+   "side fan",
+   "พัดลมข้าง"
+  ],
+  "psu_mount": [
+   "PSU",
+   "power supply"
+  ],
+  "front_io": [
+   "front panel",
+   "พอร์ต"
+  ],
+  "chassis_roof": [
+   "radiator",
+   "หม้อน้ำ"
+  ],
+  "tray": [
+   "cable",
+   "สาย"
+  ]
+ },
+ "components": [
+  {
+   "component_id": "case_root",
+   "parent_id": null,
+   "component_group": "frame",
+   "kind": "assembly",
+   "display_name_en": "Complete case",
+   "display_name_th": "เคสทั้งตัว",
+   "description_en": "NZXT S5 RGB Deluxe Black, 210 x 423 x 482 mm, 6.44 kg, with five fans in three units.",
+   "description_th": "NZXT S5 RGB Deluxe Black ขนาด 210 x 423 x 482 มม. หนัก 6.44 กก. มีพัดลมห้าตัวในสามชุด",
+   "principle_en": "A case holds the parts in place and sets the ways that air and cables can take.",
+   "principle_th": "เคสยึดชิ้นส่วนให้อยู่กับที่ และกำหนดทางที่ลมกับสายจะเดินได้",
+   "material_type": "Not stated",
+   "material_type_th": "ผู้ผลิตไม่ได้ระบุ",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec",
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": false,
+   "size_mm": [
+    210,
+    423,
+    482
+   ],
+   "mass_kg": 6.44,
+   "volume_l": 42.8,
+   "ean": "5056547208336",
+   "colour_code": "CC-S51FB-D1",
+   "fans_fitted": 5,
+   "fan_places": 10,
+   "fan_places_free": 5,
+   "controller_included": false,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "case_root"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "chassis",
+   "parent_id": "case_root",
+   "component_group": "frame",
+   "kind": "physical",
+   "display_name_en": "Chassis",
+   "display_name_th": "โครงเคส",
+   "description_en": "The steel body with its two chambers. It stays still in every view.",
+   "description_th": "ตัวถังเหล็กที่แบ่งเป็นสองห้อง อยู่กับที่ในทุกมุมมอง",
+   "principle_en": "Everything else is fixed to it, so it is the reference for every distance.",
+   "principle_th": "ชิ้นอื่นทั้งหมดยึดกับโครงนี้ มันจึงเป็นจุดอ้างอิงของทุกระยะ",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nzxt_product",
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "whole": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "chassis"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "chassis_frame",
+   "parent_id": "chassis",
+   "component_group": "frame",
+   "kind": "physical",
+   "display_name_en": "Frame",
+   "display_name_th": "เฟรมหลัก",
+   "description_en": "Posts, rails and edges that carry the panels.",
+   "description_th": "เสา ราง และขอบที่รับแผงทุกด้าน",
+   "principle_en": "The frame takes the load, so panels can come off without the case twisting.",
+   "principle_th": "เฟรมรับน้ำหนักแทนกระจก แผงจึงถอดออกได้โดยเคสไม่บิด",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nzxt_product",
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "chassis_frame"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "chassis_rear",
+   "parent_id": "chassis",
+   "component_group": "frame",
+   "kind": "physical",
+   "display_name_en": "Rear wall",
+   "display_name_th": "ผนังด้านหลัง",
+   "description_en": "Rear wall with the openings for ports, slots, fan and power supply.",
+   "description_th": "ผนังหลังที่เจาะช่องพอร์ต สล็อต พัดลม และพาวเวอร์ซัพพลาย",
+   "principle_en": "These openings line up the ports of the board and the card.",
+   "principle_th": "ตำแหน่งช่องเหล่านี้ทำให้พอร์ตของบอร์ดและการ์ดจอโผล่ออกมาตรงกัน",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nzxt_product",
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "chassis_rear"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "chassis_floor",
+   "parent_id": "chassis",
+   "component_group": "frame",
+   "kind": "physical",
+   "display_name_en": "Floor",
+   "display_name_th": "พื้นเคส",
+   "description_en": "Perforated floor with the drive rails.",
+   "description_th": "พื้นเจาะรูพร้อมรางยึดไดรฟ์",
+   "principle_en": "The holes let air reach the lower fan.",
+   "principle_th": "รูที่พื้นเป็นทางให้อากาศเข้าสู่พัดลมด้านล่าง",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nzxt_product",
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "chassis_floor"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "chassis_roof",
+   "parent_id": "chassis",
+   "component_group": "frame",
+   "kind": "physical",
+   "display_name_en": "Roof",
+   "display_name_th": "หลังคาเคส",
+   "description_en": "Perforated roof with long screw slots. No fan is fitted here.",
+   "description_th": "หลังคาเจาะรู มีร่องสกรูยาว ตามกล่องไม่มีพัดลมตรงนี้",
+   "principle_en": "Without extra fans the roof is only a passive opening.",
+   "principle_th": "ถ้าไม่ติดพัดลมเพิ่ม หลังคาเป็นเพียงช่องระบายที่ไม่มีแรงดูด",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nzxt_product",
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "roof",
+   "clearance_mm": 53,
+   "clearance_evidence": "VERIFIED",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "chassis_roof"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_roof"
+   ]
+  },
+  {
+   "component_id": "lower_mesh_left",
+   "parent_id": "chassis",
+   "component_group": "frame",
+   "kind": "physical",
+   "display_name_en": "Lower left mesh",
+   "display_name_th": "ตะแกรงล่างด้านซ้าย",
+   "description_en": "Fine mesh strip below the side glass with the NZXT word mark.",
+   "description_th": "แถบตะแกรงละเอียดใต้กระจกข้าง มีคำว่า NZXT",
+   "principle_en": "An opening for the lower chamber.",
+   "principle_th": "ช่องระบายของห้องล่าง",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nzxt_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "lower_mesh_left"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "front_cover",
+   "parent_id": "chassis",
+   "component_group": "frame",
+   "kind": "physical",
+   "display_name_en": "Lower front cover",
+   "display_name_th": "แผ่นหน้าด้านล่าง",
+   "description_en": "Solid strip under the front glass. It frames the front connectors.",
+   "description_th": "แถบทึบใต้กระจกหน้า ล้อมชุดพอร์ตด้านหน้า",
+   "principle_en": "It is solid, so no air comes in through the front.",
+   "principle_th": "ส่วนนี้ทึบ ลมจึงไม่ได้เข้าทางด้านหน้า",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nzxt_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "front_cover"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "shroud",
+   "parent_id": "chassis",
+   "component_group": "frame",
+   "kind": "physical",
+   "display_name_en": "Power supply cover",
+   "display_name_th": "ฝาครอบห้องล่าง",
+   "description_en": "Perforated shelf that separates the lower chamber. It has two free fan places.",
+   "description_th": "ชั้นเจาะรูที่กั้นห้องล่าง มีที่ว่างสำหรับพัดลมสองตัว",
+   "principle_en": "It keeps cables and power supply apart from the main chamber.",
+   "principle_th": "แยกสายและพาวเวอร์ซัพพลายออกจากห้องหลัก",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nzxt_product",
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "shroud"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "angled_basin",
+   "parent_id": "chassis",
+   "component_group": "frame",
+   "kind": "physical",
+   "display_name_en": "Angled fan seat",
+   "display_name_th": "ฐานเอียงของพัดลมล่าง",
+   "description_en": "Sloped seat of the lower fan. The angle of 20 degrees is measured from a picture.",
+   "description_th": "ฐานลาดเอียงของพัดลมล่าง มุม 20 องศาวัดจากภาพ ไม่ใช่ตัวเลขจากผู้ผลิต",
+   "principle_en": "The slope points the rising air towards the graphics card.",
+   "principle_th": "ความเอียงทำให้ลมที่ขึ้นมาพุ่งไปทางการ์ดจอ",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nzxt_product",
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "angled_basin"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "feet",
+   "parent_id": "chassis",
+   "component_group": "frame",
+   "kind": "physical",
+   "display_name_en": "Feet",
+   "display_name_th": "ขาเคส",
+   "description_en": "Four feet that keep the floor 12 mm above the table.",
+   "description_th": "ขาสี่จุด ยกพื้นเคสขึ้นจากโต๊ะประมาณ 12 มม.",
+   "principle_en": "This gap matters because the lower fan draws from it.",
+   "principle_th": "ช่องใต้เคสนี้จำเป็น เพราะพัดลมล่างดูดอากาศจากตรงนี้",
+   "material_type": "Rubber and plastic",
+   "material_type_th": "ยางและพลาสติก",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nzxt_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "feet"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "tray",
+   "parent_id": "chassis",
+   "component_group": "frame",
+   "kind": "physical",
+   "display_name_en": "Motherboard tray",
+   "display_name_th": "ถาดเมนบอร์ด",
+   "description_en": "Plate that carries the board. Cables run behind it in a space of up to 22 mm.",
+   "description_th": "แผ่นที่ยึดเมนบอร์ด ด้านหลังมีที่เดินสายได้ไม่เกิน 22 มม.",
+   "principle_en": "Openings around it let each cable come out near its header.",
+   "principle_th": "ช่องเปิดรอบถาดให้สายโผล่ใกล้ขั้วที่ต้องใช้",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nzxt_manual",
+    "nzxt_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "board",
+   "clearance_mm": 22,
+   "clearance_evidence": "VERIFIED",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "tray"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_gpu_zone",
+    "anchor_cpu_zone",
+    "anchor_tray",
+    "anchor_cpu_surface",
+    "anchor_cable_corridor"
+   ]
+  },
+  {
+   "component_id": "standoffs",
+   "parent_id": "tray",
+   "component_group": "frame",
+   "kind": "physical",
+   "display_name_en": "Standoffs A1 to A9",
+   "display_name_th": "เสารองบอร์ด A1 ถึง A9",
+   "description_en": "Nine standoffs set for an ATX board, as drawn in the manual.",
+   "description_th": "เสารองเก้าต้นตั้งไว้สำหรับบอร์ด ATX ตามผังในคู่มือ",
+   "principle_en": "They keep the back of the board off the steel. Each one must meet a hole.",
+   "principle_th": "เสายกด้านหลังบอร์ดไม่ให้แตะเหล็ก ทุกต้นต้องตรงกับรูของบอร์ด",
+   "learning_note_th": "ลองเลือกบอร์ดสามขนาด แล้วเทียบวงกับเสา",
+   "learning_note_en": "Choose the three board sizes and compare rings with standoffs.",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "board",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "standoffs"
+   ],
+   "animation_ids": [
+    "mount_board"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "glass_left",
+   "parent_id": "case_root",
+   "component_group": "panels",
+   "kind": "physical",
+   "display_name_en": "Left glass panel",
+   "display_name_th": "กระจกข้างซ้าย",
+   "description_en": "Clear side panel. It tips out at the top and comes away without tools.",
+   "description_th": "แผงใสด้านข้าง ถอดโดยเอียงขอบบนออกแล้วยก ไม่ต้องใช้เครื่องมือ",
+   "principle_en": "Open it to reach the board and the card.",
+   "principle_th": "เปิดแผงนี้เพื่อเข้าถึงเมนบอร์ดและการ์ดจอ",
+   "material_type": "Tempered glass",
+   "material_type_th": "กระจกนิรภัย",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nzxt_manual",
+    "nzxt_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "panel_state": "closed",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "glass_left"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "remove_panel"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "glass_front",
+   "parent_id": "case_root",
+   "component_group": "panels",
+   "kind": "physical",
+   "display_name_en": "Front glass panel",
+   "display_name_th": "กระจกหน้า",
+   "description_en": "Solid front pane. The manual takes it off after both side panels.",
+   "description_th": "กระจกหน้าทึบลม คู่มือให้ถอดหลังแผงข้างทั้งสอง",
+   "principle_en": "Glass has no holes, so no air passes here.",
+   "principle_th": "กระจกไม่มีรู ลมจึงผ่านตรงนี้ไม่ได้",
+   "learning_note_th": "ลองเปิดทิศทางลม แล้วดูว่ามีลูกศรผ่านกระจกหน้าหรือไม่",
+   "learning_note_en": "Turn on the airflow and see whether any arrow passes the front glass.",
+   "material_type": "Tempered glass",
+   "material_type_th": "กระจกนิรภัย",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nzxt_manual",
+    "nzxt_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "panel_state": "closed",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "glass_front"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "remove_panel",
+    "remove_front_glass"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "panel_right",
+   "parent_id": "case_root",
+   "component_group": "panels",
+   "kind": "physical",
+   "display_name_en": "Right steel panel",
+   "display_name_th": "แผงเหล็กด้านขวา",
+   "description_en": "Steel panel with a mesh field in front of the three side fans.",
+   "description_th": "แผงเหล็กที่มีตะแกรงตรงหน้าพัดลมข้างสามตัว",
+   "principle_en": "It closes the cable space and is the main way in for air.",
+   "principle_th": "เป็นทั้งฝาปิดห้องสายและช่องลมเข้าหลัก",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nzxt_manual",
+    "nzxt_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "panel_state": "closed",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "panel_right"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "remove_panel",
+    "close_panel"
+   ],
+   "anchor_ids": [
+    "anchor_mesh_right",
+    "anchor_right_panel"
+   ]
+  },
+  {
+   "component_id": "filter_top",
+   "parent_id": "case_root",
+   "component_group": "panels",
+   "kind": "physical",
+   "display_name_en": "Top filter",
+   "display_name_th": "แผ่นกรองด้านบน",
+   "description_en": "Removable PVC mesh on the roof.",
+   "description_th": "ตะแกรง PVC ถอดล้างได้ วางบนหลังคา",
+   "principle_en": "It keeps dust from falling through the roof.",
+   "principle_th": "กันฝุ่นตกลงมาทางช่องหลังคา",
+   "material_type": "PVC mesh",
+   "material_type_th": "ตะแกรง PVC",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec",
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "panel_state": "closed",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "filter_top"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "slide_filter"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "filter_bottom",
+   "parent_id": "case_root",
+   "component_group": "panels",
+   "kind": "physical",
+   "display_name_en": "Bottom filter",
+   "display_name_th": "แผ่นกรองด้านล่าง",
+   "description_en": "Removable PVC mesh under the floor. It slides out to the front.",
+   "description_th": "ตะแกรง PVC ถอดล้างได้ เลื่อนออกทางด้านหน้า",
+   "principle_en": "The lower fan draws through it, so clogging cuts the air.",
+   "principle_th": "พัดลมล่างดูดลมผ่านแผ่นนี้ ถ้าฝุ่นอุดตัน ลมจะเข้าน้อยลง",
+   "material_type": "PVC mesh",
+   "material_type_th": "ตะแกรง PVC",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec",
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "panel_state": "closed",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "filter_bottom"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "slide_filter"
+   ],
+   "anchor_ids": [
+    "anchor_bottom_filter"
+   ]
+  },
+  {
+   "component_id": "side_frame_360",
+   "parent_id": "case_root",
+   "component_group": "fans",
+   "kind": "physical",
+   "display_name_en": "Side intake unit, 3 x 120 mm",
+   "display_name_th": "ชุดพัดลมดูดเข้าด้านข้าง 3 x 120 มม.",
+   "description_en": "One 360 mm frame with three reverse-blade fans. It fills three of the ten fan places.",
+   "description_th": "กรอบยาว 360 มม. ชิ้นเดียว มีพัดลมใบกลับทางสามตัว ใช้ที่ติดพัดลมไปสามจากสิบตำแหน่ง",
+   "principle_en": "Reverse blades let the open side face inwards while the fan still draws air in.",
+   "principle_th": "ใบพัดแบบกลับทางทำให้ด้านที่สวยหันเข้าในเคส แต่ยังดูดลมเข้า",
+   "material_type": "Plastic",
+   "material_type_th": "พลาสติก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec",
+    "nzxt_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "airflow_axis": [
+    -1,
+    0,
+    0
+   ],
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "side_frame_360"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_side_01",
+    "anchor_side_02",
+    "anchor_side_03"
+   ]
+  },
+  {
+   "component_id": "side_rotor_01",
+   "parent_id": "side_frame_360",
+   "component_group": "fans",
+   "kind": "physical",
+   "display_name_en": "Upper side rotor",
+   "display_name_th": "ใบพัดข้างตัวบน",
+   "description_en": "Upper rotor of the side unit.",
+   "description_th": "ใบพัดตัวบนของชุดข้าง",
+   "principle_en": "The motor turns it. The light is a separate circuit.",
+   "principle_th": "หมุนด้วยมอเตอร์ ส่วนไฟเป็นวงจรอีกชุด",
+   "material_type": "Plastic",
+   "material_type_th": "พลาสติก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec",
+    "nzxt_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "air",
+   "airflow_axis": [
+    -1,
+    0,
+    0
+   ],
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "side_rotor_01"
+   ],
+   "animation_ids": [
+    "spin_fans"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "side_rotor_02",
+   "parent_id": "side_frame_360",
+   "component_group": "fans",
+   "kind": "physical",
+   "display_name_en": "Middle side rotor",
+   "display_name_th": "ใบพัดข้างตัวกลาง",
+   "description_en": "Middle rotor of the side unit.",
+   "description_th": "ใบพัดตัวกลางของชุดข้าง",
+   "principle_en": "It shares one frame with the other two, so they come out together.",
+   "principle_th": "อยู่ในกรอบเดียวกับอีกสองตัว จึงถอดออกพร้อมกัน",
+   "material_type": "Plastic",
+   "material_type_th": "พลาสติก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec",
+    "nzxt_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "air",
+   "airflow_axis": [
+    -1,
+    0,
+    0
+   ],
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "side_rotor_02"
+   ],
+   "animation_ids": [
+    "spin_fans"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "side_rotor_03",
+   "parent_id": "side_frame_360",
+   "component_group": "fans",
+   "kind": "physical",
+   "display_name_en": "Lower side rotor",
+   "display_name_th": "ใบพัดข้างตัวล่าง",
+   "description_en": "Lower rotor of the side unit.",
+   "description_th": "ใบพัดตัวล่างของชุดข้าง",
+   "principle_en": "It sends air towards the graphics card.",
+   "principle_th": "ส่งลมเข้าไปแถวการ์ดจอ",
+   "material_type": "Plastic",
+   "material_type_th": "พลาสติก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec",
+    "nzxt_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "air",
+   "airflow_axis": [
+    -1,
+    0,
+    0
+   ],
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "side_rotor_03"
+   ],
+   "animation_ids": [
+    "spin_fans"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "bottom_angle_frame",
+   "parent_id": "case_root",
+   "component_group": "fans",
+   "kind": "physical",
+   "display_name_en": "Angled bottom intake",
+   "display_name_th": "พัดลมดูดลมเข้าด้านล่างแบบเอียง",
+   "description_en": "This fan takes air from below and sends it up towards the graphics card. Its slope helps to set the direction.",
+   "description_th": "พัดลมตัวนี้รับอากาศจากด้านล่างแล้วส่งขึ้นไปยังบริเวณการ์ดจอ ตำแหน่งเอียงช่วยกำหนดทิศทางลม",
+   "principle_en": "Air passes the filter and the floor before it gets here.",
+   "principle_th": "อากาศผ่านแผ่นกรองและพื้นเคสก่อนถึงพัดลม",
+   "learning_note_th": "ลองปิดกั้นช่องลมด้านล่างในแบบจำลอง แล้วสังเกตเส้นทางลมที่เปลี่ยนไปบริเวณการ์ดจอ",
+   "learning_note_en": "Block the opening below in the model and watch how the air near the graphics card changes.",
+   "material_type": "Plastic",
+   "material_type_th": "พลาสติก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec",
+    "nzxt_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "airflow_axis": "local +z of the tilted frame",
+   "tilt_deg": 20,
+   "tilt_evidence": "RECONSTRUCTED",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "bottom_angle_frame"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_angled_intake"
+   ]
+  },
+  {
+   "component_id": "bottom_rotor",
+   "parent_id": "bottom_angle_frame",
+   "component_group": "fans",
+   "kind": "physical",
+   "display_name_en": "Bottom rotor",
+   "display_name_th": "ใบพัดล่าง",
+   "description_en": "Rotor of the angled intake.",
+   "description_th": "ใบพัดของชุดล่างแบบเอียง",
+   "principle_en": "It turns about an axis that is tilted with its seat.",
+   "principle_th": "หมุนรอบแกนที่เอียงตามฐาน",
+   "material_type": "Plastic",
+   "material_type_th": "พลาสติก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec",
+    "nzxt_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "air",
+   "airflow_axis": "local +z of the tilted frame",
+   "tilt_deg": 20,
+   "tilt_evidence": "RECONSTRUCTED",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "bottom_rotor"
+   ],
+   "animation_ids": [
+    "spin_fans"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "rear_frame",
+   "parent_id": "case_root",
+   "component_group": "fans",
+   "kind": "physical",
+   "display_name_en": "Rear exhaust",
+   "display_name_th": "พัดลมดูดออกด้านหลัง",
+   "description_en": "One 120 mm fan that blows out through the rear wall.",
+   "description_th": "พัดลม 120 มม. หนึ่งตัว เป่าออกทางผนังหลัง",
+   "principle_en": "It takes warm air from around the processor out of the case.",
+   "principle_th": "พาอากาศอุ่นรอบซีพียูออกจากเคส",
+   "material_type": "Plastic",
+   "material_type_th": "พลาสติก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec",
+    "nzxt_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "airflow_axis": [
+    0,
+    1,
+    0
+   ],
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "rear_frame"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": [
+    "anchor_rear_exit"
+   ]
+  },
+  {
+   "component_id": "rear_rotor",
+   "parent_id": "rear_frame",
+   "component_group": "fans",
+   "kind": "physical",
+   "display_name_en": "Rear rotor",
+   "display_name_th": "ใบพัดหลัง",
+   "description_en": "Rotor of the rear exhaust.",
+   "description_th": "ใบพัดของพัดลมหลัง",
+   "principle_en": "Normal blades, unlike the other four with reverse blades.",
+   "principle_th": "ใบพัดแบบปกติ ต่างจากอีกสี่ตัวที่เป็นใบกลับทาง",
+   "material_type": "Plastic",
+   "material_type_th": "พลาสติก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec",
+    "nzxt_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "air",
+   "airflow_axis": [
+    0,
+    1,
+    0
+   ],
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "rear_rotor"
+   ],
+   "animation_ids": [
+    "spin_fans"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "lead_side_pwm",
+   "parent_id": "side_frame_360",
+   "component_group": "leads",
+   "kind": "physical",
+   "display_name_en": "Side unit motor lead",
+   "display_name_th": "สายมอเตอร์ของชุดข้าง",
+   "description_en": "4-pin PWM lead for the three side motors. Its length is not published.",
+   "description_th": "สาย PWM 4 ขาของมอเตอร์สามตัวด้านข้าง ผู้ผลิตไม่ได้บอกความยาว",
+   "principle_en": "It feeds the motors and carries the speed command, not the light.",
+   "principle_th": "จ่ายไฟและรับคำสั่งความเร็ว ไม่เกี่ยวกับไฟสี",
+   "material_type": "Black wires and plug",
+   "material_type_th": "สายและหัวต่อสีดำ",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fans",
+   "header_type": "fan_pwm_4pin",
+   "connection_status": "not_connected",
+   "pin_assignment": "UNKNOWN",
+   "length_mm": "UNKNOWN",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "lead_side_pwm"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_pwm_side"
+   ]
+  },
+  {
+   "component_id": "lead_side_argb",
+   "parent_id": "side_frame_360",
+   "component_group": "leads",
+   "kind": "physical",
+   "display_name_en": "Side unit light lead",
+   "display_name_th": "สายไฟสีของชุดข้าง",
+   "description_en": "3-pin 5 V ARGB lead of the side unit.",
+   "description_th": "สาย ARGB 5 V 3 ขาของชุดข้าง",
+   "principle_en": "It belongs on a 5 V ARGB header only.",
+   "principle_th": "ต้องต่อกับขั้ว 5 V ARGB เท่านั้น",
+   "material_type": "Black wires and plug",
+   "material_type_th": "สายและหัวต่อสีดำ",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fans",
+   "header_type": "argb_5v_3pin",
+   "connection_status": "not_connected",
+   "pin_assignment": "UNKNOWN",
+   "length_mm": "UNKNOWN",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "lead_side_argb"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_argb_side"
+   ]
+  },
+  {
+   "component_id": "lead_bottom_pwm",
+   "parent_id": "bottom_angle_frame",
+   "component_group": "leads",
+   "kind": "physical",
+   "display_name_en": "Bottom fan motor lead",
+   "display_name_th": "สายมอเตอร์ของพัดลมล่าง",
+   "description_en": "4-pin PWM lead of the bottom fan.",
+   "description_th": "สาย PWM 4 ขาของพัดลมล่าง",
+   "principle_en": "The fan turns once this is plugged in.",
+   "principle_th": "เสียบแล้วพัดลมจึงหมุน",
+   "material_type": "Black wires and plug",
+   "material_type_th": "สายและหัวต่อสีดำ",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fans",
+   "header_type": "fan_pwm_4pin",
+   "connection_status": "not_connected",
+   "pin_assignment": "UNKNOWN",
+   "length_mm": "UNKNOWN",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "lead_bottom_pwm"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_pwm_bottom"
+   ]
+  },
+  {
+   "component_id": "lead_bottom_argb",
+   "parent_id": "bottom_angle_frame",
+   "component_group": "leads",
+   "kind": "physical",
+   "display_name_en": "Bottom fan light lead",
+   "display_name_th": "สายไฟสีของพัดลมล่าง",
+   "description_en": "3-pin 5 V ARGB lead of the bottom fan.",
+   "description_th": "สาย ARGB 5 V 3 ขาของพัดลมล่าง",
+   "principle_en": "Without it the fan still turns, but stays dark.",
+   "principle_th": "ไม่เสียบ พัดลมก็ยังหมุน แต่ไฟไม่ติด",
+   "material_type": "Black wires and plug",
+   "material_type_th": "สายและหัวต่อสีดำ",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fans",
+   "header_type": "argb_5v_3pin",
+   "connection_status": "not_connected",
+   "pin_assignment": "UNKNOWN",
+   "length_mm": "UNKNOWN",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "lead_bottom_argb"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_argb_bottom"
+   ]
+  },
+  {
+   "component_id": "lead_rear_pwm",
+   "parent_id": "rear_frame",
+   "component_group": "leads",
+   "kind": "physical",
+   "display_name_en": "Rear fan motor lead",
+   "display_name_th": "สายมอเตอร์ของพัดลมหลัง",
+   "description_en": "4-pin PWM lead of the rear fan.",
+   "description_th": "สาย PWM 4 ขาของพัดลมหลัง",
+   "principle_en": "The fan turns once this is plugged in.",
+   "principle_th": "เสียบแล้วพัดลมจึงหมุน",
+   "material_type": "Black wires and plug",
+   "material_type_th": "สายและหัวต่อสีดำ",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fans",
+   "header_type": "fan_pwm_4pin",
+   "connection_status": "not_connected",
+   "pin_assignment": "UNKNOWN",
+   "length_mm": "UNKNOWN",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "lead_rear_pwm"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_pwm_rear"
+   ]
+  },
+  {
+   "component_id": "lead_rear_argb",
+   "parent_id": "rear_frame",
+   "component_group": "leads",
+   "kind": "physical",
+   "display_name_en": "Rear fan light lead",
+   "display_name_th": "สายไฟสีของพัดลมหลัง",
+   "description_en": "3-pin 5 V ARGB lead of the rear fan.",
+   "description_th": "สาย ARGB 5 V 3 ขาของพัดลมหลัง",
+   "principle_en": "It is separate from the motor lead.",
+   "principle_th": "เป็นคนละสายกับมอเตอร์",
+   "material_type": "Black wires and plug",
+   "material_type_th": "สายและหัวต่อสีดำ",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fans",
+   "header_type": "argb_5v_3pin",
+   "connection_status": "not_connected",
+   "pin_assignment": "UNKNOWN",
+   "length_mm": "UNKNOWN",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "lead_rear_argb"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_argb_rear"
+   ]
+  },
+  {
+   "component_id": "edu_plug_pwm",
+   "parent_id": "case_root",
+   "component_group": "leads",
+   "kind": "physical",
+   "display_name_en": "Enlarged 4-pin PWM plug",
+   "display_name_th": "หัวต่อ PWM 4 ขาแบบขยาย",
+   "description_en": "Five times enlarged. Two ribs set which way it goes on.",
+   "description_th": "ขยายห้าเท่า สันสองเส้นกำหนดด้านที่เสียบได้",
+   "principle_en": "For the fan motor.",
+   "principle_th": "สำหรับมอเตอร์พัดลม",
+   "material_type": "Teaching part",
+   "material_type_th": "ชิ้นส่วนเพื่อการสอน",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fans",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "edu_plug_pwm"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_plug_argb",
+   "parent_id": "case_root",
+   "component_group": "leads",
+   "kind": "physical",
+   "display_name_en": "Enlarged 5 V ARGB plug",
+   "display_name_th": "หัวต่อ 5 V ARGB 3 ขาแบบขยาย",
+   "description_en": "Five times enlarged. One of four places is closed.",
+   "description_th": "ขยายห้าเท่า จากสี่ช่องมีหนึ่งช่องถูกปิดไว้",
+   "principle_en": "The closed place helps to stop a wrong connection.",
+   "principle_th": "ช่องที่ปิดช่วยกันการเสียบผิดขั้ว",
+   "material_type": "Teaching part",
+   "material_type_th": "ชิ้นส่วนเพื่อการสอน",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fans",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "edu_plug_argb"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_plug_rgb",
+   "parent_id": "case_root",
+   "component_group": "leads",
+   "kind": "physical",
+   "display_name_en": "Enlarged 12 V RGB plug",
+   "display_name_th": "หัวต่อ 12 V RGB 4 ขาแบบขยาย",
+   "description_en": "Five times enlarged, for comparison. This case does not use it.",
+   "description_th": "ขยายห้าเท่าเพื่อเทียบ เคสนี้ไม่ใช้หัวแบบนี้",
+   "principle_en": "12 V on a 5 V light can damage it.",
+   "principle_th": "จ่าย 12 V เข้าไฟ 5 V อาจทำให้ไฟเสีย",
+   "learning_note_th": "ลองเลือกขั้ว RGB 12 V ในบทเรียนพัดลมและไฟ แล้วดูคำเตือน",
+   "learning_note_en": "Choose the 12 V RGB header in the fan lesson and read the warning.",
+   "material_type": "Teaching part",
+   "material_type_th": "ชิ้นส่วนเพื่อการสอน",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fans",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "edu_plug_rgb"
+   ],
+   "animation_ids": [
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "edu_airflow",
+   "parent_id": "case_root",
+   "component_group": "leads",
+   "kind": "edu_overlay",
+   "display_name_en": "Airflow arrows",
+   "display_name_th": "ลูกศรทิศทางลม",
+   "description_en": "Arrows that show the direction of air only.",
+   "description_th": "ลูกศรแสดงเฉพาะทิศทางลม",
+   "principle_en": "A simulated direction for learning. No temperature is measured.",
+   "principle_th": "ทิศทางลมจำลองเพื่อการเรียนรู้ ไม่มีการวัดอุณหภูมิจริง",
+   "material_type": "Teaching part",
+   "material_type_th": "ชิ้นส่วนเพื่อการสอน",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "air",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "edu_airflow"
+   ],
+   "animation_ids": [
+    "trace_airflow"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "front_io",
+   "parent_id": "case_root",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "Front connector module",
+   "display_name_th": "ชุดพอร์ตด้านหน้า",
+   "description_en": "Button and ports in one replaceable module.",
+   "description_th": "ปุ่มและพอร์ตรวมเป็นชุดเดียว เปลี่ยนได้",
+   "principle_en": "Each port has its own lead to the board.",
+   "principle_th": "แต่ละพอร์ตมีสายของตัวเองไปที่เมนบอร์ด",
+   "material_type": "Plastic",
+   "material_type_th": "พลาสติก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec",
+    "nzxt_io_guide"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "front_io"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "power_button",
+   "parent_id": "front_io",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "Power button",
+   "display_name_th": "ปุ่มเปิดเครื่อง",
+   "description_en": "Round power button on the left of the module.",
+   "description_th": "ปุ่มกลมอยู่ซ้ายสุดของชุด",
+   "principle_en": "It reaches the board through the F_PANEL lead.",
+   "principle_th": "ต่อผ่านสาย F_PANEL ไปที่เมนบอร์ด",
+   "material_type": "Plastic",
+   "material_type_th": "พลาสติก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec",
+    "nzxt_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "power_button"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_power_button"
+   ]
+  },
+  {
+   "component_id": "usb_a_01",
+   "parent_id": "front_io",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "USB-A port 1",
+   "display_name_th": "พอร์ต USB-A ช่องที่ 1",
+   "description_en": "USB 3.2 Gen 1 Type-A, up to 5 Gb/s.",
+   "description_th": "USB 3.2 Gen 1 Type-A สูงสุด 5 Gb/s",
+   "principle_en": "Both ports share one 19-pin lead.",
+   "principle_th": "สองช่องใช้สาย 19 ขาเส้นเดียวกัน",
+   "material_type": "Metal and plastic",
+   "material_type_th": "โลหะและพลาสติก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec",
+    "nzxt_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "usb_a_01"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_usb_a_01"
+   ]
+  },
+  {
+   "component_id": "usb_a_02",
+   "parent_id": "front_io",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "USB-A port 2",
+   "display_name_th": "พอร์ต USB-A ช่องที่ 2",
+   "description_en": "USB 3.2 Gen 1 Type-A, up to 5 Gb/s.",
+   "description_th": "USB 3.2 Gen 1 Type-A สูงสุด 5 Gb/s",
+   "principle_en": "Both ports share one 19-pin lead.",
+   "principle_th": "สองช่องใช้สาย 19 ขาเส้นเดียวกัน",
+   "material_type": "Metal and plastic",
+   "material_type_th": "โลหะและพลาสติก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec",
+    "nzxt_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "usb_a_02"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_usb_a_02"
+   ]
+  },
+  {
+   "component_id": "usb_c",
+   "parent_id": "front_io",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "USB-C port",
+   "display_name_th": "พอร์ต USB-C",
+   "description_en": "USB 3.2 Gen 2x2 Type-C, up to 20 Gb/s if the board supports it.",
+   "description_th": "USB 3.2 Gen 2x2 Type-C สูงสุด 20 Gb/s ถ้าเมนบอร์ดรองรับ",
+   "principle_en": "A port on the case is not enough. The board needs the header and the support.",
+   "principle_th": "มีช่องบนเคสไม่ได้แปลว่าใช้ได้ บอร์ดต้องมีขั้วและรองรับด้วย",
+   "material_type": "Metal and plastic",
+   "material_type_th": "โลหะและพลาสติก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec",
+    "nzxt_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "usb_c"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_usb_c"
+   ]
+  },
+  {
+   "component_id": "headset_jack",
+   "parent_id": "front_io",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "Headset jack",
+   "display_name_th": "ช่องหูฟัง",
+   "description_en": "One 3.5 mm jack for headphones and microphone.",
+   "description_th": "ช่อง 3.5 มม. ช่องเดียวสำหรับหูฟังและไมค์",
+   "principle_en": "It reaches the board through the HD AUDIO lead.",
+   "principle_th": "ต่อผ่านสาย HD AUDIO ไปที่บอร์ด",
+   "material_type": "Metal and plastic",
+   "material_type_th": "โลหะและพลาสติก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec",
+    "nzxt_product"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "headset_jack"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_audio"
+   ]
+  },
+  {
+   "component_id": "lead_f_panel",
+   "parent_id": "front_io",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "Front panel lead",
+   "display_name_th": "สาย F_PANEL",
+   "description_en": "Lead of the power button.",
+   "description_th": "สายของปุ่มเปิดเครื่อง",
+   "principle_en": "It runs behind the tray and out of a lower opening.",
+   "principle_th": "เดินหลังถาดแล้วออกช่องล่างไปที่ขอบล่างของบอร์ด",
+   "material_type": "Black wires and plug",
+   "material_type_th": "สายและหัวต่อสีดำ",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "route",
+   "header_type": "F_PANEL",
+   "connection_status": "not_connected",
+   "pin_assignment": "UNKNOWN",
+   "length_mm": "UNKNOWN",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "lead_f_panel"
+   ],
+   "animation_ids": [
+    "route_bundle"
+   ],
+   "anchor_ids": [
+    "anchor_lead_f_panel"
+   ]
+  },
+  {
+   "component_id": "lead_usb_a",
+   "parent_id": "front_io",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "USB 19-pin lead",
+   "display_name_th": "สาย USB 19 ขา",
+   "description_en": "Lead for both USB-A ports.",
+   "description_th": "สายของพอร์ต USB-A ทั้งสองช่อง",
+   "principle_en": "A large plug whose contacts bend easily, so push it straight.",
+   "principle_th": "หัวใหญ่ งอขาง่าย จึงต้องเสียบตรง",
+   "material_type": "Black cable and plug",
+   "material_type_th": "สายและหัวต่อสีดำ",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "route",
+   "header_type": "USB 3.2 Gen 1 19-pin",
+   "connection_status": "not_connected",
+   "pin_assignment": "UNKNOWN",
+   "length_mm": "UNKNOWN",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "lead_usb_a"
+   ],
+   "animation_ids": [
+    "route_bundle"
+   ],
+   "anchor_ids": [
+    "anchor_lead_usb_a"
+   ]
+  },
+  {
+   "component_id": "lead_usb_c",
+   "parent_id": "front_io",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "USB-C lead",
+   "display_name_th": "สาย USB-C ด้านหน้า",
+   "description_en": "Lead for the USB-C port. Our example board has no header for it.",
+   "description_th": "สายของพอร์ต USB-C บอร์ดตัวอย่างของเราไม่มีขั้วนี้",
+   "principle_en": "Without a header, tie it back. Never force it elsewhere.",
+   "principle_th": "ถ้าไม่มีขั้ว ให้รวบเก็บไว้ อย่าฝืนเสียบขั้วอื่น",
+   "material_type": "Black cable and plug",
+   "material_type_th": "สายและหัวต่อสีดำ",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "route",
+   "header_type": "front USB Type-C",
+   "connection_status": "not_connected",
+   "pin_assignment": "UNKNOWN",
+   "length_mm": "UNKNOWN",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "lead_usb_c"
+   ],
+   "animation_ids": [
+    "route_bundle"
+   ],
+   "anchor_ids": [
+    "anchor_lead_usb_c"
+   ]
+  },
+  {
+   "component_id": "lead_audio",
+   "parent_id": "front_io",
+   "component_group": "io",
+   "kind": "physical",
+   "display_name_en": "Audio lead",
+   "display_name_th": "สาย HD AUDIO",
+   "description_en": "Lead for the headset jack.",
+   "description_th": "สายของช่องหูฟัง",
+   "principle_en": "The audio header is often in the lower corner near the rear.",
+   "principle_th": "ขั้วเสียงมักอยู่มุมล่างใกล้ผนังหลัง",
+   "material_type": "Black cable and plug",
+   "material_type_th": "สายและหัวต่อสีดำ",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "route",
+   "header_type": "HD AUDIO",
+   "connection_status": "not_connected",
+   "pin_assignment": "UNKNOWN",
+   "length_mm": "UNKNOWN",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "lead_audio"
+   ],
+   "animation_ids": [
+    "route_bundle"
+   ],
+   "anchor_ids": [
+    "anchor_lead_audio"
+   ]
+  },
+  {
+   "component_id": "psu_mount",
+   "parent_id": "chassis",
+   "component_group": "mounts",
+   "kind": "physical",
+   "display_name_en": "Power supply bay",
+   "display_name_th": "ที่ติดตั้งพาวเวอร์ซัพพลาย",
+   "description_en": "Bay for units up to 200 mm deep, fixed by four screws at the rear.",
+   "description_th": "ช่องสำหรับตัวที่ลึกไม่เกิน 200 มม. ยึดสกรูสี่ตัวด้านหลัง",
+   "principle_en": "It goes in from the right, before the cables.",
+   "principle_th": "ใส่จากด้านขวา ก่อนเดินสาย",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nzxt_manual",
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fit",
+   "occupied_by": null,
+   "clearance_mm": 200,
+   "clearance_evidence": "VERIFIED",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "psu_mount"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "anchor_psu_rear"
+   ]
+  },
+  {
+   "component_id": "bay_25",
+   "parent_id": "case_root",
+   "component_group": "mounts",
+   "kind": "physical",
+   "display_name_en": "2.5-inch bracket",
+   "display_name_th": "ที่ยึดไดรฟ์ 2.5 นิ้ว",
+   "description_en": "One bracket behind the tray.",
+   "description_th": "แผ่นยึดหนึ่งชุดด้านหลังถาด",
+   "principle_en": "The drive sits in the cable space, out of the air path.",
+   "principle_th": "ไดรฟ์อยู่ในห้องสาย ไม่ขวางลม",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec",
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "occupied_by": null,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "bay_25"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "bay_35",
+   "parent_id": "chassis",
+   "component_group": "mounts",
+   "kind": "physical",
+   "display_name_en": "3.5-inch place",
+   "display_name_th": "ที่ยึดไดรฟ์ 3.5 นิ้ว",
+   "description_en": "One drive on the floor of the lower chamber, screwed from below.",
+   "description_th": "วางไดรฟ์ได้หนึ่งตัวบนพื้นห้องล่าง ขันสกรูจากใต้เคส",
+   "principle_en": "It needs two cables: data and power.",
+   "principle_th": "ต้องใช้สายสองเส้น คือข้อมูลกับไฟ",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec",
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": false,
+   "occupied_by": null,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "bay_35"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "slot_shield",
+   "parent_id": "case_root",
+   "component_group": "mounts",
+   "kind": "physical",
+   "display_name_en": "Slot screw cover",
+   "display_name_th": "ฝาปิดสกรูสล็อต",
+   "description_en": "Loose cover over the slot screws at the rear.",
+   "description_th": "ฝาครอบสกรูของสล็อตที่ด้านหลัง",
+   "principle_en": "It comes off before any slot cover.",
+   "principle_th": "ต้องถอดก่อนจึงจะถอดแผ่นปิดสล็อตได้",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "RECONSTRUCTED",
+   "reference_sources": [
+    "nzxt_manual",
+    "nzxt_product"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fit",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "slot_shield"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "fit_gpu"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "expansion_slot_01",
+   "parent_id": "case_root",
+   "component_group": "mounts",
+   "kind": "physical",
+   "display_name_en": "Expansion slot 1",
+   "display_name_th": "สล็อตขยาย 1",
+   "description_en": "Top slot cover.",
+   "description_th": "แผ่นปิดสล็อตบนสุด",
+   "principle_en": "Covers keep dust and stray air out.",
+   "principle_th": "แผ่นปิดกันฝุ่นและลมรั่วเมื่อไม่ได้ใช้",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "occupied_by": null,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "expansion_slot_01"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "expansion_slot_02",
+   "parent_id": "case_root",
+   "component_group": "mounts",
+   "kind": "physical",
+   "display_name_en": "Expansion slot 2",
+   "display_name_th": "สล็อตขยาย 2",
+   "description_en": "Slot used by the example graphics card.",
+   "description_th": "สล็อตที่การ์ดจอตัวอย่างใช้",
+   "principle_en": "A thick card uses more than one slot on the rear wall.",
+   "principle_th": "การ์ดหนาใช้สล็อตบนผนังหลังมากกว่าหนึ่งช่อง",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fit",
+   "occupied_by": null,
+   "clearance_mm": 415,
+   "clearance_evidence": "VERIFIED",
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "expansion_slot_02"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "fit_gpu"
+   ],
+   "anchor_ids": [
+    "anchor_gpu_bracket"
+   ]
+  },
+  {
+   "component_id": "expansion_slot_03",
+   "parent_id": "case_root",
+   "component_group": "mounts",
+   "kind": "physical",
+   "display_name_en": "Expansion slot 3",
+   "display_name_th": "สล็อตขยาย 3",
+   "description_en": "Second slot used by the example card.",
+   "description_th": "สล็อตที่สองที่การ์ดจอตัวอย่างใช้",
+   "principle_en": "It comes off with slot 2 before the card goes in.",
+   "principle_th": "ต้องถอดพร้อมสล็อต 2 ก่อนใส่การ์ด",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "fit",
+   "occupied_by": null,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "expansion_slot_03"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop",
+    "fit_gpu"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "expansion_slot_04",
+   "parent_id": "case_root",
+   "component_group": "mounts",
+   "kind": "physical",
+   "display_name_en": "Expansion slot 4",
+   "display_name_th": "สล็อตขยาย 4",
+   "description_en": "Free slot.",
+   "description_th": "สล็อตว่าง",
+   "principle_en": "Left free, it helps the card draw air.",
+   "principle_th": "เว้นไว้ช่วยให้พัดลมการ์ดจอดูดลมได้",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "occupied_by": null,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "expansion_slot_04"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "expansion_slot_05",
+   "parent_id": "case_root",
+   "component_group": "mounts",
+   "kind": "physical",
+   "display_name_en": "Expansion slot 5",
+   "display_name_th": "สล็อตขยาย 5",
+   "description_en": "Free slot.",
+   "description_th": "สล็อตว่าง",
+   "principle_en": "A small board may have no socket here.",
+   "principle_th": "บอร์ดเล็กอาจไม่มีช่องเสียบตรงกับสล็อตนี้",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "occupied_by": null,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "expansion_slot_05"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "expansion_slot_06",
+   "parent_id": "case_root",
+   "component_group": "mounts",
+   "kind": "physical",
+   "display_name_en": "Expansion slot 6",
+   "display_name_th": "สล็อตขยาย 6",
+   "description_en": "Free slot.",
+   "description_th": "สล็อตว่าง",
+   "principle_en": "A small board may have no socket here.",
+   "principle_th": "บอร์ดเล็กอาจไม่มีช่องเสียบตรงกับสล็อตนี้",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "occupied_by": null,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "expansion_slot_06"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "expansion_slot_07",
+   "parent_id": "case_root",
+   "component_group": "mounts",
+   "kind": "physical",
+   "display_name_en": "Expansion slot 7",
+   "display_name_th": "สล็อตขยาย 7",
+   "description_en": "Bottom slot cover.",
+   "description_th": "แผ่นปิดสล็อตล่างสุด",
+   "principle_en": "Usable with an ATX board that has a lowest socket.",
+   "principle_th": "ใช้ได้กับบอร์ด ATX ที่มีช่องเสียบล่างสุด",
+   "material_type": "Steel",
+   "material_type_th": "เหล็ก",
+   "reference_status": "VERIFIED",
+   "reference_sources": [
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": true,
+   "isolatable": true,
+   "interactive": false,
+   "occupied_by": null,
+   "asset": "case_web_*.glb",
+   "nodes": [
+    "expansion_slot_07"
+   ],
+   "animation_ids": [
+    "explode_full",
+    "float_loop"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_board",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Example board, micro-ATX",
+   "display_name_th": "เมนบอร์ดตัวอย่าง micro-ATX",
+   "description_en": "Our model of the MSI A520M-A PRO: AM4 socket and DDR4 memory.",
+   "description_th": "โมเดล MSI A520M-A PRO ที่เราปั้นไว้ ใช้ซ็อกเก็ต AM4 และแรม DDR4",
+   "principle_en": "Its socket and slots fit the Ryzen 5 5500X3D and the DDR4 memory from earlier lessons.",
+   "principle_th": "ซ็อกเก็ตและสล็อตใส่ Ryzen 5 5500X3D กับแรม DDR4 จากบทเรียนก่อนได้",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "msi_board"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "board",
+   "show": [
+    [
+     "setBoard",
+     "matx"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_board"
+   ],
+   "animation_ids": [
+    "mount_board"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_board_atx",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Example board, ATX",
+   "display_name_th": "เมนบอร์ดตัวอย่าง ATX",
+   "description_en": "Plain full-size board. Its headers are examples.",
+   "description_th": "บอร์ดขนาดเต็มแบบเรียบ ขั้วต่อเป็นตัวอย่าง",
+   "principle_en": "It uses all nine standoffs already in place.",
+   "principle_th": "ใช้เสารองทั้งเก้าต้นที่ตั้งมาแล้ว",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "board",
+   "show": [
+    [
+     "setBoard",
+     "atx"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_board_atx"
+   ],
+   "animation_ids": [
+    "mount_board"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_board_itx",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Example board, Mini-ITX",
+   "display_name_th": "เมนบอร์ดตัวอย่าง Mini-ITX",
+   "description_en": "Smallest of the three supported sizes.",
+   "description_th": "ขนาดเล็กที่สุดในสามขนาดที่รองรับ",
+   "principle_en": "It uses only four standoffs.",
+   "principle_th": "ใช้เสารองเพียงสี่ต้น",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "board",
+   "show": [
+    [
+     "setBoard",
+     "itx"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_board_itx"
+   ],
+   "animation_ids": [
+    "mount_board"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_board_back",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Board with rear connectors",
+   "display_name_th": "เมนบอร์ดหัวต่อด้านหลัง",
+   "description_en": "Example of a back-connect board. This case does not support it.",
+   "description_th": "ตัวอย่างบอร์ดที่หัวต่ออยู่ด้านหลัง เคสนี้ไม่รองรับ",
+   "principle_en": "Its connectors would hit the tray, which has no openings for them.",
+   "principle_th": "หัวต่อด้านหลังจะชนถาด เพราะถาดไม่มีช่องให้",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "board",
+   "show": [
+    [
+     "setBoard",
+     "back"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_board_back"
+   ],
+   "animation_ids": [
+    "mount_board"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_cpu",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Example processor",
+   "display_name_th": "ซีพียูตัวอย่าง",
+   "description_en": "AM4 processor on the example board.",
+   "description_th": "ซีพียู AM4 บนบอร์ดตัวอย่าง",
+   "principle_en": "Cooler height is counted from its surface.",
+   "principle_th": "ความสูงของชุดระบายความร้อนวัดจากผิวซีพียู",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fit",
+   "asset": "context.glb",
+   "nodes": [
+    "context_cpu"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_ram",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Example memory",
+   "display_name_th": "แรมตัวอย่าง",
+   "description_en": "Two DDR4 modules, 31 mm high.",
+   "description_th": "แรม DDR4 สองแถว สูง 31 มม.",
+   "principle_en": "Tall memory matters for a roof radiator.",
+   "principle_th": "แรมสูงมีผลกับหม้อน้ำบนหลังคา",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fit",
+   "asset": "context.glb",
+   "nodes": [
+    "context_ram"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_standoff_M1",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Moved standoff M1",
+   "display_name_th": "เสารอง M1",
+   "description_en": "Standoff for a hole of the example micro-ATX board.",
+   "description_th": "เสารองสำหรับรูของบอร์ด micro-ATX ตัวอย่าง",
+   "principle_en": "Move or add only those that meet a hole.",
+   "principle_th": "ย้ายหรือเพิ่มเฉพาะต้นที่ตรงกับรู",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "board",
+   "show": [
+    [
+     "setBoard",
+     "matx"
+    ],
+    [
+     "setPost",
+     "M1"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_standoff_M1"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_standoff_M2",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Moved standoff M2",
+   "display_name_th": "เสารอง M2",
+   "description_en": "The example board has no hole here.",
+   "description_th": "บอร์ดตัวอย่างไม่มีรูตรงนี้",
+   "principle_en": "If it stays, it may touch the circuits on the back.",
+   "principle_th": "ถ้าใส่ไว้ เสาอาจแตะวงจรด้านหลังบอร์ด",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "board",
+   "show": [
+    [
+     "setBoard",
+     "matx"
+    ],
+    [
+     "setPost",
+     "M2"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_standoff_M2"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_standoff_M3",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Moved standoff M3",
+   "display_name_th": "เสารอง M3",
+   "description_en": "Standoff for a hole of the example micro-ATX board.",
+   "description_th": "เสารองสำหรับรูของบอร์ด micro-ATX ตัวอย่าง",
+   "principle_en": "Move or add only those that meet a hole.",
+   "principle_th": "ย้ายหรือเพิ่มเฉพาะต้นที่ตรงกับรู",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "board",
+   "show": [
+    [
+     "setBoard",
+     "matx"
+    ],
+    [
+     "setPost",
+     "M3"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_standoff_M3"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_marks_atx",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Marks for ATX holes",
+   "display_name_th": "วงบอกรูของ ATX",
+   "description_en": "Rings around the places an ATX board uses.",
+   "description_th": "วงรอบตำแหน่งที่บอร์ด ATX ใช้",
+   "principle_en": "Compare rings and standoffs before the board goes in.",
+   "principle_th": "เทียบวงกับเสาก่อนวางบอร์ด",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "board",
+   "show": [
+    [
+     "setBoard",
+     "atx"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_marks_atx"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_marks_matx",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Marks for micro-ATX holes",
+   "display_name_th": "วงบอกรูของ micro-ATX",
+   "description_en": "Rings around the places the example board uses.",
+   "description_th": "วงรอบตำแหน่งที่บอร์ดตัวอย่างใช้",
+   "principle_en": "Micro-ATX boards differ in their holes.",
+   "principle_th": "บอร์ด micro-ATX แต่ละรุ่นมีรูไม่เท่ากัน",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "board",
+   "show": [
+    [
+     "setBoard",
+     "matx"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_marks_matx"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_marks_itx",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Marks for Mini-ITX holes",
+   "display_name_th": "วงบอกรูของ Mini-ITX",
+   "description_en": "Rings around the four places.",
+   "description_th": "วงรอบตำแหน่งสี่จุด",
+   "principle_en": "Compare rings and standoffs before the board goes in.",
+   "principle_th": "เทียบวงกับเสาก่อนวางบอร์ด",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "board",
+   "show": [
+    [
+     "setBoard",
+     "itx"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_marks_itx"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_gpu",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Example graphics card",
+   "display_name_th": "การ์ดจอตัวอย่าง",
+   "description_en": "Our model of the COLORFUL iGame RTX 5070 Ti Ultra W OC, 300.5 mm long.",
+   "description_th": "โมเดล COLORFUL iGame RTX 5070 Ti Ultra W OC ที่เราปั้นไว้ ยาว 300.5 มม.",
+   "principle_en": "Compare its length with 415 mm, then check power cable and thickness apart.",
+   "principle_th": "เทียบความยาวกับ 415 มม. แล้วดูสายไฟกับความหนาแยกอีกครั้ง",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fit",
+   "show": [
+    [
+     "setPart",
+     "gpu"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_gpu"
+   ],
+   "animation_ids": [
+    "fit_gpu"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_cooler",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Example processor cooler",
+   "display_name_th": "ชุดระบายความร้อนตัวอย่าง",
+   "description_en": "Our model of the ID-COOLING SE-214-XT V2 PLUS, 150 mm high.",
+   "description_th": "โมเดล ID-COOLING SE-214-XT V2 PLUS ที่เราปั้นไว้ สูง 150 มม.",
+   "principle_en": "Compare its height with 162 mm.",
+   "principle_th": "เทียบความสูงกับ 162 มม.",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fit",
+   "show": [
+    [
+     "setPart",
+     "cooler"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_cooler"
+   ],
+   "animation_ids": [
+    "fit_gpu"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_psu",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Example power supply",
+   "display_name_th": "พาวเวอร์ซัพพลายตัวอย่าง",
+   "description_en": "Our model of the GIGABYTE GP-P650SS ICE, 140 mm deep.",
+   "description_th": "โมเดล GIGABYTE GP-P650SS ICE ที่เราปั้นไว้ ลึก 140 มม.",
+   "principle_en": "Compare its depth with 200 mm and leave room for the plugs.",
+   "principle_th": "เทียบความลึกกับ 200 มม. และเหลือที่ให้หัวสาย",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fit",
+   "show": [
+    [
+     "setPart",
+     "psu"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_psu"
+   ],
+   "animation_ids": [
+    "fit_gpu"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_hdd",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Example hard drive",
+   "display_name_th": "ฮาร์ดดิสก์ตัวอย่าง",
+   "description_en": "Our model of the WD Blue WD10EARZ on the floor place.",
+   "description_th": "โมเดล WD Blue WD10EARZ ที่เราปั้นไว้ วางบนพื้นห้องล่าง",
+   "principle_en": "Data goes to the board, power comes from the supply.",
+   "principle_th": "สายข้อมูลไปบอร์ด สายไฟมาจากพาวเวอร์ซัพพลาย",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "route",
+   "asset": "context.glb",
+   "nodes": [
+    "context_hdd"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_limit_gpu",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "415 mm limit",
+   "display_name_th": "เส้นขีดจำกัด 415 มม.",
+   "description_en": "Frame 415 mm from the bracket plane.",
+   "description_th": "กรอบที่ห่างจากระนาบแบร็กเก็ต 415 มม.",
+   "principle_en": "The margin by the specification ends here.",
+   "principle_th": "ระยะเผื่อตามสเปกวัดถึงเส้นนี้",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fit",
+   "show": [
+    [
+     "setPart",
+     "gpu"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_limit_gpu"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_limit_cooler",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "162 mm limit",
+   "display_name_th": "เส้นขีดจำกัด 162 มม.",
+   "description_en": "Frame 162 mm above the processor.",
+   "description_th": "กรอบที่สูงจากซีพียู 162 มม.",
+   "principle_en": "The margin by the specification ends here.",
+   "principle_th": "ระยะเผื่อตามสเปกวัดถึงเส้นนี้",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fit",
+   "show": [
+    [
+     "setPart",
+     "cooler"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_limit_cooler"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_limit_psu",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "200 mm limit",
+   "display_name_th": "เส้นขีดจำกัด 200 มม.",
+   "description_en": "Frame 200 mm from the rear wall.",
+   "description_th": "กรอบที่ห่างจากผนังหลัง 200 มม.",
+   "principle_en": "The margin by the specification ends here.",
+   "principle_th": "ระยะเผื่อตามสเปกวัดถึงเส้นนี้",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fit",
+   "show": [
+    [
+     "setPart",
+     "psu"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_limit_psu"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_limit_roof",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "53 mm roof limit",
+   "display_name_th": "เส้นขีดจำกัดหลังคา 53 มม.",
+   "description_en": "Frame 53 mm below the roof.",
+   "description_th": "กรอบที่ต่ำจากหลังคา 53 มม.",
+   "principle_en": "Radiator plus fans must stay above it.",
+   "principle_th": "หม้อน้ำรวมพัดลมต้องไม่เลยเส้นนี้",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "roof",
+   "asset": "context.glb",
+   "nodes": [
+    "context_limit_roof"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_gpu_over",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Block 416 mm long",
+   "display_name_th": "บล็อกยาว 416 มม.",
+   "description_en": "Plain block, 1 mm beyond the limit.",
+   "description_th": "บล็อกเรียบที่เกินขีดจำกัด 1 มม.",
+   "principle_en": "Even one millimetre is beyond the specification.",
+   "principle_th": "เกินแม้มิลลิเมตรเดียวก็ถือว่าไม่ผ่านสเปก",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fit",
+   "show": [
+    [
+     "setPart",
+     "gpu"
+    ],
+    [
+     "setSize",
+     "over"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_gpu_over"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_cooler_over",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Block 163 mm high",
+   "display_name_th": "บล็อกสูง 163 มม.",
+   "description_en": "Plain block, 1 mm beyond the limit.",
+   "description_th": "บล็อกเรียบที่เกินขีดจำกัด 1 มม.",
+   "principle_en": "The side glass may not close.",
+   "principle_th": "กระจกข้างอาจปิดไม่ได้",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fit",
+   "show": [
+    [
+     "setPart",
+     "cooler"
+    ],
+    [
+     "setSize",
+     "over"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_cooler_over"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_psu_over",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Block 201 mm deep",
+   "display_name_th": "บล็อกลึก 201 มม.",
+   "description_en": "Plain block, 1 mm beyond the limit.",
+   "description_th": "บล็อกเรียบที่เกินขีดจำกัด 1 มม.",
+   "principle_en": "Depth has to leave room for the plugs.",
+   "principle_th": "ความลึกต้องรวมที่ว่างให้หัวสายด้วย",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fit",
+   "show": [
+    [
+     "setPart",
+     "psu"
+    ],
+    [
+     "setSize",
+     "over"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_psu_over"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_ram_48",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Memory 48 mm high",
+   "display_name_th": "แรมสูง 48 มม.",
+   "description_en": "Example memory below the 52 mm condition.",
+   "description_th": "แรมตัวอย่างที่ต่ำกว่าเงื่อนไข 52 มม.",
+   "principle_en": "It meets the condition for a roof radiator.",
+   "principle_th": "ผ่านเงื่อนไขของหม้อน้ำบนหลังคา",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "roof",
+   "show": [
+    [
+     "setRam",
+     48
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_ram_48"
+   ],
+   "animation_ids": [
+    "compare_radiator"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_ram_52",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Memory 52 mm high",
+   "display_name_th": "แรมสูง 52 มม.",
+   "description_en": "Example memory exactly at 52 mm.",
+   "description_th": "แรมตัวอย่างที่สูง 52 มม. พอดี",
+   "principle_en": "The condition says below 52 mm, so exactly 52 does not meet it.",
+   "principle_th": "ผู้ผลิตกำหนดว่าต้องต่ำกว่า 52 มม. พอดีจึงไม่ผ่าน",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "roof",
+   "show": [
+    [
+     "setRam",
+     52
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_ram_52"
+   ],
+   "animation_ids": [
+    "compare_radiator"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_radiator_27",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Radiator 27 mm",
+   "display_name_th": "หม้อน้ำหนา 27 มม.",
+   "description_en": "Example 360 mm radiator for three 120 mm fans.",
+   "description_th": "หม้อน้ำ 360 มม. ตัวอย่าง สำหรับพัดลม 120 มม. สามตัว",
+   "principle_en": "27 + 25 = 52 mm, within the 53 mm limit.",
+   "principle_th": "27 + 25 = 52 มม. อยู่ในขีดจำกัด 53 มม.",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "roof",
+   "show": [
+    [
+     "setRad",
+     27
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_radiator_27"
+   ],
+   "animation_ids": [
+    "compare_radiator"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_radiator_30",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Radiator 30 mm",
+   "display_name_th": "หม้อน้ำหนา 30 มม.",
+   "description_en": "Thicker example radiator.",
+   "description_th": "หม้อน้ำตัวอย่างที่หนากว่า",
+   "principle_en": "30 + 25 = 55 mm, beyond the 53 mm limit.",
+   "principle_th": "30 + 25 = 55 มม. เกินขีดจำกัด 53 มม.",
+   "learning_note_th": "ลองติดคู่กับพัดลม แล้วดูความหนารวม",
+   "learning_note_en": "Fit it with the fans and look at the total thickness.",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "roof",
+   "show": [
+    [
+     "setRad",
+     30
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_radiator_30"
+   ],
+   "animation_ids": [
+    "compare_radiator"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_rad_fans",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Three 120 mm radiator fans",
+   "display_name_th": "พัดลม 120 มม. สามตัวของหม้อน้ำ",
+   "description_en": "Example fans, 25 mm thick.",
+   "description_th": "พัดลมตัวอย่าง หนา 25 มม.",
+   "principle_en": "Fan thickness always adds to the radiator.",
+   "principle_th": "ความหนาของพัดลมต้องบวกกับหม้อน้ำเสมอ",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "roof",
+   "asset": "context.glb",
+   "nodes": [
+    "context_rad_fans"
+   ],
+   "animation_ids": [
+    "compare_radiator"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_fans_140",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Two 140 mm fans",
+   "display_name_th": "พัดลม 140 มม. สองตัว",
+   "description_en": "The other roof layout.",
+   "description_th": "รูปแบบอีกทางหนึ่งของหลังคา",
+   "principle_en": "It replaces the whole 120 mm row, so both cannot be fitted.",
+   "principle_th": "ใช้แทนแถว 120 มม. ทั้งแถว จึงติดพร้อมกันไม่ได้",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "roof",
+   "show": [
+    [
+     "setLayout",
+     "f140"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_fans_140"
+   ],
+   "animation_ids": [
+    "compare_radiator"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_pump",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Example pump block",
+   "display_name_th": "ปั๊มและท่อน้ำตัวอย่าง",
+   "description_en": "Pump and two hoses in our own shape.",
+   "description_th": "ปั๊มและท่อสองเส้น รูปทรงของเราเอง",
+   "principle_en": "It takes the place of the air cooler.",
+   "principle_th": "ใช้แทนชุดระบายความร้อนแบบลม",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "roof",
+   "asset": "context.glb",
+   "nodes": [
+    "context_pump"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_free_top",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Free places in the roof",
+   "display_name_th": "ตำแหน่งที่ยังว่างบนหลังคา",
+   "description_en": "Three free 120 mm places.",
+   "description_th": "ที่ว่างสำหรับพัดลม 120 มม. สามตัว",
+   "principle_en": "Empty as sold. No fan is here.",
+   "principle_th": "ว่างเปล่าตามกล่อง ยังไม่มีพัดลม",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "roof",
+   "asset": "context.glb",
+   "nodes": [
+    "context_free_top"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_free_bottom",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Free places on the lower cover",
+   "display_name_th": "ตำแหน่งที่ยังว่างบนฝาห้องล่าง",
+   "description_en": "Two free 120 mm places.",
+   "description_th": "ที่ว่างสำหรับพัดลม 120 มม. สองตัว",
+   "principle_en": "Empty as sold. No fan is here.",
+   "principle_th": "ว่างเปล่าตามกล่อง ยังไม่มีพัดลม",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "nzxt_spec"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "roof",
+   "asset": "context.glb",
+   "nodes": [
+    "context_free_bottom"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_cable_atx",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "24-pin board cable",
+   "display_name_th": "สายไฟเมนบอร์ด 24 ขา",
+   "description_en": "Power for the board through the middle opening.",
+   "description_th": "สายไฟหลักของบอร์ด ออกทางช่องกลาง",
+   "principle_en": "The thickest one, so lay it first.",
+   "principle_th": "เส้นหนาที่สุด ควรวางก่อน",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "route",
+   "show": [
+    [
+     "setCable",
+     "atx"
+    ],
+    [
+     "setVia",
+     "middle"
+    ],
+    [
+     "lay"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_cable_atx"
+   ],
+   "animation_ids": [
+    "route_bundle"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_cable_cpu",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Processor power cable",
+   "display_name_th": "สายไฟซีพียู",
+   "description_en": "Power for the processor through the top opening.",
+   "description_th": "สายไฟซีพียู ออกทางช่องบน",
+   "principle_en": "Its socket is in the top corner, so it uses the top opening.",
+   "principle_th": "ขั้วอยู่มุมบน จึงใช้ช่องบน",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "route",
+   "show": [
+    [
+     "setCable",
+     "cpu"
+    ],
+    [
+     "setVia",
+     "top"
+    ],
+    [
+     "lay"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_cable_cpu"
+   ],
+   "animation_ids": [
+    "route_bundle"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_cable_gpu",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Graphics card cable",
+   "display_name_th": "สายไฟการ์ดจอ",
+   "description_en": "Power for the card through the middle opening.",
+   "description_th": "สายไฟการ์ดจอ ออกทางช่องกลาง",
+   "principle_en": "Do not bend it sharply at the plug.",
+   "principle_th": "อย่าหักสายชิดหัวต่อ",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "route",
+   "show": [
+    [
+     "setCable",
+     "gpu"
+    ],
+    [
+     "setVia",
+     "middle"
+    ],
+    [
+     "lay"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_cable_gpu"
+   ],
+   "animation_ids": [
+    "route_bundle"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_cable_sata_power",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Drive power cable",
+   "display_name_th": "สายไฟของไดรฟ์",
+   "description_en": "From the power supply to the drive, inside the lower chamber.",
+   "description_th": "จากพาวเวอร์ซัพพลายไปไดรฟ์ เดินในห้องล่าง",
+   "principle_en": "Its plug is wider than the data plug.",
+   "principle_th": "หัวกว้างกว่าสายข้อมูล",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "route",
+   "show": [
+    [
+     "setCable",
+     "sata_power"
+    ],
+    [
+     "setFrom",
+     "psu"
+    ],
+    [
+     "setVia",
+     "under"
+    ],
+    [
+     "lay"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_cable_sata_power"
+   ],
+   "animation_ids": [
+    "route_bundle"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_cable_sata_data",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Drive data cable",
+   "display_name_th": "สายข้อมูลของไดรฟ์",
+   "description_en": "From the drive to the board.",
+   "description_th": "จากไดรฟ์ไปที่เมนบอร์ด",
+   "principle_en": "It carries data only, no power.",
+   "principle_th": "พาเฉพาะข้อมูล ไม่มีไฟเลี้ยง",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "route",
+   "show": [
+    [
+     "setCable",
+     "sata_data"
+    ],
+    [
+     "setFrom",
+     "board"
+    ],
+    [
+     "setVia",
+     "bottom"
+    ],
+    [
+     "lay"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_cable_sata_data"
+   ],
+   "animation_ids": [
+    "route_bundle"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_route_f_panel",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Laid front panel lead",
+   "display_name_th": "สาย F_PANEL ที่เดินแล้ว",
+   "description_en": "Laid through a lower opening.",
+   "description_th": "เดินผ่านช่องล่าง",
+   "principle_en": "The board manual shows which contact is which.",
+   "principle_th": "ตำแหน่งขาต้องดูจากคู่มือบอร์ด",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "route",
+   "show": [
+    [
+     "setCable",
+     "f_panel"
+    ],
+    [
+     "setVia",
+     "bottom"
+    ],
+    [
+     "lay"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_route_f_panel"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_route_usb_a",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Laid USB 19-pin lead",
+   "display_name_th": "สาย USB 19 ขาที่เดินแล้ว",
+   "description_en": "Laid through a lower opening.",
+   "description_th": "เดินผ่านช่องล่าง",
+   "principle_en": "It joins the USB 3 header of the board.",
+   "principle_th": "ต่อกับขั้ว USB 3 ของบอร์ด",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "route",
+   "show": [
+    [
+     "setCable",
+     "usb_a"
+    ],
+    [
+     "setVia",
+     "bottom"
+    ],
+    [
+     "lay"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_route_usb_a"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_route_usb_c",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Parked USB-C lead",
+   "display_name_th": "สาย USB-C ที่พักไว้",
+   "description_en": "Tied back because the example board has no header.",
+   "description_th": "รวบเก็บไว้เพราะบอร์ดตัวอย่างไม่มีขั้ว",
+   "principle_en": "The front port stays without function.",
+   "principle_th": "พอร์ตด้านหน้าจะยังใช้ไม่ได้",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "route",
+   "asset": "context.glb",
+   "nodes": [
+    "context_route_usb_c"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_route_audio",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Laid audio lead",
+   "display_name_th": "สายเสียงที่เดินแล้ว",
+   "description_en": "Laid through a lower opening.",
+   "description_th": "เดินผ่านช่องล่าง",
+   "principle_en": "Keep it away from thick power cables if you can.",
+   "principle_th": "เดินห่างจากสายไฟเส้นหนาได้ก็ดี",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "route",
+   "show": [
+    [
+     "setCable",
+     "audio"
+    ],
+    [
+     "setVia",
+     "bottom"
+    ],
+    [
+     "lay"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_route_audio"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_route_pwm_side",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Connected side motor lead",
+   "display_name_th": "สายมอเตอร์ชุดข้างที่ต่อแล้ว",
+   "description_en": "On an example fan header.",
+   "description_th": "ต่อกับขั้วพัดลมตัวอย่าง",
+   "principle_en": "Three motors on one header. Check what the header can supply.",
+   "principle_th": "พัดลมสามตัวใช้ขั้วเดียว ต้องเช็กว่าขั้วจ่ายไหว",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fans",
+   "show": [
+    [
+     "setPower",
+     false
+    ],
+    [
+     "setUnit",
+     "side"
+    ],
+    [
+     "setLead",
+     "pwm"
+    ],
+    [
+     "setPort",
+     "pwm"
+    ],
+    [
+     "connect"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_route_pwm_side"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_route_pwm_bottom",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Connected bottom motor lead",
+   "display_name_th": "สายมอเตอร์พัดลมล่างที่ต่อแล้ว",
+   "description_en": "On an example fan header.",
+   "description_th": "ต่อกับขั้วพัดลมตัวอย่าง",
+   "principle_en": "The motor works even without the light.",
+   "principle_th": "มอเตอร์ทำงานแม้ไฟไม่ได้ต่อ",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fans",
+   "show": [
+    [
+     "setPower",
+     false
+    ],
+    [
+     "setUnit",
+     "bottom"
+    ],
+    [
+     "setLead",
+     "pwm"
+    ],
+    [
+     "setPort",
+     "pwm"
+    ],
+    [
+     "connect"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_route_pwm_bottom"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_route_pwm_rear",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Connected rear motor lead",
+   "display_name_th": "สายมอเตอร์พัดลมหลังที่ต่อแล้ว",
+   "description_en": "On an example fan header.",
+   "description_th": "ต่อกับขั้วพัดลมตัวอย่าง",
+   "principle_en": "The motor works even without the light.",
+   "principle_th": "มอเตอร์ทำงานแม้ไฟไม่ได้ต่อ",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fans",
+   "show": [
+    [
+     "setPower",
+     false
+    ],
+    [
+     "setUnit",
+     "rear"
+    ],
+    [
+     "setLead",
+     "pwm"
+    ],
+    [
+     "setPort",
+     "pwm"
+    ],
+    [
+     "connect"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_route_pwm_rear"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_route_argb_side",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Connected side light lead",
+   "display_name_th": "สายไฟสีชุดข้างที่ต่อแล้ว",
+   "description_en": "On an example 5 V ARGB header.",
+   "description_th": "ต่อกับขั้ว 5 V ARGB ตัวอย่าง",
+   "principle_en": "Separate from the motor.",
+   "principle_th": "แยกจากมอเตอร์",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fans",
+   "show": [
+    [
+     "setPower",
+     false
+    ],
+    [
+     "setUnit",
+     "side"
+    ],
+    [
+     "setLead",
+     "argb"
+    ],
+    [
+     "setPort",
+     "argb"
+    ],
+    [
+     "connect"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_route_argb_side"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_route_argb_bottom",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Connected bottom light lead",
+   "display_name_th": "สายไฟสีพัดลมล่างที่ต่อแล้ว",
+   "description_en": "On an example 5 V ARGB header.",
+   "description_th": "ต่อกับขั้ว 5 V ARGB ตัวอย่าง",
+   "principle_en": "Separate from the motor.",
+   "principle_th": "แยกจากมอเตอร์",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fans",
+   "show": [
+    [
+     "setPower",
+     false
+    ],
+    [
+     "setUnit",
+     "bottom"
+    ],
+    [
+     "setLead",
+     "argb"
+    ],
+    [
+     "setPort",
+     "argb"
+    ],
+    [
+     "connect"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_route_argb_bottom"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_route_argb_rear",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Connected rear light lead",
+   "display_name_th": "สายไฟสีพัดลมหลังที่ต่อแล้ว",
+   "description_en": "On an example 5 V ARGB header.",
+   "description_th": "ต่อกับขั้ว 5 V ARGB ตัวอย่าง",
+   "principle_en": "Separate from the motor.",
+   "principle_th": "แยกจากมอเตอร์",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "fans",
+   "show": [
+    [
+     "setPower",
+     false
+    ],
+    [
+     "setUnit",
+     "rear"
+    ],
+    [
+     "setLead",
+     "argb"
+    ],
+    [
+     "setPort",
+     "argb"
+    ],
+    [
+     "connect"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_route_argb_rear"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_bundle",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Loose cables",
+   "display_name_th": "สายที่ยังไม่รวบ",
+   "description_en": "Loop that stands out beyond the 22 mm space.",
+   "description_th": "สายที่โป่งเกินที่ว่าง 22 มม.",
+   "principle_en": "The right panel stops here. Never push it shut.",
+   "principle_th": "แผงขวาจะติดตรงนี้ ห้ามดันปิด",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "route",
+   "show": [
+    [
+     "fill"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_bundle"
+   ],
+   "animation_ids": [
+    "close_panel"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_ties",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Cable straps",
+   "display_name_th": "สายรัด",
+   "description_en": "Straps on the tie points of the tray.",
+   "description_th": "รัดสายกับจุดยึดบนถาด",
+   "principle_en": "Flatten the bundle before closing the panel.",
+   "principle_th": "รวบให้แบนก่อนปิดแผง",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [
+    "nzxt_manual"
+   ],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "route",
+   "show": [
+    [
+     "fill"
+    ],
+    [
+     "tie"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_ties"
+   ],
+   "animation_ids": [
+    "route_bundle"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_block_side",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Cover on the side mesh",
+   "display_name_th": "แผ่นบังช่องลมข้าง",
+   "description_en": "Something flat against the right mesh.",
+   "description_th": "มีของแบนพิงตะแกรงด้านขวา",
+   "principle_en": "The way in for three fans is closed.",
+   "principle_th": "ทางเข้าของพัดลมสามตัวถูกปิด",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "air",
+   "show": [
+    [
+     "setBlock",
+     "side"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_block_side"
+   ],
+   "animation_ids": [
+    "trace_airflow"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_block_bottom",
+   "parent_id": "context_root",
+   "component_group": "context",
+   "kind": "context",
+   "display_name_en": "Cover under the floor",
+   "display_name_th": "แผ่นบังช่องลมล่าง",
+   "description_en": "Something flat under the lower opening.",
+   "description_th": "มีของแบนบังช่องใต้เคส",
+   "principle_en": "For example a case on a thick carpet.",
+   "principle_th": "เช่น วางเคสบนพรมหนา",
+   "material_type": "Example part",
+   "material_type_th": "ชิ้นส่วนตัวอย่าง",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "air",
+   "show": [
+    [
+     "setBlock",
+     "bottom"
+    ]
+   ],
+   "asset": "context.glb",
+   "nodes": [
+    "context_block_bottom"
+   ],
+   "animation_ids": [
+    "trace_airflow"
+   ],
+   "anchor_ids": []
+  }
+ ]
+}

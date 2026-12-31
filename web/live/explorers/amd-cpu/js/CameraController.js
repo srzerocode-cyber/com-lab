@@ -6,7 +6,7 @@ const FOV = 26, tan = d => Math.tan(d * Math.PI / 360), yup = v => new THREE.Vec
 export class CameraController {
   constructor(dom, presets) {
     this.presets = presets.presets; this.camera = new THREE.PerspectiveCamera(FOV, 1, .5, 4000); this.controls = new OrbitControls(this.camera, dom);
-    Object.assign(this.controls, { enableDamping: true, dampingFactor: .09, minDistance: 8, maxDistance: 700, zoomSpeed: .8, rotateSpeed: .75, autoRotateSpeed: .7 });
+    Object.assign(this.controls, { enableDamping: true, dampingFactor: .09, minDistance: 8, maxDistance: 1100, zoomSpeed: .8, rotateSpeed: .75, autoRotateSpeed: .7 });
     this.controls.addEventListener('start', () => { this.move = null; this.userMoved = true; }); this.reduced = false; this.inset = { x: 0, y: 0 };
   }
   /** Distance so the framed rectangle fits, whatever the aspect ratio. */

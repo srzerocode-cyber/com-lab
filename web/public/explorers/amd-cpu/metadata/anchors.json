@@ -1,16 +1,16 @@
 {
  "schema": "comlab.anchors/1.0.0",
- "count": 70,
+ "count": 39,
  "notice": "Logical anchors for teaching. None corresponds to a verified contact, voltage or signal.",
  "anchors": [
   {
    "anchor_id": "anchor_package_supply",
-   "component_id": "land_array",
-   "parent_node": "land_array__pivot",
+   "component_id": "pin_array",
+   "parent_node": "pin_array__pivot",
    "local_position": [
     12,
     -12,
-    0
+    -1.7
    ],
    "local_rotation": [
     0,
@@ -18,17 +18,17 @@
     0
    ],
    "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Supply enters through many contacts together; no individual land is identified",
+   "intended_function": "Supply enters through many pins together; no individual pin is identified",
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_ccd_cache_power",
-   "component_id": "ccd_cache",
-   "parent_node": "ccd_cache__pivot",
+   "anchor_id": "anchor_ccd_power",
+   "component_id": "ccd_zen3",
+   "parent_node": "ccd_zen3__pivot",
    "local_position": [
     0,
     -2.5,
-    1.17
+    1.31
    ],
    "local_rotation": [
     0,
@@ -36,17 +36,17 @@
     0
    ],
    "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Supply domain of the stacked-cache CCD (concept)",
+   "intended_function": "Supply domain of the compute die (concept)",
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_ccd_standard_power",
-   "component_id": "ccd_standard",
-   "parent_node": "ccd_standard__pivot",
+   "anchor_id": "anchor_vcache_power",
+   "component_id": "vcache_64",
+   "parent_node": "vcache_64__pivot",
    "local_position": [
     0,
     -2.5,
-    1.17
+    1.81
    ],
    "local_rotation": [
     0,
@@ -54,7 +54,7 @@
     0
    ],
    "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Supply domain of the standard CCD (concept)",
+   "intended_function": "Supply domain of the stacked SRAM (concept)",
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
@@ -62,9 +62,9 @@
    "component_id": "iod",
    "parent_node": "iod__pivot",
    "local_position": [
-    4,
+    3,
     0,
-    1.17
+    1.31
    ],
    "local_rotation": [
     0,
@@ -76,13 +76,13 @@
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_core__ccd_cache_core_0",
-   "component_id": "edu_cache_core_0",
-   "parent_node": "edu_cache_core_0__pivot",
+   "anchor_id": "anchor_core__01",
+   "component_id": "edu_core_01",
+   "parent_node": "edu_core_01__pivot",
    "local_position": [
+    -0.265,
     0,
-    0,
-    2.05
+    2.24
    ],
    "local_rotation": [
     0,
@@ -90,71 +90,17 @@
     0
    ],
    "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Logical core 0 of the cache CCD",
+   "intended_function": "Logical core 1",
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_l1__ccd_cache_core_0",
-   "component_id": "edu_cache_core_0",
-   "parent_node": "edu_cache_core_0__pivot",
-   "local_position": [
-    0.422,
-    0.3425,
-    2.05
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Private L1 cache (concept)",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_l2__ccd_cache_core_0",
-   "component_id": "edu_cache_core_0",
-   "parent_node": "edu_cache_core_0__pivot",
-   "local_position": [
-    1.055,
-    0,
-    2.12
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Private L2 cache (concept)",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_core__ccd_cache_core_1",
-   "component_id": "edu_cache_core_1",
-   "parent_node": "edu_cache_core_1__pivot",
+   "anchor_id": "anchor_l1__01",
+   "component_id": "edu_core_01",
+   "parent_node": "edu_core_01__pivot",
    "local_position": [
     0,
-    0,
-    2.05
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Logical core 1 of the cache CCD",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_l1__ccd_cache_core_1",
-   "component_id": "edu_cache_core_1",
-   "parent_node": "edu_cache_core_1__pivot",
-   "local_position": [
-    0.422,
-    0.3425,
-    2.05
+    0.7804,
+    2.24
    ],
    "local_rotation": [
     0,
@@ -166,13 +112,13 @@
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_l2__ccd_cache_core_1",
-   "component_id": "edu_cache_core_1",
-   "parent_node": "edu_cache_core_1__pivot",
+   "anchor_id": "anchor_l2__01",
+   "component_id": "edu_core_01",
+   "parent_node": "edu_core_01__pivot",
    "local_position": [
-    1.055,
+    0.53,
     0,
-    2.12
+    2.31
    ],
    "local_rotation": [
     0,
@@ -184,13 +130,13 @@
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_core__ccd_cache_core_2",
-   "component_id": "edu_cache_core_2",
-   "parent_node": "edu_cache_core_2__pivot",
+   "anchor_id": "anchor_core__02",
+   "component_id": "edu_core_02",
+   "parent_node": "edu_core_02__pivot",
    "local_position": [
+    -0.265,
     0,
-    0,
-    2.05
+    2.24
    ],
    "local_rotation": [
     0,
@@ -198,17 +144,17 @@
     0
    ],
    "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Logical core 2 of the cache CCD",
+   "intended_function": "Logical core 2",
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_l1__ccd_cache_core_2",
-   "component_id": "edu_cache_core_2",
-   "parent_node": "edu_cache_core_2__pivot",
+   "anchor_id": "anchor_l1__02",
+   "component_id": "edu_core_02",
+   "parent_node": "edu_core_02__pivot",
    "local_position": [
-    0.422,
-    0.3425,
-    2.05
+    0,
+    0.7804,
+    2.24
    ],
    "local_rotation": [
     0,
@@ -220,13 +166,13 @@
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_l2__ccd_cache_core_2",
-   "component_id": "edu_cache_core_2",
-   "parent_node": "edu_cache_core_2__pivot",
+   "anchor_id": "anchor_l2__02",
+   "component_id": "edu_core_02",
+   "parent_node": "edu_core_02__pivot",
    "local_position": [
-    1.055,
+    0.53,
     0,
-    2.12
+    2.31
    ],
    "local_rotation": [
     0,
@@ -238,13 +184,13 @@
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_core__ccd_cache_core_3",
-   "component_id": "edu_cache_core_3",
-   "parent_node": "edu_cache_core_3__pivot",
+   "anchor_id": "anchor_core__03",
+   "component_id": "edu_core_03",
+   "parent_node": "edu_core_03__pivot",
    "local_position": [
+    -0.265,
     0,
-    0,
-    2.05
+    2.24
    ],
    "local_rotation": [
     0,
@@ -252,17 +198,17 @@
     0
    ],
    "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Logical core 3 of the cache CCD",
+   "intended_function": "Logical core 3",
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_l1__ccd_cache_core_3",
-   "component_id": "edu_cache_core_3",
-   "parent_node": "edu_cache_core_3__pivot",
+   "anchor_id": "anchor_l1__03",
+   "component_id": "edu_core_03",
+   "parent_node": "edu_core_03__pivot",
    "local_position": [
-    0.422,
-    0.3425,
-    2.05
+    0,
+    0.7804,
+    2.24
    ],
    "local_rotation": [
     0,
@@ -274,13 +220,13 @@
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_l2__ccd_cache_core_3",
-   "component_id": "edu_cache_core_3",
-   "parent_node": "edu_cache_core_3__pivot",
+   "anchor_id": "anchor_l2__03",
+   "component_id": "edu_core_03",
+   "parent_node": "edu_core_03__pivot",
    "local_position": [
-    1.055,
+    0.53,
     0,
-    2.12
+    2.31
    ],
    "local_rotation": [
     0,
@@ -292,13 +238,13 @@
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_core__ccd_cache_core_4",
-   "component_id": "edu_cache_core_4",
-   "parent_node": "edu_cache_core_4__pivot",
+   "anchor_id": "anchor_core__04",
+   "component_id": "edu_core_04",
+   "parent_node": "edu_core_04__pivot",
    "local_position": [
+    0.265,
     0,
-    0,
-    2.05
+    2.24
    ],
    "local_rotation": [
     0,
@@ -306,17 +252,17 @@
     0
    ],
    "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Logical core 4 of the cache CCD",
+   "intended_function": "Logical core 4",
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_l1__ccd_cache_core_4",
-   "component_id": "edu_cache_core_4",
-   "parent_node": "edu_cache_core_4__pivot",
+   "anchor_id": "anchor_l1__04",
+   "component_id": "edu_core_04",
+   "parent_node": "edu_core_04__pivot",
    "local_position": [
-    -0.422,
-    0.3425,
-    2.05
+    0,
+    0.7804,
+    2.24
    ],
    "local_rotation": [
     0,
@@ -328,13 +274,13 @@
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_l2__ccd_cache_core_4",
-   "component_id": "edu_cache_core_4",
-   "parent_node": "edu_cache_core_4__pivot",
+   "anchor_id": "anchor_l2__04",
+   "component_id": "edu_core_04",
+   "parent_node": "edu_core_04__pivot",
    "local_position": [
-    -1.055,
+    -0.53,
     0,
-    2.12
+    2.31
    ],
    "local_rotation": [
     0,
@@ -346,13 +292,13 @@
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_core__ccd_cache_core_5",
-   "component_id": "edu_cache_core_5",
-   "parent_node": "edu_cache_core_5__pivot",
+   "anchor_id": "anchor_core__05",
+   "component_id": "edu_core_05",
+   "parent_node": "edu_core_05__pivot",
    "local_position": [
+    0.265,
     0,
-    0,
-    2.05
+    2.24
    ],
    "local_rotation": [
     0,
@@ -360,17 +306,17 @@
     0
    ],
    "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Logical core 5 of the cache CCD",
+   "intended_function": "Logical core 5",
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_l1__ccd_cache_core_5",
-   "component_id": "edu_cache_core_5",
-   "parent_node": "edu_cache_core_5__pivot",
+   "anchor_id": "anchor_l1__05",
+   "component_id": "edu_core_05",
+   "parent_node": "edu_core_05__pivot",
    "local_position": [
-    -0.422,
-    0.3425,
-    2.05
+    0,
+    0.7804,
+    2.24
    ],
    "local_rotation": [
     0,
@@ -382,13 +328,13 @@
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_l2__ccd_cache_core_5",
-   "component_id": "edu_cache_core_5",
-   "parent_node": "edu_cache_core_5__pivot",
+   "anchor_id": "anchor_l2__05",
+   "component_id": "edu_core_05",
+   "parent_node": "edu_core_05__pivot",
    "local_position": [
-    -1.055,
+    -0.53,
     0,
-    2.12
+    2.31
    ],
    "local_rotation": [
     0,
@@ -400,13 +346,13 @@
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_core__ccd_cache_core_6",
-   "component_id": "edu_cache_core_6",
-   "parent_node": "edu_cache_core_6__pivot",
+   "anchor_id": "anchor_core__06",
+   "component_id": "edu_core_06",
+   "parent_node": "edu_core_06__pivot",
    "local_position": [
+    0.265,
     0,
-    0,
-    2.05
+    2.24
    ],
    "local_rotation": [
     0,
@@ -414,17 +360,17 @@
     0
    ],
    "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Logical core 6 of the cache CCD",
+   "intended_function": "Logical core 6",
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_l1__ccd_cache_core_6",
-   "component_id": "edu_cache_core_6",
-   "parent_node": "edu_cache_core_6__pivot",
+   "anchor_id": "anchor_l1__06",
+   "component_id": "edu_core_06",
+   "parent_node": "edu_core_06__pivot",
    "local_position": [
-    -0.422,
-    0.3425,
-    2.05
+    0,
+    0.7804,
+    2.24
    ],
    "local_rotation": [
     0,
@@ -436,13 +382,13 @@
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_l2__ccd_cache_core_6",
-   "component_id": "edu_cache_core_6",
-   "parent_node": "edu_cache_core_6__pivot",
+   "anchor_id": "anchor_l2__06",
+   "component_id": "edu_core_06",
+   "parent_node": "edu_core_06__pivot",
    "local_position": [
-    -1.055,
+    -0.53,
     0,
-    2.12
+    2.31
    ],
    "local_rotation": [
     0,
@@ -454,13 +400,13 @@
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_core__ccd_cache_core_7",
-   "component_id": "edu_cache_core_7",
-   "parent_node": "edu_cache_core_7__pivot",
+   "anchor_id": "anchor_l3_local",
+   "component_id": "edu_l3_total",
+   "parent_node": "ccd_zen3__pivot",
    "local_position": [
     0,
     0,
-    2.05
+    2.24
    ],
    "local_rotation": [
     0,
@@ -468,502 +414,16 @@
     0
    ],
    "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Logical core 7 of the cache CCD",
+   "intended_function": "Shared L3 of the compute die, native and stacked portions together",
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_l1__ccd_cache_core_7",
-   "component_id": "edu_cache_core_7",
-   "parent_node": "edu_cache_core_7__pivot",
-   "local_position": [
-    -0.422,
-    0.3425,
-    2.05
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Private L1 cache (concept)",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_l2__ccd_cache_core_7",
-   "component_id": "edu_cache_core_7",
-   "parent_node": "edu_cache_core_7__pivot",
-   "local_position": [
-    -1.055,
-    0,
-    2.12
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Private L2 cache (concept)",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_core__ccd_standard_core_0",
-   "component_id": "edu_standard_core_0",
-   "parent_node": "edu_standard_core_0__pivot",
+   "anchor_id": "anchor_l3_native",
+   "component_id": "edu_l3_native",
+   "parent_node": "ccd_zen3__pivot",
    "local_position": [
     0,
     0,
-    2.05
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Logical core 0 of the standard CCD",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_l1__ccd_standard_core_0",
-   "component_id": "edu_standard_core_0",
-   "parent_node": "edu_standard_core_0__pivot",
-   "local_position": [
-    0.422,
-    0.3425,
-    2.05
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Private L1 cache (concept)",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_l2__ccd_standard_core_0",
-   "component_id": "edu_standard_core_0",
-   "parent_node": "edu_standard_core_0__pivot",
-   "local_position": [
-    1.055,
-    0,
-    2.12
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Private L2 cache (concept)",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_core__ccd_standard_core_1",
-   "component_id": "edu_standard_core_1",
-   "parent_node": "edu_standard_core_1__pivot",
-   "local_position": [
-    0,
-    0,
-    2.05
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Logical core 1 of the standard CCD",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_l1__ccd_standard_core_1",
-   "component_id": "edu_standard_core_1",
-   "parent_node": "edu_standard_core_1__pivot",
-   "local_position": [
-    0.422,
-    0.3425,
-    2.05
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Private L1 cache (concept)",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_l2__ccd_standard_core_1",
-   "component_id": "edu_standard_core_1",
-   "parent_node": "edu_standard_core_1__pivot",
-   "local_position": [
-    1.055,
-    0,
-    2.12
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Private L2 cache (concept)",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_core__ccd_standard_core_2",
-   "component_id": "edu_standard_core_2",
-   "parent_node": "edu_standard_core_2__pivot",
-   "local_position": [
-    0,
-    0,
-    2.05
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Logical core 2 of the standard CCD",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_l1__ccd_standard_core_2",
-   "component_id": "edu_standard_core_2",
-   "parent_node": "edu_standard_core_2__pivot",
-   "local_position": [
-    0.422,
-    0.3425,
-    2.05
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Private L1 cache (concept)",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_l2__ccd_standard_core_2",
-   "component_id": "edu_standard_core_2",
-   "parent_node": "edu_standard_core_2__pivot",
-   "local_position": [
-    1.055,
-    0,
-    2.12
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Private L2 cache (concept)",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_core__ccd_standard_core_3",
-   "component_id": "edu_standard_core_3",
-   "parent_node": "edu_standard_core_3__pivot",
-   "local_position": [
-    0,
-    0,
-    2.05
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Logical core 3 of the standard CCD",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_l1__ccd_standard_core_3",
-   "component_id": "edu_standard_core_3",
-   "parent_node": "edu_standard_core_3__pivot",
-   "local_position": [
-    0.422,
-    0.3425,
-    2.05
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Private L1 cache (concept)",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_l2__ccd_standard_core_3",
-   "component_id": "edu_standard_core_3",
-   "parent_node": "edu_standard_core_3__pivot",
-   "local_position": [
-    1.055,
-    0,
-    2.12
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Private L2 cache (concept)",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_core__ccd_standard_core_4",
-   "component_id": "edu_standard_core_4",
-   "parent_node": "edu_standard_core_4__pivot",
-   "local_position": [
-    0,
-    0,
-    2.05
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Logical core 4 of the standard CCD",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_l1__ccd_standard_core_4",
-   "component_id": "edu_standard_core_4",
-   "parent_node": "edu_standard_core_4__pivot",
-   "local_position": [
-    -0.422,
-    0.3425,
-    2.05
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Private L1 cache (concept)",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_l2__ccd_standard_core_4",
-   "component_id": "edu_standard_core_4",
-   "parent_node": "edu_standard_core_4__pivot",
-   "local_position": [
-    -1.055,
-    0,
-    2.12
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Private L2 cache (concept)",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_core__ccd_standard_core_5",
-   "component_id": "edu_standard_core_5",
-   "parent_node": "edu_standard_core_5__pivot",
-   "local_position": [
-    0,
-    0,
-    2.05
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Logical core 5 of the standard CCD",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_l1__ccd_standard_core_5",
-   "component_id": "edu_standard_core_5",
-   "parent_node": "edu_standard_core_5__pivot",
-   "local_position": [
-    -0.422,
-    0.3425,
-    2.05
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Private L1 cache (concept)",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_l2__ccd_standard_core_5",
-   "component_id": "edu_standard_core_5",
-   "parent_node": "edu_standard_core_5__pivot",
-   "local_position": [
-    -1.055,
-    0,
-    2.12
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Private L2 cache (concept)",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_core__ccd_standard_core_6",
-   "component_id": "edu_standard_core_6",
-   "parent_node": "edu_standard_core_6__pivot",
-   "local_position": [
-    0,
-    0,
-    2.05
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Logical core 6 of the standard CCD",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_l1__ccd_standard_core_6",
-   "component_id": "edu_standard_core_6",
-   "parent_node": "edu_standard_core_6__pivot",
-   "local_position": [
-    -0.422,
-    0.3425,
-    2.05
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Private L1 cache (concept)",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_l2__ccd_standard_core_6",
-   "component_id": "edu_standard_core_6",
-   "parent_node": "edu_standard_core_6__pivot",
-   "local_position": [
-    -1.055,
-    0,
-    2.12
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Private L2 cache (concept)",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_core__ccd_standard_core_7",
-   "component_id": "edu_standard_core_7",
-   "parent_node": "edu_standard_core_7__pivot",
-   "local_position": [
-    0,
-    0,
-    2.05
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Logical core 7 of the standard CCD",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_l1__ccd_standard_core_7",
-   "component_id": "edu_standard_core_7",
-   "parent_node": "edu_standard_core_7__pivot",
-   "local_position": [
-    -0.422,
-    0.3425,
-    2.05
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Private L1 cache (concept)",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_l2__ccd_standard_core_7",
-   "component_id": "edu_standard_core_7",
-   "parent_node": "edu_standard_core_7__pivot",
-   "local_position": [
-    -1.055,
-    0,
-    2.12
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Private L2 cache (concept)",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_l3_local__ccd_cache",
-   "component_id": "edu_l3_cache",
-   "parent_node": "ccd_cache__pivot",
-   "local_position": [
-    0,
-    0,
-    2.05
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Local L3 of this CCD",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_fabric__ccd_cache",
-   "component_id": "ccd_cache",
-   "parent_node": "ccd_cache__pivot",
-   "local_position": [
-    0,
-    3.6753,
     1.92
    ],
    "local_rotation": [
@@ -972,79 +432,7 @@
     0
    ],
    "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Edge where this CCD talks to the I/O die (concept)",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_die_heat__ccd_cache",
-   "component_id": "ccd_cache",
-   "parent_node": "ccd_cache__pivot",
-   "local_position": [
-    0,
-    1.0,
-    1.92
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Heat leaves the die towards the lid",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_l3_local__ccd_standard",
-   "component_id": "edu_l3_standard",
-   "parent_node": "ccd_standard__pivot",
-   "local_position": [
-    0,
-    0,
-    2.05
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Local L3 of this CCD",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_fabric__ccd_standard",
-   "component_id": "ccd_standard",
-   "parent_node": "ccd_standard__pivot",
-   "local_position": [
-    0,
-    3.6753,
-    1.92
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Edge where this CCD talks to the I/O die (concept)",
-   "reference_status": "EDUCATIONAL_APPROXIMATION"
-  },
-  {
-   "anchor_id": "anchor_die_heat__ccd_standard",
-   "component_id": "ccd_standard",
-   "parent_node": "ccd_standard__pivot",
-   "local_position": [
-    0,
-    1.0,
-    1.92
-   ],
-   "local_rotation": [
-    0,
-    0,
-    0
-   ],
-   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "Heat leaves the die towards the lid",
+   "intended_function": "Native 32 MB portion",
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
@@ -1054,7 +442,7 @@
    "local_position": [
     0,
     0,
-    1.51
+    2.1
    ],
    "local_rotation": [
     0,
@@ -1062,17 +450,17 @@
     0
    ],
    "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "64 MB SRAM below the compute die",
+   "intended_function": "Stacked 64 MB portion, lid side of the compute die",
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_iod",
-   "component_id": "iod",
-   "parent_node": "iod__pivot",
+   "anchor_id": "anchor_fabric__ccd",
+   "component_id": "ccd_zen3",
+   "parent_node": "ccd_zen3__pivot",
    "local_position": [
-    0,
-    0,
-    1.92
+    -3.6632,
+    -3.5,
+    1.79
    ],
    "local_rotation": [
     0,
@@ -1080,7 +468,7 @@
     0
    ],
    "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "I/O die",
+   "intended_function": "Edge where the CCD talks to the I/O die (concept)",
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
@@ -1088,9 +476,9 @@
    "component_id": "edu_fabric",
    "parent_node": "iod__pivot",
    "local_position": [
-    0,
-    -3.4,
-    2.05
+    3.5597,
+    1.6,
+    2.24
    ],
    "local_rotation": [
     0,
@@ -1102,13 +490,31 @@
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
+   "anchor_id": "anchor_iod",
+   "component_id": "iod",
+   "parent_node": "iod__pivot",
+   "local_position": [
+    0,
+    0,
+    2.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "I/O die",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
    "anchor_id": "anchor_memory_controller",
    "component_id": "edu_memory_controller",
    "parent_node": "iod__pivot",
    "local_position": [
-    -4,
-    1.2,
-    2.05
+    -1.4,
+    3.1349,
+    2.24
    ],
    "local_rotation": [
     0,
@@ -1120,13 +526,49 @@
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
+   "anchor_id": "anchor_pcie",
+   "component_id": "edu_pcie_controller",
+   "parent_node": "iod__pivot",
+   "local_position": [
+    -1.4,
+    -3.1349,
+    2.24
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "PCI Express region (concept)",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_die_heat__ccd",
+   "component_id": "ccd_zen3",
+   "parent_node": "ccd_zen3__pivot",
+   "local_position": [
+    0,
+    1,
+    2.1
+   ],
+   "local_rotation": [
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
+   "intended_function": "Heat leaves the stack towards the lid",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
    "anchor_id": "anchor_die_heat__iod",
    "component_id": "iod",
    "parent_node": "iod__pivot",
    "local_position": [
     0,
     1,
-    1.92
+    2.1
    ],
    "local_rotation": [
     0,
@@ -1142,9 +584,9 @@
    "component_id": "tim_internal",
    "parent_node": "tim_internal__pivot",
    "local_position": [
-    -4.7365,
-    -8.9087,
-    2.16
+    7.2674,
+    5.7607,
+    2.34
    ],
    "local_rotation": [
     0,
@@ -1162,7 +604,7 @@
    "local_position": [
     0,
     0,
-    5.75
+    4.4
    ],
    "local_rotation": [
     0,
@@ -1175,12 +617,12 @@
   },
   {
    "anchor_id": "anchor_socket_supply",
-   "component_id": "context_socket_am5",
-   "parent_node": "context_socket_am5",
+   "component_id": "context_socket_am4",
+   "parent_node": "context_socket_am4",
    "local_position": [
     12,
     -12,
-    -1
+    -2
    ],
    "local_rotation": [
     0,
@@ -1192,13 +634,13 @@
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_ddr5",
-   "component_id": "context_ddr5",
-   "parent_node": "context_ddr5",
+   "anchor_id": "anchor_ddr4",
+   "component_id": "context_ddr4",
+   "parent_node": "context_ddr4",
    "local_position": [
-    1,
+    -10,
     0,
-    15
+    18
    ],
    "local_rotation": [
     0,
@@ -1206,17 +648,17 @@
     0
    ],
    "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "DDR5 module",
+   "intended_function": "DDR4 module",
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
-   "anchor_id": "anchor_pcie",
-   "component_id": "context_pcie",
-   "parent_node": "context_pcie",
+   "anchor_id": "anchor_gpu",
+   "component_id": "context_gpu",
+   "parent_node": "context_gpu",
    "local_position": [
-    0,
-    0,
-    8
+    1,
+    -10,
+    30
    ],
    "local_rotation": [
     0,
@@ -1224,7 +666,7 @@
     0
    ],
    "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "PCI Express connector",
+   "intended_function": "Discrete graphics card",
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {
@@ -1242,7 +684,7 @@
     0
    ],
    "coordinate_space": "local to parent_node, mm, Blender Z-up (glTF: Y-up, metres after root scale)",
-   "intended_function": "External thermal paste",
+   "intended_function": "External thermal compound",
    "reference_status": "EDUCATIONAL_APPROXIMATION"
   },
   {

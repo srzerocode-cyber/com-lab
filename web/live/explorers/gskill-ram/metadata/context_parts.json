@@ -1,6 +1,6 @@
 {
  "schema": "comlab.context_parts/1.0.0",
- "notice": "Generic teaching parts. Slot numbers and channel letters belong to this example only; follow the manual of the real board.",
+ "notice": "Teaching parts. Slot names, order and pitch follow the MSI A520M-A PRO; the latches, the processor block and the channel strips are simplified.",
  "parts": [
   {
    "component_id": "context_board",
@@ -11,38 +11,7 @@
    ]
   },
   {
-   "component_id": "context_slot_1",
-   "position": [
-    0,
-    13.8,
-    0
-   ],
-   "channel": "A",
-   "insertion_axis": [
-    0,
-    0,
-    -1
-   ],
-   "key_x": 1.425
-  },
-  {
-   "component_id": "context_slot_1_latch_left",
-   "position": [
-    -70.2,
-    0,
-    1.6
-   ]
-  },
-  {
-   "component_id": "context_slot_1_latch_right",
-   "position": [
-    70.2,
-    0,
-    1.6
-   ]
-  },
-  {
-   "component_id": "context_slot_2",
+   "component_id": "context_dimma1",
    "position": [
     0,
     4.6,
@@ -54,26 +23,26 @@
     0,
     -1
    ],
-   "key_x": 1.425
+   "key_x": -5.575
   },
   {
-   "component_id": "context_slot_2_latch_left",
+   "component_id": "context_dimma1_latch_left",
    "position": [
-    -70.2,
+    -71.2,
     0,
     1.6
    ]
   },
   {
-   "component_id": "context_slot_2_latch_right",
+   "component_id": "context_dimma1_latch_right",
    "position": [
-    70.2,
+    71.2,
     0,
     1.6
    ]
   },
   {
-   "component_id": "context_slot_3",
+   "component_id": "context_dimmb1",
    "position": [
     0,
     -4.6,
@@ -85,51 +54,20 @@
     0,
     -1
    ],
-   "key_x": 1.425
+   "key_x": -5.575
   },
   {
-   "component_id": "context_slot_3_latch_left",
+   "component_id": "context_dimmb1_latch_left",
    "position": [
-    -70.2,
+    -71.2,
     0,
     1.6
    ]
   },
   {
-   "component_id": "context_slot_3_latch_right",
+   "component_id": "context_dimmb1_latch_right",
    "position": [
-    70.2,
-    0,
-    1.6
-   ]
-  },
-  {
-   "component_id": "context_slot_4",
-   "position": [
-    0,
-    -13.8,
-    0
-   ],
-   "channel": "B",
-   "insertion_axis": [
-    0,
-    0,
-    -1
-   ],
-   "key_x": 1.425
-  },
-  {
-   "component_id": "context_slot_4_latch_left",
-   "position": [
-    -70.2,
-    0,
-    1.6
-   ]
-  },
-  {
-   "component_id": "context_slot_4_latch_right",
-   "position": [
-    70.2,
+    71.2,
     0,
     1.6
    ]
@@ -138,7 +76,7 @@
    "component_id": "context_cpu",
    "position": [
     0,
-    50,
+    44,
     0
    ]
   },
@@ -167,7 +105,7 @@
    ]
   },
   {
-   "component_id": "context_compare_ddr5",
+   "component_id": "context_compare_ddr4",
    "position": [
     0,
     13,
@@ -178,26 +116,26 @@
     0,
     -1
    ],
-   "key_x": 1.425
+   "key_x": -5.575
   },
   {
-   "component_id": "context_compare_ddr5_latch_left",
+   "component_id": "context_compare_ddr4_latch_left",
    "position": [
-    -70.2,
+    -71.2,
     0,
     1.6
    ]
   },
   {
-   "component_id": "context_compare_ddr5_latch_right",
+   "component_id": "context_compare_ddr4_latch_right",
    "position": [
-    70.2,
+    71.2,
     0,
     1.6
    ]
   },
   {
-   "component_id": "context_compare_ddr4",
+   "component_id": "context_ddr5_slot",
    "position": [
     0,
     -13,
@@ -208,37 +146,23 @@
     0,
     -1
    ],
-   "key_x": 5.575
+   "key_x": -1.425
   },
   {
-   "component_id": "context_compare_ddr4_latch_left",
+   "component_id": "context_ddr5_slot_latch_left",
    "position": [
-    -70.2,
+    -71.2,
     0,
     1.6
    ]
   },
   {
-   "component_id": "context_compare_ddr4_latch_right",
+   "component_id": "context_ddr5_slot_latch_right",
    "position": [
-    70.2,
+    71.2,
     0,
     1.6
    ]
-  },
-  {
-   "component_id": "context_ddr4_module",
-   "position": [
-    0,
-    0,
-    0
-   ],
-   "insertion_axis": [
-    0,
-    0,
-    -1
-   ],
-   "key_x": 5.575
   }
  ]
 }

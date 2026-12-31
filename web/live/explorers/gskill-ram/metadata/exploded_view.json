@@ -5,8 +5,8 @@
  "stages": {
   "0": "assembled kit",
   "0.25": "the modules have moved apart (or have left the slots in the installed view)",
-  "0.5": "light bar lifting; the covers open a little first because their ledges reach over the bar",
-  "0.75": "heat spreaders apart along the thickness axis",
+  "0.5": "the two metal faces moving apart along the thickness axis",
+  "0.75": "chips and contacts in view; the label stays on its face",
   "1": "thermal pads and circuit board visible, soldered parts stay on the board"
  },
  "components": [
@@ -227,151 +227,7 @@
    }
   },
   {
-   "component_id": "dimm_01_pmic",
-   "parent": "dimm_01_pcb__pivot",
-   "kind": "physical",
-   "assembly_position": [
-    0,
-    0,
-    0
-   ],
-   "assembly_rotation_quat": [
-    1,
-    0,
-    0,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.2,
-    "phase": 0
-   }
-  },
-  {
-   "component_id": "dimm_01_power_inductors",
-   "parent": "dimm_01_pcb__pivot",
-   "kind": "physical",
-   "assembly_position": [
-    0,
-    0,
-    0
-   ],
-   "assembly_rotation_quat": [
-    1,
-    0,
-    0,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.2,
-    "phase": 0
-   }
-  },
-  {
-   "component_id": "dimm_01_spd_hub",
-   "parent": "dimm_01_pcb__pivot",
-   "kind": "physical",
-   "assembly_position": [
-    0,
-    0,
-    0
-   ],
-   "assembly_rotation_quat": [
-    1,
-    0,
-    0,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.2,
-    "phase": 0
-   }
-  },
-  {
-   "component_id": "dimm_01_rgb_source",
-   "parent": "dimm_01_pcb__pivot",
-   "kind": "physical",
-   "assembly_position": [
-    0,
-    0,
-    0
-   ],
-   "assembly_rotation_quat": [
-    1,
-    0,
-    0,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.2,
-    "phase": 0
-   }
-  },
-  {
-   "component_id": "dimm_01_rgb_controller",
+   "component_id": "dimm_01_spd_eeprom",
    "parent": "dimm_01_pcb__pivot",
    "kind": "physical",
    "assembly_position": [
@@ -440,42 +296,6 @@
     "rot": 0,
     "freq": 0.2,
     "phase": 0
-   }
-  },
-  {
-   "component_id": "dimm_01_diffuser",
-   "parent": "dimm_01__pivot",
-   "kind": "physical",
-   "assembly_position": [
-    0,
-    0,
-    0
-   ],
-   "assembly_rotation_quat": [
-    1,
-    0,
-    0,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    24
-   ],
-   "explode_window": [
-    0.36,
-    0.56
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0.1,
-    "rot": 0.3,
-    "freq": 0.17,
-    "phase": 2.1
    }
   },
   {
@@ -623,7 +443,7 @@
    }
   },
   {
-   "component_id": "dimm_01_accent_front",
+   "component_id": "dimm_01_print_front",
    "parent": "dimm_01_spreader_front__pivot",
    "kind": "physical",
    "assembly_position": [
@@ -639,12 +459,12 @@
    ],
    "explode_vector": [
     0,
-    -7,
+    0,
     0
    ],
    "explode_window": [
-    0.6,
-    0.94
+    0,
+    1
    ],
    "pivot": [
     0,
@@ -659,7 +479,7 @@
    }
   },
   {
-   "component_id": "dimm_01_accent_back",
+   "component_id": "dimm_01_print_back",
    "parent": "dimm_01_spreader_back__pivot",
    "kind": "physical",
    "assembly_position": [
@@ -675,12 +495,12 @@
    ],
    "explode_vector": [
     0,
-    -7,
+    0,
     0
    ],
    "explode_window": [
-    0.6,
-    0.94
+    0,
+    1
    ],
    "pivot": [
     0,
@@ -696,7 +516,7 @@
   },
   {
    "component_id": "dimm_01_label",
-   "parent": "dimm_01_accent_front__pivot",
+   "parent": "dimm_01_spreader_back__pivot",
    "kind": "physical",
    "assembly_position": [
     0,
@@ -947,151 +767,7 @@
    }
   },
   {
-   "component_id": "dimm_02_pmic",
-   "parent": "dimm_02_pcb__pivot",
-   "kind": "physical",
-   "assembly_position": [
-    0,
-    0,
-    0
-   ],
-   "assembly_rotation_quat": [
-    1,
-    0,
-    0,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.2,
-    "phase": 0
-   }
-  },
-  {
-   "component_id": "dimm_02_power_inductors",
-   "parent": "dimm_02_pcb__pivot",
-   "kind": "physical",
-   "assembly_position": [
-    0,
-    0,
-    0
-   ],
-   "assembly_rotation_quat": [
-    1,
-    0,
-    0,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.2,
-    "phase": 0
-   }
-  },
-  {
-   "component_id": "dimm_02_spd_hub",
-   "parent": "dimm_02_pcb__pivot",
-   "kind": "physical",
-   "assembly_position": [
-    0,
-    0,
-    0
-   ],
-   "assembly_rotation_quat": [
-    1,
-    0,
-    0,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.2,
-    "phase": 0
-   }
-  },
-  {
-   "component_id": "dimm_02_rgb_source",
-   "parent": "dimm_02_pcb__pivot",
-   "kind": "physical",
-   "assembly_position": [
-    0,
-    0,
-    0
-   ],
-   "assembly_rotation_quat": [
-    1,
-    0,
-    0,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    0
-   ],
-   "explode_window": [
-    0,
-    1
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0,
-    "rot": 0,
-    "freq": 0.2,
-    "phase": 0
-   }
-  },
-  {
-   "component_id": "dimm_02_rgb_controller",
+   "component_id": "dimm_02_spd_eeprom",
    "parent": "dimm_02_pcb__pivot",
    "kind": "physical",
    "assembly_position": [
@@ -1160,42 +836,6 @@
     "rot": 0,
     "freq": 0.2,
     "phase": 0
-   }
-  },
-  {
-   "component_id": "dimm_02_diffuser",
-   "parent": "dimm_02__pivot",
-   "kind": "physical",
-   "assembly_position": [
-    0,
-    0,
-    0
-   ],
-   "assembly_rotation_quat": [
-    1,
-    0,
-    0,
-    0
-   ],
-   "explode_vector": [
-    0,
-    0,
-    24
-   ],
-   "explode_window": [
-    0.36,
-    0.56
-   ],
-   "pivot": [
-    0,
-    0,
-    0
-   ],
-   "floating": {
-    "amp": 0.1,
-    "rot": 0.3,
-    "freq": 0.17,
-    "phase": 3.1
    }
   },
   {
@@ -1343,7 +983,7 @@
    }
   },
   {
-   "component_id": "dimm_02_accent_front",
+   "component_id": "dimm_02_print_front",
    "parent": "dimm_02_spreader_front__pivot",
    "kind": "physical",
    "assembly_position": [
@@ -1359,12 +999,12 @@
    ],
    "explode_vector": [
     0,
-    -7,
+    0,
     0
    ],
    "explode_window": [
-    0.6,
-    0.94
+    0,
+    1
    ],
    "pivot": [
     0,
@@ -1379,7 +1019,7 @@
    }
   },
   {
-   "component_id": "dimm_02_accent_back",
+   "component_id": "dimm_02_print_back",
    "parent": "dimm_02_spreader_back__pivot",
    "kind": "physical",
    "assembly_position": [
@@ -1395,12 +1035,12 @@
    ],
    "explode_vector": [
     0,
-    -7,
+    0,
     0
    ],
    "explode_window": [
-    0.6,
-    0.94
+    0,
+    1
    ],
    "pivot": [
     0,
@@ -1416,7 +1056,7 @@
   },
   {
    "component_id": "dimm_02_label",
-   "parent": "dimm_02_accent_front__pivot",
+   "parent": "dimm_02_spreader_back__pivot",
    "kind": "physical",
    "assembly_position": [
     0,

@@ -35,81 +35,67 @@
    "phase": 0
   },
   {
-   "component_id": "dimm_01_diffuser",
-   "amplitude_mm": 0.1,
+   "component_id": "dimm_01_tim_front",
+   "amplitude_mm": 0.06,
    "rotation_deg": 0.3,
    "frequency_hz": 0.14,
    "phase": 2.4
   },
   {
-   "component_id": "dimm_01_tim_front",
+   "component_id": "dimm_01_tim_back",
    "amplitude_mm": 0.06,
    "rotation_deg": 0.3,
    "frequency_hz": 0.15,
    "phase": 4.7999
   },
   {
-   "component_id": "dimm_01_tim_back",
-   "amplitude_mm": 0.06,
+   "component_id": "dimm_01_spreader_front",
+   "amplitude_mm": 0.09,
    "rotation_deg": 0.3,
    "frequency_hz": 0.16,
    "phase": 0.9167
   },
   {
-   "component_id": "dimm_01_spreader_front",
+   "component_id": "dimm_01_spreader_back",
    "amplitude_mm": 0.09,
    "rotation_deg": 0.3,
    "frequency_hz": 0.17,
    "phase": 3.3167
   },
   {
-   "component_id": "dimm_01_spreader_back",
-   "amplitude_mm": 0.09,
+   "component_id": "dimm_02",
+   "amplitude_mm": 0.05,
    "rotation_deg": 0.3,
    "frequency_hz": 0.18,
    "phase": 5.7166
   },
   {
-   "component_id": "dimm_02",
-   "amplitude_mm": 0.05,
+   "component_id": "dimm_02_tim_front",
+   "amplitude_mm": 0.06,
    "rotation_deg": 0.3,
    "frequency_hz": 0.19,
    "phase": 1.8334
   },
   {
-   "component_id": "dimm_02_diffuser",
-   "amplitude_mm": 0.1,
+   "component_id": "dimm_02_tim_back",
+   "amplitude_mm": 0.06,
    "rotation_deg": 0.3,
    "frequency_hz": 0.2,
    "phase": 4.2334
   },
   {
-   "component_id": "dimm_02_tim_front",
-   "amplitude_mm": 0.06,
+   "component_id": "dimm_02_spreader_front",
+   "amplitude_mm": 0.09,
    "rotation_deg": 0.3,
    "frequency_hz": 0.21,
    "phase": 0.3501
   },
   {
-   "component_id": "dimm_02_tim_back",
-   "amplitude_mm": 0.06,
-   "rotation_deg": 0.3,
-   "frequency_hz": 0.22,
-   "phase": 2.7501
-  },
-  {
-   "component_id": "dimm_02_spreader_front",
-   "amplitude_mm": 0.09,
-   "rotation_deg": 0.3,
-   "frequency_hz": 0.23,
-   "phase": 5.1501
-  },
-  {
    "component_id": "dimm_02_spreader_back",
    "amplitude_mm": 0.09,
    "rotation_deg": 0.3,
-   "frequency_hz": 0.24,
-   "phase": 1.2669
+   "frequency_hz": 0.22,
+   "phase": 2.7501
   }
  ]
 }

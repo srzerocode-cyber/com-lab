@@ -222,7 +222,7 @@ export class Explorer extends EventTarget {
     a.rotate('spindle_group__pivot', E.set(0, this.blurred ? 0 : s.phi, 0)); a.rotate('actuator_group__pivot', E.set(0, s.arm, 0));
     const gone = this.explosion.gone('flex_lead'), g2 = `${gone}${this.explosion.gone('motor_flex')}`; if (g2 !== this.wasGone) { this.wasGone = g2; this.materials.apply(); } this.world.updateMatrixWorld(true); this.#inset();
     const m = this.materials, open = m.look !== 'solid' || m.cut || t > 0, f = this.flex.mesh; f.visible = !this.section && !gone && !m.strict && !m.hidden.has('flex_lead') && (m.isolated ? m.isolated === 'flex_lead' : open); if (f.visible) { this.flex.update(s.arm); f.matrix.copy(a.node('presentation_root').matrixWorld); f.matrixWorldNeedsUpdate = true; f.material.clippingPlanes = m.cut ? [m.plane] : null; f.material.emissive.set(this.selected === 'flex_lead' ? 0x0a7872 : 0); }
-    const o = this.overlay; o.group.visible = t === 0 && !this.section && !m.isolated && !m.hidden.has('platter') && (!!this.build?.run || !s.rest) && open; if (o.group.visible) o.place(a.node('spindle_group__pivot').matrixWorld, this.blurred); if (this.flow?.active) this.flow.place();
+    const o = this.overlay; o.group.visible = t === 0 && !this.section && !m.isolated && !m.hidden.has('platter') && (!!this.build?.run || !s.rest) && open; if (o.group.visible) o.place(a.node('spindle_group__pivot').matrixWorld, this.blurred);
     this.batches.sync(); this.guides.update(!this.section && !m.isolated && !this.lesson && this.kit !== 'installed', t); this.renderer.shadowMap.needsUpdate = true; this.dirty = true;
   }
   #inset() { if (!this.cap || this.section) return; const k = this.explosion.inset, on = k > .01 && !this.materials.isolated; this.cap.group.visible = on; if (on) this.cap.place(false, k); const l = on && k > .9; if (l !== !!this.insetOn) { this.insetOn = l; this.relabel(); } }
@@ -230,7 +230,7 @@ export class Explorer extends EventTarget {
     let moved = false; const rate = this.paused ? 0 : this.speed;
     if (rate) {
       moved = this.explosion.update(dt, rate) || moved; if (this.build?.on) moved = this.build.update(dt * rate) || moved; if (!this.reduced && this.sim.advance(real)) { moved = true; this.emit('clock'); }
-      this.floating.suppressed = this.section || !!this.lesson || !this.sim.rest || this.materials.cut || this.kit === 'installed' || !!(this.camera.current && CLOSE.test(this.camera.current)); moved = this.floating.update(dt, rate, this.explosion.value) || moved; if (!this.reduced && !this.sim.paused && this.flow?.step(dt * rate)) this.dirty = true;
+      this.floating.suppressed = this.section || !!this.lesson || !this.sim.rest || this.materials.cut || this.kit === 'installed' || !!(this.camera.current && CLOSE.test(this.camera.current)); moved = this.floating.update(dt, rate, this.explosion.value) || moved;
       if (this.pending !== null && !this.build?.moving && this.sim.rest) { const t = this.pending; this.pending = null; this.#off(); this.kit = 'product'; this.#leave(); this.explodeTo(t); } else if (this.resume && this.explosion.value === 0 && !this.explosion.moving && this.pending === null && !this.lesson && !this.section && this.kit === 'product') { this.resume = false; this.setKit('installed', { dock: true }); }
     }
     if (moved || this.touch) { this.touch = false; this.applyAll(); }

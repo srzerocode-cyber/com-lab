@@ -1,0 +1,70 @@
+/* เส้นแสดงทิศของข้อมูล ไฟ เสียง หรือความร้อน ใช้ร่วมกันทุกหน้าสำรวจ */
+.guide .k-flow {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.guide .k-flow path {
+  fill: none;
+  stroke: var(--c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.guide .k-flow .track {
+  stroke: #fff;
+  stroke-width: 6;
+  opacity: 0.92;
+}
+.guide .k-flow .line {
+  stroke-width: 2;
+  opacity: 0.55;
+}
+/* ขีดแสงหนึ่งขีดวิ่งจากต้นทางไปปลายทาง (ความยาวเส้นนับเป็น 100) */
+.guide .k-flow .run {
+  stroke-width: 4;
+  stroke-dasharray: 16 116;
+  animation: flow-run 1.9s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+.guide .k-flow circle {
+  fill: #fff;
+  stroke: var(--c);
+  stroke-width: 2.5;
+}
+.guide .k-flow .to {
+  fill: var(--c);
+  stroke: #fff;
+}
+.k-flow[data-still] .run {
+  animation-play-state: paused;
+}
+@keyframes flow-run {
+  from {
+    stroke-dashoffset: 16;
+  }
+  to {
+    stroke-dashoffset: -100;
+  }
+}
+.flows {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  font-size: 14px;
+}
+.flows li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--c);
+  font-weight: 500;
+}
+.flows li::before {
+  width: 20px;
+  height: 4px;
+  border: 0;
+  border-radius: 2px;
+  background: var(--c);
+  content: '';
+}

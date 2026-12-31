@@ -21,8 +21,8 @@ import { LabelLayer, ends } from './LabelLayer.js';
 
 const FILES = { high: 'cpu_web_high.glb', balanced: 'cpu_web_balanced.glb', low: 'cpu_web_low.glb' }, CLOSE = /_macro$|^engraving|^vcache_cutaway$/;
 // lesson -> explosion, camera, labelled components
-const LESSON = { flip: { ex: 0, cam: 'hero', labels: [] }, align: { ex: 0, cam: 'align', labels: [] }, around: { ex: 0, cam: 'context', labels: ['context_socket_am5', 'context_ddr5', 'context_pcie', 'context_cooler'] }, reveal: { ex: .74, cam: 'exploded', labels: ['ihs', 'ccd_cache', 'ccd_standard', 'iod'] }, compare: { ex: 1, cam: 'ccd_compare', labels: ['ccd_cache', 'vcache_64', 'ccd_standard'] }, cores: { ex: 0, cam: 'core_map', labels: [['ccd_cache', 'edu_l3_cache'], ['ccd_standard', 'edu_l3_standard'], ['iod', 'iod']] }, threads: { ex: 0, cam: 'core_map', labels: [] } };
-const VIEW = { land_array: [-.5, -1, .7], pin1_mark: [-.6, .8, -.35] };
+const LESSON = { flip: { ex: 0, cam: 'hero', labels: [] }, align: { ex: 0, cam: 'align', labels: [] }, around: { ex: 0, cam: 'context', labels: ['context_socket_am4', 'context_ddr4', 'context_gpu', 'context_cooler'] }, display: { ex: 0, cam: 'display', labels: ['context_video_port', 'context_gpu', 'context_monitor'] }, reveal: { ex: .74, cam: 'exploded', labels: ['ihs', 'ccd_zen3', 'iod'] }, compare: { ex: 1, cam: 'vcache_cutaway', labels: ['edu_l3_native', 'vcache_64'] }, cores: { ex: 0, cam: 'core_map', labels: [['ccd_zen3', 'edu_l3_total'], ['iod', 'iod']] }, threads: { ex: 0, cam: 'core_map', labels: [] } };
+const VIEW = { pin_array: [-.5, -1, .7], pin1_mark: [-.7, -.6, .7] };
 
 export class Explorer extends EventTarget {
   constructor(canvas, cfg = {}) {
@@ -38,7 +38,7 @@ export class Explorer extends EventTarget {
   emit(type, detail) { this.dispatchEvent(new CustomEvent(type, { detail })); }
   get macroOn() { return !!this.section; }
   async init(level = PerformanceManager.initialLevel()) {
-    this.meta = await this.loader.metadata(['components', 'cache_section', 'exploded_view', 'floating_profiles', 'camera_presets', 'anchors', 'signal_paths', 'package_layout']);
+    this.meta = await this.loader.metadata(['components', 'cache_section', 'exploded_view', 'floating_profiles', 'camera_presets', 'anchors', 'signal_paths', 'package_layout', 'cpu_fixtures']);
     this.registry = new ComponentRegistry(this.meta.components);
     this.camera = new CameraController(this.canvas, this.meta.camera_presets); this.camera.controls.addEventListener('change', () => { this.dirty = true; }); this.camera.controls.addEventListener('start', () => this.emit('usercamera'));
     this.selection = new SelectionController(this.canvas, this.camera.camera, { pick: r => this.lockPick ? null : this.pick(r), onSelect: id => !this.lockPick && (this.onPick ? this.onPick(id) : this.select(id)), onHover: (id, e) => this.emit('hover', { id, e }) });
@@ -60,24 +60,30 @@ export class Explorer extends EventTarget {
     if (keep) { this.explosion.scrub(keep.ex); this.explosion.to(keep.exT); this.floating.setLevel(this.reduced ? 'off' : keep.float); this.floating.t = keep.t; }
     this.applyAll(); this.perf.reset(); this.emit('level', level);
   }
-  #ring() { const f = this.model.byName.get('package_frame'); f.add(this.context.cpuRing); const s = this.context.cpuRing; s.position.set(-17.6, 1.6, -17.6); }   // the package frame works in millimetres
+  #ring() { const f = this.model.byName.get('package_frame'); f.add(this.context.cpuRing); const s = this.context.cpuRing; s.position.set(-18, 1.4, 18); }   // the package frame works in millimetres
   #contextAnchors() { if (this.context) for (const [n, o] of this.context.model.byName) if (n.startsWith('anchor_')) this.model.byName.set(n, o); }
-  async loadContext() { if (this.context) return; const m = await this.loader.model('context_am5.glb'); if (this.context) return; this.context = new ContextScene(m, this.registry); this.context.group.add(this.context.socketRing); const r = this.context.socketRing; r.position.multiplyScalar(.001); r.userData.k = .001; r.scale.setScalar(.001); this.scene.add(this.context.group); this.#ring(); this.#contextAnchors(); }
+  async loadContext() { if (this.context) return; const m = await this.loader.model('context_am4.glb'); if (this.context) return; this.context = new ContextScene(m, this.registry); this.context.group.add(this.context.socketRing); const r = this.context.socketRing; r.position.multiplyScalar(.001); r.userData.k = .001; r.scale.setScalar(.001); this.scene.add(this.context.group); this.#ring(); this.#contextAnchors(); }
   // ---- commands -------------------------------------------------------------
   get ready() { return !this.section && this.explosion.value === 0 && this.explosion.target === 0; }
   /** One teaching activity at a time. Entering one always leaves the previous one cleanly. */
   async setLesson(name, { camera = true } = {}) {
     if (name === 'section' || name === 'thermal') return this.openSection(name === 'thermal' ? 'thermal' : 'cache');
-    const want = this.want = Symbol(); if (name === 'align' || name === 'around') await this.loadContext(); if (this.want !== want) return;
+    const want = this.want = Symbol(); if (name === 'align' || name === 'around' || name === 'display') await this.loadContext(); if (this.want !== want) return;
     this.closeSection(); if (this.materials.isolated) this.isolate(false); this.paused = false; this.materials.look = 'solid'; if (this.materials.cut) this.materials.setCut(false); this.lesson = this.materials.lesson = name; const L = LESSON[name];
-    if (name === 'align') this.pack.beginAlign(); else { this.pack.park(); if (name === 'flip') this.pack.setFlip(true); } if (name !== 'around') this.cooler = false; this.context?.setMode(name === 'align' || name === 'around' ? name : null, this.cooler);
-    if (this.selected && this.registry.inContext(this.selected) && !this.context.group.visible || this.registry.isLogical(this.selected) && !['cores', 'threads'].includes(name)) this.select(null);
-    this.explosion.to(L ? L.ex : 0); if (this.reduced) this.pack.snapTargets(); this.materials.apply(); this.sm.to(this.explosion.moving ? (this.explosion.target > this.explosion.value ? 'EXPLODING' : 'REASSEMBLING') : 'MECHANICAL_SIMULATION'); if (camera) this.camera.goTo(L?.cam ?? 'hero', 1.6 / this.speed); this.touch = true; this.relabel(); this.emit('change');
+    if (name === 'align') this.pack.beginAlign(); else { this.pack.park(); if (name === 'flip') this.pack.setFlip(true); } if (name !== 'around') this.cooler = false; this.context?.setMode(name === 'align' || name === 'around' || name === 'display' ? name : null, this.cooler);
+    if (this.selected && this.registry.inContext(this.selected) && !this.context.group.visible || this.registry.isLogical(this.selected) && !['cores', 'threads'].includes(name)) this.select(null); if (name === 'display') { this.context.setCable('board'); this.context.setInput(2); }
+    this.explosion.to(L ? L.ex : 0); if (this.reduced) this.pack.snapTargets(); this.materials.apply(); this.sm.to(this.explosion.moving ? (this.explosion.target > this.explosion.value ? 'EXPLODING' : 'REASSEMBLING') : 'MECHANICAL_SIMULATION'); if (camera) name === 'display' ? this.frameDisplay() : this.camera.goTo(L?.cam ?? 'hero', 1.6 / this.speed); this.touch = true; this.relabel(); this.emit('change');
   }
+  /** The whole desk has to fit on narrow screens too. */
+  frameDisplay() { if (this.camera.camera.aspect > 1.45) this.camera.goTo('display', 1.6 / this.speed); else this.camera.focus(this.context.box(), 1.6 / this.speed, 1.04, [-.08, .34, 1]); }
   setCooler(on) { if (this.lesson !== 'around') return; this.cooler = on; this.context.setMode('around', on); this.touch = true; this.relabel(); this.emit('change'); }
   #turn(fn) { if (this.lesson !== 'align') return false; const r = fn(this.pack); if (this.reduced) this.pack.snapTargets(); this.sm.to('MECHANICAL_SIMULATION'); this.touch = true; this.emit('change'); return r; }
   rotate() { return this.#turn(p => p.rotate()); }
   seat() { return this.#turn(p => p.seat()); }
+  lever(up) { return this.#turn(p => p.setLever(up)); }
+  /** Display exercise: 'board' or 'gpu', and monitor input 1 or 2. */
+  cable(to) { if (this.lesson !== 'display') return; this.context.setCable(to); this.touch = true; this.emit('change'); }
+  input(n) { if (this.lesson !== 'display') return; this.context.setInput(n); this.touch = true; this.emit('change'); }
   raise() { return this.#turn(p => p.raise()); }
   explodeTo(t, { camera = true } = {}) {
     this.#leave(); this.paused = false; const up = t > this.explosion.value; this.explosion.to(t);
@@ -96,7 +102,7 @@ export class Explorer extends EventTarget {
     this.materials.apply(); if (!this.explosion.moving) this.sm.to(this.#idle()); this.dirty = true; this.emit('select', id);
   }
   box(id) { return this.registry.inSection(id) ? this.cache.box(id) : this.registry.inContext(id) ? this.context.box(id) : this.batches.bounds(r => (r.visible || r.ghost) && this.materials.belongs(r, id, this.registry)); }
-  focus(id = this.selected, wide = 1) { if (!id || this.section) return; if (INNER.test(id) && !this.registry.isLogical(id) && this.materials.look === 'solid' && this.explosion.value < .35 && !this.lesson && !this.materials.isolated) { this.autoClear = true; this.look('transparent'); } if (id === 'land_array' && this.lesson !== 'flip') this.camera.focus(this.box(id), .95, 1.15, VIEW[id]); else this.camera.focus(this.box(id), .95, (id === 'pin1_mark' ? 4 : 1.45) * wide, this.lesson === 'flip' ? null : VIEW[id]); }
+  focus(id = this.selected, wide = 1) { if (!id || this.section) return; if (INNER.test(id) && !this.registry.isLogical(id) && this.materials.look === 'solid' && this.explosion.value < .35 && !this.lesson && !this.materials.isolated) { this.autoClear = true; this.look('transparent'); } if (id === 'pin_array' && this.lesson !== 'flip') this.camera.focus(this.box(id), .95, 1.15, VIEW[id]); else this.camera.focus(this.box(id), .95, (id === 'pin1_mark' ? 4 : 1.45) * wide, this.lesson === 'flip' ? null : VIEW[id]); }
   isolate(on) {
     if (on && (!this.selected || !this.registry.get(this.selected).isolatable || this.section)) return false; if (on && this.lesson) this.#leave();
     if (on && !this.materials.isolated) this.beforeIso = { p: this.camera.camera.position.clone(), t: this.camera.controls.target.clone() };
@@ -119,12 +125,12 @@ export class Explorer extends EventTarget {
   closeSection() { if (!this.section) return; this.section = null; this.cache.group.visible = false; this.batches.group.visible = true; this.camera.tween(this.saved.p, this.saved.t, 0); this.saved = null; if (this.selected && this.registry.inSection(this.selected)) this.select(null); this.relabel(); this.touch = true; this.emit('change'); }
   relabel() {
     const items = this.section ? this.cache.layers.filter(l => l.group !== 'heat' && this.cache.shown(this.cache.model.byName.get(l.component_id))).map(l => l.component_id) : LESSON[this.lesson]?.labels.filter(id => id !== 'context_cooler' || this.cooler) ?? [];
-    this.labels.set(items.map(v => Array.isArray(v) ? v : [v, v]).map(([id, txt]) => ({ id, text: this.name(txt), side: this.section ? (/vcache|bond|compute_cache/.test(id) ? 'l' : 'r') : null, at: () => { const b = this.box(id); return ends(b, !!this.section); } }))); this.dirty = true;
+    this.labels.set(items.map(v => Array.isArray(v) ? v : [v, v]).map(([id, txt]) => ({ id, text: this.name(txt), side: this.section ? (/vcache|bond|_iod/.test(id) ? 'l' : 'r') : null, at: () => { const b = this.box(id); return ends(b, !!this.section); } }))); this.dirty = true;
   }
   name(id) { return id; }
   /** Smooth return, then an exact restore from the stored rest transforms. */
   reset() {
-    this.stopIntro(); this.#leave(); this.paused = false; Object.assign(this.materials, { look: 'solid', isolated: null, selected: null }); this.materials.hidden.clear(); this.beforeIso = null; this.selected = null; this.autoClear = false; this.materials.apply(); if (this.materials.cut) this.materials.setCut(false); this.materials.setCutAt(-9);
+    this.stopIntro(); this.#leave(); this.paused = false; Object.assign(this.materials, { look: 'solid', isolated: null, selected: null }); this.materials.hidden.clear(); this.beforeIso = null; this.selected = null; this.autoClear = false; this.materials.apply(); if (this.materials.cut) this.materials.setCut(false); this.materials.setCutAt(5);
     this.floating.select(null); this.floating.setLevel(this.reduced ? 'off' : 'subtle'); this.camera.controls.autoRotate = false; this.lighting.set('clean_engineering'); this.context?.select(null); this.cache?.select(null);
     this.explosion.to(0); this.touch = true; this.sm.to('RESETTING'); this.camera.goTo('hero'); this.dirty = true; this.emit('select', null); this.emit('change');
   }
@@ -143,7 +149,7 @@ export class Explorer extends EventTarget {
   // ---- frame ----------------------------------------------------------------
   resize() { const e = this.canvas.parentElement, w = Math.max(2, e.clientWidth), h = Math.max(2, e.clientHeight); this.renderer.setPixelRatio(this.perf.pixelRatio()); this.renderer.setSize(w, h, false); this.camera.resize(w, h); this.size = [w, h]; this.onResize?.(w, h); this.dirty = true; }
   applyAll() {
-    this.explosion.apply(); this.floating.apply(); this.assembly.offset('presentation_root', 0, this.floating.lift, 0); this.pack.apply(); this.world.updateMatrixWorld(); if (this.lesson === 'align') { this.context.rings(this.pack.verdict); const k = this.pack.verdict === 'bad' ? 1.35 : 1; this.context.cpuRing.scale.setScalar(k); this.context.socketRing.scale.setScalar(k * .001); }
+    this.explosion.apply(); this.floating.apply(); this.assembly.offset('presentation_root', 0, this.floating.lift, 0); this.pack.apply(); this.world.updateMatrixWorld(); this.context?.lever(this.pack.lever.value); if (this.lesson === 'align') { this.context.rings(this.pack.verdict); const k = this.pack.verdict === 'bad' ? 1.35 : 1; this.context.cpuRing.scale.setScalar(k); this.context.socketRing.scale.setScalar(k * .001); }
     this.batches.sync(); this.guides.update(!this.section && !this.materials.isolated && !['cores', 'threads', 'compare'].includes(this.lesson)); this.renderer.shadowMap.needsUpdate = true; this.dirty = true;
   }
   step(dt) {

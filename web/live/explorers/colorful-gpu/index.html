@@ -7,6 +7,7 @@
     <link rel="icon" href="data:," />
     <!-- หน้าจอของ COM-LAB แบบเดียวกับหน้าเมาส์: ข้อความแก้ที่ guide-text.js สีและขนาดแก้ที่ guide.css -->
     <link rel="stylesheet" href="./base.css" />
+    <link rel="stylesheet" href="../shared/flow.css" />
     <link rel="stylesheet" href="./guide.css" />
     <script type="importmap">
       {
@@ -47,6 +48,7 @@
           <div id="app">
             <div class="explorer" data-dark="false">
               <canvas id="k-view" tabindex="0" aria-label="โมเดลการ์ดจอ ใช้ปุ่มลูกศรหมุน ปุ่มบวกและลบซูม"></canvas>
+              <svg class="k-flow" id="k-flow" aria-hidden="true"></svg>
               <div class="labels" id="k-labels" aria-hidden="true"></div>
               <div class="names" id="labels" aria-hidden="true" hidden></div>
               <div class="cover" id="k-cover">

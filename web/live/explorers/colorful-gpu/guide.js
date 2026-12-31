@@ -4,6 +4,7 @@ import * as THREE from 'three';
 import { Explorer } from './js/Explorer.js';
 import { CARD, SCREWS, bandwidth, clockGap, fit, link, signal } from './js/gpu.js';
 import { mainParts, presses, questions, steps } from './guide-text.js';
+import { drawFlows } from '../shared/flow.js';
 
 const byId = (id) => document.getElementById(id);
 const panel = byId('g-panel');
@@ -1174,7 +1175,6 @@ function drawLabels() {
   byId('k-labels').replaceChildren(...labels.flatMap(({ line, name }) => [line, name]));
 }
 
-let drawn = '';
 function drawOverlay() {
   const apart = app.explosion.value;
   for (const { id, tag, node } of spots) {
@@ -1201,6 +1201,10 @@ function drawOverlay() {
     line.style.width = `${Math.hypot(dx, dy).toFixed(1)}px`;
     line.style.transform = `translate(${(left + w / 2).toFixed(1)}px, ${(top + 30).toFixed(1)}px) rotate(${Math.atan2(dy, dx)}rad)`;
   }
+
+  // เส้นลากผ่านจุดยึดในโมเดล ไม่ใช่ลายวงจรจริง
+  const lines = (app.flow?.lines() ?? []).map(({ color, points }) => [color, points.map(onScreen)]);
+  drawFlows(byId('k-flow'), lines, !ui.playing || !!app.reduced);
 }
 
 /* ---------- ตัวช่วย ---------- */

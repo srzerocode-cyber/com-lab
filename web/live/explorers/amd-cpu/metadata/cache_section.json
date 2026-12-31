@@ -2,25 +2,19 @@
  "schema": "comlab.cache_section/1.0.0",
  "units": "mm (enlarged, not to scale)",
  "reference_status": "EDUCATIONAL_APPROXIMATION",
- "documented": "The extra SRAM sits on the substrate side of one compute die; the compute die is nearer the lid. The other CCD has no extra SRAM.",
+ "documented": "The extra SRAM is bonded on the lid side of the single compute die, over its own L3 area.",
  "not_documented": [
   "layer thickness",
+  "SRAM outline",
   "joint pitch and count",
-  "through-silicon via layout",
-  "internal spacers"
+  "through-silicon via layout"
  ],
+ "structural_silicon_note": "Plain silicon beside the SRAM keeps the top level. It is shown only in this inset.",
  "bond_note": "In the real part the stack is permanently bonded; the gap shown here only teaches the order.",
  "l3_mb": {
-  "ccd_cache": {
-   "base": 32,
-   "extra": 64,
-   "total": 96
-  },
-  "ccd_standard": {
-   "base": 32,
-   "extra": 0,
-   "total": 32
-  }
+  "base": 32,
+  "extra": 64,
+  "total": 96
  },
  "layers": [
   {
@@ -34,88 +28,98 @@
    "group": "cpu"
   },
   {
-   "component_id": "edu_section_vcache",
+   "component_id": "edu_section_iod",
    "order": 2,
    "rest_z": [
     8,
-    13
+    20.7
    ],
-   "spread_z": 9,
+   "spread_z": 5,
+   "group": "cpu"
+  },
+  {
+   "component_id": "edu_section_compute",
+   "order": 3,
+   "rest_z": [
+    8,
+    14.3
+   ],
+   "spread_z": 5,
    "group": "cpu"
   },
   {
    "component_id": "edu_section_bond",
-   "order": 3,
-   "rest_z": [
-    13,
-    13.7
-   ],
-   "spread_z": 14,
-   "group": "cpu"
-  },
-  {
-   "component_id": "edu_section_compute_cache",
    "order": 4,
    "rest_z": [
-    13.7,
-    20
+    14.3,
+    15
    ],
-   "spread_z": 19,
+   "spread_z": 11,
    "group": "cpu"
   },
   {
-   "component_id": "edu_section_compute_standard",
+   "component_id": "edu_section_vcache",
    "order": 5,
    "rest_z": [
-    8,
-    20
+    15,
+    20.7
    ],
-   "spread_z": 19,
+   "spread_z": 17,
+   "group": "cpu"
+  },
+  {
+   "component_id": "edu_section_structural",
+   "order": 6,
+   "rest_z": [
+    14.3,
+    20.7
+   ],
+   "spread_z": 17,
    "group": "cpu"
   },
   {
    "component_id": "edu_section_tim",
-   "order": 6,
+   "order": 7,
    "rest_z": [
-    20,
-    21.6
+    20.7,
+    22.3
    ],
-   "spread_z": 25,
+   "spread_z": 23,
    "group": "cpu"
   },
   {
    "component_id": "edu_section_ihs",
-   "order": 7,
+   "order": 8,
    "rest_z": [
-    21.6,
-    34
+    22.3,
+    34.7
    ],
-   "spread_z": 31,
+   "spread_z": 29,
    "group": "cpu"
   },
   {
    "component_id": "edu_section_tim_external",
-   "order": 8,
+   "order": 9,
    "rest_z": [
-    34,
-    35.2
+    34.7,
+    35.9
    ],
-   "spread_z": 37,
+   "spread_z": 35,
    "group": "context"
   },
   {
    "component_id": "edu_section_cooler",
-   "order": 9,
+   "order": 10,
    "rest_z": [
-    35.2,
-    46
+    35.9,
+    46.7
    ],
-   "spread_z": 43,
+   "spread_z": 41,
    "group": "context"
   },
   {
    "component_id": "edu_section_heat",
-   "order": 10,
+   "order": 11,
    "rest_z": [
     0,
     0

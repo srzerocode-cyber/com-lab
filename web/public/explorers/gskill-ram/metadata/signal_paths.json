@@ -1,8 +1,8 @@
 {
  "schema": "comlab.signal_paths/1.0.0",
- "notice": "Functional teaching paths for a later stage. Not a netlist. No pin, voltage, current, resistance or routing is implied. 1.10 V and 1.40 V are published profile values, never readings on a contact.",
+ "notice": "Functional teaching paths for a later stage. Not a netlist. No pin, voltage, current, resistance or routing is implied. The listing gives no tested voltage, so none is stored on a path.",
  "facts_th": [
-  "DDR5 หนึ่งแถวแบ่งเป็นช่องย่อย 32 บิตสองช่อง ซึ่งไม่ใช่ Dual Channel ของเมนบอร์ด",
+  "แรม DDR4 แบบไม่มี ECC หนึ่งแถวใช้ช่องข้อมูลกว้าง 64 บิตหนึ่งช่อง",
   "ช่องสัญญาณเป็นของสล็อต ไม่ใช่ของแถวแรม"
  ],
  "line_styles": {
@@ -13,80 +13,53 @@
  },
  "context_anchors": [
   {
-   "anchor_id": "context_anchor_memory_controller",
+   "anchor_id": "anchor_cpu_memory_controller",
    "component_id": "context_cpu",
    "position_mm": [
     0,
-    50,
+    44,
     6
    ]
   },
   {
-   "anchor_id": "context_anchor_firmware",
+   "anchor_id": "anchor_firmware",
    "component_id": "context_board",
    "position_mm": [
     60,
-    55,
+    40,
     1
    ]
   },
   {
-   "anchor_id": "context_anchor_training",
+   "anchor_id": "anchor_training",
    "component_id": "context_cpu",
    "position_mm": [
     8,
-    50,
+    44,
     6
    ]
   },
   {
-   "anchor_id": "context_anchor_slot_supply",
+   "anchor_id": "anchor_board_regulator",
    "component_id": "context_board",
    "position_mm": [
     -60,
-    55,
+    40,
     1
    ]
   },
   {
-   "anchor_id": "context_anchor_slot_1",
-   "component_id": "context_slot_1",
+   "anchor_id": "anchor_slot_supply",
+   "component_id": "context_board",
    "position_mm": [
-    0,
-    13.8,
-    4
+    -60,
+    20,
+    1
    ]
   },
   {
-   "anchor_id": "context_anchor_slot_1_key",
-   "component_id": "context_slot_1",
-   "position_mm": [
-    1.425,
-    13.8,
-    5
-   ]
-  },
-  {
-   "anchor_id": "context_anchor_slot_1_latch_left",
-   "component_id": "context_slot_1_latch_left",
-   "position_mm": [
-    -70.2,
-    13.8,
-    4
-   ]
-  },
-  {
-   "anchor_id": "context_anchor_slot_1_latch_right",
-   "component_id": "context_slot_1_latch_right",
-   "position_mm": [
-    70.2,
-    13.8,
-    4
-   ]
-  },
-  {
-   "anchor_id": "context_anchor_slot_2",
-   "component_id": "context_slot_2",
+   "anchor_id": "anchor_slot",
+   "component_id": "context_dimma1",
    "position_mm": [
     0,
     4.6,
@@ -94,35 +67,53 @@
    ]
   },
   {
-   "anchor_id": "context_anchor_slot_2_key",
-   "component_id": "context_slot_2",
+   "anchor_id": "anchor_slot_key",
+   "component_id": "context_dimma1",
    "position_mm": [
-    1.425,
+    -5.575,
     4.6,
     5
    ]
   },
   {
-   "anchor_id": "context_anchor_slot_2_latch_left",
-   "component_id": "context_slot_2_latch_left",
+   "anchor_id": "anchor_dimma1",
+   "component_id": "context_dimma1",
    "position_mm": [
-    -70.2,
+    0,
     4.6,
     4
    ]
   },
   {
-   "anchor_id": "context_anchor_slot_2_latch_right",
-   "component_id": "context_slot_2_latch_right",
+   "anchor_id": "anchor_dimma1_key",
+   "component_id": "context_dimma1",
    "position_mm": [
-    70.2,
+    -5.575,
+    4.6,
+    5
+   ]
+  },
+  {
+   "anchor_id": "anchor_dimma1_latch_left",
+   "component_id": "context_dimma1_latch_left",
+   "position_mm": [
+    -71.2,
     4.6,
     4
    ]
   },
   {
-   "anchor_id": "context_anchor_slot_3",
-   "component_id": "context_slot_3",
+   "anchor_id": "anchor_dimma1_latch_right",
+   "component_id": "context_dimma1_latch_right",
+   "position_mm": [
+    71.2,
+    4.6,
+    4
+   ]
+  },
+  {
+   "anchor_id": "anchor_dimmb1",
+   "component_id": "context_dimmb1",
    "position_mm": [
     0,
     -4.6,
@@ -130,82 +121,46 @@
    ]
   },
   {
-   "anchor_id": "context_anchor_slot_3_key",
-   "component_id": "context_slot_3",
+   "anchor_id": "anchor_dimmb1_key",
+   "component_id": "context_dimmb1",
    "position_mm": [
-    1.425,
+    -5.575,
     -4.6,
     5
    ]
   },
   {
-   "anchor_id": "context_anchor_slot_3_latch_left",
-   "component_id": "context_slot_3_latch_left",
+   "anchor_id": "anchor_dimmb1_latch_left",
+   "component_id": "context_dimmb1_latch_left",
    "position_mm": [
-    -70.2,
+    -71.2,
     -4.6,
     4
    ]
   },
   {
-   "anchor_id": "context_anchor_slot_3_latch_right",
-   "component_id": "context_slot_3_latch_right",
+   "anchor_id": "anchor_dimmb1_latch_right",
+   "component_id": "context_dimmb1_latch_right",
    "position_mm": [
-    70.2,
+    71.2,
     -4.6,
     4
    ]
   },
   {
-   "anchor_id": "context_anchor_slot_4",
-   "component_id": "context_slot_4",
-   "position_mm": [
-    0,
-    -13.8,
-    4
-   ]
-  },
-  {
-   "anchor_id": "context_anchor_slot_4_key",
-   "component_id": "context_slot_4",
-   "position_mm": [
-    1.425,
-    -13.8,
-    5
-   ]
-  },
-  {
-   "anchor_id": "context_anchor_slot_4_latch_left",
-   "component_id": "context_slot_4_latch_left",
-   "position_mm": [
-    -70.2,
-    -13.8,
-    4
-   ]
-  },
-  {
-   "anchor_id": "context_anchor_slot_4_latch_right",
-   "component_id": "context_slot_4_latch_right",
-   "position_mm": [
-    70.2,
-    -13.8,
-    4
-   ]
-  },
-  {
-   "anchor_id": "context_anchor_channel_a",
+   "anchor_id": "anchor_channel_a",
    "component_id": "context_channel_a",
    "position_mm": [
-    0,
-    26,
+    -9,
+    20,
     1
    ]
   },
   {
-   "anchor_id": "context_anchor_channel_b",
+   "anchor_id": "anchor_channel_b",
    "component_id": "context_channel_b",
    "position_mm": [
-    0,
+    9,
     20,
     1
    ]
@@ -215,8 +170,8 @@
   {
    "path_id": "controller_channel_a",
    "category": "data",
-   "source_anchor": "context_anchor_memory_controller",
-   "destination_anchor": "context_anchor_channel_a",
+   "source_anchor": "anchor_cpu_memory_controller",
+   "destination_anchor": "anchor_channel_a",
    "label_th": "ตัวควบคุมหน่วยความจำกับช่องสัญญาณ A",
    "control_points": [
     [
@@ -226,13 +181,13 @@
     ]
    ],
    "enabled": false,
-   "evidence": "general DDR5 principle, not a netlist"
+   "evidence": "general DDR4 principle, not a netlist"
   },
   {
    "path_id": "controller_channel_b",
    "category": "data",
-   "source_anchor": "context_anchor_memory_controller",
-   "destination_anchor": "context_anchor_channel_b",
+   "source_anchor": "anchor_cpu_memory_controller",
+   "destination_anchor": "anchor_channel_b",
    "label_th": "ตัวควบคุมหน่วยความจำกับช่องสัญญาณ B",
    "control_points": [
     [
@@ -242,14 +197,14 @@
     ]
    ],
    "enabled": false,
-   "evidence": "general DDR5 principle, not a netlist"
+   "evidence": "general DDR4 principle, not a netlist"
   },
   {
    "path_id": "channel_a_slot",
    "category": "data",
-   "source_anchor": "context_anchor_channel_a",
-   "destination_anchor": "context_anchor_slot_2",
-   "label_th": "ช่องสัญญาณ A กับสล็อต 2",
+   "source_anchor": "anchor_channel_a",
+   "destination_anchor": "anchor_dimma1",
+   "label_th": "ช่องสัญญาณ A กับ DIMMA1",
    "control_points": [
     [
      0,
@@ -258,14 +213,14 @@
     ]
    ],
    "enabled": false,
-   "evidence": "general DDR5 principle, not a netlist"
+   "evidence": "general DDR4 principle, not a netlist"
   },
   {
    "path_id": "channel_b_slot",
    "category": "data",
-   "source_anchor": "context_anchor_channel_b",
-   "destination_anchor": "context_anchor_slot_4",
-   "label_th": "ช่องสัญญาณ B กับสล็อต 4",
+   "source_anchor": "anchor_channel_b",
+   "destination_anchor": "anchor_dimmb1",
+   "label_th": "ช่องสัญญาณ B กับ DIMMB1",
    "control_points": [
     [
      0,
@@ -274,14 +229,14 @@
     ]
    ],
    "enabled": false,
-   "evidence": "general DDR5 principle, not a netlist"
+   "evidence": "general DDR4 principle, not a netlist"
   },
   {
-   "path_id": "subchannel_a_01",
+   "path_id": "contacts_dram_01",
    "category": "data",
    "source_anchor": "dimm_01_anchor_contacts",
-   "destination_anchor": "dimm_01_anchor_subchannel_a",
-   "label_th": "หน้าสัมผัสกับช่องย่อย A",
+   "destination_anchor": "dimm_01_anchor_dram",
+   "label_th": "หน้าสัมผัสกับชิปหน่วยความจำ",
    "control_points": [
     [
      0,
@@ -290,46 +245,14 @@
     ]
    ],
    "enabled": false,
-   "evidence": "general DDR5 principle, not a netlist"
-  },
-  {
-   "path_id": "subchannel_b_01",
-   "category": "data",
-   "source_anchor": "dimm_01_anchor_contacts",
-   "destination_anchor": "dimm_01_anchor_subchannel_b",
-   "label_th": "หน้าสัมผัสกับช่องย่อย B",
-   "control_points": [
-    [
-     0,
-     0,
-     12
-    ]
-   ],
-   "enabled": false,
-   "evidence": "general DDR5 principle, not a netlist"
-  },
-  {
-   "path_id": "module_power_01",
-   "category": "power",
-   "source_anchor": "dimm_01_anchor_pmic",
-   "destination_anchor": "dimm_01_anchor_dram_supply",
-   "label_th": "ชิปจัดการไฟกับชิปหน่วยความจำ",
-   "control_points": [
-    [
-     0,
-     0,
-     12
-    ]
-   ],
-   "enabled": false,
-   "evidence": "general DDR5 principle, not a netlist"
+   "evidence": "general DDR4 principle, not a netlist"
   },
   {
    "path_id": "heat_01",
    "category": "heat",
    "source_anchor": "dimm_01_anchor_dram_heat",
    "destination_anchor": "dimm_01_anchor_spreader",
-   "label_th": "ความร้อนจากชิปไปยังแผงโลหะ",
+   "label_th": "ความร้อนจากชิปไปยังแผงระบายความร้อน",
    "control_points": [
     [
      0,
@@ -338,13 +261,13 @@
     ]
    ],
    "enabled": false,
-   "evidence": "general DDR5 principle, not a netlist"
+   "evidence": "general DDR4 principle, not a netlist"
   },
   {
    "path_id": "spd_read_01",
    "category": "control",
-   "source_anchor": "context_anchor_firmware",
-   "destination_anchor": "dimm_01_anchor_spd_hub",
+   "source_anchor": "anchor_firmware",
+   "destination_anchor": "dimm_01_anchor_spd_eeprom",
    "label_th": "เฟิร์มแวร์อ่านข้อมูล SPD",
    "control_points": [
     [
@@ -354,46 +277,14 @@
     ]
    ],
    "enabled": false,
-   "evidence": "general DDR5 principle, not a netlist"
+   "evidence": "general DDR4 principle, not a netlist"
   },
   {
-   "path_id": "subchannel_a_02",
-   "category": "data",
-   "source_anchor": "dimm_02_anchor_contacts",
-   "destination_anchor": "dimm_02_anchor_subchannel_a",
-   "label_th": "หน้าสัมผัสกับช่องย่อย A",
-   "control_points": [
-    [
-     0,
-     0,
-     12
-    ]
-   ],
-   "enabled": false,
-   "evidence": "general DDR5 principle, not a netlist"
-  },
-  {
-   "path_id": "subchannel_b_02",
-   "category": "data",
-   "source_anchor": "dimm_02_anchor_contacts",
-   "destination_anchor": "dimm_02_anchor_subchannel_b",
-   "label_th": "หน้าสัมผัสกับช่องย่อย B",
-   "control_points": [
-    [
-     0,
-     0,
-     12
-    ]
-   ],
-   "enabled": false,
-   "evidence": "general DDR5 principle, not a netlist"
-  },
-  {
-   "path_id": "module_power_02",
+   "path_id": "module_power_01",
    "category": "power",
-   "source_anchor": "dimm_02_anchor_pmic",
-   "destination_anchor": "dimm_02_anchor_dram_supply",
-   "label_th": "ชิปจัดการไฟกับชิปหน่วยความจำ",
+   "source_anchor": "anchor_slot_supply",
+   "destination_anchor": "dimm_01_anchor_dram_supply",
+   "label_th": "ไฟจากเมนบอร์ดผ่านสล็อตไปยังชิปหน่วยความจำ",
    "control_points": [
     [
      0,
@@ -402,14 +293,30 @@
     ]
    ],
    "enabled": false,
-   "evidence": "general DDR5 principle, not a netlist"
+   "evidence": "general DDR4 principle, not a netlist"
+  },
+  {
+   "path_id": "contacts_dram_02",
+   "category": "data",
+   "source_anchor": "dimm_02_anchor_contacts",
+   "destination_anchor": "dimm_02_anchor_dram",
+   "label_th": "หน้าสัมผัสกับชิปหน่วยความจำ",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general DDR4 principle, not a netlist"
   },
   {
    "path_id": "heat_02",
    "category": "heat",
    "source_anchor": "dimm_02_anchor_dram_heat",
    "destination_anchor": "dimm_02_anchor_spreader",
-   "label_th": "ความร้อนจากชิปไปยังแผงโลหะ",
+   "label_th": "ความร้อนจากชิปไปยังแผงระบายความร้อน",
    "control_points": [
     [
      0,
@@ -418,13 +325,13 @@
     ]
    ],
    "enabled": false,
-   "evidence": "general DDR5 principle, not a netlist"
+   "evidence": "general DDR4 principle, not a netlist"
   },
   {
    "path_id": "spd_read_02",
    "category": "control",
-   "source_anchor": "context_anchor_firmware",
-   "destination_anchor": "dimm_02_anchor_spd_hub",
+   "source_anchor": "anchor_firmware",
+   "destination_anchor": "dimm_02_anchor_spd_eeprom",
    "label_th": "เฟิร์มแวร์อ่านข้อมูล SPD",
    "control_points": [
     [
@@ -434,14 +341,14 @@
     ]
    ],
    "enabled": false,
-   "evidence": "general DDR5 principle, not a netlist"
+   "evidence": "general DDR4 principle, not a netlist"
   },
   {
-   "path_id": "slot_power",
+   "path_id": "module_power_02",
    "category": "power",
-   "source_anchor": "context_anchor_slot_supply",
-   "destination_anchor": "dimm_01_anchor_pmic",
-   "label_th": "ไฟจากเมนบอร์ดเข้าชิปจัดการไฟ",
+   "source_anchor": "anchor_slot_supply",
+   "destination_anchor": "dimm_02_anchor_dram_supply",
+   "label_th": "ไฟจากเมนบอร์ดผ่านสล็อตไปยังชิปหน่วยความจำ",
    "control_points": [
     [
      0,
@@ -450,7 +357,23 @@
     ]
    ],
    "enabled": false,
-   "evidence": "general DDR5 principle, not a netlist"
+   "evidence": "general DDR4 principle, not a netlist"
+  },
+  {
+   "path_id": "board_power",
+   "category": "power",
+   "source_anchor": "anchor_board_regulator",
+   "destination_anchor": "anchor_slot_supply",
+   "label_th": "วงจรจ่ายไฟบนเมนบอร์ดกับสล็อต",
+   "control_points": [
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "enabled": false,
+   "evidence": "general DDR4 principle, not a netlist"
   }
  ]
 }

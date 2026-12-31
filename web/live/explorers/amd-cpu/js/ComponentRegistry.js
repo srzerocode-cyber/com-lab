@@ -9,6 +9,6 @@ export class ComponentRegistry {
   resolve(nodeNames) { for (const n of nodeNames) { const c = this.nodeToComponent.get(n); if (c) return c; } return null; }
   inGroup(g) { return this.list.filter(c => c.component_group === g); }
   inSection(id) { return this.byId.get(id)?.asset === 'cache_section.glb'; }
-  inContext(id) { return this.byId.get(id)?.asset === 'context_am5.glb'; }
+  inContext(id) { return this.byId.get(id)?.asset === 'context_am4.glb'; }
   isLogical(id) { return this.byId.get(id)?.kind === 'logical'; }
 }

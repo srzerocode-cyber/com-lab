@@ -1,0 +1,1013 @@
+{
+ "schema": "comlab.case_layout/1.0.0",
+ "units": "mm",
+ "asset_id": "case_nzxt_s5_rgb_deluxe_cc_s51fb_d1",
+ "origin": "on the floor, under the centre of the enclosure",
+ "axes": {
+  "x": "+ to the right seen from the front, towards the cable side",
+  "y": "+ towards the rear",
+  "z": "+ up"
+ },
+ "axis_conversion": "GLB is Y-up in metres: (x, z, -y) / 1000",
+ "evidence_codes": {
+  "V": "published by the maker",
+  "P": "seen in maker pictures",
+  "R": "measured by us from those pictures",
+  "S": "PC form-factor standard",
+  "E": "example or teaching value, not verified"
+ },
+ "method": "Straight-on maker pictures of the front, the glass side and the cable side were scaled with the published 423 x 482 x 210 mm. The camera distance was solved from the standoff rows (157.48 mm apart by the ATX standard), so depth planes behind the glass are scaled one by one. The same tray points read from both sides agree within about 1 mm. The roof was read from a perspective picture by a plane transform; tolerance about 2 mm.",
+ "envelope": {
+  "published": [
+   210,
+   423,
+   482
+  ],
+  "evidence": "V",
+  "note": "width, depth, height including feet. The loose cover over the slot screws stands about 10 mm behind the rear wall in the pictures and is not part of the published depth."
+ },
+ "mass_kg": {
+  "value": 6.44,
+  "evidence": "V"
+ },
+ "volume_l": {
+  "value": 42.8,
+  "evidence": "V"
+ },
+ "shell": {
+  "x": [
+   -105,
+   105
+  ],
+  "y": [
+   -211.5,
+   211.5
+  ],
+  "z": [
+   0,
+   482
+  ],
+  "base_z": 12,
+  "split_z": 81,
+  "cap_z": 479,
+  "glass_t": 3,
+  "sheet": 1,
+  "evidence": "R",
+  "glass_t_evidence": "R"
+ },
+ "glass_left": {
+  "window": {
+   "y": [
+    -207.5,
+    187.5
+   ],
+   "z": [
+    111,
+    454.5
+   ],
+   "r": 10
+  },
+  "evidence": "R"
+ },
+ "glass_front": {
+  "window": {
+   "x": [
+    -105,
+    68
+   ],
+   "z": [
+    110.5,
+    454.5
+   ],
+   "r": 9
+  },
+  "evidence": "R"
+ },
+ "lower_mesh": {
+  "y": [
+   -202,
+   206
+  ],
+  "z": [
+   17,
+   76
+  ],
+  "pitch": 3,
+  "hole": 1.9,
+  "logo": {
+   "y": [
+    190,
+    85
+   ],
+   "z": [
+    36,
+    62
+   ]
+  },
+  "evidence": "R"
+ },
+ "right_mesh": {
+  "y": [
+   -193.5,
+   -71.5
+  ],
+  "z": [
+   43,
+   458
+  ],
+  "pitch": 3,
+  "hole": 1.9,
+  "logo": {
+   "y": [
+    -187,
+    -84
+   ],
+   "z": [
+    62,
+    92
+   ]
+  },
+  "evidence": "R",
+  "note": "read from one perspective picture, tolerance about 3 mm"
+ },
+ "tray": {
+  "x": 80.5,
+  "t": 1,
+  "evidence": "R",
+  "cable_space_published": 22,
+  "y": [
+   -64,
+   208
+  ],
+  "z": [
+   111,
+   474
+  ],
+  "step_y": -64,
+  "plate_x": 97.8,
+  "cpu_cutout": {
+   "y": [
+    16.5,
+    178.5
+   ],
+   "z": [
+    272.6,
+    413.1
+   ],
+   "r": 5
+  },
+  "openings": [
+   [
+    94,
+    169,
+    438,
+    457.6,
+    3
+   ],
+   [
+    -19,
+    55,
+    438,
+    457.6,
+    3
+   ],
+   [
+    185,
+    204.5,
+    442.5,
+    454.5,
+    2
+   ],
+   [
+    -58,
+    -36.2,
+    306,
+    389,
+    4
+   ],
+   [
+    -58,
+    -36.2,
+    189.6,
+    272.6,
+    4
+   ],
+   [
+    107,
+    161,
+    111,
+    130,
+    3
+   ],
+   [
+    -20,
+    34,
+    111,
+    130,
+    3
+   ]
+  ],
+  "ties_v": [
+   [
+    190,
+    415
+   ],
+   [
+    190,
+    246.5
+   ],
+   [
+    -10.3,
+    405
+   ],
+   [
+    -10.3,
+    289
+   ],
+   [
+    -10.3,
+    172.5
+   ],
+   [
+    -49,
+    406
+   ],
+   [
+    -49,
+    289.5
+   ],
+   [
+    -49,
+    172
+   ]
+  ],
+  "ties_h": [
+   [
+    76.5,
+    448
+   ],
+   [
+    181,
+    114.5
+   ],
+   [
+    67,
+    114.5
+   ]
+  ],
+  "outline": [
+   [
+    180,
+    459.5
+   ],
+   [
+    -30,
+    459.5
+   ],
+   [
+    -30,
+    434
+   ],
+   [
+    -23.5,
+    427
+   ],
+   [
+    -23.5,
+    201
+   ],
+   [
+    -30,
+    194
+   ],
+   [
+    -30,
+    155.5
+   ],
+   [
+    181,
+    155.5
+   ],
+   [
+    181,
+    258
+   ],
+   [
+    49,
+    258
+   ],
+   [
+    49,
+    246
+   ],
+   [
+    3,
+    246
+   ],
+   [
+    3,
+    432
+   ],
+   [
+    180,
+    432
+   ]
+  ],
+  "fan_plate": {
+   "y": [
+    -199,
+    -64
+   ],
+   "z": [
+    92,
+    474
+   ],
+   "opening": {
+    "half": [
+     51.5,
+     44
+    ],
+    "half_z": 55.4,
+    "notch": 14
+   },
+   "slots_dy": 52.5
+  }
+ },
+ "standoffs": {
+  "h": 6.5,
+  "af": 5.5,
+  "evidence": "V",
+  "pitch_evidence": "S",
+  "datum": {
+   "y": 196.86,
+   "z": 264.67
+  },
+  "factory": [
+   "A1",
+   "A2",
+   "A3",
+   "A4",
+   "A5",
+   "A6",
+   "A7",
+   "A8",
+   "A9"
+  ],
+  "spare": 1,
+  "holes": {
+   "A1": [
+    174,
+    422.15
+   ],
+   "A2": [
+    41.92,
+    422.15
+   ],
+   "A3": [
+    -30.47,
+    422.15
+   ],
+   "A4": [
+    196.86,
+    264.67
+   ],
+   "A5": [
+    41.92,
+    264.67
+   ],
+   "A6": [
+    -30.47,
+    264.67
+   ],
+   "A7": [
+    196.86,
+    140.21
+   ],
+   "A8": [
+    41.92,
+    140.21
+   ],
+   "A9": [
+    -30.47,
+    140.21
+   ],
+   "M1": [
+    196.86,
+    218.95
+   ],
+   "M2": [
+    41.92,
+    218.95
+   ],
+   "M3": [
+    41.92,
+    198.63
+   ],
+   "M4": [
+    3.86,
+    264.67
+   ]
+  },
+  "maps": {
+   "ATX": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A8",
+    "A9"
+   ],
+   "mATX": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+   ],
+   "ITX": [
+    "A1",
+    "A2",
+    "A4",
+    "A5"
+   ]
+  },
+  "note": "The map is the drawing in section 08 of the manual. A board uses only the holes it has; every installed standoff must sit under a hole. The pictures show nine standoffs in place and the accessory list has one spare."
+ },
+ "board": {
+  "top_x": 72.4,
+  "rear_y": 207.02,
+  "z0": 192.5,
+  "io": {
+   "x": [
+    26.5,
+    71
+   ],
+   "z": [
+    271.8,
+    430.5
+   ]
+  },
+  "evidence": "S",
+  "io_evidence": "S",
+  "formats": {
+   "ATX": [
+    304.8,
+    243.84
+   ],
+   "mATX": [
+    243.84,
+    243.84
+   ],
+   "ITX": [
+    170,
+    170
+   ]
+  }
+ },
+ "rear": {
+  "y": 209.5,
+  "t": 1,
+  "evidence": "R",
+  "fan": {
+   "c": [
+    -37.5,
+    358.5
+   ],
+   "pitch": 105,
+   "slot_len": 25
+  },
+  "vent_top": {
+   "x": [
+    -85,
+    68
+   ],
+   "z": [
+    437,
+    449
+   ]
+  },
+  "hex": {
+   "pitch": 6.94,
+   "hole": 6
+  }
+ },
+ "slots": {
+  "count": 7,
+  "count_evidence": "V",
+  "pitch": 20.32,
+  "pitch_evidence": "S",
+  "z": [
+   261.5,
+   241.18,
+   220.86,
+   200.54,
+   180.22,
+   159.9,
+   139.58
+  ],
+  "x": [
+   -39.5,
+   69.5
+  ],
+  "h": 18.42,
+  "shield": {
+   "x": [
+    -72,
+    -33.5
+   ],
+   "z": [
+    123.5,
+    275.5
+   ],
+   "channel": [
+    -44,
+    -33.5
+   ],
+   "out": 10,
+   "screw": [
+    -77,
+    199.3
+   ]
+  },
+  "evidence": "R"
+ },
+ "psu": {
+  "max_length": 200,
+  "evidence": "V",
+  "centre": [
+   0,
+   61
+  ],
+  "size": [
+   150,
+   86
+  ],
+  "opening": {
+   "x": [
+    -71,
+    71
+   ],
+   "z": [
+    21,
+    101
+   ]
+  },
+  "opening_evidence": "R",
+  "rail_z": 14,
+  "pads": [
+   [
+    -58,
+    190
+   ],
+   [
+    58,
+    190
+   ],
+   [
+    -58,
+    90
+   ],
+   [
+    58,
+    90
+   ]
+  ],
+  "fan_down": true
+ },
+ "roof": {
+  "z": 474.5,
+  "evidence": "R",
+  "filter": {
+   "x": [
+    -89,
+    89
+   ],
+   "y": [
+    -194,
+    194
+   ],
+   "r": 4
+  },
+  "main": {
+   "x": [
+    -80,
+    12.5
+   ],
+   "y": [
+    -186,
+    186
+   ]
+  },
+  "strip": {
+   "x": [
+    51,
+    59.5
+   ],
+   "y": [
+    [
+     -182,
+     -82
+    ],
+    [
+     -63,
+     190
+    ]
+   ]
+  },
+  "slots": {
+   "x": [
+    38,
+    17.5,
+    -87
+   ],
+   "y": [
+    [
+     104,
+     186
+    ],
+    [
+     7.5,
+     90.5
+    ],
+    [
+     -91,
+     -5.5
+    ],
+    [
+     -188,
+     -103
+    ]
+   ],
+   "w": 4.4
+  }
+ },
+ "floor": {
+  "z": 13,
+  "evidence": "R",
+  "mesh": {
+   "x": [
+    -84,
+    84
+   ],
+   "y": [
+    -196,
+    196
+   ]
+  },
+  "rails": [
+   [
+    -148.7,
+    -125
+   ],
+   [
+    -56.4,
+    -35.2
+   ]
+  ],
+  "rail_h": 2.2
+ },
+ "shroud": {
+  "z": 110,
+  "evidence": "R",
+  "y": [
+   -47,
+   208
+  ],
+  "x": [
+   -101,
+   80
+  ],
+  "mesh": {
+   "x": [
+    -84,
+    30
+   ],
+   "y": [
+    -44,
+    200
+   ]
+  },
+  "openings": [
+   [
+    38,
+    63,
+    100,
+    172
+   ],
+   [
+    38,
+    63,
+    -27,
+    46
+   ]
+  ],
+  "lip_r": 15
+ },
+ "basin": {
+  "x": [
+   -88,
+   66
+  ],
+  "y": [
+   -198,
+   -47
+  ],
+  "r": 16,
+  "tilt_deg": 20,
+  "base": [
+   -127.3,
+   80.9
+  ],
+  "floor_half": [
+   64,
+   64.5
+  ],
+  "fan_x": -10,
+  "evidence": "R",
+  "note": "the slope was read from the underside in the cable-side picture: 32 mm rise over 88 mm"
+ },
+ "fan": {
+  "size": 120,
+  "thick": 25,
+  "evidence": "V",
+  "centres": {
+   "side": [
+    [
+     85,
+     -129,
+     412.8
+    ],
+    [
+     85,
+     -129,
+     292.8
+    ],
+    [
+     85,
+     -129,
+     172.8
+    ]
+   ],
+   "bottom": [
+    -10,
+    -123,
+    92.65
+   ],
+   "rear": [
+    -37.5,
+    197,
+    358.5
+   ]
+  },
+  "pitch": 120,
+  "hole_pitch": 105,
+  "bore_r": 57.4,
+  "rotor_r": 55.6,
+  "hub_r": 20,
+  "cap_r": 17.2,
+  "blades": 9,
+  "blades_evidence": "P",
+  "edge_a": [
+   [
+    20,
+    73.5
+   ],
+   [
+    27,
+    64
+   ],
+   [
+    33,
+    57.5
+   ],
+   [
+    44,
+    49.5
+   ],
+   [
+    55.6,
+    43
+   ]
+  ],
+  "edge_b": [
+   [
+    20,
+    46.5
+   ],
+   [
+    29,
+    38
+   ],
+   [
+    41,
+    28.5
+   ],
+   [
+    55.6,
+    18.6
+   ]
+  ],
+  "struts": [
+   [
+    140,
+    11
+   ],
+   [
+    222,
+    11
+   ],
+   [
+    38,
+    4.2
+   ],
+   [
+    317,
+    4.2
+   ]
+  ],
+  "struts_evidence": "P",
+  "turn_evidence": "E",
+  "turn": "counter-clockwise seen from the open face; the pictures show the blades but not the sense of rotation",
+  "specs": {
+   "rpm": 1500,
+   "rpm_tol": 200,
+   "side": {
+    "cfm": 50.46,
+    "mmh2o": 0.76,
+    "dba": 30.1
+   },
+   "bottom": {
+    "cfm": 50.46,
+    "mmh2o": 0.76,
+    "dba": 30.1
+   },
+   "rear": {
+    "cfm": 58.53,
+    "mmh2o": 1.27,
+    "dba": 29.8
+   },
+   "evidence": "V",
+   "note": "free-air figures per fan, not a flow through the case"
+  }
+ },
+ "front_io": {
+  "z": 46.5,
+  "pill": {
+   "x": [
+    -61,
+    61
+   ],
+   "h": 31
+  },
+  "button": {
+   "x": -46,
+   "r": 9.6
+  },
+  "usb_a": [
+   -14.2,
+   4.8
+  ],
+  "usb_c": 21.6,
+  "jack": 37.6,
+  "evidence": "R",
+  "order_evidence": "V"
+ },
+ "bay_25": {
+  "y": [
+   64,
+   166
+  ],
+  "z": [
+   169.5,
+   242
+  ],
+  "holes": [
+   [
+    77.4,
+    175.2
+   ],
+   [
+    77.4,
+    236.9
+   ],
+   [
+    154,
+    175.2
+   ],
+   [
+    154,
+    236.9
+   ]
+  ],
+  "tab": [
+   172,
+   206.7
+  ],
+  "evidence": "P"
+ },
+ "bay_35": {
+  "centre": [
+   -4,
+   -91
+  ],
+  "along": "x",
+  "z": 15.4,
+  "evidence": "P",
+  "note": "the manual shows the drive on the floor, screwed from below; its long side runs across the case because the two rails stand 91 mm apart, close to the 95.25 mm hole spacing across a 3.5-inch drive"
+ },
+ "feet": {
+  "x": [
+   84,
+   104
+  ],
+  "y": [
+   [
+    -204,
+    -134
+   ],
+   [
+    137,
+    207
+   ]
+  ],
+  "h": 12,
+  "evidence": "R"
+ },
+ "clearances": {
+  "cooler": {
+   "max": 162,
+   "evidence": "V"
+  },
+  "gpu": {
+   "max": 415,
+   "evidence": "V"
+  },
+  "psu": {
+   "max": 200,
+   "evidence": "V"
+  },
+  "cable": {
+   "max": 22,
+   "evidence": "V"
+  },
+  "side_fan_t": {
+   "max": 26,
+   "evidence": "V"
+  },
+  "roof_stack": {
+   "max": 53,
+   "ram_below": 52,
+   "evidence": "V"
+  },
+  "roof_radiator": {
+   "max": 360,
+   "base": 120,
+   "evidence": "V"
+  },
+  "rear_radiator": {
+   "max": 120,
+   "evidence": "V"
+  }
+ },
+ "fixtures": {
+  "gpu": {
+   "name": "COLORFUL iGame RTX 5070 Ti Ultra W OC",
+   "length": 300.5
+  },
+  "cooler": {
+   "name": "ID-COOLING SE-214-XT V2 PLUS",
+   "height": 150
+  },
+  "psu": {
+   "name": "GIGABYTE GP-P650SS ICE",
+   "depth": 140
+  },
+  "board": {
+   "name": "MSI A520M-A PRO",
+   "format": "mATX",
+   "holes": [
+    "A1",
+    "A2",
+    "A4",
+    "A5",
+    "M1",
+    "M3"
+   ]
+  },
+  "hdd": {
+   "name": "WD Blue WD10EARZ"
+  },
+  "ram": {
+   "height": 31,
+   "slot_side_x": 72.4
+  }
+ }
+}

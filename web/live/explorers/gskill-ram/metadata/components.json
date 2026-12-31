@@ -1,106 +1,106 @@
 {
  "schema": "comlab.components/1.0.0",
- "asset_id": "ram_gskill_f5_6000j3040g32gx2_tz5rk",
+ "asset_id": "ram_blackberry_asgard_b16g32dasx2",
  "groups": {
-  "kit": [
-   "Matched Kit",
-   "ชุดแรมสองแถว"
+  "dimm": [
+   "DIMM 01 and DIMM 02, 16 GB each",
+   "DIMM 01 และ DIMM 02 แถวละ 16 GB"
   ],
-  "spreader": [
-   "Heat Spreaders and Thermal Interfaces",
-   "แผงและแผ่นนำความร้อน"
-  ],
-  "light": [
-   "RGB Light Bar",
-   "แถบไฟ RGB"
+  "exterior": [
+   "Exterior and Thermal Path",
+   "ภายนอกและทางระบายความร้อน"
   ],
   "pcb": [
-   "PCB, Contacts and Notch",
-   "แผ่นวงจร หน้าสัมผัส และร่องบาก"
+   "PCB, Gold Contacts and Key",
+   "แผ่นวงจร หน้าสัมผัสสีทอง และร่องบาก"
   ],
   "ic": [
-   "DRAM, PMIC and SPD Hub",
-   "DRAM, PMIC และ SPD Hub"
+   "DRAM and SPD EEPROM",
+   "DRAM และ SPD EEPROM"
   ],
   "slot": [
-   "Slot and Latch Fixture",
-   "สล็อตและสลักสำหรับฝึก"
+   "DDR4 Slot and Latches",
+   "สล็อต DDR4 และสลัก"
   ],
   "channel": [
-   "Channels",
-   "ช่องสัญญาณ"
+   "Single and Dual Channel",
+   "ช่องสัญญาณเดียวและสองช่อง"
   ],
-  "edu": [
-   "Inside a Memory Chip",
-   "ภายในชิปหน่วยความจำ"
+  "timing": [
+   "Capacity, Timing and Inside a Chip",
+   "ความจุ เวลา และภายในชิป"
   ]
  },
  "search_aliases": {
-  "kit_root": [
-   "6000 MHz",
-   "F5-6000J3040G32GX2-TZ5RK",
-   "Trident Z5 RGB",
-   "DDR5-6000"
+  "ram_root": [
+   "3200 MHz",
+   "B16G32DASX2",
+   "ASGARD",
+   "DDR4-3200",
+   "A0171110"
   ]
  },
  "components": [
   {
-   "component_id": "kit_root",
+   "component_id": "ram_root",
    "parent_id": null,
-   "component_group": "kit",
+   "component_group": "dimm",
    "kind": "assembly",
-   "display_name_en": "Memory kit, 64 GB",
-   "display_name_th": "ชุดแรม 64 GB",
-   "description_en": "One matched kit of two 32 GB modules, G.SKILL F5-6000J3040G32GX2-TZ5RK, in black.",
-   "description_th": "ชุดแรม G.SKILL F5-6000J3040G32GX2-TZ5RK สีดำ มีแรม 32 GB สองแถวที่จับคู่กันมาจากโรงงาน",
+   "display_name_en": "Memory kit, 32 GB",
+   "display_name_th": "ชุดแรม 32 GB",
+   "description_en": "One kit of two 16 GB modules, BLACKBERRY ASGARD DDR4-3200, B16G32DASX2.",
+   "description_th": "ชุดแรม BLACKBERRY ASGARD DDR4-3200 รหัส B16G32DASX2 มีแรม 16 GB สองแถว",
    "material_type": "Complete kit",
    "reference_status": "VERIFIED",
    "reference_sources": [
-    "gskill_specification",
-    "gskill_photos"
+    "advice_listing",
+    "advice_photos"
    ],
    "selectable": true,
    "explodable": false,
    "isolatable": false,
    "interactive": true,
-   "used_in": "kit",
-   "capacity_gb": 64,
+   "used_in": "identify",
+   "capacity_gb": 32,
    "asset": "ram_web_*.glb",
    "nodes": [
-    "kit_root"
+    "ram_root"
    ],
    "animation_ids": [],
    "anchor_ids": []
   },
   {
    "component_id": "dimm_01",
-   "parent_id": "kit_root",
-   "component_group": "kit",
+   "parent_id": "ram_root",
+   "component_group": "dimm",
    "kind": "assembly",
-   "display_name_en": "Module 1, 32 GB",
-   "display_name_th": "แรมแถวที่ 1, 32 GB",
-   "description_en": "One 32 GB DDR5 module without error correction (non-ECC), for desktop computers.",
-   "description_th": "แรม DDR5 ขนาด 32 GB หนึ่งแถว ชนิด Unbuffered ไม่มี ECC สำหรับคอมพิวเตอร์ตั้งโต๊ะ",
+   "display_name_en": "Module 1, 16 GB",
+   "display_name_th": "แรมแถวที่ 1, 16 GB",
+   "description_en": "One 16 GB DDR4 module for desktop computers.",
+   "description_th": "แรม DDR4 ขนาด 16 GB หนึ่งแถว สำหรับคอมพิวเตอร์ตั้งโต๊ะ",
    "material_type": "Complete module",
    "reference_status": "VERIFIED",
    "reference_sources": [
-    "gskill_specification",
-    "gskill_photos",
-    "advantech_ddr5_drawing"
+    "advice_listing",
+    "advice_photos",
+    "advantech_ddr4_drawing"
    ],
    "selectable": true,
    "explodable": true,
    "isolatable": true,
    "interactive": true,
    "used_in": "install",
-   "capacity_gb": 32,
+   "capacity_gb": 16,
    "insertion_axis": [
     0,
     0,
     -1
    ],
-   "installed_slot_id": null,
+   "slot_id": null,
+   "channel_id": null,
+   "latch_state": null,
    "seated": false,
+   "detected": false,
    "asset": "ram_web_*.glb",
    "nodes": [
     "dimm_01"
@@ -110,40 +110,45 @@
     "float_loop",
     "seat_dimm",
     "release_dimm",
-    "align_dimm",
-    "compare_keys"
+    "align_ddr4",
+    "compare_keys",
+    "detect_capacity",
+    "data_path"
    ],
    "anchor_ids": []
   },
   {
    "component_id": "dimm_02",
-   "parent_id": "kit_root",
-   "component_group": "kit",
+   "parent_id": "ram_root",
+   "component_group": "dimm",
    "kind": "assembly",
-   "display_name_en": "Module 2, 32 GB",
-   "display_name_th": "แรมแถวที่ 2, 32 GB",
-   "description_en": "One 32 GB DDR5 module without error correction (non-ECC), for desktop computers.",
-   "description_th": "แรม DDR5 ขนาด 32 GB หนึ่งแถว ชนิด Unbuffered ไม่มี ECC สำหรับคอมพิวเตอร์ตั้งโต๊ะ",
+   "display_name_en": "Module 2, 16 GB",
+   "display_name_th": "แรมแถวที่ 2, 16 GB",
+   "description_en": "One 16 GB DDR4 module for desktop computers.",
+   "description_th": "แรม DDR4 ขนาด 16 GB หนึ่งแถว สำหรับคอมพิวเตอร์ตั้งโต๊ะ",
    "material_type": "Complete module",
    "reference_status": "VERIFIED",
    "reference_sources": [
-    "gskill_specification",
-    "gskill_photos",
-    "advantech_ddr5_drawing"
+    "advice_listing",
+    "advice_photos",
+    "advantech_ddr4_drawing"
    ],
    "selectable": true,
    "explodable": true,
    "isolatable": true,
    "interactive": true,
    "used_in": "install",
-   "capacity_gb": 32,
+   "capacity_gb": 16,
    "insertion_axis": [
     0,
     0,
     -1
    ],
-   "installed_slot_id": null,
+   "slot_id": null,
+   "channel_id": null,
+   "latch_state": null,
    "seated": false,
+   "detected": false,
    "asset": "ram_web_*.glb",
    "nodes": [
     "dimm_02"
@@ -153,25 +158,25 @@
     "float_loop",
     "seat_dimm",
     "release_dimm",
-    "align_dimm",
-    "compare_channels"
+    "align_ddr4",
+    "compare_channels",
+    "detect_capacity"
    ],
    "anchor_ids": []
   },
   {
    "component_id": "dimm_01_spreader_front",
    "parent_id": "dimm_01",
-   "component_group": "spreader",
+   "component_group": "exterior",
    "kind": "physical",
    "display_name_en": "Front heat spreader, module 1",
    "display_name_th": "แผงระบายความร้อนด้านหน้า แถว 1",
-   "description_en": "Metal cover on the front face. Shape rebuilt from photographs.",
-   "description_th": "แผ่นโลหะด้านหน้า รูปทรงสร้างขึ้นใหม่จากภาพถ่าย",
-   "material_type": "Painted metal",
+   "description_en": "Cover on the BLACKBERRY side. Shape measured in shop photographs.",
+   "description_th": "แผงฝั่งที่มีชื่อ BLACKBERRY รูปทรงวัดจากภาพถ่ายของร้าน",
+   "material_type": "Black coated metal look",
    "reference_status": "RECONSTRUCTED",
    "reference_sources": [
-    "gskill_photos",
-    "techpowerup_teardown"
+    "advice_photos"
    ],
    "selectable": true,
    "explodable": true,
@@ -192,17 +197,16 @@
   {
    "component_id": "dimm_02_spreader_front",
    "parent_id": "dimm_02",
-   "component_group": "spreader",
+   "component_group": "exterior",
    "kind": "physical",
    "display_name_en": "Front heat spreader, module 2",
    "display_name_th": "แผงระบายความร้อนด้านหน้า แถว 2",
-   "description_en": "Metal cover on the front face. Shape rebuilt from photographs.",
-   "description_th": "แผ่นโลหะด้านหน้า รูปทรงสร้างขึ้นใหม่จากภาพถ่าย",
-   "material_type": "Painted metal",
+   "description_en": "Cover on the BLACKBERRY side. Shape measured in shop photographs.",
+   "description_th": "แผงฝั่งที่มีชื่อ BLACKBERRY รูปทรงวัดจากภาพถ่ายของร้าน",
+   "material_type": "Black coated metal look",
    "reference_status": "RECONSTRUCTED",
    "reference_sources": [
-    "gskill_photos",
-    "techpowerup_teardown"
+    "advice_photos"
    ],
    "selectable": true,
    "explodable": true,
@@ -223,17 +227,16 @@
   {
    "component_id": "dimm_01_spreader_back",
    "parent_id": "dimm_01",
-   "component_group": "spreader",
+   "component_group": "exterior",
    "kind": "physical",
    "display_name_en": "Back heat spreader, module 1",
    "display_name_th": "แผงระบายความร้อนด้านหลัง แถว 1",
-   "description_en": "Same shape as the front cover, turned half a turn.",
-   "description_th": "รูปทรงเดียวกับแผงด้านหน้า แต่หมุนกลับครึ่งรอบ",
-   "material_type": "Painted metal",
+   "description_en": "Cover on the label side.",
+   "description_th": "แผงฝั่งที่มีฉลาก",
+   "material_type": "Black coated metal look",
    "reference_status": "RECONSTRUCTED",
    "reference_sources": [
-    "gskill_photos",
-    "techpowerup_teardown"
+    "advice_photos"
    ],
    "selectable": true,
    "explodable": true,
@@ -252,17 +255,16 @@
   {
    "component_id": "dimm_02_spreader_back",
    "parent_id": "dimm_02",
-   "component_group": "spreader",
+   "component_group": "exterior",
    "kind": "physical",
    "display_name_en": "Back heat spreader, module 2",
    "display_name_th": "แผงระบายความร้อนด้านหลัง แถว 2",
-   "description_en": "Same shape as the front cover, turned half a turn.",
-   "description_th": "รูปทรงเดียวกับแผงด้านหน้า แต่หมุนกลับครึ่งรอบ",
-   "material_type": "Painted metal",
+   "description_en": "Cover on the label side.",
+   "description_th": "แผงฝั่งที่มีฉลาก",
+   "material_type": "Black coated metal look",
    "reference_status": "RECONSTRUCTED",
    "reference_sources": [
-    "gskill_photos",
-    "techpowerup_teardown"
+    "advice_photos"
    ],
    "selectable": true,
    "explodable": true,
@@ -279,132 +281,124 @@
    "anchor_ids": []
   },
   {
-   "component_id": "dimm_01_accent_front",
+   "component_id": "dimm_01_print_front",
    "parent_id": "dimm_01_spreader_front",
-   "component_group": "spreader",
+   "component_group": "exterior",
    "kind": "physical",
-   "display_name_en": "Front brushed band, module 1",
-   "display_name_th": "แถบลายเส้นด้านหน้า แถว 1",
-   "description_en": "Decorative band with the product name. Photographs do not show whether it is a separate piece.",
-   "description_th": "แถบตกแต่งที่มีชื่อรุ่น ภาพถ่ายไม่ได้บอกว่าเป็นชิ้นแยกหรือไม่",
-   "material_type": "Brushed metal look",
+   "display_name_en": "Front logo and wings, module 1",
+   "display_name_th": "ชื่อยี่ห้อและลายปีกด้านหน้า แถว 1",
+   "description_en": "Silver print, redrawn from photographs.",
+   "description_th": "ลายพิมพ์สีเงิน วาดใหม่ตามภาพถ่าย",
+   "material_type": "Silver print",
    "reference_status": "RECONSTRUCTED",
    "reference_sources": [
-    "gskill_photos"
+    "advice_photos"
    ],
    "selectable": true,
-   "explodable": true,
+   "explodable": false,
    "isolatable": true,
    "interactive": false,
    "asset": "ram_web_*.glb",
    "nodes": [
-    "dimm_01_accent_front"
+    "dimm_01_print_front"
    ],
-   "animation_ids": [
-    "explode_full"
-   ],
+   "animation_ids": [],
    "anchor_ids": []
   },
   {
-   "component_id": "dimm_02_accent_front",
+   "component_id": "dimm_02_print_front",
    "parent_id": "dimm_02_spreader_front",
-   "component_group": "spreader",
+   "component_group": "exterior",
    "kind": "physical",
-   "display_name_en": "Front brushed band, module 2",
-   "display_name_th": "แถบลายเส้นด้านหน้า แถว 2",
-   "description_en": "Decorative band with the product name. Photographs do not show whether it is a separate piece.",
-   "description_th": "แถบตกแต่งที่มีชื่อรุ่น ภาพถ่ายไม่ได้บอกว่าเป็นชิ้นแยกหรือไม่",
-   "material_type": "Brushed metal look",
+   "display_name_en": "Front logo and wings, module 2",
+   "display_name_th": "ชื่อยี่ห้อและลายปีกด้านหน้า แถว 2",
+   "description_en": "Silver print, redrawn from photographs.",
+   "description_th": "ลายพิมพ์สีเงิน วาดใหม่ตามภาพถ่าย",
+   "material_type": "Silver print",
    "reference_status": "RECONSTRUCTED",
    "reference_sources": [
-    "gskill_photos"
+    "advice_photos"
    ],
    "selectable": true,
-   "explodable": true,
+   "explodable": false,
    "isolatable": true,
    "interactive": false,
    "asset": "ram_web_*.glb",
    "nodes": [
-    "dimm_02_accent_front"
+    "dimm_02_print_front"
    ],
-   "animation_ids": [
-    "explode_full"
-   ],
+   "animation_ids": [],
    "anchor_ids": []
   },
   {
-   "component_id": "dimm_01_accent_back",
+   "component_id": "dimm_01_print_back",
    "parent_id": "dimm_01_spreader_back",
-   "component_group": "spreader",
+   "component_group": "exterior",
    "kind": "physical",
-   "display_name_en": "Back brushed band, module 1",
-   "display_name_th": "แถบลายเส้นด้านหลัง แถว 1",
-   "description_en": "The same decorative band on the back.",
-   "description_th": "แถบตกแต่งแบบเดียวกันที่ด้านหลัง",
-   "material_type": "Brushed metal look",
+   "display_name_en": "Back wings, module 1",
+   "display_name_th": "ลายปีกด้านหลัง แถว 1",
+   "description_en": "The same wing pattern beside the label.",
+   "description_th": "ลายปีกแบบเดียวกันที่อยู่ข้างฉลาก",
+   "material_type": "Silver print",
    "reference_status": "RECONSTRUCTED",
    "reference_sources": [
-    "gskill_photos"
+    "advice_photos"
    ],
    "selectable": true,
-   "explodable": true,
+   "explodable": false,
    "isolatable": true,
    "interactive": false,
    "asset": "ram_web_*.glb",
    "nodes": [
-    "dimm_01_accent_back"
+    "dimm_01_print_back"
    ],
-   "animation_ids": [
-    "explode_full"
-   ],
+   "animation_ids": [],
    "anchor_ids": []
   },
   {
-   "component_id": "dimm_02_accent_back",
+   "component_id": "dimm_02_print_back",
    "parent_id": "dimm_02_spreader_back",
-   "component_group": "spreader",
+   "component_group": "exterior",
    "kind": "physical",
-   "display_name_en": "Back brushed band, module 2",
-   "display_name_th": "แถบลายเส้นด้านหลัง แถว 2",
-   "description_en": "The same decorative band on the back.",
-   "description_th": "แถบตกแต่งแบบเดียวกันที่ด้านหลัง",
-   "material_type": "Brushed metal look",
+   "display_name_en": "Back wings, module 2",
+   "display_name_th": "ลายปีกด้านหลัง แถว 2",
+   "description_en": "The same wing pattern beside the label.",
+   "description_th": "ลายปีกแบบเดียวกันที่อยู่ข้างฉลาก",
+   "material_type": "Silver print",
    "reference_status": "RECONSTRUCTED",
    "reference_sources": [
-    "gskill_photos"
+    "advice_photos"
    ],
    "selectable": true,
-   "explodable": true,
+   "explodable": false,
    "isolatable": true,
    "interactive": false,
    "asset": "ram_web_*.glb",
    "nodes": [
-    "dimm_02_accent_back"
+    "dimm_02_print_back"
    ],
-   "animation_ids": [
-    "explode_full"
-   ],
+   "animation_ids": [],
    "anchor_ids": []
   },
   {
    "component_id": "dimm_01_label",
-   "parent_id": "dimm_01_accent_front",
-   "component_group": "spreader",
+   "parent_id": "dimm_01_spreader_back",
+   "component_group": "exterior",
    "kind": "physical",
-   "display_name_en": "Information label, module 1",
-   "display_name_th": "ฉลากข้อมูล แถว 1",
-   "description_en": "COM-LAB teaching label with published values only. The real sticker looks different.",
-   "description_th": "ฉลากของ COM-LAB แสดงเฉพาะค่าที่ผู้ผลิตประกาศ ฉลากจริงมีหน้าตาต่างจากนี้",
+   "display_name_en": "ASGARD label, module 1",
+   "display_name_th": "ฉลาก ASGARD แถว 1",
+   "description_en": "Redrawn from a photograph. The serial number is left out.",
+   "description_th": "วาดใหม่ตามภาพถ่าย ไม่ได้ใส่หมายเลขเครื่อง",
    "material_type": "Printed sticker",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_status": "RECONSTRUCTED",
    "reference_sources": [
-    "gskill_specification"
+    "advice_photos"
    ],
    "selectable": true,
    "explodable": false,
    "isolatable": true,
    "interactive": true,
-   "used_in": "profile",
+   "used_in": "speed",
    "asset": "ram_web_*.glb",
    "nodes": [
     "dimm_01_label"
@@ -414,23 +408,23 @@
   },
   {
    "component_id": "dimm_02_label",
-   "parent_id": "dimm_02_accent_front",
-   "component_group": "spreader",
+   "parent_id": "dimm_02_spreader_back",
+   "component_group": "exterior",
    "kind": "physical",
-   "display_name_en": "Information label, module 2",
-   "display_name_th": "ฉลากข้อมูล แถว 2",
-   "description_en": "COM-LAB teaching label with published values only. The real sticker looks different.",
-   "description_th": "ฉลากของ COM-LAB แสดงเฉพาะค่าที่ผู้ผลิตประกาศ ฉลากจริงมีหน้าตาต่างจากนี้",
+   "display_name_en": "ASGARD label, module 2",
+   "display_name_th": "ฉลาก ASGARD แถว 2",
+   "description_en": "Redrawn from a photograph. The serial number is left out.",
+   "description_th": "วาดใหม่ตามภาพถ่าย ไม่ได้ใส่หมายเลขเครื่อง",
    "material_type": "Printed sticker",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_status": "RECONSTRUCTED",
    "reference_sources": [
-    "gskill_specification"
+    "advice_photos"
    ],
    "selectable": true,
    "explodable": false,
    "isolatable": true,
    "interactive": true,
-   "used_in": "profile",
+   "used_in": "speed",
    "asset": "ram_web_*.glb",
    "nodes": [
     "dimm_02_label"
@@ -441,18 +435,15 @@
   {
    "component_id": "dimm_01_tim_front",
    "parent_id": "dimm_01",
-   "component_group": "spreader",
+   "component_group": "exterior",
    "kind": "physical",
    "display_name_en": "Front thermal pad, module 1",
    "display_name_th": "แผ่นนำความร้อนด้านหน้า แถว 1",
-   "description_en": "Soft pad between the chips and the cover, as seen in opened sibling kits.",
-   "description_th": "แผ่นนุ่มระหว่างชิปกับแผงระบายความร้อน อ้างอิงจากรุ่นใกล้เคียงที่มีผู้เปิดดู",
+   "description_en": "Illustrative. No photograph shows what is under the cover.",
+   "description_th": "เป็นภาพประกอบ ไม่มีภาพถ่ายที่แสดงใต้แผงของรุ่นนี้",
    "material_type": "Thermal pad",
    "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [
-    "techpowerup_teardown",
-    "igorslab_teardown"
-   ],
+   "reference_sources": [],
    "selectable": true,
    "explodable": true,
    "isolatable": true,
@@ -473,18 +464,15 @@
   {
    "component_id": "dimm_02_tim_front",
    "parent_id": "dimm_02",
-   "component_group": "spreader",
+   "component_group": "exterior",
    "kind": "physical",
    "display_name_en": "Front thermal pad, module 2",
    "display_name_th": "แผ่นนำความร้อนด้านหน้า แถว 2",
-   "description_en": "Soft pad between the chips and the cover, as seen in opened sibling kits.",
-   "description_th": "แผ่นนุ่มระหว่างชิปกับแผงระบายความร้อน อ้างอิงจากรุ่นใกล้เคียงที่มีผู้เปิดดู",
+   "description_en": "Illustrative. No photograph shows what is under the cover.",
+   "description_th": "เป็นภาพประกอบ ไม่มีภาพถ่ายที่แสดงใต้แผงของรุ่นนี้",
    "material_type": "Thermal pad",
    "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [
-    "techpowerup_teardown",
-    "igorslab_teardown"
-   ],
+   "reference_sources": [],
    "selectable": true,
    "explodable": true,
    "isolatable": true,
@@ -505,18 +493,15 @@
   {
    "component_id": "dimm_01_tim_back",
    "parent_id": "dimm_01",
-   "component_group": "spreader",
+   "component_group": "exterior",
    "kind": "physical",
    "display_name_en": "Back thermal pad, module 1",
    "display_name_th": "แผ่นนำความร้อนด้านหลัง แถว 1",
-   "description_en": "The same kind of pad on the back.",
-   "description_th": "แผ่นนำความร้อนแบบเดียวกันที่ด้านหลัง",
+   "description_en": "Illustrative, the same kind of pad on the back.",
+   "description_th": "เป็นภาพประกอบ แผ่นแบบเดียวกันที่ด้านหลัง",
    "material_type": "Thermal pad",
    "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [
-    "techpowerup_teardown",
-    "igorslab_teardown"
-   ],
+   "reference_sources": [],
    "selectable": true,
    "explodable": true,
    "isolatable": true,
@@ -535,18 +520,15 @@
   {
    "component_id": "dimm_02_tim_back",
    "parent_id": "dimm_02",
-   "component_group": "spreader",
+   "component_group": "exterior",
    "kind": "physical",
    "display_name_en": "Back thermal pad, module 2",
    "display_name_th": "แผ่นนำความร้อนด้านหลัง แถว 2",
-   "description_en": "The same kind of pad on the back.",
-   "description_th": "แผ่นนำความร้อนแบบเดียวกันที่ด้านหลัง",
+   "description_en": "Illustrative, the same kind of pad on the back.",
+   "description_th": "เป็นภาพประกอบ แผ่นแบบเดียวกันที่ด้านหลัง",
    "material_type": "Thermal pad",
    "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [
-    "techpowerup_teardown",
-    "igorslab_teardown"
-   ],
+   "reference_sources": [],
    "selectable": true,
    "explodable": true,
    "isolatable": true,
@@ -563,195 +545,19 @@
    "anchor_ids": []
   },
   {
-   "component_id": "dimm_01_diffuser",
-   "parent_id": "dimm_01",
-   "component_group": "light",
-   "kind": "physical",
-   "display_name_en": "Light bar, module 1",
-   "display_name_th": "แถบไฟ RGB แถว 1",
-   "description_en": "Translucent bar on the top edge.",
-   "description_th": "แถบพลาสติกโปร่งแสงที่ขอบบน",
-   "learning_note_th": "เปลี่ยนสีทีละแถว โดยปิดปุ่มสองแถวพร้อมกัน",
-   "learning_note_en": "Turn off the link button and colour each module separately.",
-   "material_type": "Translucent plastic",
-   "reference_status": "RECONSTRUCTED",
-   "reference_sources": [
-    "gskill_photos",
-    "techpowerup_teardown"
-   ],
-   "selectable": true,
-   "explodable": true,
-   "isolatable": true,
-   "interactive": true,
-   "used_in": "profile",
-   "asset": "ram_web_*.glb",
-   "nodes": [
-    "dimm_01_diffuser"
-   ],
-   "animation_ids": [
-    "explode_full",
-    "float_loop",
-    "rgb_preview"
-   ],
-   "anchor_ids": []
-  },
-  {
-   "component_id": "dimm_02_diffuser",
-   "parent_id": "dimm_02",
-   "component_group": "light",
-   "kind": "physical",
-   "display_name_en": "Light bar, module 2",
-   "display_name_th": "แถบไฟ RGB แถว 2",
-   "description_en": "Translucent bar on the top edge.",
-   "description_th": "แถบพลาสติกโปร่งแสงที่ขอบบน",
-   "learning_note_th": "เปลี่ยนสีทีละแถว โดยปิดปุ่มสองแถวพร้อมกัน",
-   "learning_note_en": "Turn off the link button and colour each module separately.",
-   "material_type": "Translucent plastic",
-   "reference_status": "RECONSTRUCTED",
-   "reference_sources": [
-    "gskill_photos",
-    "techpowerup_teardown"
-   ],
-   "selectable": true,
-   "explodable": true,
-   "isolatable": true,
-   "interactive": true,
-   "used_in": "profile",
-   "asset": "ram_web_*.glb",
-   "nodes": [
-    "dimm_02_diffuser"
-   ],
-   "animation_ids": [
-    "explode_full",
-    "float_loop",
-    "rgb_preview"
-   ],
-   "anchor_ids": []
-  },
-  {
-   "component_id": "dimm_01_rgb_source",
-   "parent_id": "dimm_01_pcb",
-   "component_group": "light",
-   "kind": "physical",
-   "display_name_en": "Light sources, module 1",
-   "display_name_th": "หลอดไฟ LED แถว 1",
-   "description_en": "Small LEDs under the light bar. Their number in this kit is not published.",
-   "description_th": "หลอด LED ใต้แถบไฟ ผู้ผลิตไม่ได้ประกาศจำนวนของรุ่นนี้",
-   "material_type": "LED",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [
-    "techpowerup_teardown",
-    "igorslab_teardown"
-   ],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": true,
-   "interactive": false,
-   "inner": true,
-   "asset": "ram_web_*.glb",
-   "nodes": [
-    "dimm_01_rgb_source"
-   ],
-   "animation_ids": [],
-   "anchor_ids": [
-    "dimm_01_anchor_rgb_supply"
-   ]
-  },
-  {
-   "component_id": "dimm_02_rgb_source",
-   "parent_id": "dimm_02_pcb",
-   "component_group": "light",
-   "kind": "physical",
-   "display_name_en": "Light sources, module 2",
-   "display_name_th": "หลอดไฟ LED แถว 2",
-   "description_en": "Small LEDs under the light bar. Their number in this kit is not published.",
-   "description_th": "หลอด LED ใต้แถบไฟ ผู้ผลิตไม่ได้ประกาศจำนวนของรุ่นนี้",
-   "material_type": "LED",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [
-    "techpowerup_teardown",
-    "igorslab_teardown"
-   ],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": true,
-   "interactive": false,
-   "inner": true,
-   "asset": "ram_web_*.glb",
-   "nodes": [
-    "dimm_02_rgb_source"
-   ],
-   "animation_ids": [],
-   "anchor_ids": [
-    "dimm_02_anchor_rgb_supply"
-   ]
-  },
-  {
-   "component_id": "dimm_01_rgb_controller",
-   "parent_id": "dimm_01_pcb",
-   "component_group": "light",
-   "kind": "physical",
-   "display_name_en": "Lighting controller, module 1",
-   "display_name_th": "ชิปควบคุมไฟ แถว 1",
-   "description_en": "Seen in an opened sibling kit. The chip in this exact kit is not confirmed.",
-   "description_th": "พบในรุ่นใกล้เคียงที่มีผู้เปิดดู ยังไม่ยืนยันว่ารุ่นนี้ใช้ชิปใด",
-   "material_type": "Chip package",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [
-    "techpowerup_teardown"
-   ],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": true,
-   "interactive": false,
-   "inner": true,
-   "asset": "ram_web_*.glb",
-   "nodes": [
-    "dimm_01_rgb_controller"
-   ],
-   "animation_ids": [],
-   "anchor_ids": []
-  },
-  {
-   "component_id": "dimm_02_rgb_controller",
-   "parent_id": "dimm_02_pcb",
-   "component_group": "light",
-   "kind": "physical",
-   "display_name_en": "Lighting controller, module 2",
-   "display_name_th": "ชิปควบคุมไฟ แถว 2",
-   "description_en": "Seen in an opened sibling kit. The chip in this exact kit is not confirmed.",
-   "description_th": "พบในรุ่นใกล้เคียงที่มีผู้เปิดดู ยังไม่ยืนยันว่ารุ่นนี้ใช้ชิปใด",
-   "material_type": "Chip package",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [
-    "techpowerup_teardown"
-   ],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": true,
-   "interactive": false,
-   "inner": true,
-   "asset": "ram_web_*.glb",
-   "nodes": [
-    "dimm_02_rgb_controller"
-   ],
-   "animation_ids": [],
-   "anchor_ids": []
-  },
-  {
    "component_id": "dimm_01_pcb",
    "parent_id": "dimm_01",
    "component_group": "pcb",
    "kind": "physical",
    "display_name_en": "Circuit board, module 1",
    "display_name_th": "แผ่นวงจร แถว 1",
-   "description_en": "Outline from a DDR5 module drawing, 133.35 x 31.25 mm. Traces are artwork, not the real routing.",
-   "description_th": "ขอบแผ่นตามแบบของแรม DDR5 ขนาด 133.35 x 31.25 มม. ลายวงจรวาดขึ้น ไม่ใช่ลายจริง",
+   "description_en": "Outline from a DDR4 module drawing, 133.35 x 31.25 mm. Traces are artwork, not the real routing.",
+   "description_th": "ขอบแผ่นตามแบบของแรม DDR4 ขนาด 133.35 x 31.25 มม. ลายวงจรวาดขึ้น ไม่ใช่ลายจริง",
    "material_type": "Glass-fibre laminate, copper",
    "reference_status": "VERIFIED",
    "reference_sources": [
-    "advantech_ddr5_drawing",
-    "gskill_specification"
+    "advantech_ddr4_drawing",
+    "advice_photos"
    ],
    "selectable": true,
    "explodable": false,
@@ -771,13 +577,13 @@
    "kind": "physical",
    "display_name_en": "Circuit board, module 2",
    "display_name_th": "แผ่นวงจร แถว 2",
-   "description_en": "Outline from a DDR5 module drawing, 133.35 x 31.25 mm. Traces are artwork, not the real routing.",
-   "description_th": "ขอบแผ่นตามแบบของแรม DDR5 ขนาด 133.35 x 31.25 มม. ลายวงจรวาดขึ้น ไม่ใช่ลายจริง",
+   "description_en": "Outline from a DDR4 module drawing, 133.35 x 31.25 mm. Traces are artwork, not the real routing.",
+   "description_th": "ขอบแผ่นตามแบบของแรม DDR4 ขนาด 133.35 x 31.25 มม. ลายวงจรวาดขึ้น ไม่ใช่ลายจริง",
    "material_type": "Glass-fibre laminate, copper",
    "reference_status": "VERIFIED",
    "reference_sources": [
-    "advantech_ddr5_drawing",
-    "gskill_specification"
+    "advantech_ddr4_drawing",
+    "advice_photos"
    ],
    "selectable": true,
    "explodable": false,
@@ -797,13 +603,13 @@
    "kind": "physical",
    "display_name_en": "Front contacts, 144, module 1",
    "display_name_th": "หน้าสัมผัสด้านหน้า 144 จุด แถว 1",
-   "description_en": "Half of the 288 contacts of a DDR5 module.",
-   "description_th": "ครึ่งหนึ่งของหน้าสัมผัส 288 จุดบนแรม DDR5",
-   "material_type": "Gold-plated copper",
+   "description_en": "Half of the 288 contacts of a DDR4 module.",
+   "description_th": "ครึ่งหนึ่งของหน้าสัมผัส 288 จุดบนแรม DDR4",
+   "material_type": "Gold-coloured contacts",
    "reference_status": "VERIFIED",
    "reference_sources": [
-    "advantech_ddr5_drawing",
-    "te_ddr5_socket"
+    "advantech_ddr4_drawing",
+    "advice_photos"
    ],
    "selectable": true,
    "explodable": false,
@@ -825,13 +631,13 @@
    "kind": "physical",
    "display_name_en": "Front contacts, 144, module 2",
    "display_name_th": "หน้าสัมผัสด้านหน้า 144 จุด แถว 2",
-   "description_en": "Half of the 288 contacts of a DDR5 module.",
-   "description_th": "ครึ่งหนึ่งของหน้าสัมผัส 288 จุดบนแรม DDR5",
-   "material_type": "Gold-plated copper",
+   "description_en": "Half of the 288 contacts of a DDR4 module.",
+   "description_th": "ครึ่งหนึ่งของหน้าสัมผัส 288 จุดบนแรม DDR4",
+   "material_type": "Gold-coloured contacts",
    "reference_status": "VERIFIED",
    "reference_sources": [
-    "advantech_ddr5_drawing",
-    "te_ddr5_socket"
+    "advantech_ddr4_drawing",
+    "advice_photos"
    ],
    "selectable": true,
    "explodable": false,
@@ -855,11 +661,11 @@
    "display_name_th": "หน้าสัมผัสด้านหลัง 144 จุด แถว 1",
    "description_en": "The other half of the 288 contacts.",
    "description_th": "อีกครึ่งหนึ่งของหน้าสัมผัส 288 จุด",
-   "material_type": "Gold-plated copper",
+   "material_type": "Gold-coloured contacts",
    "reference_status": "VERIFIED",
    "reference_sources": [
-    "advantech_ddr5_drawing",
-    "te_ddr5_socket"
+    "advantech_ddr4_drawing",
+    "advice_photos"
    ],
    "selectable": true,
    "explodable": false,
@@ -881,11 +687,11 @@
    "display_name_th": "หน้าสัมผัสด้านหลัง 144 จุด แถว 2",
    "description_en": "The other half of the 288 contacts.",
    "description_th": "อีกครึ่งหนึ่งของหน้าสัมผัส 288 จุด",
-   "material_type": "Gold-plated copper",
+   "material_type": "Gold-coloured contacts",
    "reference_status": "VERIFIED",
    "reference_sources": [
-    "advantech_ddr5_drawing",
-    "te_ddr5_socket"
+    "advantech_ddr4_drawing",
+    "advice_photos"
    ],
    "selectable": true,
    "explodable": false,
@@ -903,17 +709,17 @@
    "parent_id": "dimm_01_pcb",
    "component_group": "pcb",
    "kind": "physical",
-   "display_name_en": "DDR5 key notch, module 1",
-   "display_name_th": "ร่องบากกำหนดทิศทางแรม DDR5 แถว 1",
+   "display_name_en": "DDR4 key notch, module 1",
+   "display_name_th": "ร่องบากกำหนดทิศทางแรม DDR4 แถว 1",
    "description_en": "The notch must line up with the rib in the slot. If it does not, check the memory type and direction before fitting.",
    "description_th": "ร่องบากต้องตรงกับสันในสล็อต หากไม่ตรงให้ตรวจชนิดแรมและทิศทางก่อนติดตั้ง",
-   "learning_note_th": "ลองเทียบตำแหน่งร่องบากกับสล็อต DDR4 แล้วเปลี่ยนไปใช้สล็อต DDR5 ที่รองรับ",
-   "learning_note_en": "Compare the notch with the DDR4 slot, then switch to the DDR5 slot that supports it.",
+   "learning_note_th": "ลองเทียบร่องบากกับสล็อต DDR5 แล้วเปลี่ยนไปใช้สล็อต DDR4 ที่รองรับ",
+   "learning_note_en": "Compare the notch with the DDR5 slot, then switch to the DDR4 slot that supports it.",
    "material_type": "Cut-out in the board",
    "reference_status": "VERIFIED",
    "reference_sources": [
-    "advantech_ddr5_drawing",
-    "te_ddr5_socket"
+    "advantech_ddr4_drawing",
+    "advice_photos"
    ],
    "selectable": true,
    "explodable": false,
@@ -934,17 +740,17 @@
    "parent_id": "dimm_02_pcb",
    "component_group": "pcb",
    "kind": "physical",
-   "display_name_en": "DDR5 key notch, module 2",
-   "display_name_th": "ร่องบากกำหนดทิศทางแรม DDR5 แถว 2",
+   "display_name_en": "DDR4 key notch, module 2",
+   "display_name_th": "ร่องบากกำหนดทิศทางแรม DDR4 แถว 2",
    "description_en": "The notch must line up with the rib in the slot. If it does not, check the memory type and direction before fitting.",
    "description_th": "ร่องบากต้องตรงกับสันในสล็อต หากไม่ตรงให้ตรวจชนิดแรมและทิศทางก่อนติดตั้ง",
-   "learning_note_th": "ลองเทียบตำแหน่งร่องบากกับสล็อต DDR4 แล้วเปลี่ยนไปใช้สล็อต DDR5 ที่รองรับ",
-   "learning_note_en": "Compare the notch with the DDR4 slot, then switch to the DDR5 slot that supports it.",
+   "learning_note_th": "ลองเทียบร่องบากกับสล็อต DDR5 แล้วเปลี่ยนไปใช้สล็อต DDR4 ที่รองรับ",
+   "learning_note_en": "Compare the notch with the DDR5 slot, then switch to the DDR4 slot that supports it.",
    "material_type": "Cut-out in the board",
    "reference_status": "VERIFIED",
    "reference_sources": [
-    "advantech_ddr5_drawing",
-    "te_ddr5_socket"
+    "advantech_ddr4_drawing",
+    "advice_photos"
    ],
    "selectable": true,
    "explodable": false,
@@ -961,260 +767,18 @@
    ]
   },
   {
-   "component_id": "dimm_01_dram_group",
-   "parent_id": "dimm_01_pcb",
-   "component_group": "ic",
-   "kind": "physical",
-   "display_name_en": "Memory chips (DRAM), module 1",
-   "display_name_th": "ชิปหน่วยความจำ DRAM แถว 1",
-   "description_en": "Eight chips per face, as in an opened sibling kit of the same capacity. Maker and layout of this kit are not published.",
-   "description_th": "ด้านละแปดตัวตามรุ่นใกล้เคียงที่ความจุเท่ากัน ผู้ผลิตไม่ได้ประกาศยี่ห้อชิปและการวางของรุ่นนี้",
-   "material_type": "Chip packages",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [
-    "techpowerup_teardown",
-    "igorslab_teardown"
-   ],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": true,
-   "interactive": false,
-   "inner": true,
-   "asset": "ram_web_*.glb",
-   "nodes": [
-    "dimm_01_dram_group"
-   ],
-   "animation_ids": [],
-   "anchor_ids": [
-    "dimm_01_anchor_subchannel_a",
-    "dimm_01_anchor_subchannel_b",
-    "dimm_01_anchor_dram",
-    "dimm_01_anchor_dram_supply",
-    "dimm_01_anchor_dram_heat"
-   ]
-  },
-  {
-   "component_id": "dimm_02_dram_group",
-   "parent_id": "dimm_02_pcb",
-   "component_group": "ic",
-   "kind": "physical",
-   "display_name_en": "Memory chips (DRAM), module 2",
-   "display_name_th": "ชิปหน่วยความจำ DRAM แถว 2",
-   "description_en": "Eight chips per face, as in an opened sibling kit of the same capacity. Maker and layout of this kit are not published.",
-   "description_th": "ด้านละแปดตัวตามรุ่นใกล้เคียงที่ความจุเท่ากัน ผู้ผลิตไม่ได้ประกาศยี่ห้อชิปและการวางของรุ่นนี้",
-   "material_type": "Chip packages",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [
-    "techpowerup_teardown",
-    "igorslab_teardown"
-   ],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": true,
-   "interactive": false,
-   "inner": true,
-   "asset": "ram_web_*.glb",
-   "nodes": [
-    "dimm_02_dram_group"
-   ],
-   "animation_ids": [],
-   "anchor_ids": [
-    "dimm_02_anchor_subchannel_a",
-    "dimm_02_anchor_subchannel_b",
-    "dimm_02_anchor_dram",
-    "dimm_02_anchor_dram_supply",
-    "dimm_02_anchor_dram_heat"
-   ]
-  },
-  {
-   "component_id": "dimm_01_pmic",
-   "parent_id": "dimm_01_pcb",
-   "component_group": "ic",
-   "kind": "physical",
-   "display_name_en": "Power management chip (PMIC), module 1",
-   "display_name_th": "ชิปจัดการไฟ (PMIC) แถว 1",
-   "description_en": "DDR5 modules regulate part of their power on the module. The position here follows a sibling kit.",
-   "description_th": "แรม DDR5 ปรับไฟบางส่วนบนตัวแรมเอง ตำแหน่งในภาพอ้างอิงรุ่นใกล้เคียง",
-   "material_type": "Chip package",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [
-    "techpowerup_teardown",
-    "igorslab_teardown",
-    "micron_ddr5"
-   ],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": true,
-   "interactive": false,
-   "inner": true,
-   "asset": "ram_web_*.glb",
-   "nodes": [
-    "dimm_01_pmic"
-   ],
-   "animation_ids": [],
-   "anchor_ids": [
-    "dimm_01_anchor_pmic"
-   ]
-  },
-  {
-   "component_id": "dimm_02_pmic",
-   "parent_id": "dimm_02_pcb",
-   "component_group": "ic",
-   "kind": "physical",
-   "display_name_en": "Power management chip (PMIC), module 2",
-   "display_name_th": "ชิปจัดการไฟ (PMIC) แถว 2",
-   "description_en": "DDR5 modules regulate part of their power on the module. The position here follows a sibling kit.",
-   "description_th": "แรม DDR5 ปรับไฟบางส่วนบนตัวแรมเอง ตำแหน่งในภาพอ้างอิงรุ่นใกล้เคียง",
-   "material_type": "Chip package",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [
-    "techpowerup_teardown",
-    "igorslab_teardown",
-    "micron_ddr5"
-   ],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": true,
-   "interactive": false,
-   "inner": true,
-   "asset": "ram_web_*.glb",
-   "nodes": [
-    "dimm_02_pmic"
-   ],
-   "animation_ids": [],
-   "anchor_ids": [
-    "dimm_02_anchor_pmic"
-   ]
-  },
-  {
-   "component_id": "dimm_01_power_inductors",
-   "parent_id": "dimm_01_pcb",
-   "component_group": "ic",
-   "kind": "physical",
-   "display_name_en": "Power inductors, module 1",
-   "display_name_th": "ตัวเหนี่ยวนำของวงจรไฟ แถว 1",
-   "description_en": "Coils that work with the power management chip.",
-   "description_th": "ขดลวดที่ทำงานร่วมกับชิปจัดการไฟ",
-   "material_type": "Ferrite",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [
-    "techpowerup_teardown"
-   ],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": true,
-   "interactive": false,
-   "inner": true,
-   "asset": "ram_web_*.glb",
-   "nodes": [
-    "dimm_01_power_inductors"
-   ],
-   "animation_ids": [],
-   "anchor_ids": []
-  },
-  {
-   "component_id": "dimm_02_power_inductors",
-   "parent_id": "dimm_02_pcb",
-   "component_group": "ic",
-   "kind": "physical",
-   "display_name_en": "Power inductors, module 2",
-   "display_name_th": "ตัวเหนี่ยวนำของวงจรไฟ แถว 2",
-   "description_en": "Coils that work with the power management chip.",
-   "description_th": "ขดลวดที่ทำงานร่วมกับชิปจัดการไฟ",
-   "material_type": "Ferrite",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [
-    "techpowerup_teardown"
-   ],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": true,
-   "interactive": false,
-   "inner": true,
-   "asset": "ram_web_*.glb",
-   "nodes": [
-    "dimm_02_power_inductors"
-   ],
-   "animation_ids": [],
-   "anchor_ids": []
-  },
-  {
-   "component_id": "dimm_01_spd_hub",
-   "parent_id": "dimm_01_pcb",
-   "component_group": "ic",
-   "kind": "physical",
-   "display_name_en": "SPD hub, module 1",
-   "display_name_th": "ชิป SPD Hub แถว 1",
-   "description_en": "Stores the module's own data, such as capacity and tested profiles.",
-   "description_th": "เก็บข้อมูลประจำตัวของแรม เช่น ความจุและโปรไฟล์ที่ทดสอบ",
-   "learning_note_th": "สลับโปรไฟล์มาตรฐานกับ XMP แล้วดูว่าค่าใดเปลี่ยน",
-   "learning_note_en": "Switch between the standard and XMP profiles and see which values change.",
-   "material_type": "Chip package",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [
-    "techpowerup_teardown",
-    "micron_ddr5"
-   ],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": true,
-   "interactive": true,
-   "used_in": "profile",
-   "inner": true,
-   "asset": "ram_web_*.glb",
-   "nodes": [
-    "dimm_01_spd_hub"
-   ],
-   "animation_ids": [],
-   "anchor_ids": [
-    "dimm_01_anchor_spd_hub"
-   ]
-  },
-  {
-   "component_id": "dimm_02_spd_hub",
-   "parent_id": "dimm_02_pcb",
-   "component_group": "ic",
-   "kind": "physical",
-   "display_name_en": "SPD hub, module 2",
-   "display_name_th": "ชิป SPD Hub แถว 2",
-   "description_en": "Stores the module's own data, such as capacity and tested profiles.",
-   "description_th": "เก็บข้อมูลประจำตัวของแรม เช่น ความจุและโปรไฟล์ที่ทดสอบ",
-   "learning_note_th": "สลับโปรไฟล์มาตรฐานกับ XMP แล้วดูว่าค่าใดเปลี่ยน",
-   "learning_note_en": "Switch between the standard and XMP profiles and see which values change.",
-   "material_type": "Chip package",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [
-    "techpowerup_teardown",
-    "micron_ddr5"
-   ],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": true,
-   "interactive": true,
-   "used_in": "profile",
-   "inner": true,
-   "asset": "ram_web_*.glb",
-   "nodes": [
-    "dimm_02_spd_hub"
-   ],
-   "animation_ids": [],
-   "anchor_ids": [
-    "dimm_02_anchor_spd_hub"
-   ]
-  },
-  {
    "component_id": "dimm_01_passives",
    "parent_id": "dimm_01_pcb",
-   "component_group": "ic",
+   "component_group": "pcb",
    "kind": "physical",
    "display_name_en": "Small resistors and capacitors, module 1",
    "display_name_th": "ตัวต้านทานและตัวเก็บประจุ แถว 1",
-   "description_en": "Position and number are illustrative.",
-   "description_th": "ตำแหน่งและจำนวนเป็นภาพประกอบ",
+   "description_en": "The row above the contacts follows the photographs. The rest is illustrative.",
+   "description_th": "แถวเหนือหน้าสัมผัสวางตามภาพถ่าย ส่วนที่เหลือเป็นภาพประกอบ",
    "material_type": "Ceramic",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_status": "RECONSTRUCTED",
    "reference_sources": [
-    "techpowerup_teardown"
+    "advice_photos"
    ],
    "selectable": true,
    "explodable": false,
@@ -1231,16 +795,16 @@
   {
    "component_id": "dimm_02_passives",
    "parent_id": "dimm_02_pcb",
-   "component_group": "ic",
+   "component_group": "pcb",
    "kind": "physical",
    "display_name_en": "Small resistors and capacitors, module 2",
    "display_name_th": "ตัวต้านทานและตัวเก็บประจุ แถว 2",
-   "description_en": "Position and number are illustrative.",
-   "description_th": "ตำแหน่งและจำนวนเป็นภาพประกอบ",
+   "description_en": "The row above the contacts follows the photographs. The rest is illustrative.",
+   "description_th": "แถวเหนือหน้าสัมผัสวางตามภาพถ่าย ส่วนที่เหลือเป็นภาพประกอบ",
    "material_type": "Ceramic",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_status": "RECONSTRUCTED",
    "reference_sources": [
-    "techpowerup_teardown"
+    "advice_photos"
    ],
    "selectable": true,
    "explodable": false,
@@ -1255,17 +819,139 @@
    "anchor_ids": []
   },
   {
+   "component_id": "dimm_01_dram_group",
+   "parent_id": "dimm_01_pcb",
+   "component_group": "ic",
+   "kind": "physical",
+   "display_name_en": "Memory chips (DRAM), module 1",
+   "display_name_th": "ชิปหน่วยความจำ DRAM แถว 1",
+   "description_en": "Illustrative. The number, maker and sides of the chips in this kit are not published.",
+   "description_th": "เป็นภาพประกอบ ผู้ขายไม่ได้ระบุจำนวน ยี่ห้อ และด้านที่วางชิปของรุ่นนี้",
+   "learning_note_th": "เขียนค่าลงแรม รีเฟรช แล้วลองปิดเครื่อง",
+   "learning_note_en": "Write a value, refresh it, then switch the computer off.",
+   "material_type": "Chip packages",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "data",
+   "inner": true,
+   "asset": "ram_web_*.glb",
+   "nodes": [
+    "dimm_01_dram_group"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "dimm_01_anchor_dram",
+    "dimm_01_anchor_dram_supply",
+    "dimm_01_anchor_dram_heat"
+   ]
+  },
+  {
+   "component_id": "dimm_02_dram_group",
+   "parent_id": "dimm_02_pcb",
+   "component_group": "ic",
+   "kind": "physical",
+   "display_name_en": "Memory chips (DRAM), module 2",
+   "display_name_th": "ชิปหน่วยความจำ DRAM แถว 2",
+   "description_en": "Illustrative. The number, maker and sides of the chips in this kit are not published.",
+   "description_th": "เป็นภาพประกอบ ผู้ขายไม่ได้ระบุจำนวน ยี่ห้อ และด้านที่วางชิปของรุ่นนี้",
+   "learning_note_th": "เขียนค่าลงแรม รีเฟรช แล้วลองปิดเครื่อง",
+   "learning_note_en": "Write a value, refresh it, then switch the computer off.",
+   "material_type": "Chip packages",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "data",
+   "inner": true,
+   "asset": "ram_web_*.glb",
+   "nodes": [
+    "dimm_02_dram_group"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "dimm_02_anchor_dram",
+    "dimm_02_anchor_dram_supply",
+    "dimm_02_anchor_dram_heat"
+   ]
+  },
+  {
+   "component_id": "dimm_01_spd_eeprom",
+   "parent_id": "dimm_01_pcb",
+   "component_group": "ic",
+   "kind": "physical",
+   "display_name_en": "SPD EEPROM, module 1",
+   "display_name_th": "ชิป SPD EEPROM แถว 1",
+   "description_en": "Small memory with the module's own data. Position and size are illustrative.",
+   "description_th": "หน่วยความจำขนาดเล็กที่เก็บข้อมูลประจำตัวของแรม ตำแหน่งและขนาดเป็นภาพประกอบ",
+   "learning_note_th": "เปลี่ยนระบบตัวอย่างแล้วดูว่าค่าใดเปลี่ยน",
+   "learning_note_en": "Change the example system and see which values change.",
+   "material_type": "Chip package",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "speed",
+   "inner": true,
+   "asset": "ram_web_*.glb",
+   "nodes": [
+    "dimm_01_spd_eeprom"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "dimm_01_anchor_spd_eeprom"
+   ]
+  },
+  {
+   "component_id": "dimm_02_spd_eeprom",
+   "parent_id": "dimm_02_pcb",
+   "component_group": "ic",
+   "kind": "physical",
+   "display_name_en": "SPD EEPROM, module 2",
+   "display_name_th": "ชิป SPD EEPROM แถว 2",
+   "description_en": "Small memory with the module's own data. Position and size are illustrative.",
+   "description_th": "หน่วยความจำขนาดเล็กที่เก็บข้อมูลประจำตัวของแรม ตำแหน่งและขนาดเป็นภาพประกอบ",
+   "learning_note_th": "เปลี่ยนระบบตัวอย่างแล้วดูว่าค่าใดเปลี่ยน",
+   "learning_note_en": "Change the example system and see which values change.",
+   "material_type": "Chip package",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": true,
+   "interactive": true,
+   "used_in": "speed",
+   "inner": true,
+   "asset": "ram_web_*.glb",
+   "nodes": [
+    "dimm_02_spd_eeprom"
+   ],
+   "animation_ids": [],
+   "anchor_ids": [
+    "dimm_02_anchor_spd_eeprom"
+   ]
+  },
+  {
    "component_id": "context_board",
    "parent_id": "context_root",
    "component_group": "slot",
    "kind": "context",
    "display_name_en": "Teaching board",
    "display_name_th": "แผ่นบอร์ดฝึก",
-   "description_en": "A simple base for four slots. It is not a real motherboard.",
-   "description_th": "ฐานอย่างง่ายสำหรับสล็อตสี่ช่อง ไม่ใช่เมนบอร์ดจริง",
+   "description_en": "A simple base with two slots named after the MSI A520M-A PRO.",
+   "description_th": "ฐานอย่างง่ายที่มีสล็อตสองช่อง ใช้ชื่อตามเมนบอร์ด MSI A520M-A PRO",
    "material_type": "Laminate",
    "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [],
+   "reference_sources": [
+    "msi_a520m_a_pro"
+   ],
    "selectable": true,
    "explodable": false,
    "isolatable": false,
@@ -1278,25 +964,25 @@
    "anchor_ids": []
   },
   {
-   "component_id": "context_slot_1",
+   "component_id": "context_dimma1",
    "parent_id": "context_root",
    "component_group": "slot",
    "kind": "context",
-   "display_name_en": "Slot 1, channel A",
-   "display_name_th": "สล็อต 1 ช่องสัญญาณ A",
-   "description_en": "Generic DDR5 slot.",
-   "description_th": "สล็อต DDR5 แบบทั่วไป",
+   "display_name_en": "DIMMA1 slot, channel A",
+   "display_name_th": "สล็อต DIMMA1 ช่องสัญญาณ A",
+   "description_en": "DDR4 slot. Name and order follow the board manual.",
+   "description_th": "สล็อต DDR4 ชื่อและลำดับตามคู่มือเมนบอร์ด",
    "material_type": "Plastic",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_status": "RECONSTRUCTED",
    "reference_sources": [
-    "te_ddr5_socket"
+    "msi_a520m_a_pro"
    ],
    "selectable": true,
    "explodable": false,
    "isolatable": false,
    "interactive": true,
    "used_in": "install",
-   "target_id": "slot_1",
+   "target_id": "dimma1",
    "insertion_axis": [
     0,
     0,
@@ -1307,39 +993,39 @@
     "dimm_02"
    ],
    "latch_id": [
-    "context_slot_1_latch_left",
-    "context_slot_1_latch_right"
+    "context_dimma1_latch_left",
+    "context_dimma1_latch_right"
    ],
    "latch_state": "closed",
-   "key_x_mm": 1.425,
+   "key_x_mm": -5.575,
    "channel": "A",
    "asset": "context.glb",
    "nodes": [
-    "context_slot_1"
+    "context_dimma1"
    ],
    "animation_ids": [],
    "anchor_ids": []
   },
   {
-   "component_id": "context_slot_2",
+   "component_id": "context_dimmb1",
    "parent_id": "context_root",
    "component_group": "slot",
    "kind": "context",
-   "display_name_en": "Slot 2, channel A",
-   "display_name_th": "สล็อต 2 ช่องสัญญาณ A",
-   "description_en": "Generic DDR5 slot. This example uses slots 2 and 4 first.",
-   "description_th": "สล็อต DDR5 แบบทั่วไป บอร์ดฝึกนี้ให้ใส่สล็อต 2 และ 4 ก่อน",
+   "display_name_en": "DIMMB1 slot, channel B",
+   "display_name_th": "สล็อต DIMMB1 ช่องสัญญาณ B",
+   "description_en": "DDR4 slot. Name and order follow the board manual.",
+   "description_th": "สล็อต DDR4 ชื่อและลำดับตามคู่มือเมนบอร์ด",
    "material_type": "Plastic",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_status": "RECONSTRUCTED",
    "reference_sources": [
-    "te_ddr5_socket"
+    "msi_a520m_a_pro"
    ],
    "selectable": true,
    "explodable": false,
    "isolatable": false,
    "interactive": true,
    "used_in": "install",
-   "target_id": "slot_2",
+   "target_id": "dimmb1",
    "insertion_axis": [
     0,
     0,
@@ -1350,113 +1036,27 @@
     "dimm_02"
    ],
    "latch_id": [
-    "context_slot_2_latch_left",
-    "context_slot_2_latch_right"
+    "context_dimmb1_latch_left",
+    "context_dimmb1_latch_right"
    ],
    "latch_state": "closed",
-   "key_x_mm": 1.425,
-   "channel": "A",
-   "asset": "context.glb",
-   "nodes": [
-    "context_slot_2"
-   ],
-   "animation_ids": [],
-   "anchor_ids": []
-  },
-  {
-   "component_id": "context_slot_3",
-   "parent_id": "context_root",
-   "component_group": "slot",
-   "kind": "context",
-   "display_name_en": "Slot 3, channel B",
-   "display_name_th": "สล็อต 3 ช่องสัญญาณ B",
-   "description_en": "Generic DDR5 slot.",
-   "description_th": "สล็อต DDR5 แบบทั่วไป",
-   "material_type": "Plastic",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [
-    "te_ddr5_socket"
-   ],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": false,
-   "interactive": true,
-   "used_in": "install",
-   "target_id": "slot_3",
-   "insertion_axis": [
-    0,
-    0,
-    -1
-   ],
-   "accepted_part_types": [
-    "dimm_01",
-    "dimm_02"
-   ],
-   "latch_id": [
-    "context_slot_3_latch_left",
-    "context_slot_3_latch_right"
-   ],
-   "latch_state": "closed",
-   "key_x_mm": 1.425,
+   "key_x_mm": -5.575,
    "channel": "B",
    "asset": "context.glb",
    "nodes": [
-    "context_slot_3"
+    "context_dimmb1"
    ],
    "animation_ids": [],
    "anchor_ids": []
   },
   {
-   "component_id": "context_slot_4",
+   "component_id": "context_dimma1_latch_left",
    "parent_id": "context_root",
    "component_group": "slot",
    "kind": "context",
-   "display_name_en": "Slot 4, channel B",
-   "display_name_th": "สล็อต 4 ช่องสัญญาณ B",
-   "description_en": "Generic DDR5 slot.",
-   "description_th": "สล็อต DDR5 แบบทั่วไป",
-   "material_type": "Plastic",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [
-    "te_ddr5_socket"
-   ],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": false,
-   "interactive": true,
-   "used_in": "install",
-   "target_id": "slot_4",
-   "insertion_axis": [
-    0,
-    0,
-    -1
-   ],
-   "accepted_part_types": [
-    "dimm_01",
-    "dimm_02"
-   ],
-   "latch_id": [
-    "context_slot_4_latch_left",
-    "context_slot_4_latch_right"
-   ],
-   "latch_state": "closed",
-   "key_x_mm": 1.425,
-   "channel": "B",
-   "asset": "context.glb",
-   "nodes": [
-    "context_slot_4"
-   ],
-   "animation_ids": [],
-   "anchor_ids": []
-  },
-  {
-   "component_id": "context_slot_1_latch_left",
-   "parent_id": "context_root",
-   "component_group": "slot",
-   "kind": "context",
-   "display_name_en": "Slot 1 left latch",
-   "display_name_th": "สลักซ้าย สล็อต 1",
-   "description_en": "Locks the end of the module. Some boards have a latch on one side only.",
+   "display_name_en": "DIMMA1 left latch",
+   "display_name_th": "สลักซ้าย DIMMA1",
+   "description_en": "Locks the end of the module.",
    "description_th": "ล็อกปลายแรม บอร์ดบางรุ่นมีสลักเพียงข้างเดียว",
    "material_type": "Plastic",
    "reference_status": "EDUCATIONAL_APPROXIMATION",
@@ -1468,7 +1068,7 @@
    "used_in": "install",
    "asset": "context.glb",
    "nodes": [
-    "context_slot_1_latch_left"
+    "context_dimma1_latch_left"
    ],
    "animation_ids": [
     "seat_dimm",
@@ -1478,96 +1078,12 @@
    "anchor_ids": []
   },
   {
-   "component_id": "context_slot_2_latch_left",
+   "component_id": "context_dimma1_latch_right",
    "parent_id": "context_root",
    "component_group": "slot",
    "kind": "context",
-   "display_name_en": "Slot 2 left latch",
-   "display_name_th": "สลักซ้าย สล็อต 2",
-   "description_en": "Locks the end of the module. Some boards have a latch on one side only.",
-   "description_th": "ล็อกปลายแรม บอร์ดบางรุ่นมีสลักเพียงข้างเดียว",
-   "material_type": "Plastic",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": false,
-   "interactive": true,
-   "used_in": "install",
-   "asset": "context.glb",
-   "nodes": [
-    "context_slot_2_latch_left"
-   ],
-   "animation_ids": [
-    "seat_dimm",
-    "release_dimm",
-    "open_latch"
-   ],
-   "anchor_ids": []
-  },
-  {
-   "component_id": "context_slot_3_latch_left",
-   "parent_id": "context_root",
-   "component_group": "slot",
-   "kind": "context",
-   "display_name_en": "Slot 3 left latch",
-   "display_name_th": "สลักซ้าย สล็อต 3",
-   "description_en": "Locks the end of the module. Some boards have a latch on one side only.",
-   "description_th": "ล็อกปลายแรม บอร์ดบางรุ่นมีสลักเพียงข้างเดียว",
-   "material_type": "Plastic",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": false,
-   "interactive": true,
-   "used_in": "install",
-   "asset": "context.glb",
-   "nodes": [
-    "context_slot_3_latch_left"
-   ],
-   "animation_ids": [
-    "seat_dimm",
-    "release_dimm",
-    "open_latch"
-   ],
-   "anchor_ids": []
-  },
-  {
-   "component_id": "context_slot_4_latch_left",
-   "parent_id": "context_root",
-   "component_group": "slot",
-   "kind": "context",
-   "display_name_en": "Slot 4 left latch",
-   "display_name_th": "สลักซ้าย สล็อต 4",
-   "description_en": "Locks the end of the module. Some boards have a latch on one side only.",
-   "description_th": "ล็อกปลายแรม บอร์ดบางรุ่นมีสลักเพียงข้างเดียว",
-   "material_type": "Plastic",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": false,
-   "interactive": true,
-   "used_in": "install",
-   "asset": "context.glb",
-   "nodes": [
-    "context_slot_4_latch_left"
-   ],
-   "animation_ids": [
-    "seat_dimm",
-    "release_dimm",
-    "open_latch"
-   ],
-   "anchor_ids": []
-  },
-  {
-   "component_id": "context_slot_1_latch_right",
-   "parent_id": "context_root",
-   "component_group": "slot",
-   "kind": "context",
-   "display_name_en": "Slot 1 right latch",
-   "display_name_th": "สลักขวา สล็อต 1",
+   "display_name_en": "DIMMA1 right latch",
+   "display_name_th": "สลักขวา DIMMA1",
    "description_en": "Locks the other end of the module.",
    "description_th": "ล็อกปลายแรมอีกด้าน",
    "material_type": "Plastic",
@@ -1580,7 +1096,7 @@
    "used_in": "install",
    "asset": "context.glb",
    "nodes": [
-    "context_slot_1_latch_right"
+    "context_dimma1_latch_right"
    ],
    "animation_ids": [
     "seat_dimm",
@@ -1590,12 +1106,40 @@
    "anchor_ids": []
   },
   {
-   "component_id": "context_slot_2_latch_right",
+   "component_id": "context_dimmb1_latch_left",
    "parent_id": "context_root",
    "component_group": "slot",
    "kind": "context",
-   "display_name_en": "Slot 2 right latch",
-   "display_name_th": "สลักขวา สล็อต 2",
+   "display_name_en": "DIMMB1 left latch",
+   "display_name_th": "สลักซ้าย DIMMB1",
+   "description_en": "Locks the end of the module.",
+   "description_th": "ล็อกปลายแรม",
+   "material_type": "Plastic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "install",
+   "asset": "context.glb",
+   "nodes": [
+    "context_dimmb1_latch_left"
+   ],
+   "animation_ids": [
+    "seat_dimm",
+    "release_dimm",
+    "open_latch"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_dimmb1_latch_right",
+   "parent_id": "context_root",
+   "component_group": "slot",
+   "kind": "context",
+   "display_name_en": "DIMMB1 right latch",
+   "display_name_th": "สลักขวา DIMMB1",
    "description_en": "Locks the other end of the module.",
    "description_th": "ล็อกปลายแรมอีกด้าน",
    "material_type": "Plastic",
@@ -1608,144 +1152,12 @@
    "used_in": "install",
    "asset": "context.glb",
    "nodes": [
-    "context_slot_2_latch_right"
+    "context_dimmb1_latch_right"
    ],
    "animation_ids": [
     "seat_dimm",
     "release_dimm",
     "open_latch"
-   ],
-   "anchor_ids": []
-  },
-  {
-   "component_id": "context_slot_3_latch_right",
-   "parent_id": "context_root",
-   "component_group": "slot",
-   "kind": "context",
-   "display_name_en": "Slot 3 right latch",
-   "display_name_th": "สลักขวา สล็อต 3",
-   "description_en": "Locks the other end of the module.",
-   "description_th": "ล็อกปลายแรมอีกด้าน",
-   "material_type": "Plastic",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": false,
-   "interactive": true,
-   "used_in": "install",
-   "asset": "context.glb",
-   "nodes": [
-    "context_slot_3_latch_right"
-   ],
-   "animation_ids": [
-    "seat_dimm",
-    "release_dimm",
-    "open_latch"
-   ],
-   "anchor_ids": []
-  },
-  {
-   "component_id": "context_slot_4_latch_right",
-   "parent_id": "context_root",
-   "component_group": "slot",
-   "kind": "context",
-   "display_name_en": "Slot 4 right latch",
-   "display_name_th": "สลักขวา สล็อต 4",
-   "description_en": "Locks the other end of the module.",
-   "description_th": "ล็อกปลายแรมอีกด้าน",
-   "material_type": "Plastic",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": false,
-   "interactive": true,
-   "used_in": "install",
-   "asset": "context.glb",
-   "nodes": [
-    "context_slot_4_latch_right"
-   ],
-   "animation_ids": [
-    "seat_dimm",
-    "release_dimm",
-    "open_latch"
-   ],
-   "anchor_ids": []
-  },
-  {
-   "component_id": "context_cpu",
-   "parent_id": "context_root",
-   "component_group": "channel",
-   "kind": "context",
-   "display_name_en": "Processor with memory controller",
-   "display_name_th": "ซีพียูที่มีตัวควบคุมหน่วยความจำ",
-   "description_en": "Generic block. The memory controller sits inside the processor.",
-   "description_th": "บล็อกแบบทั่วไป ตัวควบคุมหน่วยความจำอยู่ในซีพียู",
-   "material_type": "Metal",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": false,
-   "interactive": true,
-   "used_in": "channels",
-   "asset": "context.glb",
-   "nodes": [
-    "context_cpu"
-   ],
-   "animation_ids": [],
-   "anchor_ids": []
-  },
-  {
-   "component_id": "context_channel_a",
-   "parent_id": "context_root",
-   "component_group": "channel",
-   "kind": "context",
-   "display_name_en": "Memory channel A",
-   "display_name_th": "ช่องสัญญาณหน่วยความจำ A",
-   "description_en": "A drawn link between the processor and slots 1 and 2. It is not real routing.",
-   "description_th": "แถบที่วาดเชื่อมซีพียูกับสล็อต 1 และ 2 ไม่ใช่ลายวงจรจริง",
-   "material_type": "Diagram",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": false,
-   "interactive": true,
-   "used_in": "channels",
-   "asset": "context.glb",
-   "nodes": [
-    "context_channel_a"
-   ],
-   "animation_ids": [
-    "compare_channels"
-   ],
-   "anchor_ids": []
-  },
-  {
-   "component_id": "context_channel_b",
-   "parent_id": "context_root",
-   "component_group": "channel",
-   "kind": "context",
-   "display_name_en": "Memory channel B",
-   "display_name_th": "ช่องสัญญาณหน่วยความจำ B",
-   "description_en": "A drawn link between the processor and slots 3 and 4. It is not real routing.",
-   "description_th": "แถบที่วาดเชื่อมซีพียูกับสล็อต 3 และ 4 ไม่ใช่ลายวงจรจริง",
-   "material_type": "Diagram",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": false,
-   "interactive": true,
-   "used_in": "channels",
-   "asset": "context.glb",
-   "nodes": [
-    "context_channel_b"
-   ],
-   "animation_ids": [
-    "compare_channels"
    ],
    "anchor_ids": []
   },
@@ -1756,8 +1168,8 @@
    "kind": "context",
    "display_name_en": "Comparison base",
    "display_name_th": "ฐานเปรียบเทียบ",
-   "description_en": "Base with one DDR5 and one DDR4 slot. Real boards normally have one type only.",
-   "description_th": "ฐานที่มีสล็อต DDR5 และ DDR4 อย่างละช่อง บอร์ดจริงมักมีชนิดเดียว",
+   "description_en": "Base with one DDR4 and one DDR5 slot. Real boards normally have one type only.",
+   "description_th": "ฐานที่มีสล็อต DDR4 และ DDR5 อย่างละช่อง บอร์ดจริงมักมีชนิดเดียว",
    "material_type": "Laminate",
    "reference_status": "EDUCATIONAL_APPROXIMATION",
    "reference_sources": [],
@@ -1774,105 +1186,14 @@
    "anchor_ids": []
   },
   {
-   "component_id": "context_compare_ddr5",
-   "parent_id": "context_root",
-   "component_group": "slot",
-   "kind": "context",
-   "display_name_en": "DDR5 slot",
-   "display_name_th": "สล็อต DDR5",
-   "description_en": "The teal rib marks the DDR5 key position.",
-   "description_th": "สันสีเขียวคือตำแหน่งร่องบากของ DDR5",
-   "material_type": "Plastic",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [
-    "te_ddr5_socket",
-    "advantech_ddr5_drawing"
-   ],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": false,
-   "interactive": true,
-   "used_in": "compare",
-   "target_id": "cmp_ddr5",
-   "insertion_axis": [
-    0,
-    0,
-    -1
-   ],
-   "accepted_part_types": [
-    "dimm_01",
-    "dimm_02"
-   ],
-   "latch_id": [
-    "context_compare_ddr5_latch_left",
-    "context_compare_ddr5_latch_right"
-   ],
-   "latch_state": "closed",
-   "key_x_mm": 1.425,
-   "asset": "context.glb",
-   "nodes": [
-    "context_compare_ddr5"
-   ],
-   "animation_ids": [],
-   "anchor_ids": []
-  },
-  {
-   "component_id": "context_compare_ddr5_latch_left",
-   "parent_id": "context_root",
-   "component_group": "slot",
-   "kind": "context",
-   "display_name_en": "DDR5 slot left latch",
-   "display_name_th": "สลักซ้าย สล็อต DDR5",
-   "description_en": "Locks the end of the module.",
-   "description_th": "ล็อกปลายแรม",
-   "material_type": "Plastic",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": false,
-   "interactive": true,
-   "used_in": "compare",
-   "asset": "context.glb",
-   "nodes": [
-    "context_compare_ddr5_latch_left"
-   ],
-   "animation_ids": [],
-   "anchor_ids": []
-  },
-  {
-   "component_id": "context_compare_ddr5_latch_right",
-   "parent_id": "context_root",
-   "component_group": "slot",
-   "kind": "context",
-   "display_name_en": "DDR5 slot right latch",
-   "display_name_th": "สลักขวา สล็อต DDR5",
-   "description_en": "Locks the end of the module.",
-   "description_th": "ล็อกปลายแรม",
-   "material_type": "Plastic",
-   "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [],
-   "selectable": true,
-   "explodable": false,
-   "isolatable": false,
-   "interactive": true,
-   "used_in": "compare",
-   "asset": "context.glb",
-   "nodes": [
-    "context_compare_ddr5_latch_right"
-   ],
-   "animation_ids": [],
-   "anchor_ids": []
-  },
-  {
    "component_id": "context_compare_ddr4",
    "parent_id": "context_root",
    "component_group": "slot",
    "kind": "context",
    "display_name_en": "DDR4 slot",
    "display_name_th": "สล็อต DDR4",
-   "description_en": "The orange rib marks the DDR4 key position.",
-   "description_th": "สันสีส้มคือตำแหน่งร่องบากของ DDR4",
+   "description_en": "The teal rib marks the DDR4 key position.",
+   "description_th": "สันสีเขียวคือตำแหน่งร่องบากของ DDR4",
    "material_type": "Plastic",
    "reference_status": "EDUCATIONAL_APPROXIMATION",
    "reference_sources": [
@@ -1890,19 +1211,22 @@
     -1
    ],
    "accepted_part_types": [
-    "context_ddr4_module"
+    "dimm_01",
+    "dimm_02"
    ],
    "latch_id": [
     "context_compare_ddr4_latch_left",
     "context_compare_ddr4_latch_right"
    ],
    "latch_state": "closed",
-   "key_x_mm": 5.575,
+   "key_x_mm": -5.575,
    "asset": "context.glb",
    "nodes": [
     "context_compare_ddr4"
    ],
-   "animation_ids": [],
+   "animation_ids": [
+    "compare_keys"
+   ],
    "anchor_ids": []
   },
   {
@@ -1954,27 +1278,40 @@
    "anchor_ids": []
   },
   {
-   "component_id": "context_ddr4_module",
+   "component_id": "context_ddr5_slot",
    "parent_id": "context_root",
    "component_group": "slot",
    "kind": "context",
-   "display_name_en": "DDR4 module for comparison",
-   "display_name_th": "แรม DDR4 สำหรับเปรียบเทียบ",
-   "description_en": "Generic DDR4 module. It also has 288 contacts, but the notch is 4.15 mm away from the DDR5 one.",
-   "description_th": "แรม DDR4 แบบทั่วไป มีหน้าสัมผัส 288 จุดเท่ากัน แต่ร่องบากห่างจากของ DDR5 4.15 มม.",
-   "material_type": "Laminate",
+   "display_name_en": "DDR5 slot",
+   "display_name_th": "สล็อต DDR5",
+   "description_en": "The orange rib marks the DDR5 key position, 4.15 mm away from the DDR4 one.",
+   "description_th": "สันสีส้มคือตำแหน่งร่องบากของ DDR5 ห่างจากของ DDR4 4.15 มม.",
+   "material_type": "Plastic",
    "reference_status": "EDUCATIONAL_APPROXIMATION",
    "reference_sources": [
-    "advantech_ddr4_drawing"
+    "advantech_ddr5_drawing"
    ],
    "selectable": true,
    "explodable": false,
    "isolatable": false,
    "interactive": true,
    "used_in": "compare",
+   "target_id": "cmp_ddr5",
+   "insertion_axis": [
+    0,
+    0,
+    -1
+   ],
+   "accepted_part_types": [],
+   "latch_id": [
+    "context_ddr5_slot_latch_left",
+    "context_ddr5_slot_latch_right"
+   ],
+   "latch_state": "closed",
+   "key_x_mm": -1.425,
    "asset": "context.glb",
    "nodes": [
-    "context_ddr4_module"
+    "context_ddr5_slot"
    ],
    "animation_ids": [
     "compare_keys"
@@ -1982,9 +1319,135 @@
    "anchor_ids": []
   },
   {
+   "component_id": "context_ddr5_slot_latch_left",
+   "parent_id": "context_root",
+   "component_group": "slot",
+   "kind": "context",
+   "display_name_en": "DDR5 slot left latch",
+   "display_name_th": "สลักซ้าย สล็อต DDR5",
+   "description_en": "Locks the end of the module.",
+   "description_th": "ล็อกปลายแรม",
+   "material_type": "Plastic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "compare",
+   "asset": "context.glb",
+   "nodes": [
+    "context_ddr5_slot_latch_left"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_ddr5_slot_latch_right",
+   "parent_id": "context_root",
+   "component_group": "slot",
+   "kind": "context",
+   "display_name_en": "DDR5 slot right latch",
+   "display_name_th": "สลักขวา สล็อต DDR5",
+   "description_en": "Locks the end of the module.",
+   "description_th": "ล็อกปลายแรม",
+   "material_type": "Plastic",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "compare",
+   "asset": "context.glb",
+   "nodes": [
+    "context_ddr5_slot_latch_right"
+   ],
+   "animation_ids": [],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_cpu",
+   "parent_id": "context_root",
+   "component_group": "channel",
+   "kind": "context",
+   "display_name_en": "Processor with memory controller",
+   "display_name_th": "ซีพียูที่มีตัวควบคุมหน่วยความจำ",
+   "description_en": "Generic block. The memory controller sits inside the processor.",
+   "description_th": "บล็อกแบบทั่วไป ตัวควบคุมหน่วยความจำอยู่ในซีพียู",
+   "material_type": "Metal",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "data",
+   "asset": "context.glb",
+   "nodes": [
+    "context_cpu"
+   ],
+   "animation_ids": [
+    "data_path"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_channel_a",
+   "parent_id": "context_root",
+   "component_group": "channel",
+   "kind": "context",
+   "display_name_en": "Memory channel A",
+   "display_name_th": "ช่องสัญญาณหน่วยความจำ A",
+   "description_en": "A drawn link between the processor and DIMMA1. It is not real routing.",
+   "description_th": "แถบที่วาดเชื่อมซีพียูกับ DIMMA1 ไม่ใช่ลายวงจรจริง",
+   "material_type": "Diagram",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "second",
+   "asset": "context.glb",
+   "nodes": [
+    "context_channel_a"
+   ],
+   "animation_ids": [
+    "compare_channels"
+   ],
+   "anchor_ids": []
+  },
+  {
+   "component_id": "context_channel_b",
+   "parent_id": "context_root",
+   "component_group": "channel",
+   "kind": "context",
+   "display_name_en": "Memory channel B",
+   "display_name_th": "ช่องสัญญาณหน่วยความจำ B",
+   "description_en": "A drawn link between the processor and DIMMB1. It is not real routing.",
+   "description_th": "แถบที่วาดเชื่อมซีพียูกับ DIMMB1 ไม่ใช่ลายวงจรจริง",
+   "material_type": "Diagram",
+   "reference_status": "EDUCATIONAL_APPROXIMATION",
+   "reference_sources": [],
+   "selectable": true,
+   "explodable": false,
+   "isolatable": false,
+   "interactive": true,
+   "used_in": "second",
+   "asset": "context.glb",
+   "nodes": [
+    "context_channel_b"
+   ],
+   "animation_ids": [
+    "compare_channels"
+   ],
+   "anchor_ids": []
+  },
+  {
    "component_id": "edu_board",
    "parent_id": "layers_root",
-   "component_group": "edu",
+   "component_group": "timing",
    "kind": "section",
    "display_name_en": "Circuit board",
    "display_name_th": "แผ่นวงจร",
@@ -2007,7 +1470,7 @@
   {
    "component_id": "edu_balls",
    "parent_id": "layers_root",
-   "component_group": "edu",
+   "component_group": "timing",
    "kind": "section",
    "display_name_en": "Solder balls",
    "display_name_th": "ลูกบัดกรี",
@@ -2030,7 +1493,7 @@
   {
    "component_id": "edu_substrate",
    "parent_id": "layers_root",
-   "component_group": "edu",
+   "component_group": "timing",
    "kind": "section",
    "display_name_en": "Package base",
    "display_name_th": "ฐานของตัวชิป",
@@ -2053,7 +1516,7 @@
   {
    "component_id": "edu_die",
    "parent_id": "layers_root",
-   "component_group": "edu",
+   "component_group": "timing",
    "kind": "section",
    "display_name_en": "Memory die",
    "display_name_th": "แผ่นซิลิคอนหน่วยความจำ",
@@ -2076,21 +1539,20 @@
   {
    "component_id": "edu_banks",
    "parent_id": "layers_root",
-   "component_group": "edu",
+   "component_group": "timing",
    "kind": "section",
    "display_name_en": "Banks and bank groups",
    "display_name_th": "แบงก์และกลุ่มแบงก์",
-   "description_en": "Each block stands for one bank. Blocks of the same colour group belong together. Drawn as a diagram.",
+   "description_en": "Each block stands for one bank. Four neighbouring blocks form one bank group. Drawn as a diagram.",
    "description_th": "หนึ่งบล็อกแทนหนึ่งแบงก์ สี่บล็อกที่อยู่ติดกันคือหนึ่งกลุ่มแบงก์ เป็นภาพแผนผัง",
    "material_type": "Diagram",
    "reference_status": "EDUCATIONAL_APPROXIMATION",
-   "reference_sources": [
-    "micron_ddr5"
-   ],
+   "reference_sources": [],
    "selectable": true,
    "explodable": false,
    "isolatable": false,
-   "interactive": false,
+   "interactive": true,
+   "used_in": "data",
    "asset": "layers.glb",
    "nodes": [
     "edu_banks"
@@ -2101,7 +1563,7 @@
   {
    "component_id": "edu_mould",
    "parent_id": "layers_root",
-   "component_group": "edu",
+   "component_group": "timing",
    "kind": "section",
    "display_name_en": "Chip cover",
    "display_name_th": "วัสดุหุ้มชิป",
@@ -2124,12 +1586,12 @@
   {
    "component_id": "edu_tim",
    "parent_id": "layers_root",
-   "component_group": "edu",
+   "component_group": "timing",
    "kind": "section",
    "display_name_en": "Thermal pad",
    "display_name_th": "แผ่นนำความร้อน",
-   "description_en": "Passes heat to the metal.",
-   "description_th": "ส่งความร้อนต่อไปยังแผงโลหะ",
+   "description_en": "Passes heat to the cover.",
+   "description_th": "ส่งความร้อนต่อไปยังแผงระบายความร้อน",
    "material_type": "Thermal pad",
    "reference_status": "EDUCATIONAL_APPROXIMATION",
    "reference_sources": [],
@@ -2137,7 +1599,6 @@
    "explodable": false,
    "isolatable": false,
    "interactive": false,
-   "inner": true,
    "asset": "layers.glb",
    "nodes": [
     "edu_tim"
@@ -2148,7 +1609,7 @@
   {
    "component_id": "edu_spreader",
    "parent_id": "layers_root",
-   "component_group": "edu",
+   "component_group": "timing",
    "kind": "section",
    "display_name_en": "Heat spreader",
    "display_name_th": "แผงระบายความร้อน",

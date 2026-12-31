@@ -1,0 +1,689 @@
+{
+ "schema": "comlab.signal_paths/1.0.0",
+ "notice": "Functional teaching paths for a later stage. No pin, channel address, electrical load, temperature or amount is implied. Three installed assemblies do not mean three addressable light channels.",
+ "notice_th": "ทิศทางลมจำลองเพื่อการเรียนรู้ ไม่มีการวัดอุณหภูมิจริง",
+ "disabled_when": [
+  "exploded",
+  "a panel is being moved"
+ ],
+ "drawn_air_paths_mm": {
+  "side_01": [
+   [
+    190,
+    -129,
+    412.8
+   ],
+   [
+    112,
+    -129,
+    412.8
+   ],
+   [
+    60,
+    -120,
+    405
+   ],
+   [
+    20,
+    -60,
+    392
+   ],
+   [
+    -20,
+    60,
+    372
+   ],
+   [
+    -37.5,
+    150,
+    360
+   ],
+   [
+    -37.5,
+    205,
+    358.5
+   ],
+   [
+    -37.5,
+    300,
+    358.5
+   ]
+  ],
+  "side_02": [
+   [
+    190,
+    -129,
+    292.8
+   ],
+   [
+    112,
+    -129,
+    292.8
+   ],
+   [
+    60,
+    -120,
+    290
+   ],
+   [
+    20,
+    -50,
+    305
+   ],
+   [
+    -15,
+    60,
+    335
+   ],
+   [
+    -37.5,
+    150,
+    352
+   ],
+   [
+    -37.5,
+    205,
+    358.5
+   ],
+   [
+    -37.5,
+    290,
+    350
+   ]
+  ],
+  "side_03": [
+   [
+    190,
+    -129,
+    172.8
+   ],
+   [
+    112,
+    -129,
+    172.8
+   ],
+   [
+    60,
+    -116,
+    172
+   ],
+   [
+    15,
+    -60,
+    186
+   ],
+   [
+    -20,
+    30,
+    192
+   ],
+   [
+    -56,
+    96,
+    226
+   ],
+   [
+    -62,
+    130,
+    300
+   ],
+   [
+    -44,
+    170,
+    345
+   ],
+   [
+    -37.5,
+    205,
+    352
+   ],
+   [
+    -37.5,
+    285,
+    340
+   ]
+  ],
+  "bottom": [
+   [
+    -150,
+    -160,
+    5.5
+   ],
+   [
+    -60,
+    -152,
+    5
+   ],
+   [
+    -14,
+    -146,
+    12
+   ],
+   [
+    -10,
+    -140,
+    46
+   ],
+   [
+    -10,
+    -123,
+    92.6
+   ],
+   [
+    -10,
+    -88,
+    170
+   ],
+   [
+    -20,
+    -20,
+    194
+   ],
+   [
+    -58,
+    60,
+    214
+   ],
+   [
+    -66,
+    110,
+    290
+   ],
+   [
+    -48,
+    164,
+    340
+   ],
+   [
+    -37.5,
+    205,
+    346
+   ],
+   [
+    -37.5,
+    280,
+    330
+   ]
+  ]
+ },
+ "paths": [
+  {
+   "path_id": "air_side_01",
+   "simulation_category": "air",
+   "source_anchor": "anchor_mesh_right",
+   "destination_anchor": "anchor_rear_exit",
+   "related_components": [
+    "panel_right",
+    "rear_frame"
+   ],
+   "label_th": "ลมจากตะแกรงข้างไปช่องหลัง",
+   "coordinate_space": "control points are local to the source anchor, Blender Z-up",
+   "control_points": [
+    [
+     6999.987,
+     0.006,
+     125800.012
+    ],
+    [
+     -45000.01,
+     9000.006,
+     118000.012
+    ],
+    [
+     -85000.009,
+     69000.003,
+     105000.013
+    ],
+    [
+     -125000.007,
+     188999.997,
+     85000.014
+    ],
+    [
+     -142500.006,
+     278999.993,
+     73000.014
+    ],
+    [
+     -142500.006,
+     333999.99,
+     71500.014
+    ]
+   ],
+   "enabled": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "air_side_02",
+   "simulation_category": "air",
+   "source_anchor": "anchor_mesh_right",
+   "destination_anchor": "anchor_rear_exit",
+   "related_components": [
+    "panel_right",
+    "rear_frame"
+   ],
+   "label_th": "ลมจากตะแกรงข้างไปช่องหลัง",
+   "coordinate_space": "control points are local to the source anchor, Blender Z-up",
+   "control_points": [
+    [
+     6999.987,
+     0.006,
+     5800.018
+    ],
+    [
+     -45000.01,
+     9000.006,
+     3000.018
+    ],
+    [
+     -85000.009,
+     79000.002,
+     18000.017
+    ],
+    [
+     -120000.007,
+     188999.997,
+     48000.016
+    ],
+    [
+     -142500.006,
+     278999.993,
+     65000.015
+    ],
+    [
+     -142500.006,
+     333999.99,
+     71500.014
+    ]
+   ],
+   "enabled": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "air_side_03",
+   "simulation_category": "air",
+   "source_anchor": "anchor_mesh_right",
+   "destination_anchor": "anchor_rear_exit",
+   "related_components": [
+    "panel_right",
+    "rear_frame"
+   ],
+   "label_th": "ลมจากตะแกรงข้างไปช่องหลัง",
+   "coordinate_space": "control points are local to the source anchor, Blender Z-up",
+   "control_points": [
+    [
+     6999.987,
+     0.006,
+     -114199.977
+    ],
+    [
+     -45000.01,
+     13000.006,
+     -114999.977
+    ],
+    [
+     -90000.008,
+     69000.003,
+     -100999.977
+    ],
+    [
+     -125000.007,
+     158999.999,
+     -94999.978
+    ],
+    [
+     -161000.005,
+     224999.995,
+     -60999.979
+    ],
+    [
+     -167000.005,
+     258999.994,
+     13000.017
+    ],
+    [
+     -149000.006,
+     298999.992,
+     58000.015
+    ],
+    [
+     -142500.006,
+     333999.99,
+     65000.015
+    ]
+   ],
+   "enabled": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "air_bottom",
+   "simulation_category": "air",
+   "source_anchor": "anchor_bottom_filter",
+   "destination_anchor": "anchor_rear_exit",
+   "related_components": [
+    "filter_bottom",
+    "rear_frame"
+   ],
+   "label_th": "ลมจากใต้เคสผ่านการ์ดจอไปช่องหลัง",
+   "coordinate_space": "control points are local to the source anchor, Blender Z-up",
+   "control_points": [
+    [
+     -59999.997,
+     -61999.993,
+     -5300
+    ],
+    [
+     -13999.999,
+     -55999.993,
+     1699.999
+    ],
+    [
+     -10000,
+     -49999.993,
+     35699.998
+    ],
+    [
+     -10000,
+     -32999.994,
+     82299.995
+    ],
+    [
+     -10000,
+     2000.004,
+     159699.992
+    ],
+    [
+     -19999.999,
+     70000.001,
+     183699.991
+    ],
+    [
+     -57999.997,
+     149999.997,
+     203699.99
+    ],
+    [
+     -65999.997,
+     199999.995,
+     279699.986
+    ],
+    [
+     -47999.998,
+     253999.992,
+     329699.984
+    ],
+    [
+     -37499.998,
+     294999.99,
+     335699.983
+    ]
+   ],
+   "enabled": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "path_id": "air_roof_passive",
+   "simulation_category": "air",
+   "source_anchor": "anchor_cpu_zone",
+   "destination_anchor": "anchor_roof",
+   "related_components": [
+    "tray",
+    "chassis_roof"
+   ],
+   "label_th": "หลังคาเป็นช่องระบาย ไม่มีพัดลม",
+   "coordinate_space": "control points are local to the source anchor, Blender Z-up",
+   "control_points": [
+    [
+     -27499.998,
+     -47500,
+     61000
+    ]
+   ],
+   "enabled": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION",
+   "passive": true
+  },
+  {
+   "path_id": "motor_side",
+   "simulation_category": "motor",
+   "source_anchor": "anchor_cable_corridor",
+   "destination_anchor": "anchor_pwm_side",
+   "related_components": [
+    "tray",
+    "lead_side_pwm"
+   ],
+   "label_th": "คำสั่งความเร็วของมอเตอร์",
+   "coordinate_space": "control points are local to the source anchor, Blender Z-up",
+   "control_points": [
+    [
+     -500,
+     -32000.046,
+     27800.102
+    ]
+   ],
+   "enabled": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION",
+   "host_endpoint": "UNKNOWN"
+  },
+  {
+   "path_id": "light_side",
+   "simulation_category": "light",
+   "source_anchor": "anchor_cable_corridor",
+   "destination_anchor": "anchor_argb_side",
+   "related_components": [
+    "tray",
+    "lead_side_argb"
+   ],
+   "label_th": "สัญญาณไฟสี",
+   "coordinate_space": "control points are local to the source anchor, Blender Z-up",
+   "control_points": [
+    [
+     -500,
+     -24000.046,
+     22800.117
+    ]
+   ],
+   "enabled": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION",
+   "host_endpoint": "UNKNOWN"
+  },
+  {
+   "path_id": "motor_bottom",
+   "simulation_category": "motor",
+   "source_anchor": "anchor_cable_corridor",
+   "destination_anchor": "anchor_pwm_bottom",
+   "related_components": [
+    "tray",
+    "lead_bottom_pwm"
+   ],
+   "label_th": "คำสั่งความเร็วของมอเตอร์",
+   "coordinate_space": "control points are local to the source anchor, Blender Z-up",
+   "control_points": [
+    [
+     -499.985,
+     -16999.952,
+     -48199.998
+    ]
+   ],
+   "enabled": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION",
+   "host_endpoint": "UNKNOWN"
+  },
+  {
+   "path_id": "light_bottom",
+   "simulation_category": "light",
+   "source_anchor": "anchor_cable_corridor",
+   "destination_anchor": "anchor_argb_bottom",
+   "related_components": [
+    "tray",
+    "lead_bottom_argb"
+   ],
+   "label_th": "สัญญาณไฟสี",
+   "coordinate_space": "control points are local to the source anchor, Blender Z-up",
+   "control_points": [
+    [
+     -499.985,
+     -9999.952,
+     -51199.989
+    ]
+   ],
+   "enabled": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION",
+   "host_endpoint": "UNKNOWN"
+  },
+  {
+   "path_id": "motor_rear",
+   "simulation_category": "motor",
+   "source_anchor": "anchor_cable_corridor",
+   "destination_anchor": "anchor_pwm_rear",
+   "related_components": [
+    "tray",
+    "lead_rear_pwm"
+   ],
+   "label_th": "คำสั่งความเร็วของมอเตอร์",
+   "coordinate_space": "control points are local to the source anchor, Blender Z-up",
+   "control_points": [
+    [
+     -500,
+     43200.003,
+     91000.034
+    ]
+   ],
+   "enabled": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION",
+   "host_endpoint": "UNKNOWN"
+  },
+  {
+   "path_id": "light_rear",
+   "simulation_category": "light",
+   "source_anchor": "anchor_cable_corridor",
+   "destination_anchor": "anchor_argb_rear",
+   "related_components": [
+    "tray",
+    "lead_rear_argb"
+   ],
+   "label_th": "สัญญาณไฟสี",
+   "coordinate_space": "control points are local to the source anchor, Blender Z-up",
+   "control_points": [
+    [
+     -500,
+     47199.989,
+     85000.002
+    ]
+   ],
+   "enabled": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION",
+   "host_endpoint": "UNKNOWN"
+  },
+  {
+   "path_id": "front_usb_a_01",
+   "simulation_category": "front_io",
+   "source_anchor": "anchor_usb_a_01",
+   "destination_anchor": "anchor_lead_usb_a",
+   "related_components": [
+    "usb_a_01",
+    "lead_usb_a"
+   ],
+   "label_th": "พอร์ตหน้าเคสไปหัวต่อเมนบอร์ด",
+   "coordinate_space": "control points are local to the source anchor, Blender Z-up",
+   "control_points": [
+    [
+     52600.004,
+     114750,
+     250
+    ]
+   ],
+   "enabled": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION",
+   "host_endpoint": "UNKNOWN"
+  },
+  {
+   "path_id": "front_usb_a_02",
+   "simulation_category": "front_io",
+   "source_anchor": "anchor_usb_a_02",
+   "destination_anchor": "anchor_lead_usb_a",
+   "related_components": [
+    "usb_a_02",
+    "lead_usb_a"
+   ],
+   "label_th": "พอร์ตหน้าเคสไปหัวต่อเมนบอร์ด",
+   "coordinate_space": "control points are local to the source anchor, Blender Z-up",
+   "control_points": [
+    [
+     43100.005,
+     114750,
+     250
+    ]
+   ],
+   "enabled": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION",
+   "host_endpoint": "UNKNOWN"
+  },
+  {
+   "path_id": "front_usb_c",
+   "simulation_category": "front_io",
+   "source_anchor": "anchor_usb_c",
+   "destination_anchor": "anchor_lead_usb_c",
+   "related_components": [
+    "usb_c",
+    "lead_usb_c"
+   ],
+   "label_th": "พอร์ตหน้าเคสไปหัวต่อเมนบอร์ด",
+   "coordinate_space": "control points are local to the source anchor, Blender Z-up",
+   "control_points": [
+    [
+     34700.006,
+     87749.998,
+     -4749.998
+    ]
+   ],
+   "enabled": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION",
+   "host_endpoint": "UNKNOWN"
+  },
+  {
+   "path_id": "front_audio",
+   "simulation_category": "front_io",
+   "source_anchor": "anchor_audio",
+   "destination_anchor": "anchor_lead_audio",
+   "related_components": [
+    "headset_jack",
+    "lead_audio"
+   ],
+   "label_th": "พอร์ตหน้าเคสไปหัวต่อเมนบอร์ด",
+   "coordinate_space": "control points are local to the source anchor, Blender Z-up",
+   "control_points": [
+    [
+     26699.999,
+     103750,
+     -9250
+    ]
+   ],
+   "enabled": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION",
+   "host_endpoint": "UNKNOWN"
+  },
+  {
+   "path_id": "front_power_button",
+   "simulation_category": "front_io",
+   "source_anchor": "anchor_power_button",
+   "destination_anchor": "anchor_lead_f_panel",
+   "related_components": [
+    "power_button",
+    "lead_f_panel"
+   ],
+   "label_th": "พอร์ตหน้าเคสไปหัวต่อเมนบอร์ด",
+   "coordinate_space": "control points are local to the source anchor, Blender Z-up",
+   "control_points": [
+    [
+     68500.004,
+     87749.998,
+     4949.999
+    ]
+   ],
+   "enabled": false,
+   "reference_confidence": "EDUCATIONAL_APPROXIMATION",
+   "host_endpoint": "UNKNOWN"
+  }
+ ]
+}

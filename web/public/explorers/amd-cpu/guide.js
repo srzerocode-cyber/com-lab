@@ -3,6 +3,7 @@
 import * as THREE from 'three';
 import { Explorer } from './js/Explorer.js';
 import { mainParts, presses, questions, steps } from './guide-text.js';
+import { drawFlows } from '../shared/flow.js';
 
 const byId = (id) => document.getElementById(id);
 const panel = byId('g-panel');
@@ -94,7 +95,7 @@ function go(mode) {
   panel.scrollTop = 0;
 }
 
-// ฉากพิเศษคือภาพคอร์ ภาพตัดชั้นชิป และภาพซ็อกเก็ต ฉากเหล่านี้กำหนดการแสดงผลเอง
+// ฉากพิเศษคือภาพคอร์ ภาพตัดชั้นชิป ภาพซ็อกเก็ต และภาพต่อจอ ฉากเหล่านี้กำหนดการแสดงผลเอง
 const inScene = () => !!app.lesson || !!app.section;
 
 function applyLook() {
@@ -107,6 +108,7 @@ function applyLook() {
 // ชิ้นนี้ต้องดูในฉากไหน ไม่มีฉากคือดูที่ตัวซีพียู
 function sceneOf(id) {
   if (app.registry.inSection(id)) return /tim_external|cooler|heat/.test(id) ? 'thermal' : 'section';
+  if (/video_port|monitor|cable/.test(id)) return 'display';
   if (app.registry.inContext(id)) return 'around';
   return app.registry.isLogical(id) ? 'cores' : null;
 }
@@ -135,6 +137,8 @@ async function showPart(id) {
   if (scene) {
     if (sceneNow() !== scene && !(await openScene(scene))) return;
     if (scene === 'around') app.setCooler(/cooler|tim_external/.test(id));
+    if (id === 'context_cable_gpu') app.cable('gpu');
+    else if (scene === 'display') app.cable('board');
   } else if (inScene()) app.explodeTo(1);
   app.select(id);
   if (!scene) app.focus(id, WIDE[id] ?? 1.6);
@@ -195,19 +199,19 @@ function fitView(w = app.canvas.clientWidth, h = app.canvas.clientHeight) {
 // scene คือฉากที่เปิด do คือสิ่งที่เกิดตามเวลา (วินาที) status คือสิ่งที่แสดงในแถบล่าง
 const FIXED = {
   compare: [
-    ['L3 ของชิปที่มีแคชซ้อน', '96 MB'],
-    ['L3 ของชิปอีกชิ้น', '32 MB'],
-    ['รวมกัน', '128 MB'],
+    ['L3 ในชิปคอร์', '32 MB'],
+    ['แคชที่ซ้อนอยู่ด้านบน', '64 MB'],
+    ['รวมกัน', '96 MB'],
   ],
   cores: [
-    ['ชิปคอร์', '2 ชิ้น'],
-    ['คอร์ต่อชิป', '8'],
-    ['รวมทั้งหมด', '16 คอร์'],
+    ['ชิปคอร์', '1 ชิ้น'],
+    ['คอร์', '6'],
+    ['L3 ที่ใช้ร่วมกัน', '96 MB'],
   ],
   threads: [
-    ['คอร์', '16'],
+    ['คอร์', '6'],
     ['เธรดต่อคอร์', '2'],
-    ['รวมทั้งหมด', '32 เธรด'],
+    ['รวมทั้งหมด', '12 เธรด'],
   ],
 };
 const pressActions = {
@@ -216,17 +220,20 @@ const pressActions = {
     scene: 'align',
     status: 'socket',
     do: [
-      [2.4, () => app.seat()],
-      [6, () => app.seat()],
+      [1.2, () => app.lever(true)],
+      [3.2, () => app.seat()],
+      [6.6, () => app.seat()],
     ],
   },
   right_way: {
     scene: 'align',
     status: 'socket',
     do: [
-      [2.4, () => app.rotate()],
-      [3.8, () => app.rotate()],
-      [5.4, () => app.seat()],
+      [1.2, () => app.lever(true)],
+      [3, () => app.rotate()],
+      [4.4, () => app.rotate()],
+      [6, () => app.seat()],
+      [8.4, () => app.lever(false)],
     ],
   },
   around: { scene: 'around', do: [] },
@@ -234,6 +241,15 @@ const pressActions = {
   compare: { scene: 'compare', status: FIXED.compare, do: [] },
   cores: { scene: 'cores', status: FIXED.cores, do: [] },
   threads: { scene: 'threads', status: FIXED.threads, do: [] },
+  screen_wrong: { scene: 'display', status: 'screen', do: [[0.1, () => app.input(1)]] },
+  screen_right: {
+    scene: 'display',
+    status: 'screen',
+    do: [
+      [1.8, () => app.cable('gpu')],
+      [4, () => app.input(1)],
+    ],
+  },
 };
 
 async function press(item) {
@@ -253,35 +269,34 @@ async function press(item) {
 
 // steps ต้องตรงกับ captions ใน guide-text.js
 // scene = ฉาก, near = เลื่อนกล้องเข้าใกล้ชิ้นนี้, layer = ชั้นที่เน้น, tags = ป้ายชื่อที่จุดยึด, flows = เส้นที่วิ่ง ผ่านจุดยึดตามลำดับ
-const core = (ccd) => `anchor_core__${ccd}_core_0`;
-const l1 = (ccd) => `anchor_l1__${ccd}_core_0`;
-const l2 = (ccd) => `anchor_l2__${ccd}_core_0`;
-const l3 = (ccd) => `anchor_l3_local__${ccd}`;
-const out = (ccd) => `anchor_fabric__${ccd}`;
+const CHIP = 'ccd_zen3';
+const CORE = 'anchor_core__01';
+const L1 = 'anchor_l1__01';
+const L2 = 'anchor_l2__01';
+const L3 = 'anchor_l3_local';
+const OUT = 'anchor_fabric__ccd';
 const IOD = 'anchor_fabric__iod';
 const MEMORY = 'anchor_memory_controller';
-const plain = 'ccd_standard';
-const big = 'ccd_cache';
 const stories = {
   full: {
     steps: [
       {
         seconds: 5,
         scene: 'cores',
-        near: plain,
-        tags: [core(plain), l2(plain)],
-        flows: [[core(plain), l1(plain), l2(plain)]],
+        near: CHIP,
+        tags: [CORE, L2],
+        flows: [[CORE, L1, L2]],
       },
       {
         seconds: 4.5,
         scene: 'cores',
-        near: plain,
-        tags: [core(plain), l3(plain)],
-        flows: [[l2(plain), l3(plain)]],
+        near: CHIP,
+        tags: [CORE, L3],
+        flows: [[L2, L3]],
       },
-      { seconds: 4.5, scene: 'cores', flows: [[l3(plain), out(plain), IOD, MEMORY]] },
-      { seconds: 5, scene: 'around', flows: [[MEMORY, 'anchor_ddr5']] },
-      { seconds: 5, scene: 'cores', flows: [[MEMORY, IOD, out(plain), l3(plain), core(plain)]] },
+      { seconds: 4.5, scene: 'cores', near: 'both', flows: [[L3, OUT, IOD, MEMORY]] },
+      { seconds: 5, scene: 'around', flows: [[MEMORY, 'anchor_ddr4']] },
+      { seconds: 5, scene: 'cores', near: 'both', flows: [[MEMORY, IOD, OUT, L3, CORE]] },
     ],
   },
   hit: {
@@ -289,23 +304,23 @@ const stories = {
       {
         seconds: 4.5,
         scene: 'cores',
-        near: big,
-        tags: [core(big), l2(big)],
-        flows: [[core(big), l1(big), l2(big)]],
+        near: CHIP,
+        tags: [CORE, L2],
+        flows: [[CORE, L1, L2]],
       },
-      { seconds: 4.5, scene: 'cores', near: big, tags: [core(big), l3(big)], flows: [[l2(big), l3(big)]] },
-      { seconds: 6, scene: 'cores', near: big, tags: [core(big), l3(big)], flows: [[l3(big), core(big)]] },
+      { seconds: 4.5, scene: 'cores', near: CHIP, tags: [CORE, L3], flows: [[L2, L3]] },
+      { seconds: 6, scene: 'cores', near: CHIP, tags: [CORE, L3], flows: [[L3, CORE]] },
     ],
   },
   layers: {
-    steps: ['ihs', 'compute_cache', 'vcache', 'compute_standard'].map((layer) => ({
+    steps: ['ihs', 'vcache', 'compute', 'iod'].map((layer) => ({
       seconds: 5,
       scene: 'section',
       layer: `edu_section_${layer}`,
     })),
   },
   heat: {
-    steps: ['compute_cache', 'tim', 'ihs', 'tim_external', 'cooler'].map((layer) => ({
+    steps: ['compute', 'tim', 'ihs', 'tim_external', 'cooler'].map((layer) => ({
       seconds: 4,
       scene: 'thermal',
       layer: `edu_section_${layer}`,
@@ -361,10 +376,11 @@ async function enterStep(index) {
   render();
 }
 
-// มองชิปจากด้านบน จอเล็กเลื่อนชิปลงมา ไม่ให้ป้ายชื่อชนข้อความมุมบน
+// มองชิปจากด้านบน both คือให้เห็นชิปทั้งสองชิ้น จอเล็กเลื่อนชิปลงมา ไม่ให้ป้ายชื่อชนข้อความมุมบน
 function lookNear(id) {
   const up = innerWidth > 900 ? 0 : -3.5;
-  app.camera.focus(boxOf(id).translate(new THREE.Vector3(0, 0, up)), 1.2, 1.7, [0, 1, 0.55]);
+  const box = id === 'both' ? boxOf(CHIP).union(boxOf('iod')) : boxOf(id);
+  app.camera.focus(box.translate(new THREE.Vector3(0, 0, up)), 1.2, 1.7, [0, 1, 0.55]);
 }
 
 // เรียกก่อนวาดทุกภาพ
@@ -481,28 +497,34 @@ function exploreScreen() {
 
 // ชิ้นที่มีภาพเคลื่อนไหวเกี่ยวข้อง: ชื่อในขั้นที่ 2 หรือเรื่องในขั้นที่ 3
 const WORKING = {
-  ccd_cache: 'hit',
-  ccd_standard: 'full',
+  ccd_zen3: 'hit',
   iod: 'full',
   vcache_64: 'layers',
   ihs: 'heat',
   tim_internal: 'heat',
-  land_array: 'flip',
+  pin_array: 'flip',
   pin1_mark: 'right_way',
-  edu_l3_cache: 'hit',
-  edu_l3_standard: 'full',
+  edu_l3_total: 'hit',
+  edu_l3_native: 'compare',
   edu_fabric: 'full',
   edu_memory_controller: 'full',
   edu_section_vcache: 'layers',
-  edu_section_compute_cache: 'layers',
-  edu_section_compute_standard: 'layers',
+  edu_section_compute: 'layers',
+  edu_section_iod: 'layers',
+  edu_section_structural: 'layers',
   edu_section_ihs: 'heat',
   edu_section_tim: 'heat',
   edu_section_tim_external: 'heat',
   edu_section_cooler: 'heat',
   edu_section_heat: 'heat',
-  context_socket_am5: 'right_way',
-  context_ddr5: 'full',
+  context_socket_am4: 'right_way',
+  context_lever: 'right_way',
+  context_ddr4: 'full',
+  context_gpu: 'screen_right',
+  context_video_port: 'screen_wrong',
+  context_monitor: 'screen_right',
+  context_cable_board: 'screen_wrong',
+  context_cable_gpu: 'screen_right',
   context_cooler: 'cooler',
   context_tim_external: 'heat',
 };
@@ -713,10 +735,26 @@ function drawDemo() {
 
 function buildStatus(info) {
   const row = (label, node) => el('div', {}, label, node);
+  if (info === 'screen') {
+    status = { cable: el('b', {}), input: el('b', {}), picture: el('b', { role: 'status' }) };
+    return el(
+      'div',
+      { class: 'k-gauge' },
+      row('สายจอเสียบที่', status.cable),
+      row('ช่องที่เลือกบนจอ', status.input),
+      row('ภาพบนจอ', status.picture),
+    );
+  }
   if (info !== 'socket')
     return el('div', { class: 'k-gauge' }, ...info.map(([label, value]) => row(label, el('b', {}, value))));
-  status = { corner: el('b', { role: 'status' }), place: el('b', {}) };
-  return el('div', { class: 'k-gauge' }, row('มุมสามเหลี่ยม', status.corner), row('ซีพียู', status.place));
+  status = { corner: el('b', { role: 'status' }), place: el('b', {}), lever: el('b', {}) };
+  return el(
+    'div',
+    { class: 'k-gauge' },
+    row('มุมสามเหลี่ยม', status.corner),
+    row('ซีพียู', status.place),
+    row('คันโยก', status.lever),
+  );
 }
 
 function drawStatus() {
@@ -724,11 +762,21 @@ function drawStatus() {
   const write = (node, value) => {
     if (node.textContent !== value) node.textContent = value;
   };
+  if (status.cable) {
+    const { context } = app;
+    if (!context) return;
+    write(status.cable, context.cable === 'gpu' ? 'การ์ดจอ' : 'เมนบอร์ด');
+    write(status.input, `HDMI ${context.input}`);
+    write(status.picture, context.picture ? 'มีภาพ' : 'ไม่มีสัญญาณ');
+    status.picture.dataset.hit = context.picture;
+    return;
+  }
   const { pack } = app;
   const right = pack.quarter === 0;
   write(status.corner, right ? 'ตรงกันแล้ว' : 'ยังไม่ตรงกัน');
   status.corner.dataset.hit = right;
   write(status.place, right && pack.seated ? 'ลงซ็อกเก็ตแล้ว' : pack.verdict === 'bad' ? 'วางไม่ลง' : 'ยังลอยอยู่');
+  write(status.lever, pack.lever.target ? 'ยกขึ้น' : pack.verdict === 'locked' ? 'ล็อกแล้ว' : 'กดอยู่');
 }
 
 /* ---------- เครื่องมือรอบโมเดล ---------- */
@@ -737,13 +785,14 @@ const SCENE_VIEW = {
   flip: 'hero',
   align: 'align',
   around: 'context',
-  compare: 'ccd_compare',
+  compare: 'vcache_cutaway',
   cores: 'core_map',
   threads: 'core_map',
 };
 let slider;
 function resetCamera() {
   if (app.section) app.frameSection();
+  else if (app.lesson === 'display') app.frameDisplay();
   else if (ui.near) lookNear(ui.near);
   else app.camera.goTo(SCENE_VIEW[app.lesson] ?? (app.explosion.target > 0.3 ? 'exploded' : 'hero'));
 }
@@ -903,7 +952,7 @@ function onScreen(point) {
   };
 }
 // ตำแหน่งวงกลมบนชิ้น (0 ถึง 1 ตามแกน x y z) ไม่ใส่คือกลางชิ้น
-const SPOT_AT = { land_array: [0.7, 0, 0.7], substrate: [0.06, 1, 0.94], ihs: [0.5, 1, 0.5] };
+const SPOT_AT = { pin_array: [0.7, 0, 0.7], substrate: [0.06, 1, 0.94], ihs: [0.5, 1, 0.5] };
 function spotPoint(id) {
   if (id.startsWith('anchor_')) return app.anchors.worldPosition(id);
   const { min, max } = boxOf(id);
@@ -918,7 +967,7 @@ let spots = [];
 function drawSpots() {
   const { selected } = app;
   spots = [];
-  if (ui.mode === 'explore' && !app.materials.isolated && !inScene() && selected !== 'land_array')
+  if (ui.mode === 'explore' && !app.materials.isolated && !inScene() && selected !== 'pin_array')
     for (const { id } of mainParts)
       if (id !== selected)
         spots.push({
@@ -938,7 +987,7 @@ function drawSpots() {
 
 // ชื่อที่แสดงเมื่อเปิด "แสดงชื่อชิ้นส่วน" ในหน้าตั้งค่า
 const TAG = { core: 'คอร์', l2: 'L1 และ L2', l3: 'L3' };
-const NAMED = ['ihs', 'tim_internal', 'ccd_cache', 'ccd_standard', 'iod', 'substrate'];
+const NAMED = ['ihs', 'tim_internal', 'ccd_zen3', 'vcache_64', 'iod', 'substrate'];
 let labels = [];
 function drawLabels() {
   byId('labels').classList.toggle('off', !!ui.near); // ภาพใกล้ใช้ป้ายที่จุดยึดแทน
@@ -952,7 +1001,6 @@ function drawLabels() {
   byId('k-labels').replaceChildren(...labels.flatMap(({ line, name }) => [line, name]));
 }
 
-let drawn = '';
 function drawOverlay() {
   const apart = app.explosion.value;
   for (const { id, tag, node } of spots) {
@@ -980,27 +1028,15 @@ function drawOverlay() {
     line.style.transform = `translate(${(left + w / 2).toFixed(1)}px, ${(top + 30).toFixed(1)}px) rotate(${Math.atan2(dy, dx)}rad)`;
   }
 
-  const svg = byId('k-flow');
   const lines = ui.flows.map((ids) => [FLOW_COLOR, flowLine(ids)]);
-  const now = lines.map(([color]) => color).join();
-  if (now !== drawn || svg.childElementCount !== lines.length * 2) {
-    drawn = now;
-    svg.innerHTML = lines.map(([color]) => `<path class="k-under"/><path style="--c:${color}"/>`).join('');
-  }
-  lines.forEach(([, d], i) => {
-    svg.children[i * 2].setAttribute('d', d);
-    svg.children[i * 2 + 1].setAttribute('d', d);
-  });
-  svg.toggleAttribute('data-still', !ui.playing || !!app.reduced);
+  drawFlows(byId('k-flow'), lines, !ui.playing || !!app.reduced);
 }
 // เส้นข้อมูลลากผ่านจุดยึดในโมเดล ไม่ใช่ลายวงจรจริง
 function flowLine(ids) {
   return ids
     .map((id) => app.anchors.worldPosition(id))
     .filter(Boolean)
-    .map(onScreen)
-    .map(({ x, y }, i) => `${i ? 'L' : 'M'}${x.toFixed(1)} ${y.toFixed(1)}`)
-    .join('');
+    .map(onScreen);
 }
 
 /* ---------- ตัวช่วย ---------- */

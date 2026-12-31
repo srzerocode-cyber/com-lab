@@ -196,9 +196,9 @@ export class Explorer extends EventTarget {
     if (L === 'wireless' && io?.on) {
       const phone = this.context.model.byName.get('context_phone').visible, head = this.anchor('anchor_headset_radio'), key = [io.route, io.msg, phone, Math.round(io.progress * 11), io.moving].join(); if (key !== this.linkKey) {
         this.linkKey = key; const from = phone ? this.context.box('context_phone').getCenter(V()) : io.route === 'instant' ? this.context.box('context_computer').getCenter(V()).setY(60) : this.anchor('anchor_dongle');
-        if (io.route) fx.dashes('link', from, head, { lift: 70 }); else if (io.pairing > 0) fx.dashes('link', from, head, { lift: 70, mat: 'orange', upto: Math.max(.1, io.progress) }); else fx.clear('link'); }
+        if (io.route) fx.line('link', from, head, { lift: 70 }); else if (io.pairing > 0) fx.line('link', from, head, { lift: 70, color: '#c2410c', upto: Math.max(.1, io.progress) }); else fx.clear('link'); }
     } else if (this.linkKey) { this.linkKey = null; fx.clear('link'); }
-    const v = L === 'mic' ? s.source : null; if (v !== this.voiceKey) { this.voiceKey = v; if (!v) fx.clear('voice'); } if (v) fx.dashes('voice', this.context.voiceNode.getWorldPosition(V()), this.anchor(v === 'boom' ? 'anchor_boom_mic' : 'anchor_internal_mic'), { lift: 6, n: v === 'boom' ? 5 : 9, r: 1.1, mat: s.voice_out ? 'teal' : 'orange' });
+    const v = L === 'mic' ? s.source : null; if (v !== this.voiceKey) { this.voiceKey = v; if (!v) fx.clear('voice'); } if (v) fx.line('voice', this.context.voiceNode.getWorldPosition(V()), this.anchor(v === 'boom' ? 'anchor_boom_mic' : 'anchor_internal_mic'), { lift: 6, color: s.voice_out ? '#0a7872' : '#c2410c' });
     const c = L === 'battery' && this.charging; if (c !== !!this.leadKey) { this.leadKey = c; if (!c) fx.lead(null); else { const n = this.model.byName.get('usb_charge__pivot'), q = n.getWorldQuaternion(new THREE.Quaternion()), o = this.anchor('anchor_usb_charge'); fx.lead(o, V(0, 1, 0).applyQuaternion(q), V(1, 0, 0).applyQuaternion(q), -114); } }
   }
   step(dt) {

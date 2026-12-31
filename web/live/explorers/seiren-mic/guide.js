@@ -3,6 +3,7 @@
 import * as THREE from 'three';
 import { Explorer } from './js/Explorer.js';
 import { mainParts, presses, questions, steps } from './guide-text.js';
+import { drawFlows } from '../shared/flow.js';
 
 const byId = (id) => document.getElementById(id);
 const panel = byId('g-panel');
@@ -208,10 +209,12 @@ const speakFrom = (angle) => () => {
   app.setSource({ angle, cm: 20 });
   resetCamera(); // เห็นแหล่งเสียงครบทุกทิศในมุมเดียวกัน
 };
-const plugIn = (plug, port = plug) => () => {
-  app.hold(plug);
-  app.tryPort(port);
-};
+const plugIn =
+  (plug, port = plug) =>
+  () => {
+    app.hold(plug);
+    app.tryPort(port);
+  };
 const pressActions = {
   speak_front: { scene: 'place', status: 'voice', do: [[0, speakFrom(0)]] },
   speak_side: { scene: 'place', status: 'voice', do: [[0, speakFrom(90)]] },
@@ -484,7 +487,10 @@ function exploreScreen() {
   return [
     selected
       ? partCard(selected)
-      : intro('ไมค์แยกออกมาแล้ว', 'ปลายหนึ่งคือแผ่นกรองลมและแคปซูล อีกปลายคือช่องเสียบสาย แตะชิ้นไหนก็ได้เพื่ออ่านว่าชิ้นนั้นทำอะไร'),
+      : intro(
+          'ไมค์แยกออกมาแล้ว',
+          'ปลายหนึ่งคือแผ่นกรองลมและแคปซูล อีกปลายคือช่องเสียบสาย แตะชิ้นไหนก็ได้เพื่ออ่านว่าชิ้นนั้นทำอะไร',
+        ),
     next,
     selected && partDetails(selected),
     el('h3', {}, 'หรือเลือกชิ้นเอง'),
@@ -779,7 +785,9 @@ function drawDemo() {
   if (now.status) {
     const rows = readings[name]().map(([label]) => [label, el('b', {})]);
     status = { name, cells: rows.map(([, cell]) => cell) };
-    box.replaceChildren(el('div', { class: 'k-gauge' }, ...rows.map(([label, cell]) => el('div', {}, label, cell))));
+    box.replaceChildren(
+      el('div', { class: 'k-gauge' }, ...rows.map(([label, cell]) => el('div', {}, label, cell))),
+    );
   } else
     box.replaceChildren(
       el(
@@ -821,9 +829,7 @@ function resetCamera() {
 function buildTools() {
   byId('g-view').append(
     button('หมุนกลับที่เดิม', resetCamera),
-    button('ย้ายมาตรงกลาง', () =>
-      app.selected && !inScene() ? lookAt(app.selected) : resetCamera(),
-    ),
+    button('ย้ายมาตรงกลาง', () => (app.selected && !inScene() ? lookAt(app.selected) : resetCamera())),
   );
   slider = el('input', {
     type: 'range',
@@ -1018,7 +1024,15 @@ function drawSpots() {
 }
 
 // ชื่อที่แสดงเมื่อเปิด "แสดงชื่อชิ้นส่วน" ในหน้าตั้งค่า
-const NAMED = ['pop_filter', 'grille', 'capsule_dynamic', 'mic_body', 'edu_audio_electronics', 'rear_plate', 'stand_base'];
+const NAMED = [
+  'pop_filter',
+  'grille',
+  'capsule_dynamic',
+  'mic_body',
+  'edu_audio_electronics',
+  'rear_plate',
+  'stand_base',
+];
 let labels = [];
 function drawLabels() {
   // ตอนดูชิ้นใกล้ ๆ ซ่อนป้ายของภาพขยายที่อยู่นอกจอ
@@ -1029,7 +1043,6 @@ function drawLabels() {
   byId('k-labels').replaceChildren(...labels.flatMap(({ line, name }) => [line, name]));
 }
 
-let drawn = '';
 function drawOverlay() {
   const apart = app.explosion.value;
   for (const { id, tag, node } of spots) {
@@ -1057,25 +1070,12 @@ function drawOverlay() {
     line.style.transform = `translate(${(left + w / 2).toFixed(1)}px, ${(top + 30).toFixed(1)}px) rotate(${Math.atan2(dy, dx)}rad)`;
   }
 
-  const svg = byId('k-flow');
   const lines = (ui.flows?.() ?? []).map((points) => [FLOW_COLOR, flowLine(points)]);
-  const now = lines.map(([color]) => color).join();
-  if (now !== drawn || svg.childElementCount !== lines.length * 2) {
-    drawn = now;
-    svg.innerHTML = lines.map(([color]) => `<path class="k-under"/><path style="--c:${color}"/>`).join('');
-  }
-  lines.forEach(([, d], i) => {
-    svg.children[i * 2].setAttribute('d', d);
-    svg.children[i * 2 + 1].setAttribute('d', d);
-  });
-  svg.toggleAttribute('data-still', !ui.playing || !!app.reduced);
+  drawFlows(byId('k-flow'), lines, !ui.playing || !!app.reduced);
 }
 // เส้นลากผ่านจุดยึดในโมเดล ไม่ใช่ลายวงจรจริง
 function flowLine(points) {
-  return points
-    .map(onScreen)
-    .map(({ x, y }, i) => `${i ? 'L' : 'M'}${x.toFixed(1)} ${y.toFixed(1)}`)
-    .join('');
+  return points.map(onScreen);
 }
 
 /* ---------- ตัวช่วย ---------- */

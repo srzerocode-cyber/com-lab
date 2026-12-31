@@ -1,6 +1,6 @@
 // Fills the cut faces of solid parts with a flat colour, so the cutaway reads as solid material. Stencil counting per solid, only while cutting.
 import * as THREE from 'three';
-const SOLIDS = [[['pcb_edge', 'pcb_front', 'pcb_back'], 0xb58b62], [['spreader_black'], 0x5b6468], [['ic_black'], 0x3f474b], [['diffuser'], 0xdfe6e8], [['tim'], 0xa9b6c4], [['ferrite'], 0x9aa3a8]];
+const SOLIDS = [[['pcb_edge', 'pcb_front', 'pcb_back'], 0xb58b62], [['spreader_black'], 0x5b6468], [['ic_black'], 0x3f474b], [['tim'], 0xa9b6c4]];
 const st = (side, op) => new THREE.MeshBasicMaterial({ side, colorWrite: false, depthWrite: false, depthTest: false, stencilWrite: true, stencilFunc: THREE.AlwaysStencilFunc, stencilFail: op, stencilZFail: op, stencilZPass: op });
 export class SectionCaps {
   constructor(plane) {

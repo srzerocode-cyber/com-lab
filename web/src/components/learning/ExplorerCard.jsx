@@ -13,7 +13,9 @@ import {
   Mic,
   Monitor,
   Mouse,
+  PcCase,
   PlugZap,
+  Wrench,
 } from 'lucide-react';
 import Button from '@/components/ui/Button';
 
@@ -44,8 +46,8 @@ const devices = {
   },
   cpu: {
     icon: Cpu,
-    name: 'ซีพียู AMD Ryzen 9 9950X3D',
-    detail: 'เปิดฝาดูชิปข้างใน ลองวางลงซ็อกเก็ต และดูว่าคอร์หยิบข้อมูลยังไง',
+    name: 'ซีพียู AMD Ryzen 5 5500X3D',
+    detail: 'เปิดฝาดูชิปข้างใน ลองวางลงซ็อกเก็ตและต่อจอ และดูว่าคอร์หยิบข้อมูลยังไง',
     action: 'เปิดดูซีพียู 3D',
     title: 'สำรวจซีพียู 3D',
     page: './explorers/amd-cpu/index.html',
@@ -76,7 +78,7 @@ const devices = {
   },
   ram: {
     icon: MemoryStick,
-    name: 'แรม G.SKILL Trident Z5 RGB DDR5',
+    name: 'แรม BLACKBERRY ASGARD DDR4 32 GB',
     detail: 'แยกแรมดูข้างใน ลองใส่ลงสล็อต และดูว่าแรมทำงานยังไง',
     action: 'เปิดดูแรม 3D',
     title: 'สำรวจแรม 3D',
@@ -97,6 +99,14 @@ const devices = {
     action: 'เปิดดูชุดระบายความร้อน 3D',
     title: 'สำรวจชุดระบายความร้อน 3D',
     page: './explorers/idcooling-cooler/index.html',
+  },
+  case: {
+    icon: PcCase,
+    name: 'เคสคอมพิวเตอร์ NZXT S5 RGB Deluxe',
+    detail: 'แยกเคสดูข้างใน ลองวางเมนบอร์ด ใส่การ์ดจอและเดินสาย และดูว่าลมเข้าออกทางไหน',
+    action: 'เปิดดูเคส 3D',
+    title: 'สำรวจเคสคอมพิวเตอร์ 3D',
+    page: './explorers/nzxt-case/index.html',
   },
   psu: {
     icon: PlugZap,
@@ -121,6 +131,14 @@ const devices = {
     action: 'เปิดดู SSD 3D',
     title: 'สำรวจ SSD 3D',
     page: './explorers/wd-ssd/index.html',
+  },
+  build: {
+    icon: Wrench,
+    name: 'ประกอบคอมพิวเตอร์ทั้งเครื่อง',
+    detail: 'ใส่ทุกชิ้นตามลำดับในบทนี้ เปิดเครื่องครั้งแรก แล้วลองหาสาเหตุเมื่อเครื่องไม่ปกติ',
+    action: 'เปิดห้องประกอบ 3D',
+    title: 'ประกอบคอมพิวเตอร์ทั้งเครื่อง 3D',
+    page: './explorers/pc-build/index.html',
   },
 };
 

@@ -60,7 +60,17 @@ function toBlocks(text) {
 const extraCards = { เลนส์และเซนเซอร์กล้อง: 'mic', ชุดลำโพง: 'headset' };
 
 // การ์ดที่วางใต้หัวข้อย่อย ใช้กับหัวข้อที่เนื้อหาไม่ได้เว้นตำแหน่งโมเดลไว้
-const headingCards = { ติดตั้งชุดระบายความร้อน: 'cooler', ติดตั้งแหล่งจ่ายไฟ: 'psu' };
+const headingCards = {
+  ภาพรวมทั้งเครื่อง: 'board',
+  'วาง CPU ลงซ็อกเก็ต': 'cpu',
+  ติดตั้งชุดระบายความร้อน: 'cooler',
+  'ใส่ RAM ให้ถูกสล็อต': 'ram',
+  'ใส่ SSD M.2': 'ssd',
+  เตรียมเคสก่อนยกบอร์ด: 'case',
+  ติดตั้งแหล่งจ่ายไฟ: 'psu',
+  ติดตั้งการ์ดจอ: 'gpu',
+  ถ้ายังไม่ปกติ: 'build',
+};
 
 export default function ReadingText({ text, showPlaceholders = false }) {
   return (

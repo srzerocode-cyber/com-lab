@@ -1,0 +1,565 @@
+{
+ "schema": "comlab.anchors/1.0.0",
+ "count": 31,
+ "notice": "Logical anchors for teaching. None is a verified pin or a measured temperature point.",
+ "anchors": [
+  {
+   "anchor_id": "anchor_mesh_right",
+   "component_id": "panel_right",
+   "local_position": [
+    0,
+    -129,
+    275
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "room air enters through the right mesh",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_side_01",
+   "component_id": "side_frame_360",
+   "local_position": [
+    0,
+    120,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "axis of side fan position; air follows local +z",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_side_02",
+   "component_id": "side_frame_360",
+   "local_position": [
+    0,
+    0,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "axis of side fan position; air follows local +z",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_side_03",
+   "component_id": "side_frame_360",
+   "local_position": [
+    0,
+    -120,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "axis of side fan position; air follows local +z",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_bottom_filter",
+   "component_id": "filter_bottom",
+   "local_position": [
+    0,
+    -90,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "room air enters through the underside",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_angled_intake",
+   "component_id": "bottom_angle_frame",
+   "local_position": [
+    0,
+    0,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "axis of the angled intake; air follows local +z",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_gpu_zone",
+   "component_id": "tray",
+   "local_position": [
+    15,
+    60,
+    225
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "graphics card area",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_cpu_zone",
+   "component_id": "tray",
+   "local_position": [
+    20,
+    95,
+    353
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "processor area",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_rear_exit",
+   "component_id": "rear_frame",
+   "local_position": [
+    0,
+    0,
+    -14
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "air leaves through the rear wall; local -z",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_roof",
+   "component_id": "chassis_roof",
+   "local_position": [
+    -35,
+    0,
+    475
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "passive roof opening",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_pwm_side",
+   "component_id": "lead_side_pwm",
+   "local_position": [
+    0,
+    13.6,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "end of the motor plug, function only",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_argb_side",
+   "component_id": "lead_side_argb",
+   "local_position": [
+    0,
+    13.6,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "end of the light plug, function only",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_pwm_bottom",
+   "component_id": "lead_bottom_pwm",
+   "local_position": [
+    0,
+    13.6,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "end of the motor plug, function only",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_argb_bottom",
+   "component_id": "lead_bottom_argb",
+   "local_position": [
+    0,
+    13.6,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "end of the light plug, function only",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_pwm_rear",
+   "component_id": "lead_rear_pwm",
+   "local_position": [
+    0,
+    13.6,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "end of the motor plug, function only",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_argb_rear",
+   "component_id": "lead_rear_argb",
+   "local_position": [
+    0,
+    13.6,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "end of the light plug, function only",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_usb_a_01",
+   "component_id": "usb_a_01",
+   "local_position": [
+    0,
+    0,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "front of the opening",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_usb_a_02",
+   "component_id": "usb_a_02",
+   "local_position": [
+    0,
+    0,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "front of the opening",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_usb_c",
+   "component_id": "usb_c",
+   "local_position": [
+    0,
+    0,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "front of the opening",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_audio",
+   "component_id": "headset_jack",
+   "local_position": [
+    0,
+    0,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "front of the opening",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_power_button",
+   "component_id": "power_button",
+   "local_position": [
+    0,
+    0,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "front of the opening",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_lead_f_panel",
+   "component_id": "lead_f_panel",
+   "local_position": [
+    0,
+    14,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "board end of the front lead, function only",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_lead_usb_a",
+   "component_id": "lead_usb_a",
+   "local_position": [
+    0,
+    14,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "board end of the front lead, function only",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_lead_usb_c",
+   "component_id": "lead_usb_c",
+   "local_position": [
+    0,
+    14,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "board end of the front lead, function only",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_lead_audio",
+   "component_id": "lead_audio",
+   "local_position": [
+    0,
+    14,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "board end of the front lead, function only",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_tray",
+   "component_id": "tray",
+   "local_position": [
+    80.5,
+    90,
+    300
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "tray plane",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_gpu_bracket",
+   "component_id": "expansion_slot_02",
+   "local_position": [
+    0,
+    0,
+    0
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "bracket plane of the slot used by the example card",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_cpu_surface",
+   "component_id": "tray",
+   "local_position": [
+    62.8,
+    95.3,
+    353.3
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "top of the example processor",
+   "reference_status": "EDUCATIONAL_APPROXIMATION"
+  },
+  {
+   "anchor_id": "anchor_psu_rear",
+   "component_id": "psu_mount",
+   "local_position": [
+    0,
+    209.5,
+    61
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "rear face of a power supply",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_cable_corridor",
+   "component_id": "tray",
+   "local_position": [
+    92,
+    20,
+    250
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "space behind the tray",
+   "reference_status": "RECONSTRUCTED"
+  },
+  {
+   "anchor_id": "anchor_right_panel",
+   "component_id": "panel_right",
+   "local_position": [
+    -1,
+    0,
+    250
+   ],
+   "local_rotation": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "coordinate_space": "local to the pivot node of the component, mm, Blender Z-up",
+   "intended_function": "inside of the right panel",
+   "reference_status": "RECONSTRUCTED"
+  }
+ ]
+}

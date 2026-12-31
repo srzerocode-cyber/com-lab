@@ -196,7 +196,7 @@
   "c_instant_w": "Only some OMEN laptops named by the maker can do this, without a receiver.",
   "c_noinstant": "This laptop has no Instant Pair",
   "c_noinstant_w": "Use the 2.4 GHz receiver or Bluetooth.",
-  "n_wireless": "The dashed line is a drawing of the radio link. The real circuit position is not known.",
+  "n_wireless": "The curved line is a drawing of the radio link. The real circuit position is not known.",
   "perday": "Use per day",
   "hoursday": "hours",
   "askq": "How many more days with lights off?",

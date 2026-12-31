@@ -1,0 +1,502 @@
+{
+ "schema": "comlab.context_parts/1.0.0",
+ "notice": "Teaching parts; none is included with the case. Routes, header places and blocks are examples.",
+ "header_places": {
+  "pwm_side": [
+   66.4000015258789,
+   -27.979995727539062,
+   380.0
+  ],
+  "pwm_bottom": [
+   66.4000015258789,
+   -27.979995727539062,
+   362.0
+  ],
+  "pwm_rear": [
+   66.4000015258789,
+   -27.979995727539062,
+   344.0
+  ],
+  "argb_side": [
+   66.4000015258789,
+   -27.979995727539062,
+   262.0
+  ],
+  "argb_bottom": [
+   66.4000015258789,
+   -27.979995727539062,
+   244.0
+  ],
+  "argb_rear": [
+   66.4000015258789,
+   -27.979995727539062,
+   226.0
+  ],
+  "rgb_12v": [
+   66.4000015258789,
+   -27.979995727539062,
+   204.0
+  ]
+ },
+ "parts": [
+  {
+   "component_id": "context_board",
+   "position": [
+    72.4,
+    107.02,
+    310.5
+   ],
+   "note": "COM-LAB teaching model of the MSI A520M-A PRO, a 236 x 200 mm mATX board"
+  },
+  {
+   "component_id": "context_cpu",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "example AM4 processor"
+  },
+  {
+   "component_id": "context_ram",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "two plain DDR4 modules, 31 mm high"
+  },
+  {
+   "component_id": "context_cooler",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "COM-LAB teaching model of the ID-COOLING SE-214-XT V2 PLUS, 150 mm high"
+  },
+  {
+   "component_id": "context_gpu",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "COM-LAB teaching model of the COLORFUL iGame GeForce RTX 5070 Ti Ultra W OC, 300.5 mm long"
+  },
+  {
+   "component_id": "context_psu",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "COM-LAB teaching model of the GIGABYTE GP-P650SS ICE, 140 mm deep; its cables are not reused here"
+  },
+  {
+   "component_id": "context_hdd",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "COM-LAB teaching model of the WD Blue WD10EARZ"
+  },
+  {
+   "component_id": "context_board_atx",
+   "position": [
+    72.4,
+    85.1,
+    276.1
+   ],
+   "note": "plain ATX example board; number and place of its headers are examples only"
+  },
+  {
+   "component_id": "context_board_itx",
+   "position": [
+    72.4,
+    122.02,
+    343.5
+   ],
+   "note": "plain mini-ITX example board"
+  },
+  {
+   "component_id": "context_board_back",
+   "position": [
+    72.4,
+    85.1,
+    276.1
+   ],
+   "note": "example board with its connectors on the back; not supported by this case"
+  },
+  {
+   "component_id": "context_standoff_M1",
+   "position": [
+    80.5,
+    196.86000061035156,
+    218.9499969482422
+   ],
+   "note": "extra standoff for a smaller board"
+  },
+  {
+   "component_id": "context_standoff_M2",
+   "position": [
+    80.5,
+    41.91999816894531,
+    218.9499969482422
+   ],
+   "note": "extra standoff for a smaller board"
+  },
+  {
+   "component_id": "context_standoff_M3",
+   "position": [
+    80.5,
+    41.91999816894531,
+    198.6300048828125
+   ],
+   "note": "extra standoff for a smaller board"
+  },
+  {
+   "component_id": "context_marks_atx",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "rings around the holes this board uses"
+  },
+  {
+   "component_id": "context_marks_matx",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "rings around the holes this board uses"
+  },
+  {
+   "component_id": "context_marks_itx",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "rings around the holes this board uses"
+  },
+  {
+   "component_id": "context_limit_gpu",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "415 mm from the bracket plane"
+  },
+  {
+   "component_id": "context_limit_cooler",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "162 mm above the processor surface"
+  },
+  {
+   "component_id": "context_limit_psu",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "200 mm from the rear wall"
+  },
+  {
+   "component_id": "context_limit_roof",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "53 mm below the roof"
+  },
+  {
+   "component_id": "context_gpu_over",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "plain block 416 mm long"
+  },
+  {
+   "component_id": "context_cooler_over",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "plain block 163 mm high"
+  },
+  {
+   "component_id": "context_psu_over",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "plain block 201 mm deep"
+  },
+  {
+   "component_id": "context_ram_48",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "example memory 48 mm high"
+  },
+  {
+   "component_id": "context_ram_52",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "example memory 52 mm high"
+  },
+  {
+   "component_id": "context_radiator_27",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "example 360 mm radiator, 27 mm thick, 120 mm pattern"
+  },
+  {
+   "component_id": "context_radiator_30",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "example 360 mm radiator, 30 mm thick, 120 mm pattern"
+  },
+  {
+   "component_id": "context_rad_fans",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "three example 120 mm fans, 25 mm thick, under the radiator"
+  },
+  {
+   "component_id": "context_fans_140",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "two example 140 mm fans under the roof; cannot be combined with the 120 mm row"
+  },
+  {
+   "component_id": "context_pump",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "example pump block and two hoses, own shape"
+  },
+  {
+   "component_id": "context_free_top",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "three free 120 mm places under the roof"
+  },
+  {
+   "component_id": "context_free_bottom",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "two free 120 mm places on the power supply cover"
+  },
+  {
+   "component_id": "context_cable_atx",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "24-pin board power through the middle opening"
+  },
+  {
+   "component_id": "context_cable_cpu",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "processor power through the upper opening"
+  },
+  {
+   "component_id": "context_cable_gpu",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "card power, over the card and down to its connector"
+  },
+  {
+   "component_id": "context_cable_sata_power",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "drive power from the power supply"
+  },
+  {
+   "component_id": "context_cable_sata_data",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "drive data to the board"
+  },
+  {
+   "component_id": "context_route_f_panel",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "front panel lead to the example board"
+  },
+  {
+   "component_id": "context_route_usb_a",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "front USB lead to the 19-pin header"
+  },
+  {
+   "component_id": "context_route_audio",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "front audio lead to the board"
+  },
+  {
+   "component_id": "context_route_usb_c",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "front USB-C lead, parked: the example board has no matching header"
+  },
+  {
+   "component_id": "context_route_pwm_side",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "PWM lead of the side fan unit to the example ATX board"
+  },
+  {
+   "component_id": "context_route_argb_side",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "ARGB lead of the side fan unit to the example ATX board"
+  },
+  {
+   "component_id": "context_route_pwm_bottom",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "PWM lead of the bottom fan unit to the example ATX board"
+  },
+  {
+   "component_id": "context_route_argb_bottom",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "ARGB lead of the bottom fan unit to the example ATX board"
+  },
+  {
+   "component_id": "context_route_pwm_rear",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "PWM lead of the rear fan unit to the example ATX board"
+  },
+  {
+   "component_id": "context_route_argb_rear",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "ARGB lead of the rear fan unit to the example ATX board"
+  },
+  {
+   "component_id": "context_bundle",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "loose loop of cables standing out beyond the 22 mm space"
+  },
+  {
+   "component_id": "context_ties",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "reusable straps on the tie points"
+  },
+  {
+   "component_id": "context_block_side",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "something flat against the right mesh"
+  },
+  {
+   "component_id": "context_block_bottom",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "note": "something flat under the front floor opening"
+  }
+ ]
+}

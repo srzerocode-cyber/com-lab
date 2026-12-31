@@ -1,0 +1,6 @@
+three.js (../nzxt-case/vendor/three)                          MIT License, see ../nzxt-case/vendor/three/LICENSE
+Draco decoder (../nzxt-case/vendor/three/addons/libs/draco)   Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0
+IBM Plex Sans Thai (../nzxt-case/fonts)                       SIL Open Font License 1.1, see ../nzxt-case/fonts/OFL-LICENSE.txt
+
+AMD, NZXT, MSI, G.SKILL, GIGABYTE, WD, ID-COOLING, NVIDIA, COLORFUL, Razer and HyperX are trademarks of their owners. This is an independent educational model.
+It is not made or endorsed by any of them. The parts are teaching examples, not factory CAD.

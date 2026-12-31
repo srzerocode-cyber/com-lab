@@ -1,6 +1,6 @@
 // Thin lines from each lifted die to the place it belongs on the substrate.
 import * as THREE from 'three';
-const DIES = ['ccd_cache', 'ccd_standard', 'iod'];
+const DIES = ['ccd_zen3', 'iod'];
 export class GuideLines {
   constructor(assembly, batches, registry) {
     this.assembly = assembly; this.items = DIES.map(id => { const o = assembly.node(id), b = batches.bounds(r => r.path.includes(id) && !r.path.some(n => n.startsWith('edu_'))), inv = o.matrixWorld.clone().invert(); return { id, o, off: assembly.node(id + '__explode'), rest: assembly.restPosition(id + '__explode').clone(), pts: [[b.min.x, b.max.z], [b.max.x, b.max.z], [b.min.x, b.min.z], [b.max.x, b.min.z]].map(([x, z]) => new THREE.Vector3(x, b.min.y, z).applyMatrix4(inv)) }; });

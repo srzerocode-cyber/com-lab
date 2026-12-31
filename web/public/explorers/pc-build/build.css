@@ -1,0 +1,61 @@
+/* ส่วนที่หน้าประกอบทั้งเครื่องมีเพิ่มจากหน้าเคส */
+
+/* รายการขั้นตอนและจุดตรวจที่ทำแล้ว */
+.g-choice[data-done] i {
+  background: #dff3e8;
+  color: #087853;
+}
+.g-choice[data-bad] {
+  background: #fff1ec;
+  border-color: #c2410c;
+}
+.g-choice[data-bad] i {
+  background: #ffdccd;
+  color: #a33208;
+}
+
+/* คำตอบเมื่อกดผิดลำดับ และผลการตรวจ */
+.g-note {
+  padding: 12px 16px;
+  background: #fff6d8;
+  border: 1px solid #e3bb45;
+  border-radius: 12px;
+}
+.g-note[data-good] {
+  background: #e9f7ef;
+  border-color: #7cc7a0;
+}
+.g-note[data-bad] {
+  background: #fff1ec;
+  border-color: #e08a66;
+}
+.g-note b {
+  display: block;
+  font-weight: 600;
+}
+.g-care {
+  color: var(--ink-soft);
+}
+.g-care b {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* ชุดอุปกรณ์ที่ใช้ */
+.g-kit {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 6px 14px;
+  margin: 0;
+  font-size: 15px;
+}
+.g-kit dt {
+  font-weight: 600;
+}
+.g-kit dd {
+  margin: 0;
+  color: var(--ink-soft);
+}
+.k-gauge [data-bad='true'] {
+  color: #b23a0c;
+}

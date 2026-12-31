@@ -1,6 +1,7 @@
 // หน้าจอพาดูเมาส์ทีละขั้นของ COM-LAB
 // ไฟล์นี้ดูแลเฉพาะปุ่มและคำอธิบาย ส่วนการแสดงโมเดลใช้ระบบ 3D เดิมผ่าน window.explorer (ตัวแปร app)
 import { mainParts, presses, questions, steps } from './guide-text.js';
+import { drawFlows } from '../shared/flow.js';
 
 const byId = (id) => document.getElementById(id);
 const panel = byId('g-panel');
@@ -28,10 +29,12 @@ async function start() {
     return { left: 0, top, width: w, height: Math.max(80, h - top - bottom), fullWidth: w, fullHeight: h };
   };
   enlargeModel();
+  app.canvas.after(byId('k-flow')); // เส้นอยู่ใต้ป้ายชื่อ
   const drawLabels = app.onFrame;
   app.onFrame = () => {
     drawLabels();
     placeSpots();
+    drawLines();
   };
   app.store.on(onChange);
   buildTools();
@@ -570,6 +573,27 @@ function placeSpots() {
     const top = ((1 - point.y) / 2) * canvas.clientHeight;
     node.style.transform = `translate(${left.toFixed(1)}px, ${top.toFixed(1)}px)`;
   }
+}
+
+// เส้นของระบบ 3D เดิมเป็นเส้นประและลูกศรเล็ก จึงซ่อนแล้ววาดแบบเดียวกับหน้าอื่นแทน
+// สีตรงกับคำอธิบายสีในแถบล่าง
+const FLOW_COLORS = { power: '#b45309', signal: '#0e7490', light: '#be123c', radio: '#6d28d9' };
+function drawLines() {
+  const { stage, canvas, simulation, store } = app;
+  const lines = [];
+  for (const { flow } of simulation?.flows ?? []) {
+    flow.line.visible = flow.markers.visible = false;
+    if (!flow.group.visible) continue;
+    const points = flow.samples
+      .filter((_, i) => i % 4 === 0)
+      .map((sample) => {
+        const { x, y } = sample.clone().project(stage.camera);
+        return { x: ((x + 1) / 2) * canvas.clientWidth, y: ((1 - y) / 2) * canvas.clientHeight };
+      });
+    lines.push([FLOW_COLORS[flow.path.category], points]);
+  }
+  const { playing, reducedMotion } = store.state;
+  drawFlows(byId('k-flow'), lines, !playing || reducedMotion);
 }
 
 /* ---------- ตัวช่วย ---------- */

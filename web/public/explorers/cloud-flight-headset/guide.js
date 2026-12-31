@@ -4,6 +4,7 @@ import * as THREE from 'three';
 import { Explorer } from './js/Explorer.js';
 import { BATTERY } from './js/headset.js';
 import { mainParts, presses, questions, steps } from './guide-text.js';
+import { drawFlows } from '../shared/flow.js';
 
 const byId = (id) => document.getElementById(id);
 const panel = byId('g-panel');
@@ -1073,7 +1074,6 @@ function drawLabels() {
   byId('k-labels').replaceChildren(...labels.flatMap(({ line, name }) => [line, name]));
 }
 
-let drawn = '';
 function drawOverlay() {
   const apart = app.explosion.value;
   for (const { id, tag, node } of spots) {
@@ -1101,25 +1101,15 @@ function drawOverlay() {
     line.style.transform = `translate(${(left + w / 2).toFixed(1)}px, ${(top + 30).toFixed(1)}px) rotate(${Math.atan2(dy, dx)}rad)`;
   }
 
-  const svg = byId('k-flow');
-  const lines = (ui.flows?.() ?? []).map((points) => [FLOW_COLOR, flowLine(points)]);
-  const now = lines.map(([color]) => color).join();
-  if (now !== drawn || svg.childElementCount !== lines.length * 2) {
-    drawn = now;
-    svg.innerHTML = lines.map(([color]) => `<path class="k-under"/><path style="--c:${color}"/>`).join('');
-  }
-  lines.forEach(([, d], i) => {
-    svg.children[i * 2].setAttribute('d', d);
-    svg.children[i * 2 + 1].setAttribute('d', d);
-  });
-  svg.toggleAttribute('data-still', !ui.playing || !!app.reduced);
+  const lines = [
+    ...(ui.flows?.() ?? []).map((points) => [FLOW_COLOR, flowLine(points)]),
+    ...app.fx.lines().map(({ color, points }) => [color, flowLine(points)]),
+  ];
+  drawFlows(byId('k-flow'), lines, !ui.playing || !!app.reduced);
 }
 // เส้นลากผ่านจุดยึดในโมเดล ไม่ใช่ลายวงจรจริง
 function flowLine(points) {
-  return points
-    .map(onScreen)
-    .map(({ x, y }, i) => `${i ? 'L' : 'M'}${x.toFixed(1)} ${y.toFixed(1)}`)
-    .join('');
+  return points.map(onScreen);
 }
 
 /* ---------- ตัวช่วย ---------- */

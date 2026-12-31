@@ -1,0 +1,160 @@
+{
+ "schema": "comlab.floating/1.0.0",
+ "levels": {
+  "off": 0,
+  "subtle": 0.6,
+  "normal": 1,
+  "cinematic": 1.2
+ },
+ "default": "subtle",
+ "formula": "offset = level * state_weight * amp * sin(2*pi*freq*t + phase)",
+ "bounds_mm": 0.084,
+ "bounds_deg": 0.192,
+ "rules": [
+  "selected component weight 0.1",
+  "the chassis and its feet never float",
+  "zero while fans turn, during every lesson, in macro cameras, cutaway, installed view and with reduced motion"
+ ],
+ "profiles": [
+  {
+   "component_id": "glass_left",
+   "amplitude_mm": 0.06,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.17,
+   "phase": 0
+  },
+  {
+   "component_id": "glass_front",
+   "amplitude_mm": 0.06,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.18,
+   "phase": 1
+  },
+  {
+   "component_id": "panel_right",
+   "amplitude_mm": 0.06,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.16,
+   "phase": 2
+  },
+  {
+   "component_id": "filter_top",
+   "amplitude_mm": 0.07,
+   "rotation_deg": 0.14,
+   "frequency_hz": 0.2,
+   "phase": 3
+  },
+  {
+   "component_id": "side_frame_360",
+   "amplitude_mm": 0.06,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.18,
+   "phase": 4
+  },
+  {
+   "component_id": "bottom_angle_frame",
+   "amplitude_mm": 0.07,
+   "rotation_deg": 0.16,
+   "frequency_hz": 0.2,
+   "phase": 5
+  },
+  {
+   "component_id": "rear_frame",
+   "amplitude_mm": 0.07,
+   "rotation_deg": 0.16,
+   "frequency_hz": 0.21,
+   "phase": 6
+  },
+  {
+   "component_id": "front_io",
+   "amplitude_mm": 0.05,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.2,
+   "phase": 7
+  },
+  {
+   "component_id": "bay_25",
+   "amplitude_mm": 0.06,
+   "rotation_deg": 0.14,
+   "frequency_hz": 0.2,
+   "phase": 8
+  },
+  {
+   "component_id": "slot_shield",
+   "amplitude_mm": 0.05,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.2,
+   "phase": 9
+  },
+  {
+   "component_id": "expansion_slot_01",
+   "amplitude_mm": 0.05,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.2,
+   "phase": 10
+  },
+  {
+   "component_id": "expansion_slot_02",
+   "amplitude_mm": 0.05,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.2,
+   "phase": 11
+  },
+  {
+   "component_id": "expansion_slot_03",
+   "amplitude_mm": 0.05,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.2,
+   "phase": 12
+  },
+  {
+   "component_id": "expansion_slot_04",
+   "amplitude_mm": 0.05,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.2,
+   "phase": 13
+  },
+  {
+   "component_id": "expansion_slot_05",
+   "amplitude_mm": 0.05,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.2,
+   "phase": 14
+  },
+  {
+   "component_id": "expansion_slot_06",
+   "amplitude_mm": 0.05,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.2,
+   "phase": 15
+  },
+  {
+   "component_id": "expansion_slot_07",
+   "amplitude_mm": 0.05,
+   "rotation_deg": 0.12,
+   "frequency_hz": 0.2,
+   "phase": 16
+  },
+  {
+   "component_id": "edu_plug_pwm",
+   "amplitude_mm": 0.05,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.2,
+   "phase": 20
+  },
+  {
+   "component_id": "edu_plug_argb",
+   "amplitude_mm": 0.05,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.2,
+   "phase": 21
+  },
+  {
+   "component_id": "edu_plug_rgb",
+   "amplitude_mm": 0.05,
+   "rotation_deg": 0.1,
+   "frequency_hz": 0.2,
+   "phase": 22
+  }
+ ]
+}

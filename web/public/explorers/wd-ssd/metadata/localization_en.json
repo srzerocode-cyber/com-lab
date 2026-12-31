@@ -392,7 +392,7 @@
   "n_host": "The four examples use a generic board drawing, not a real motherboard.",
   "n_install": "This is a virtual drive. On a real computer, follow the motherboard manual.",
   "n_detect": "A simulated result. This page does not read the drives in your computer.",
-  "n_operate": "The blocks and dots show direction only, not amount, speed or temperature.",
+  "n_operate": "The lines show direction only, not amount, speed or temperature.",
   "n_trouble": "These symptoms can have other causes. The lesson shows the ones you can check first.",
   "n_links": "Link numbers are worked out from the PCIe standard, not measured on a drive.",
   "n_key": "A matching notch only means the drive goes in. The slot must also be PCIe.",

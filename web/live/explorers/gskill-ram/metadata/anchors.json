@@ -1,24 +1,12 @@
 {
  "schema": "comlab.anchors/1.0.0",
- "count": 24,
+ "count": 16,
  "notice": "Logical anchors for teaching. None corresponds to a verified pin, voltage or signal.",
  "anchors": [
   {
    "anchor_id": "dimm_01_anchor_contacts",
    "component_id": "dimm_01_contacts_front",
-   "function": "module edge contacts, all lanes",
-   "status": "logical teaching anchor, not a pin"
-  },
-  {
-   "anchor_id": "dimm_01_anchor_subchannel_a",
-   "component_id": "dimm_01_dram_group",
-   "function": "example half of the module data path",
-   "status": "logical teaching anchor, not a pin"
-  },
-  {
-   "anchor_id": "dimm_01_anchor_subchannel_b",
-   "component_id": "dimm_01_dram_group",
-   "function": "example half of the module data path",
+   "function": "module edge contacts, all together",
    "status": "logical teaching anchor, not a pin"
   },
   {
@@ -28,27 +16,15 @@
    "status": "logical teaching anchor, not a pin"
   },
   {
-   "anchor_id": "dimm_01_anchor_spd_hub",
-   "component_id": "dimm_01_spd_hub",
+   "anchor_id": "dimm_01_anchor_spd_eeprom",
+   "component_id": "dimm_01_spd_eeprom",
    "function": "module information",
-   "status": "logical teaching anchor, not a pin"
-  },
-  {
-   "anchor_id": "dimm_01_anchor_pmic",
-   "component_id": "dimm_01_pmic",
-   "function": "on-module power conversion",
    "status": "logical teaching anchor, not a pin"
   },
   {
    "anchor_id": "dimm_01_anchor_dram_supply",
    "component_id": "dimm_01_dram_group",
-   "function": "converted supply towards the memory chips",
-   "status": "logical teaching anchor, not a pin"
-  },
-  {
-   "anchor_id": "dimm_01_anchor_rgb_supply",
-   "component_id": "dimm_01_rgb_source",
-   "function": "lighting supply, function only",
+   "function": "supply arriving from the motherboard",
    "status": "logical teaching anchor, not a pin"
   },
   {
@@ -60,7 +36,7 @@
   {
    "anchor_id": "dimm_01_anchor_interface",
    "component_id": "dimm_01_tim_front",
-   "function": "thermal pad",
+   "function": "thermal interface, not confirmed",
    "status": "logical teaching anchor, not a pin"
   },
   {
@@ -78,19 +54,7 @@
   {
    "anchor_id": "dimm_02_anchor_contacts",
    "component_id": "dimm_02_contacts_front",
-   "function": "module edge contacts, all lanes",
-   "status": "logical teaching anchor, not a pin"
-  },
-  {
-   "anchor_id": "dimm_02_anchor_subchannel_a",
-   "component_id": "dimm_02_dram_group",
-   "function": "example half of the module data path",
-   "status": "logical teaching anchor, not a pin"
-  },
-  {
-   "anchor_id": "dimm_02_anchor_subchannel_b",
-   "component_id": "dimm_02_dram_group",
-   "function": "example half of the module data path",
+   "function": "module edge contacts, all together",
    "status": "logical teaching anchor, not a pin"
   },
   {
@@ -100,27 +64,15 @@
    "status": "logical teaching anchor, not a pin"
   },
   {
-   "anchor_id": "dimm_02_anchor_spd_hub",
-   "component_id": "dimm_02_spd_hub",
+   "anchor_id": "dimm_02_anchor_spd_eeprom",
+   "component_id": "dimm_02_spd_eeprom",
    "function": "module information",
-   "status": "logical teaching anchor, not a pin"
-  },
-  {
-   "anchor_id": "dimm_02_anchor_pmic",
-   "component_id": "dimm_02_pmic",
-   "function": "on-module power conversion",
    "status": "logical teaching anchor, not a pin"
   },
   {
    "anchor_id": "dimm_02_anchor_dram_supply",
    "component_id": "dimm_02_dram_group",
-   "function": "converted supply towards the memory chips",
-   "status": "logical teaching anchor, not a pin"
-  },
-  {
-   "anchor_id": "dimm_02_anchor_rgb_supply",
-   "component_id": "dimm_02_rgb_source",
-   "function": "lighting supply, function only",
+   "function": "supply arriving from the motherboard",
    "status": "logical teaching anchor, not a pin"
   },
   {
@@ -132,7 +84,7 @@
   {
    "anchor_id": "dimm_02_anchor_interface",
    "component_id": "dimm_02_tim_front",
-   "function": "thermal pad",
+   "function": "thermal interface, not confirmed",
    "status": "logical teaching anchor, not a pin"
   },
   {

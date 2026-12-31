@@ -42,25 +42,18 @@
    "phase": 2.4
   },
   {
-   "component_id": "ccd_cache",
+   "component_id": "ccd_zen3",
    "amplitude_mm": 0.06,
    "rotation_deg": 0.224,
    "frequency_hz": 0.18,
    "phase": 4.7999
   },
   {
-   "component_id": "ccd_standard",
-   "amplitude_mm": 0.06,
-   "rotation_deg": 0.224,
-   "frequency_hz": 0.22,
-   "phase": 0.9167
-  },
-  {
    "component_id": "iod",
    "amplitude_mm": 0.06,
    "rotation_deg": 0.192,
    "frequency_hz": 0.16,
-   "phase": 3.3167
+   "phase": 0.9167
   }
  ]
 }

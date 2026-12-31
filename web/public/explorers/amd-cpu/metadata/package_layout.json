@@ -1,8 +1,8 @@
 {
  "schema": "comlab.package_layout/1.0.0",
  "units": "mm",
- "frame": "Blender Z-up. Origin = package centre on the land contact plane. +Z towards the lid. Pin 1 at (-X, +Y) seen from above.",
- "photo_calibration": "40 mm package edge = 1347 px at 1500 px image width (straight-down CC0 photographs)",
+ "frame": "Blender Z-up. Origin = package centre on the underside of the substrate. Pins point to -Z, the lid to +Z. Pin 1 at (-X, -Y) seen from above.",
+ "photo_calibration": "40 mm package edge = 1354 px in the straight-down CC0 photograph",
  "package_size": {
   "value": [
    40,
@@ -10,145 +10,100 @@
   ],
   "units": "mm",
   "source": [
-   "am5_pinmap",
+   "am4_socket_photo",
    "wikichip"
   ],
   "confidence": "high",
   "uncertainty": null,
   "reference_status": "VERIFIED"
  },
- "land_count": {
-  "value": 1718,
+ "pin_count": {
+  "value": 1331,
   "units": "count",
   "source": [
-   "am5_pinmap",
-   "fritzchens_bottom"
+   "matisse_pins"
   ],
   "confidence": "high",
   "uncertainty": 0,
   "reference_status": "VERIFIED"
  },
- "land_rows": {
-  "value": 44,
+ "pin_pitch": {
+  "value": 1,
+  "units": "mm",
+  "source": [
+   "matisse_pins"
+  ],
+  "confidence": "high",
+  "uncertainty": 0.01,
+  "reference_status": "VERIFIED"
+ },
+ "pin_columns": {
+  "value": 39,
   "units": "count",
   "source": [
-   "fritzchens_bottom"
+   "matisse_pins"
   ],
   "confidence": "high",
   "uncertainty": 0,
   "reference_status": "VERIFIED"
  },
- "land_column_pitch": {
-  "value": 0.9405,
-  "units": "mm",
+ "pin_rows": {
+  "value": 39,
+  "units": "count",
   "source": [
-   "fritzchens_bottom"
+   "matisse_pins"
   ],
   "confidence": "high",
-  "uncertainty": 0.005,
+  "uncertainty": 0,
   "reference_status": "VERIFIED"
  },
- "land_row_pitch": {
-  "value": 0.8108,
+ "pin_tip_below_substrate": {
+  "value": 1.695,
   "units": "mm",
   "source": [
-   "fritzchens_bottom"
-  ],
-  "confidence": "high",
-  "uncertainty": 0.005,
-  "reference_status": "VERIFIED"
- },
- "land_centre_gap_pitch": {
-  "value": 1.1627,
-  "units": "mm",
-  "source": [
-   "fritzchens_bottom"
-  ],
-  "confidence": "high",
-  "uncertainty": 0.02,
-  "reference_status": "VERIFIED"
- },
- "land_size": {
-  "value": [
-   0.534,
-   0.696
-  ],
-  "units": "mm",
-  "source": [
-   "fritzchens_bottom"
+   "matisse_oblique"
   ],
   "confidence": "medium",
-  "uncertainty": 0.03,
+  "uncertainty": 0.038,
   "reference_status": "RECONSTRUCTED"
  },
- "notch_radius": {
-  "value": 1.247,
-  "units": "mm",
-  "source": [
-   "fritzchens_top"
-  ],
-  "confidence": "medium",
-  "uncertainty": 0.05,
-  "reference_status": "RECONSTRUCTED"
- },
- "notch_centre_x": {
-  "value": -2.836,
-  "units": "mm",
-  "source": [
-   "fritzchens_top"
-  ],
-  "confidence": "medium",
-  "uncertainty": 0.05,
-  "reference_status": "RECONSTRUCTED"
- },
- "substrate_thickness": {
-  "value": 1.078,
-  "units": "mm",
-  "source": [
-   "geekerwan_sku"
-  ],
-  "confidence": "low",
-  "uncertainty": 0.245,
-  "reference_status": "RECONSTRUCTED"
- },
- "lid_flange_top_above_substrate": {
-  "value": 1.678,
-  "units": "mm",
-  "source": [
-   "geekerwan_sku"
-  ],
-  "confidence": "low",
-  "uncertainty": 0.216,
-  "reference_status": "RECONSTRUCTED"
- },
- "lid_top_above_substrate": {
-  "value": 4.649,
-  "units": "mm",
-  "source": [
-   "geekerwan_sku"
-  ],
-  "confidence": "low",
-  "uncertainty": 0.188,
-  "reference_status": "RECONSTRUCTED"
- },
- "lid_outline": {
-  "value": "scripts/10_exterior.py F0",
-  "units": "photo px",
-  "source": [
-   "fritzchens_top"
-  ],
-  "confidence": "high",
-  "uncertainty": 0.1,
-  "reference_status": "RECONSTRUCTED"
- },
- "lid_ceiling_height": {
+ "pin_diameter": {
   "value": null,
   "units": "mm",
   "source": [],
   "confidence": "none",
   "uncertainty": null,
   "reference_status": "UNKNOWN",
-  "illustrative_value": 1.06
+  "illustrative_value": 0.42
+ },
+ "substrate_thickness": {
+  "value": 1.238,
+  "units": "mm",
+  "source": [
+   "matisse_oblique"
+  ],
+  "confidence": "medium",
+  "uncertainty": 0.059,
+  "reference_status": "RECONSTRUCTED"
+ },
+ "lid_outline": {
+  "value": "scripts/10_exterior.py",
+  "units": "photo px",
+  "source": [
+   "vermeer_top"
+  ],
+  "confidence": "high",
+  "uncertainty": 0.1,
+  "reference_status": "RECONSTRUCTED"
+ },
+ "lid_top_above_substrate_underside": {
+  "value": null,
+  "units": "mm",
+  "source": [],
+  "confidence": "none",
+  "uncertainty": null,
+  "reference_status": "UNKNOWN",
+  "illustrative_value": 4.4
  },
  "lid_wall_and_top_thickness": {
   "value": null,
@@ -157,69 +112,55 @@
   "confidence": "none",
   "uncertainty": null,
   "reference_status": "UNKNOWN",
-  "illustrative_value": 3.59
+  "illustrative_value": 2
  },
  "iod_size": {
   "value": [
-   12.53,
-   9.68
+   9.72,
+   12.94
   ],
   "units": "mm",
   "source": [
-   "fritzchens_delid",
-   "techpowerup_db (122 mm2)"
+   "vermeer_delid"
+  ],
+  "confidence": "medium",
+  "uncertainty": 0.2,
+  "reference_status": "RECONSTRUCTED"
+ },
+ "iod_area_mm2": {
+  "value": 125,
+  "units": "mm2",
+  "source": [
+   "amd_product"
   ],
   "confidence": "high",
-  "uncertainty": 0.1,
-  "reference_status": "RECONSTRUCTED"
+  "uncertainty": null,
+  "reference_status": "VERIFIED"
  },
  "ccd_size": {
   "value": [
-   9.15,
-   7.75
+   7.33,
+   11.23
   ],
   "units": "mm",
   "source": [
-   "fritzchens_delid",
-   "techpowerup_db (70.6 mm2)"
+   "vermeer_delid"
+  ],
+  "confidence": "medium",
+  "uncertainty": 0.3,
+  "reference_status": "RECONSTRUCTED"
+ },
+ "ccd_area_mm2": {
+  "value": 74,
+  "units": "mm2",
+  "source": [
+   "amd_product"
   ],
   "confidence": "high",
-  "uncertainty": 0.1,
-  "reference_status": "RECONSTRUCTED"
- },
- "iod_position": {
-  "value": [
-   0.015,
-   3.43
-  ],
-  "units": "mm",
-  "source": [
-   "fritzchens_delid"
-  ],
-  "confidence": "medium",
-  "uncertainty": 0.3,
-  "reference_status": "RECONSTRUCTED"
- },
- "ccd_position_second_site": {
-  "value": null,
-  "units": "mm",
-  "source": [
-   "fritzchens_delid: mirrored empty site visible in the substrate"
-  ],
-  "confidence": "medium",
-  "uncertainty": 0.3,
-  "reference_status": "RECONSTRUCTED",
-  "illustrative_value": "mirror of the populated site"
- },
- "vcache_ccd_side": {
-  "value": null,
-  "units": "left or right",
-  "source": [],
-  "confidence": "none",
   "uncertainty": null,
-  "reference_status": "UNKNOWN",
-  "illustrative_value": "left in this model, example only"
+  "reference_status": "VERIFIED"
  },
+ "ccd_size_note": "The photographed outline includes the solder edge, so it is larger than the area AMD lists.",
  "die_thickness": {
   "value": null,
   "units": "mm",
@@ -227,7 +168,16 @@
   "confidence": "none",
   "uncertainty": null,
   "reference_status": "UNKNOWN",
-  "illustrative_value": 0.75
+  "illustrative_value": 0.48
+ },
+ "sram_outline": {
+  "value": null,
+  "units": "mm",
+  "source": [],
+  "confidence": "none",
+  "uncertainty": null,
+  "reference_status": "UNKNOWN",
+  "illustrative_value": "scripts/11_interior.py"
  },
  "sram_thickness": {
   "value": null,
@@ -236,7 +186,7 @@
   "confidence": "none",
   "uncertainty": null,
   "reference_status": "UNKNOWN",
-  "illustrative_value": 0.34
+  "illustrative_value": 0.31
  },
  "bond_line_thickness": {
   "value": null,
@@ -247,7 +197,7 @@
   "reference_status": "UNKNOWN",
   "illustrative_value": 0.02
  },
- "solder_thickness": {
+ "internal_interface_thickness": {
   "value": null,
   "units": "mm",
   "source": [],
@@ -272,13 +222,19 @@
   "uncertainty": null,
   "reference_status": "UNKNOWN"
  },
+ "disabled_core_positions": {
+  "value": null,
+  "units": null,
+  "source": [],
+  "confidence": "none",
+  "uncertainty": null,
+  "reference_status": "UNKNOWN"
+ },
  "passive_sites": {
-  "modelled": 152,
-  "observed_past_the_lid": 40,
-  "reconstructed_under_the_lid": 112,
-  "empty_footprints": 22,
+  "modelled": 63,
+  "empty_footprints": 16,
   "unresolved": null,
-  "note": "Positions under the lid come from a delidded Ryzen 5 9600X; the 9950X3D may differ there.",
+  "note": "Positions come from a Ryzen 5 5600X without its lid; the 5500X3D may differ there.",
   "heights": {
    "value": null,
    "units": "mm",
@@ -290,29 +246,52 @@
   }
  },
  "facts": {
-  "cores": 16,
-  "threads": 32,
-  "base_clock_ghz": 4.3,
-  "max_boost_ghz": 5.7,
-  "max_boost_note": "not a sustained all-core clock",
-  "l1_kb": 1280,
-  "l2_mb": 16,
-  "l3_mb": 128,
-  "l2_plus_l3_mb": 144,
-  "l3_per_ccd_mb": {
-   "ccd_cache": 96,
-   "ccd_standard": 32
+  "product_ids": {
+   "boxed": "100-100001504WOF",
+   "tray": "100-000001504"
   },
-  "tdp_w": 170,
-  "tdp_note": "design rating, not measured power",
+  "code_name": "Vermeer",
+  "cores": 6,
+  "threads": 12,
+  "base_clock_ghz": 3,
+  "max_boost_ghz": 4,
+  "max_boost_note": "up to, depends on work, power and cooling",
+  "l1_kb": 384,
+  "l2_mb": 3,
+  "l3_mb": 96,
+  "l2_plus_l3_mb": 99,
+  "l3_parts_mb": {
+   "native": 32,
+   "stacked": 64
+  },
+  "package_dies": 2,
+  "tdp_w": 105,
+  "tdp_note": "thermal design rating, not instantaneous power",
+  "tjmax_c": 90,
+  "tjmax_note": "limit, not a target temperature",
   "process_nm": {
-   "ccd": 4,
-   "iod": 6
+   "ccd": 7,
+   "iod": 12
   },
-  "socket": "AM5",
-  "memory": "DDR5",
-  "pcie": "5.0",
+  "socket": "AM4",
+  "memory": {
+   "type": "DDR4",
+   "channels": 2,
+   "two_modules_mt_s": 3200,
+   "four_single_rank_mt_s": 2933,
+   "four_dual_rank_mt_s": 2667
+  },
+  "pcie": "4.0 at the processor",
+  "integrated_graphics": false,
+  "cooler_in_box": false,
   "source": "amd_product",
   "reference_status": "VERIFIED"
+ },
+ "compatibility": {
+  "mainboard": "MSI A520M-A PRO",
+  "socket_fit": "AM4",
+  "memory": "DDR4",
+  "cpu_and_bios_listed": "unverified",
+  "note": "The support list of the maker could not be read. No claim is made that this pair starts."
  }
 }

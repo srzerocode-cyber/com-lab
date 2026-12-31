@@ -207,7 +207,7 @@ export class Explorer extends EventTarget {
     let moved = false; const rate = this.paused ? 0 : this.speed;
     if (rate) {
       moved = this.explosion.update(dt, rate) || moved; if (this.build?.on) moved = this.build.update(dt * rate) || moved;
-      this.floating.suppressed = this.section || !!this.lesson || !!this.key || this.materials.cut || this.kit === 'installed' || !!(this.camera.current && CLOSE.test(this.camera.current)); moved = this.floating.update(dt, rate, this.explosion.value) || moved; if (!this.reduced && this.rgb.step(dt * rate)) this.dirty = true; if (!this.reduced && this.flow?.step(dt * rate)) this.dirty = true;
+      this.floating.suppressed = this.section || !!this.lesson || !!this.key || this.materials.cut || this.kit === 'installed' || !!(this.camera.current && CLOSE.test(this.camera.current)); moved = this.floating.update(dt, rate, this.explosion.value) || moved; if (!this.reduced && this.rgb.step(dt * rate)) this.dirty = true;
       if (this.pending !== null && !this.build.moving) { const t = this.pending; this.pending = null; this.#off(); this.explodeTo(t); } else if (this.resume && this.explosion.value === 0 && !this.explosion.moving && !this.lesson && !this.key && !this.section && this.kit === 'product') { this.resume = false; this.setKit('installed', { dock: true }); }
     }
     if (moved || this.touch) { this.touch = false; this.applyAll(); }

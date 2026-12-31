@@ -2,8 +2,9 @@
 // ไฟล์นี้ดูแลปุ่ม คำอธิบาย และภาพเคลื่อนไหวในขั้นที่ 3 ส่วนการแสดงโมเดลอยู่ในโฟลเดอร์ js
 import * as THREE from 'three';
 import { CAM, Explorer } from './js/Explorer.js';
-import { SLOTS, TARGETS, readout, seated, seatedSlots, where } from './js/ram.js';
+import { KIT, SLOTS, TARGETS, clockMHz, readout, seated, seatedSlots, where } from './js/ram.js';
 import { mainParts, presses, questions, steps } from './guide-text.js';
+import { drawFlows } from '../shared/flow.js';
 
 const byId = (id) => document.getElementById(id);
 const panel = byId('g-panel');
@@ -46,8 +47,8 @@ async function start() {
     const packs = await app.loader.metadata(['localization_th', 'localization_en']);
     text = packs.localization_th;
     english = packs.localization_en;
-    app.name = (id) => text.ui[id] ?? partName(id); // ชื่อบนป้ายข้างโมเดล
-    app.targetName = (id) => partName(TARGETS[id]); // ชื่อช่องขณะกำลังใส่ชิ้นส่วน
+    app.name = (id) => (id === 'data_bank' ? bankLabel() : (text.ui[id] ?? partName(id))); // ชื่อบนป้ายข้างโมเดล
+    app.targetName = (id) => text.ui[`t_${id}`]; // ชื่อช่องขณะกำลังใส่ชิ้นส่วน
     const calm = matchMedia('(prefers-reduced-motion: reduce)');
     app.setReduced(calm.matches);
     calm.addEventListener('change', () => app.setReduced(calm.matches));
@@ -98,10 +99,14 @@ function go(mode) {
 // ฉากพิเศษคือฉากใส่แรม ภาพเทียบรอยบาก และชิปขยาย ฉากเหล่านี้กำหนดการแสดงผลเอง
 const inScene = () => !!app.lesson || !!app.key || app.section;
 
+const insideNow = () =>
+  ui.mode === 'explore' && /^dimm_0[12]_(?!spreader|print|label)/.test(app.selected ?? '');
+
 function applyLook() {
   if (inScene()) return;
   const look = ui.story || ui.press ? 'solid' : ui.look;
-  app.look(look === 'cutaway' ? 'solid' : look);
+  // ชิ้นที่อยู่ข้างในถูกแผงด้านนอกบัง จึงซ่อนแผงไว้ขณะดูชิ้นนั้น
+  app.look(look === 'cutaway' ? 'solid' : look === 'solid' && insideNow() ? 'bare' : look);
   app.cut(look === 'cutaway' && app.explosion.target < 0.3); // ผ่าครึ่งได้เฉพาะตอนประกอบอยู่
 }
 
@@ -128,7 +133,7 @@ const atOnce = (...actions) => {
 };
 // เส้นของช่องสัญญาณ B จะปรากฏเมื่อมีแรมในช่องนั้นเท่านั้น
 const reveal = {
-  context_channel_b: () => atOnce(() => insert('dimm_02', 'slot_4')),
+  context_channel_b: () => atOnce(...addSecond),
 };
 
 // เปิดฉาก คืนค่า false ถ้าเปิดไม่ได้ หรือผู้ใช้เปลี่ยนไปเรื่องอื่นระหว่างรอโหลด
@@ -208,7 +213,7 @@ function setLight(name) {
 function fitView(w = app.canvas.clientWidth, h = app.canvas.clientHeight) {
   const { camera } = app.camera;
   const covered = !byId('g-demo').hidden && innerWidth > 900;
-  if (covered) camera.setViewOffset(w, h, 0, 56, w, h);
+  if (covered) camera.setViewOffset(w, h, 0, app.lesson === 'compare' ? -24 : 56, w, h);
   else camera.clearViewOffset();
   app.dirty = true;
 }
@@ -217,83 +222,96 @@ function fitView(w = app.canvas.clientWidth, h = app.canvas.clientHeight) {
 // scene คือฉากที่เปิด before คือสิ่งที่ทำไว้ก่อนเริ่ม do คือสิ่งที่เกิดตามเวลา (วินาที) status คือสิ่งที่แสดงในแถบล่าง
 const off = () => app.setPower(false);
 const turn = () => app.rotatePart();
-// แรมแถวแรกหันกลับด้านอยู่บนโต๊ะ จึงต้องหมุนก่อนใส่
+// แรมในฉากใส่แรมหันกลับด้านอยู่บนโต๊ะ จึงต้องหมุนก่อนใส่
+const straighten = [() => app.pickUp('dimm_01'), turn];
 const seatFirst = [
   off,
-  () => latches('slot_2', true),
-  () => app.pickUp('dimm_01'),
-  turn,
-  () => app.place('slot_2'),
-  () => pushDown('slot_2'),
+  () => latches('dimma1', true),
+  ...straighten,
+  () => app.place('dimma1'),
+  () => pushDown('dimma1'),
 ];
-const seatSecond = [
-  () => latches('slot_4', true),
-  () => insert('dimm_02', 'slot_4'),
-  () => pushDown('slot_4'),
-];
-const paint = (colour) => app.setRgb('dimm_01', { mode: 'solid', colour });
+// เปิดเครื่องแล้วให้เครื่องตัวอย่างตรวจหาแรม
+const powerUp = () => app.setPower(true);
+const addSecond = [off, () => insert('dimm_02', 'dimmb1'), powerUp, () => app.detect()];
 const pressActions = {
   first: {
     scene: 'install',
     status: 'first',
     do: [
       [1.4, off],
-      [2.4, () => latches('slot_2', true)],
+      [2.4, () => latches('dimma1', true)],
       [3.6, () => app.pickUp('dimm_01')],
       [4.4, turn],
-      [5.4, () => app.place('slot_2')],
-      [7.2, () => app.press('slot_2', 'left')],
-      [8.2, () => app.press('slot_2', 'right')],
+      [5.4, () => app.place('dimma1')],
+      [7.2, () => app.press('dimma1', 'left')],
+      [8.2, () => app.press('dimma1', 'right')],
     ],
   },
   second: {
-    scene: 'install',
-    status: 'second',
-    before: seatFirst,
+    scene: 'second',
+    status: 'both',
     do: [
-      [1.4, () => latches('slot_4', true)],
-      [2.6, () => insert('dimm_02', 'slot_4')],
-      [4.8, () => app.press('slot_4', 'left')],
-      [5.8, () => app.press('slot_4', 'right')],
+      [1.4, off],
+      [2.4, () => app.pickUp('dimm_02')],
+      [3.4, () => app.place('dimmb1')],
+      [5.6, powerUp],
+      [6.8, () => app.detect()],
     ],
   },
   flip: {
     scene: 'install',
     status: 'first',
-    before: [off, () => latches('slot_2', true)],
-    do: [[1.4, () => insert('dimm_01', 'slot_2')]],
+    before: [off, () => latches('dimma1', true)],
+    do: [[1.4, () => insert('dimm_01', 'dimma1')]],
   },
-  ddr4: { scene: 'compare', status: 'ddr4', do: [[1.4, () => insert('context_ddr4_module', 'cmp_ddr5')]] },
+  ddr5: {
+    scene: 'compare',
+    status: 'ddr5',
+    before: [...straighten, () => app.release()],
+    do: [[1.4, () => insert('dimm_01', 'cmp_ddr5')]],
+  },
   latch: {
     scene: 'install',
-    status: 'second',
-    before: seatFirst,
-    do: [[1.4, () => insert('dimm_02', 'slot_4')]],
+    status: 'first',
+    before: [off, ...straighten, () => app.release()],
+    do: [[1.4, () => insert('dimm_01', 'dimma1')]],
   },
-  powered: { scene: 'install', status: 'second', do: [[1.4, () => insert('dimm_02', 'slot_4')]] },
+  powered: {
+    scene: 'install',
+    status: 'first',
+    before: [...straighten, () => app.release()],
+    do: [[1.4, () => insert('dimm_01', 'dimma1')]],
+  },
   loose: {
     scene: 'install',
     status: 'screen',
     before: seatFirst.slice(0, -1),
     do: [
-      [1.4, () => app.press('slot_2', 'left')],
-      [3, () => app.setPower(true)],
+      [1.4, () => app.press('dimma1', 'left')],
+      [3, powerUp],
+      [4.2, () => app.detect()],
+    ],
+  },
+  missing: {
+    scene: 'trouble',
+    status: 'both',
+    do: [
+      [2.4, off],
+      [3.8, () => app.press('dimmb1', 'right')],
+      [5.4, powerUp],
+      [6.6, () => app.detect()],
     ],
   },
   remove: {
     scene: 'install',
-    status: 'second',
-    before: [...seatFirst, ...seatSecond, () => app.setPower(true)],
+    status: 'first',
+    before: [...seatFirst, powerUp],
     do: [
       [1.4, off],
-      [2.8, () => latches('slot_4', true)],
-      [4.2, () => app.removePart('dimm_02')],
+      [2.8, () => latches('dimma1', true)],
+      [4.2, () => app.removePart('dimm_01')],
     ],
-  },
-  colour: {
-    scene: null,
-    status: 'colour',
-    do: ['blue', 'magenta', 'amber', 'teal'].map((name, i) => [0.8 + i * 1.6, () => paint(name)]),
   },
 };
 
@@ -321,37 +339,53 @@ const middle = (id) => app.box(id).getCenter(new THREE.Vector3());
 // จากซีพียูไปยังแรมทุกแถวที่ใส่อยู่
 const cpuToRam = () => {
   if (!app.lesson) return [];
-  return SLOTS.filter((slot) => state().installed[slot]).map((slot) => [
-    middle('context_cpu'),
-    middle(TARGETS[slot]),
-  ]);
+  const used = SLOTS.filter((slot) => state().installed[slot]);
+  // ใส่สองแถว: แยกเส้นออกซ้ายขวา จะได้เห็นว่าเป็นคนละช่องสัญญาณ
+  return used.map((slot, i) => {
+    const side = used.length > 1 ? (i ? 1 : -1) : 0;
+    const from = middle('context_cpu');
+    const to = middle(TARGETS[slot]);
+    from.x += side * 7;
+    to.x = from.x + side * 26;
+    return [from, to];
+  });
 };
-const seatPair = (slot) => () =>
-  atOnce(
-    () => app.restart(),
-    () => slot && insert('dimm_02', slot),
-  );
-const speedAt = (profile, host) => () => app.setProfile(profile, host);
+// เริ่มฉากใหม่ทุกครั้ง ดูซ้ำกี่รอบก็ได้ผลเหมือนเดิม
+const again =
+  (...actions) =>
+  () =>
+    atOnce(() => app.restart(), ...actions);
+const speedAt = (host) => () => app.setHost(host);
 const stories = {
   full: {
-    flowName: 'ข้อมูล',
+    status: 'data',
     steps: [
-      { seconds: 8, scene: 'profile', run: () => app.setPower(true), flows: cpuToRam },
       {
-        seconds: 8,
-        look: 'bare',
-        near: 'dimm_01_pcb',
-        flows: pathsOf(['subchannel_a_01', 'subchannel_b_01']),
+        seconds: 9,
+        scene: 'data',
+        run: () => {
+          again()();
+          app.playData();
+        },
       },
-      { seconds: 7, scene: 'profile', run: off },
+      {
+        seconds: 9,
+        scene: 'data',
+        run: () => {
+          app.setOp('read');
+          app.playData();
+        },
+      },
+      { seconds: 7, scene: 'data', run: () => app.refreshCells() },
+      { seconds: 7, scene: 'data', run: off },
     ],
   },
   chips: {
-    flowName: 'ไฟ ข้อมูล หรือความร้อน ตามคำอธิบายของแต่ละขั้น',
+    flowName: 'ความร้อน',
     steps: [
-      { seconds: 7, look: 'bare', near: 'dimm_01_pcb', flows: pathsOf(['module_power_01']) },
-      { seconds: 7, look: 'bare', near: 'dimm_01_spd_hub' },
-      { seconds: 7, look: 'transparent', near: 'dimm_01_dram_group', flows: pathsOf(['heat_01']) },
+      { seconds: 7, look: 'bare', near: 'dimm_01_dram_group' },
+      { seconds: 7, look: 'bare', near: 'dimm_01_spd_eeprom' },
+      { seconds: 7, look: 'transparent', near: 'dimm_01_pcb', flows: pathsOf(['heat_01']) },
     ],
   },
   keys: {
@@ -361,31 +395,30 @@ const stories = {
       {
         seconds: 7,
         scene: 'compare',
-        run: () => app.restart(),
-        later: [1, () => insert('context_ddr4_module', 'cmp_ddr5')],
+        run: again(...straighten),
+        later: [1, () => app.place('cmp_ddr5')],
       },
       {
         seconds: 7,
         scene: 'compare',
-        run: () => app.restart(),
-        later: [1, () => insert('dimm_01', 'cmp_ddr5')],
+        run: again(...straighten),
+        later: [1, () => app.place('cmp_ddr4')],
       },
     ],
   },
   channels: {
     status: 'channels',
     steps: [
-      { seconds: 7, scene: 'channels', run: seatPair(null), flows: cpuToRam },
-      { seconds: 7, scene: 'channels', run: seatPair('slot_1'), flows: cpuToRam },
-      { seconds: 8, scene: 'channels', run: seatPair('slot_4'), flows: cpuToRam },
+      { seconds: 7, scene: 'second', run: again(), flows: cpuToRam },
+      { seconds: 8, scene: 'second', run: again(...addSecond), flows: cpuToRam },
     ],
   },
   speed: {
     status: 'speed',
     steps: [
-      { seconds: 7, scene: 'profile', run: speedAt('spd', 'ok') },
-      { seconds: 7, scene: 'profile', run: speedAt('xmp', 'ok') },
-      { seconds: 8, scene: 'profile', run: speedAt('xmp', 'unsupported') },
+      { seconds: 8, scene: 'speed', run: speedAt('h3200') },
+      { seconds: 8, scene: 'speed', run: speedAt('h3200') },
+      { seconds: 8, scene: 'speed', run: speedAt('h2666') },
     ],
   },
   layers: {
@@ -424,7 +457,6 @@ function stopShow() {
   app.want = null; // ยกเลิกฉากที่ยังโหลดไม่เสร็จ
   app.lockPick = false;
   app.cap?.select(null);
-  app.setRgb('dimm_01', { mode: 'gradient', colour: 'teal' }); // คืนสีไฟที่ลองเปลี่ยนไว้
 }
 
 async function enterStep(index) {
@@ -524,7 +556,7 @@ function homeScreen() {
   return [
     intro(
       'มาดูว่าแรมทำหน้าที่อะไร',
-      'แรมพักข้อมูลของโปรแกรมที่กำลังเปิดอยู่ ชุดนี้มีสองแถว แถวละ 32 GB รวมเป็น 64 GB หน้านี้จะพาดูทีละขั้น ใช้แค่การกดปุ่ม ไม่มีอะไรเสียหาย',
+      'แรมพักข้อมูลของโปรแกรมที่กำลังเปิดอยู่ ชุดนี้มีสองแถว แถวละ 16 GB รวมเป็น 32 GB หน้านี้จะพาดูทีละขั้น ใช้แค่การกดปุ่ม ไม่มีอะไรเสียหาย',
     ),
     nextBox('กดปุ่มนี้ แล้วแรมจะแยกออกเป็นชั้น ๆ', 'เริ่มขั้นที่ 1: แยกดูข้างใน', () => go('explore')),
     el('h3', {}, 'มีทั้งหมด 3 ขั้น กดข้ามไปขั้นไหนก็ได้'),
@@ -575,23 +607,18 @@ const WORKING_PART = {
   tim_front: 'chips',
   tim_back: 'chips',
   label: 'speed',
-  diffuser: 'colour',
-  rgb_source: 'colour',
-  rgb_controller: 'colour',
   pcb: 'full',
   contacts_front: 'full',
   contacts_back: 'full',
   key_notch: 'keys',
   dram_group: 'full',
-  pmic: 'chips',
-  power_inductors: 'chips',
-  spd_hub: 'chips',
+  spd_eeprom: 'chips',
 };
 const workingOf = (id) => {
-  if (id === 'kit_root') return 'second';
+  if (id === 'ram_root') return 'second';
   if (id === 'context_cpu' || id.startsWith('context_channel')) return 'channels';
-  if (id.startsWith('context_compare') || id === 'context_ddr4_module') return 'ddr4';
-  if (id.startsWith('context_slot')) return 'first';
+  if (id.startsWith('context_compare') || id.startsWith('context_ddr5')) return 'ddr5';
+  if (id.startsWith('context_dimm')) return 'first';
   if (/^dimm_0\d$/.test(id)) return 'first';
   return WORKING_PART[id.replace(/^dimm_0\d_/, '')];
 };
@@ -777,6 +804,7 @@ const FLOW_COLOR = '#2460ed';
 
 // แต่ละแบบคืนแถว [ชื่อ, ค่า, เน้นหรือไม่] อ่านจากโมเดลทุกครั้งที่ภาพขยับ
 const state = () => app.build.state;
+const bankLabel = () => [text.ui.data_bank, state().data.value].filter(Boolean).join(' · ');
 // ผลของแรมที่กำลังใส่: ยังไม่ได้ใส่ กำลังใส่ ยังกดไม่สุด เข้าที่แล้ว หรือใส่ไม่ได้
 function seat(name, part) {
   const { msg, held, n } = app.build;
@@ -792,24 +820,29 @@ const latchRow = (slot, name) => {
   return [name, left && right ? 'เปิดอยู่' : left || right ? 'ปิดข้างเดียว' : 'ปิดอยู่'];
 };
 const powerRow = () => ['เครื่อง', state().power ? 'เปิดอยู่' : 'ปิดอยู่'];
-const COLOURS = { teal: 'เขียวอมฟ้า', blue: 'น้ำเงิน', magenta: 'ชมพู', amber: 'ส้ม' };
+// ยังไม่ได้ตรวจหาแรม เครื่องจึงยังไม่รู้ว่ามีเท่าไร
+const seenRow = () => {
+  const { detected_gb: seen, installed_gb: installed } = readout(state());
+  const wait = state().power ? 'กำลังเปิดเครื่อง' : 'ปิดเครื่องอยู่';
+  return ['เครื่องมองเห็น', seen === null ? wait : `${seen} GB`, seen === installed];
+};
+const DATA_NOW = { write: 'เขียนข้อมูล', read: 'อ่านข้อมูล' };
 const readings = {
-  first: () => [powerRow(), latchRow('slot_2', 'สลัก'), seat('แรม', 'dimm_01')],
-  second: () => [powerRow(), latchRow('slot_4', 'สลัก'), seat('แรมแถวที่ 2', 'dimm_02')],
-  ddr4: () => [['สล็อต', 'DDR5'], seat('แรม DDR4', 'context_ddr4_module')],
-  screen: () => {
-    const { detected_gb: seen } = readout(state());
+  first: () => [powerRow(), latchRow('dimma1', 'สลัก'), seat('แรม', 'dimm_01')],
+  both: () => [powerRow(), seat('แรมแถวที่ 2', 'dimm_02'), seenRow()],
+  ddr5: () => [['สล็อต', 'DDR5'], seat('แรม DDR4', 'dimm_01')],
+  screen: () => [powerRow(), seat('แรม', 'dimm_01'), seenRow()],
+  data: () => {
+    if (!app.build)
+      return [
+        ['กำลังทำ', ''],
+        ['ค่าในแรม', ''],
+      ];
+    const { op, value, refresh } = state().data;
+    const now = refresh ? 'เติมประจุ' : DATA_NOW[op];
     return [
-      powerRow(),
-      seat('แรม', 'dimm_01'),
-      ['เครื่องมองเห็น', seen === null ? 'ยังไม่ได้เปิดเครื่อง' : `${seen} GB`, seen === 0],
-    ];
-  },
-  colour: () => {
-    const { mode, colour } = app.rgb.modules.dimm_01;
-    return [
-      ['สีไฟ', mode === 'solid' ? COLOURS[colour] : 'ไล่สี', true],
-      ['ความเร็วแรม', 'เท่าเดิม'],
+      ['กำลังทำ', state().power ? now : 'ปิดเครื่องแล้ว'],
+      ['ค่าในแรม', value ?? 'ว่าง', !!value],
     ];
   },
   keys: () => {
@@ -818,24 +851,23 @@ const readings = {
         ['รอยบากห่างกัน', 'ราว 4 มม.', true],
         ['สล็อต', 'คนละแบบ'],
       ];
-    const part = ui.step === 1 ? 'context_ddr4_module' : 'dimm_01';
-    return [seat(ui.step === 1 ? 'แรม DDR4' : 'แรม DDR5', part), ['สล็อต', 'DDR5']];
+    return [seat('แรม DDR4', 'dimm_01'), ['สล็อต', ui.step === 1 ? 'DDR5' : 'DDR4']];
   },
   channels: () => {
     const { installed_gb: size, channels } = readout(state());
-    const used = seatedSlots(state()).map((slot) => slot.at(-1));
+    const used = seatedSlots(state()).map((slot) => slot.toUpperCase());
     return [
       ['ใส่ในสล็อต', used.join(' และ ')],
       ['ความจุ', `${size} GB`],
-      ['ช่องสัญญาณที่ใช้', `${channels} ช่อง`, channels === 2],
+      ['ช่องสัญญาณที่ใช้', channels ? `${channels} ช่อง` : '', channels === 2],
     ];
   },
   speed: () => {
-    const { requested, achieved } = readout(state());
+    const { rate } = readout(state());
     return [
-      ['โปรไฟล์', state().profile === 'xmp' ? 'XMP' : 'ค่าเริ่มต้น'],
-      ['ที่ตั้งไว้', `${requested} MT/s`],
-      ['ที่ได้จริงในตัวอย่าง', `${achieved} MT/s`, achieved === 6000],
+      ['แรมระบุ', `${KIT.rated} MT/s`],
+      ['ระบบตัวอย่างได้', rate ? `${rate} MT/s` : '', rate === KIT.rated],
+      ['สัญญาณนาฬิกา', rate ? `${clockMHz(rate)} MHz` : ''],
     ];
   },
   layers: () => [
@@ -849,15 +881,14 @@ function drawDemo() {
   const box = byId('g-demo');
   const now = ui.story ? stories[ui.story.id] : ui.press && pressActions[ui.press.id];
   const show = !!now;
-  const resized = box.hidden === show;
   box.hidden = !show;
-  if (resized) fitView();
+  fitView();
   const name = now && (now.status ?? 'flows');
   if (!show || box.dataset.name === name) return drawStatus();
   box.dataset.name = name;
   status = null;
   // ฉากประกอบยังโหลดไม่เสร็จ
-  if (now.status && !app.build && !['colour', 'keys', 'layers'].includes(name)) {
+  if (now.status && !app.build && !['keys', 'layers'].includes(name)) {
     box.dataset.name = '';
     return;
   }
@@ -1082,7 +1113,7 @@ function drawSpots() {
   spots = [];
   if (ui.mode === 'explore' && !app.materials.isolated && !inScene())
     for (const { id } of mainParts)
-      if (id !== selected)
+      if (id !== selected && !(insideNow() && id.includes('spreader')))
         spots.push({
           id,
           node: el('button', {
@@ -1099,7 +1130,7 @@ function drawSpots() {
 }
 
 // ชื่อที่แสดงเมื่อเปิด "แสดงชื่อชิ้นส่วน" ในหน้าตั้งค่า
-const NAMED = ['spreader_front', 'diffuser', 'label', 'contacts_front', 'key_notch'].map(
+const NAMED = ['spreader_front', 'print_front', 'pcb', 'contacts_front', 'key_notch'].map(
   (part) => `dimm_01_${part}`,
 );
 let labels = [];
@@ -1112,7 +1143,6 @@ function drawLabels() {
   byId('k-labels').replaceChildren(...labels.flatMap(({ line, name }) => [line, name]));
 }
 
-let drawn = '';
 function drawOverlay() {
   const apart = app.explosion.value;
   for (const { id, tag, node } of spots) {
@@ -1140,25 +1170,15 @@ function drawOverlay() {
     line.style.transform = `translate(${(left + w / 2).toFixed(1)}px, ${(top + 30).toFixed(1)}px) rotate(${Math.atan2(dy, dx)}rad)`;
   }
 
-  const svg = byId('k-flow');
-  const lines = (ui.flows?.() ?? []).map((points) => [FLOW_COLOR, flowLine(points)]);
-  const now = lines.map(([color]) => color).join();
-  if (now !== drawn || svg.childElementCount !== lines.length * 2) {
-    drawn = now;
-    svg.innerHTML = lines.map(([color]) => `<path class="k-under"/><path style="--c:${color}"/>`).join('');
-  }
-  lines.forEach(([, d], i) => {
-    svg.children[i * 2].setAttribute('d', d);
-    svg.children[i * 2 + 1].setAttribute('d', d);
-  });
-  svg.toggleAttribute('data-still', !ui.playing || !!app.reduced);
+  const lines = [
+    ...(ui.flows?.() ?? []).map((points) => [FLOW_COLOR, flowLine(points)]),
+    ...(app.build?.path.lines() ?? []).map(({ color, points }) => [color, flowLine(points)]),
+  ];
+  drawFlows(byId('k-flow'), lines, !ui.playing || !!app.reduced);
 }
 // เส้นลากผ่านจุดยึดในโมเดล ไม่ใช่ลายวงจรจริง
 function flowLine(points) {
-  return points
-    .map(onScreen)
-    .map(({ x, y }, i) => `${i ? 'L' : 'M'}${x.toFixed(1)} ${y.toFixed(1)}`)
-    .join('');
+  return points.map(onScreen);
 }
 
 /* ---------- ตัวช่วย ---------- */
